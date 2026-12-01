@@ -105,8 +105,19 @@ def stats(events):
             "ai": {"spearman": _round(_spearman([r["ai"] for r in rows], y)), "terciles": _tercile_spread(rows, "ai", h)},
             "baseline": {"spearman": _round(_spearman([r["base"] for r in rows], y)),
                          "terciles": _tercile_spread(rows, "base", h)},
+            "by_score": _buckets(rows, h),
         }
     return res
+
+
+def _buckets(rows, h):
+    """Average net result per AI score band: the table used to re-check the 65 threshold once enough buys are measured."""
+    out = {}
+    for lo, hi, name in ((0, 45, "<45"), (45, 55, "45-54"), (55, 65, "55-64"), (65, 101, "65+")):
+        y = [r[f"net{h}"] for r in rows if lo <= r["ai"] < hi]
+        out[name] = {"n": len(y), "mean_net": round(sum(y) / len(y), 5) if y else None,
+                     "hit_rate": round(sum(1 for v in y if v > 0) / len(y), 3) if y else None}
+    return out
 
 
 def _round(x):

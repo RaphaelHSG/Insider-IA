@@ -301,7 +301,7 @@ function openNet(t) {
   closePanel();
   const e = c.top, a = e.ai || {}, h = c.last.hq, v = a.score;
   const list = S.topList || [], idx = list.indexOf(t);
-  const status = v == null ? "Not scored yet" : v >= 65 ? "Passes the criteria" : `${65 - v} point${65 - v > 1 ? "s" : ""} short of 65`;
+  const status = a.gate?.length ? `AI ${a.score_raw}, held back: ${a.gate.join(", ")}` : v == null ? "Not scored yet" : v >= 65 ? "Passes the criteria" : `${65 - v} point${65 - v > 1 ? "s" : ""} short of 65`;
   const R = 38, C = 2 * Math.PI * R, fr = Math.max(0, Math.min(1, (v || 0) / 100)), tk = 0.65 * 2 * Math.PI - Math.PI / 2;
   const ring = `<svg class="ring" viewBox="0 0 96 96"><circle cx="48" cy="48" r="${R}" class="r0"/><circle cx="48" cy="48" r="${R}" class="r1${v >= 65 ? " s" : ""}" stroke-dasharray="${f1(C * fr)} ${f1(C)}" transform="rotate(-90 48 48)"/>
     <line x1="${f1(48 + Math.cos(tk) * (R - 5))}" y1="${f1(48 + Math.sin(tk) * (R - 5))}" x2="${f1(48 + Math.cos(tk) * (R + 5))}" y2="${f1(48 + Math.sin(tk) * (R + 5))}" class="r65"/></svg>`;
@@ -423,7 +423,7 @@ function openCompany(t, inMap) {
   const e = c.top, a = e.ai, o = c.last.outcome || {}, h = c.last.hq;
   const li = (xs) => (xs || []).map((x) => `<li>${esc(x)}</li>`).join("");
   const v = a?.score;
-  const status = v == null ? "Not scored yet" : v >= 65 ? "Passes the criteria" : v >= 55 ? `Close: ${65 - v} point${65 - v > 1 ? "s" : ""} short of 65` : "Below the criteria";
+  const status = a?.gate?.length ? `AI ${a.score_raw}, held back: ${a.gate.join(", ")}` : v == null ? "Not scored yet" : v >= 65 ? "Passes the criteria" : v >= 55 ? `Close: ${65 - v} point${65 - v > 1 ? "s" : ""} short of 65` : "Below the criteria";
   panel(`<h2><span class="mono">${esc(c.ticker)}</span> · ${esc(cname(c.issuer))}</h2><p>${esc(c.sector)}${h ? " · " + esc(h.city || "") + (h.state ? ", " + esc(h.state) : "") : ""}</p>`, `
     <div class="score">${sc(e)}<div><b>${status}</b><span>${a ? esc(TYPES[a.type_achat] || a.type_achat) + " · dilution risk " + esc(DIL[a.risque_dilution] || a.risque_dilution) : ""}</span></div></div>
     <div class="acts2"><button class="btn2 big" data-chart="${esc(t)}"><svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"><path d="M7 4v16M17 6v12M12 9v6"/><rect x="5" y="8" width="4" height="7" rx="1"/><rect x="15" y="9" width="4" height="5" rx="1"/></svg>Open the chart</button>${c.last.url ? `<a class="btn2" href="${esc(c.last.url)}" target="_blank" rel="noopener">Filings on SEC ↗</a>` : ""}</div>

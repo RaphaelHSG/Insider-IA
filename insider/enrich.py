@@ -69,10 +69,97 @@ def metrics(t):
     return {k: m.get(k) for k in METRICS if m.get(k) is not None}
 
 
+def _excess(px, bench, day, h=63):
+    """Return of the stock minus IWM over h trading days, entering at the open after `day`. None if not enough data."""
+    i = next((k for k, p in enumerate(px) if p["date"] > day), None)
+    if i is None or i + h - 1 >= len(px):
+        return None
+    e, x = px[i], px[i + h - 1]
+    bd = {p["date"]: p for p in bench}
+    be, bx = bd.get(e["date"]), bd.get(x["date"])
+    if not be or not bx:
+        return None
+    return (x["close"] / e["open"] - 1) - (bx["close"] / be["open"] - 1)
+
+
+def insider_history(ev, asof):
+    """Earlier open-market buys in this company (4 years, before the current 30-day cluster), and how the stock did
+    against IWM over the next 63 trading days. Says whether these insiders, and this company's insiders, buy well."""
+    t = ev["ticker"]
+    rows = (finnhub("/stock/insider-transactions", symbol=t, **{"from": add_days(asof, -4 * 365), "to": asof}) or {}).get("data") or []
+    cut = add_days(asof, -30)
+    buys = {}
+    for r in rows:
+        fd = (r.get("filingDate") or "")[:10]
+        if (r.get("transactionCode") != "P" or r.get("isDerivative") or (r.get("change") or 0) <= 0
+                or not fd or fd >= cut):
+            continue
+        k = (r.get("name") or "", fd)
+        buys.setdefault(k, 0.0)
+        buys[k] += (r.get("change") or 0) * (r.get("transactionPrice") or 0)
+    if not buys:
+        return {"company_past_buys": 0}
+    px, bench = yahoo_daily(t, "5y"), yahoo_daily("IWM", "5y")
+    names = {o["name"] for o in ev.get("owners", [])}
+
+    def summ(items):
+        xs = [x for x in (_excess(px, bench, fd) for (_, fd), _v in items) if x is not None]
+        return {"n": len(items), "n_measured": len(xs),
+                "avg_excess_63d": round(sum(xs) / len(xs), 4) if xs else None,
+                "share_beating_iwm": round(sum(1 for x in xs if x > 0) / len(xs), 2) if xs else None,
+                "last": max(fd for (_, fd), _v in items)}
+    allb = list(buys.items())
+    same = [b for b in allb if b[0][0] in names]
+    return {"company_past_buys": len({fd for (_, fd), _v in allb}), "company": summ(allb),
+            "this_insider": summ(same) if same else {"n": 0}}
+
+
+def earnings(t, asof):
+    """Previous and next scheduled earnings dates around the filing (Finnhub calendar)."""
+    rows = (finnhub("/calendar/earnings", symbol=t, **{"from": add_days(asof, -120), "to": add_days(asof, 90)}) or {}).get("earningsCalendar") or []
+    ds = sorted({r["date"] for r in rows if r.get("date")})
+    prev = [d for d in ds if d <= asof]
+    nxt = [d for d in ds if d > asof]
+    out = {}
+    if prev:
+        out["last_report"] = prev[-1]
+        out["days_since_last_report"] = (date.fromisoformat(asof) - date.fromisoformat(prev[-1])).days
+    if nxt:
+        out["next_report"] = nxt[0]
+        out["days_to_next_report"] = (date.fromisoformat(nxt[0]) - date.fromisoformat(asof)).days
+    return out
+
+
+def market(asof):
+    """Small-cap market backdrop: IWM over 20 and 60 trading days to the filing date."""
+    px = [p for p in yahoo_daily("IWM") if p["date"] <= asof]
+    if len(px) < 61:
+        return None
+    c = [p["close"] for p in px]
+    return {"iwm_ret_20d": round(c[-1] / c[-21] - 1, 4), "iwm_ret_60d": round(c[-1] / c[-61] - 1, 4)}
+
+
+def extra_context(ev, asof):
+    """The v1.3 additions only, for events collected before v1.3 (re-scored once)."""
+    ctx = ev.setdefault("ctx", {})
+    for k, fn in (("insider_history", lambda: insider_history(ev, asof)), ("earnings", lambda: earnings(ev["ticker"], asof)),
+                  ("market", lambda: market(asof))):
+        if k in ctx:
+            continue
+        try:
+            ctx[k] = fn()
+        except Exception as e:
+            ctx[k] = None
+            ctx.setdefault("missing", []).append(f"{k}: {e}"[:100])
+    return ctx
+
+
 def context(ev, asof):
     t, ctx = ev["ticker"], {}
     for k, fn in (("price", lambda: price_features(t, asof)), ("filings", lambda: recent_filings(t, asof)),
-                  ("news", lambda: news(t, asof)), ("metrics", lambda: metrics(t))):
+                  ("news", lambda: news(t, asof)), ("metrics", lambda: metrics(t)),
+                  ("insider_history", lambda: insider_history(ev, asof)), ("earnings", lambda: earnings(t, asof)),
+                  ("market", lambda: market(asof))):
         try:
             ctx[k] = fn()
         except Exception as e:

@@ -77,8 +77,8 @@ def lite(e):
     p = (e.get("ctx") or {}).get("price") or {}
     x["ret_20d"], x["pct_from_52w_high"] = p.get("ret_20d"), p.get("pct_from_52w_high")
     if e.get("ai"):
-        x["ai"] = {k: e["ai"][k] for k in ("score", "type_achat", "risque_dilution", "these", "signaux_positifs",
-                                            "signaux_negatifs", "catalyseur", "model")}
+        x["ai"] = {k: e["ai"].get(k) for k in ("score", "score_raw", "gate", "readings", "type_achat", "risque_dilution", "these",
+                                                "signaux_positifs", "signaux_negatifs", "catalyseur", "model", "prompt_version")}
     return x
 
 
@@ -125,6 +125,18 @@ def main():
 
     # 2. AI scoring (only uses the context frozen at collection time)
     if not a.no_ai and os.environ.get("ANTHROPIC_API_KEY"):
+        # v1.3 re-reads, once, the buys of the last 30 days that were scored by an older prompt (new context added
+        # point-in-time first); older events keep their original scores so the track record is not rewritten
+        recent30 = (today - timedelta(days=30)).isoformat()
+        for e in evs:
+            if (e.get("in_universe") and e.get("ai") and e["filing_date"] >= recent30
+                    and not str(e["ai"].get("prompt_version", "")).startswith("v1.3")):
+                try:
+                    enrich.extra_context(e, e["filing_date"])
+                except Exception as ex:
+                    log("extra context failed", e["ticker"], ex)
+                e.setdefault("ai_history", []).append({k: e["ai"].get(k) for k in ("score", "prompt_version")})
+                e["ai"] = None
         todo = [e for e in evs if e.get("in_universe") and not e.get("ai") and e.get("ai_failures", 0) < 3]
         todo.sort(key=lambda e: e["filing_date"], reverse=True)
         for ev in todo[: a.max_ai]:

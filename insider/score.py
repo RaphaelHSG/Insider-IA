@@ -4,7 +4,7 @@
 import json
 import os
 
-PROMPT_VERSION = "v1.2-2026-12-01"  # v1.2: text fields in English only, scoring instructions unchanged
+PROMPT_VERSION = "v1.3-2026-12-01"  # v1.3: insider track record, earnings timing, market backdrop; median of 3 near the line; hard gate
 MODEL = os.environ.get("AI_MODEL", "claude-opus-5-5")
 
 
@@ -35,6 +35,19 @@ plans, purchases tied to an offering (insiders buying in a registered offering o
 averaging down, tiny amounts, a recent or pending share registration (S-1/S-3/424B) that signals dilution, cash
 runway under a year, going-concern language, delisting or late-filing notices.
 
+Extra context you get (use it, it is point-in-time):
+- insider_history: earlier open-market buys in this company over 4 years (excluding the current 30-day cluster), and
+  the stock's return minus IWM over the 63 trading days after each. Insiders whose past buys beat IWM are more
+  credible; a first-ever buy by a long-time insider is also notable. A history of buys that kept losing weakens it.
+- earnings: days since the last report and to the next one. Buying in the open window right after a report is
+  normal; buying shortly before the next report, or right after a bad report that crushed the stock, carries more
+  information. A report due within the 21-day horizon is a catalyst and a risk.
+- market: IWM over 20 and 60 days. Do not reward a stock for simply following a falling market; the edge is in
+  stock-specific drops that insiders buy into.
+
+Calibration: about 1 purchase in 10 deserves 65 or more. A score of 65+ triggers a real-money alert, so give it only
+when you would expect clear outperformance and you cannot name a serious reason against.
+
 The insider's role (CEO, director, 10% owner...) and 10b5-1 status are not in the data; you may infer them only
 from strong hints (for example a fund name as the buyer suggests a 10% owner). News headlines may be incomplete.
 You only see the data given. Do not invent facts or news. If something important is unknown, say so and stay
@@ -63,8 +76,53 @@ def _brief(ev):
     return json.dumps(keep, ensure_ascii=False, default=str)
 
 
-def ai_score(ev):
-    """Returns dict with the judgement, or raises. Needs ANTHROPIC_API_KEY."""
+GATE_MIN_VALUE = 50_000
+
+
+def gate(ev, ai):
+    """Hard filters applied after the AI: buys that research and our own rules say carry little edge never trigger an
+    alert, whatever the score. Returns the list of reasons (empty = passes)."""
+    why = []
+    if (ev.get("value_30d_all_insiders") or ev.get("value") or 0) < GATE_MIN_VALUE:
+        why.append("under $50k bought in 30 days")
+    if ev.get("plan_10b5_1"):
+        why.append("10b5-1 plan")
+    if ai.get("type_achat") in ("symbolique", "lie_a_une_emission", "fonds_10pct", "routine"):
+        why.append({"symbolique": "token buy", "lie_a_une_emission": "tied to an offering",
+                    "fonds_10pct": "10% holder or fund", "routine": "routine buy"}[ai["type_achat"]])
+    if ai.get("risque_dilution") == "eleve":
+        why.append("high dilution risk")
+    px = ((ev.get("ctx") or {}).get("price") or {})
+    if (px.get("avg_dollar_volume_20d") or 1e9) < 300_000:
+        why.append("too illiquid (under $300k traded a day)")
+    return why
+
+
+def ai_score(ev, repeat_from=55, n_repeat=3):
+    """Scores once; if the first reading is 55 or more, reads it twice more and keeps the median (one reading is noisy
+    near the threshold). Then applies the hard gate: a buy that fails it is capped at 64. Needs ANTHROPIC_API_KEY."""
+    first = _ai_once(ev)
+    runs = [first]
+    if first["score"] >= repeat_from:
+        for _ in range(n_repeat - 1):
+            try:
+                runs.append(_ai_once(ev))
+            except Exception:
+                pass
+    runs.sort(key=lambda r: r["score"])
+    out = dict(runs[len(runs) // 2])  # median reading, with its own text
+    out["readings"] = [r["score"] for r in runs]
+    out["tokens"] = {"in": sum(r["tokens"]["in"] for r in runs), "out": sum(r["tokens"]["out"] for r in runs)}
+    out["score_raw"] = out["score"]
+    g = gate(ev, out)
+    if g:
+        out["gate"] = g
+        out["score"] = min(out["score"], 64)
+    return out
+
+
+def _ai_once(ev):
+    """One reading. Returns dict with the judgement, or raises."""
     import anthropic
 
     client = anthropic.Anthropic()
@@ -74,7 +132,7 @@ def ai_score(ev):
         system=SYSTEM,
         betas=["server-side-fallback-2026-07-01"],
         fallbacks="default",
-        output_config={"effort": "medium", "format": {"type": "json_schema", "schema": SCHEMA}},
+        output_config={"effort": "high", "format": {"type": "json_schema", "schema": SCHEMA}},
         messages=[{"role": "user", "content": "Insider purchase to judge (JSON):\n" + _brief(ev)}],
     )
     if resp.stop_reason == "refusal":
