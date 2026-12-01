@@ -76,11 +76,12 @@ function vNetwork() {
   let cos = S.nf === "strong" ? all.filter((c) => c.best?.ai.score >= 65) : S.nf === "cluster" ? all.filter((c) => c.insiders.size >= 2) : all;
   cos = cos.slice(0, 160);
   $("#view").innerHTML = `<div class="net" id="net"><svg><g id="world"></g></svg>
-    <div class="key"><h2>Who is buying their own stock</h2><p>Each circle is a US small cap where an executive or director bought shares on the open market in the last 60 days, grouped by sector. Filled green means the AI rates the buy 65 or higher.</p></div>
+    ${homeSide(all)}
     <div class="nfil seg">${[["all", "All", all.length], ["strong", "AI 65+", strongN], ["cluster", "Several insiders", clusterN]].map(([k, l, n]) => `<button data-nf="${k}" aria-pressed="${S.nf === k}">${l}<span>${n}</span></button>`).join("")}</div>
     <div class="legend"><span><i style="background:${EM}"></i>AI 65+</span><span><i style="border:1.3px solid #ECF1EF"></i>Scored below 65</span><span><i style="border:1.3px dashed #6E7F7B"></i>Not scored yet</span><span><i style="background:#56676A;width:6px;height:6px"></i>Insider</span></div>
     <div class="zoom"><button id="zi" aria-label="Zoom in">+</button><button id="zo" aria-label="Zoom out">−</button><button id="zf" aria-label="Fit">⤢</button></div></div>`;
   $$("[data-nf]").forEach((b) => (b.onclick = () => { S.nf = b.dataset.nf; closePanel(); vNetwork(); }));
+  $$("[data-sel]").forEach((b) => (b.onclick = () => (S.g?.idx["c:" + b.dataset.sel] != null ? select("c:" + b.dataset.sel) : openCompany(b.dataset.sel))));
   if (!cos.length) { $("#net").insertAdjacentHTML("beforeend", '<div class="empty" style="position:absolute;inset:0;display:flex;align-items:center;justify-content:center">No buys in this filter yet.</div>'); return; }
 
   let seed = 7; const rnd = () => ((seed = (seed * 16807) % 2147483647) / 2147483647);
@@ -136,16 +137,30 @@ function vNetwork() {
   $("#world").innerHTML = g + lab;
   interact();
 }
+function homeSide(cos) {
+  const evs = cos.flatMap((c) => c.events), val = cos.reduce((a, c) => a + c.value, 0);
+  const top = cos.filter((c) => c.best).sort((a, b) => b.best.ai.score - a.best.ai.score).slice(0, 5);
+  const big = cos.slice().sort((a, b) => b.value - a.value).slice(0, 4);
+  const row = (c, right) => `<button class="sr" data-sel="${esc(c.ticker)}">${sc(c.top)}<div><div class="l1"><span class="t">${esc(c.ticker)}</span><span class="n">${esc(cname(c.issuer))}</span></div><div class="s">${many(c.insiders.size, "insider", "insiders")} · ${fdate(c.last.filing_date)}</div></div><span class="v">${right}</span></button>`;
+  return `<aside class="side"><h2>Who is buying their own stock</h2>
+    <p>Executives of US small caps buying shares of their own company, with their own money, over the last 60 days. The AI scores each buy out of 100.</p>
+    <div class="nums"><div><b>${evs.length}</b><span>Buys</span></div><div><b>${cos.length}</b><span>Companies</span></div><div><b>${money(val)}</b><span>Invested</span></div></div>
+    <div class="sl"><h4>Highest AI scores</h4>${top.map((c) => row(c, "")).join("") || '<p class="mut">Waiting for scores.</p>'}</div>
+    <div class="sl"><h4>Biggest buys</h4>${big.map((c) => row(c, money(c.value))).join("")}</div></aside>`;
+}
 function interact() {
   const net = $("#net"), world = $("#world"), { N } = S.g, T = (S.T = { k: 1, x: 0, y: 0 });
-  const apply = () => { world.setAttribute("transform", `translate(${f1(T.x)} ${f1(T.y)}) scale(${T.k.toFixed(3)})`); net.classList.toggle("zin", T.k > 1.7); };
+  const xs = N.map((p) => p.x), ys = N.map((p) => p.y), B = { x0: Math.min(...xs) - 50, x1: Math.max(...xs) + 50, y0: Math.min(...ys) - 50, y1: Math.max(...ys) + 60 };
+  const clampPan = () => { const W = net.clientWidth, H = net.clientHeight, m = 160;
+    T.x = Math.min(W - m - B.x0 * T.k, Math.max(m - B.x1 * T.k, T.x)); T.y = Math.min(H - m - B.y0 * T.k, Math.max(m - B.y1 * T.k, T.y)); };
+  const apply = () => { clampPan(); world.setAttribute("transform", `translate(${f1(T.x)} ${f1(T.y)}) scale(${T.k.toFixed(3)})`); net.classList.toggle("zin", T.k > 1.7); };
   S.apply = apply;
   const fit = () => {
-    const W = net.clientWidth, H = net.clientHeight, top = W > 900 ? 40 : 90;
-    const xs = N.map((p) => p.x), ys = N.map((p) => p.y), x0 = Math.min(...xs) - 50, x1 = Math.max(...xs) + 50, y0 = Math.min(...ys) - 50, y1 = Math.max(...ys) + 60;
-    T.k = Math.min(W / (x1 - x0), (H - top - 60) / (y1 - y0), 1.6); T.x = W / 2 - ((x0 + x1) / 2) * T.k; T.y = top + (H - top - 40) / 2 - ((y0 + y1) / 2) * T.k; apply();
+    const W = net.clientWidth, H = net.clientHeight, wide = W > 900, L = wide ? 370 : 0, top = wide ? 70 : ($(".side")?.offsetHeight || 120) + 30;
+    T.k = Math.min((W - L - 20) / (B.x1 - B.x0), (H - top - 50) / (B.y1 - B.y0), 1.8); T.x = L + (W - L) / 2 - ((B.x0 + B.x1) / 2) * T.k; T.y = top + (H - top - 50) / 2 - ((B.y0 + B.y1) / 2) * T.k;
+    S.kmin = T.k * 0.8; S.kmax = Math.max(4, T.k * 4); apply();
   };
-  const zoomAt = (f, cx, cy) => { const k = Math.max(0.3, Math.min(5, T.k * f)); T.x = cx - ((cx - T.x) * k) / T.k; T.y = cy - ((cy - T.y) * k) / T.k; T.k = k; apply(); };
+  const zoomAt = (f, cx, cy) => { const k = Math.max(S.kmin || 0.3, Math.min(S.kmax || 5, T.k * f)); T.x = cx - ((cx - T.x) * k) / T.k; T.y = cy - ((cy - T.y) * k) / T.k; T.k = k; apply(); };
   const ease = (fn) => { world.classList.add("ease"); fn(); setTimeout(() => world.classList.remove("ease"), 500); };
   fit();
   $("#zi").onclick = () => ease(() => zoomAt(1.4, net.clientWidth / 2, net.clientHeight / 2));
@@ -154,7 +169,7 @@ function interact() {
   S.ease = ease;
   net.addEventListener("wheel", (e) => { e.preventDefault(); const r = net.getBoundingClientRect(); zoomAt(Math.exp(-e.deltaY * 0.0015), e.clientX - r.left, e.clientY - r.top); }, { passive: false });
   const ptr = new Map(); let last = null, moved = 0, pinch = null;
-  net.addEventListener("pointerdown", (e) => { $(".tip", net)?.remove(); if (e.target.closest(".zoom,.nfil,.panel")) return; ptr.set(e.pointerId, [e.clientX, e.clientY]); last = [e.clientX, e.clientY]; moved = 0; if (ptr.size === 2) { const [a, b] = [...ptr.values()]; pinch = { d: Math.hypot(a[0] - b[0], a[1] - b[1]), k: T.k }; } });
+  net.addEventListener("pointerdown", (e) => { $(".tip", net)?.remove(); if (e.target.closest(".zoom,.nfil,.panel,.side")) return; ptr.set(e.pointerId, [e.clientX, e.clientY]); last = [e.clientX, e.clientY]; moved = 0; if (ptr.size === 2) { const [a, b] = [...ptr.values()]; pinch = { d: Math.hypot(a[0] - b[0], a[1] - b[1]), k: T.k }; } });
   net.addEventListener("pointermove", (e) => {
     if (!ptr.has(e.pointerId)) return hover(e);
     ptr.set(e.pointerId, [e.clientX, e.clientY]);
@@ -181,7 +196,7 @@ function interact() {
   net.addEventListener("pointerleave", () => { tip?.remove(); tip = null; });
   window.onresize = () => S.view === "network" && fit();
 }
-function clearSel() { $$("#world .dim,#world .sel,#world .on").forEach((x) => x.classList.remove("dim", "sel", "on")); $("#net")?.classList.remove("focus"); }
+function clearSel() { $("#net")?.classList.remove("open"); $$("#world .dim,#world .sel,#world .on").forEach((x) => x.classList.remove("dim", "sel", "on")); $("#net")?.classList.remove("focus"); }
 function select(id) {
   const G = S.g; if (!G || G.idx[id] == null) return;
   clearSel();
@@ -189,7 +204,7 @@ function select(id) {
   G.E.forEach((e, k) => { if (e.a === id || e.b === id) { nb.add(e.a); nb.add(e.b); $(`[data-e="${k}"]`).classList.add("on"); } });
   $$("#world .nd").forEach((el) => { const on = nb.has(el.dataset.n); el.classList.toggle("dim", !on); el.classList.toggle("sel", on); });
   $$("#world .edge:not(.on)").forEach((el) => el.classList.add("dim"));
-  $("#net").classList.add("focus");
+  $("#net").classList.add("focus", "open");
   const p = G.N[G.idx[id]], net = $("#net"), W = net.clientWidth, wide = W > 900, T = S.T;
   S.ease(() => { T.k = Math.max(T.k, 1.25); T.x = (wide ? (W - 420) / 2 : W / 2) - p.x * T.k; T.y = net.clientHeight * (wide ? 0.5 : 0.3) - p.y * T.k; S.apply(); });
   if (p.t === "co") openCompany(p.c.ticker, true); else if (p.t === "ins") openInsider(id.slice(2), true); else openSector(id.slice(2));
@@ -241,13 +256,23 @@ function openSector(s) {
 function vBuys() {
   const F = { all: () => true, strong: (e) => tier(e) === "s", cluster: (e) => e.n_insiders_30d >= 2 };
   const ev = S.ev.filter(F[S.f]).slice().sort((a, b) => (b.filing_date > a.filing_date ? 1 : b.filing_date < a.filing_date ? -1 : (b.ai?.score ?? 0) - (a.ai?.score ?? 0)));
+  const days = [];
+  ev.slice(0, 400).forEach((e) => { const d = days[days.length - 1]; if (d && d.date === e.filing_date) d.list.push(e); else days.push({ date: e.filing_date, list: [e] }); });
+  const dayName = (d) => new Date(d + "T12:00:00").toLocaleDateString("en-US", { weekday: "long", month: "long", day: "numeric" });
+  const item = (e) => {
+    const o = e.outcome || {}, r = o.net21 ?? o.net5, others = e.n_insiders_30d >= 2 ? ` + ${many(e.n_insiders_30d - 1, "other", "others")}` : "";
+    return `<button class="it" data-co="${esc(e.ticker)}">${sc(e)}
+      <div><div class="l1"><span class="t">${esc(e.ticker)}</span><span class="n">${esc(cname(e.issuer))}</span></div><div class="s">Bought by ${esc(title(e.owners[0]?.name))}${others}</div></div>
+      <div class="v">${money(e.value)}</div><div class="o"><span class="${cls(r)}">${r == null ? "–" : pct(r)}</span><small>${o.net21 != null ? "after 21 days" : o.net5 != null ? "after 5 days" : "too early"}</small></div></button>`;
+  };
   $("#view").innerHTML = `<div class="page"><div class="wrap">
-    <div class="h"><h2>Buys</h2></div><p class="lead">Every open-market purchase by an insider of a US small cap ($300M to $2B), newest first, with the AI score out of 100.</p>
-    <div class="seg">${[["all", "All"], ["strong", "AI 65+"], ["cluster", "Several insiders"]].map(([k, l]) => `<button data-f="${k}" aria-pressed="${S.f === k}">${l}<span>${S.ev.filter(F[k]).length}</span></button>`).join("")}</div>
-    <div class="list">${ev.slice(0, 400).map((e) => { const o = e.outcome || {}, r = o.net21 ?? o.net5; return `<button class="it" data-co="${esc(e.ticker)}">${sc(e)}
-      <div><div><span class="t">${esc(e.ticker)}</span><span class="n">${esc(cname(e.issuer))}</span></div><div class="s">${esc(title(e.owners[0]?.name))}${e.n_insiders_30d >= 2 ? ` and ${e.n_insiders_30d - 1} other${e.n_insiders_30d > 2 ? "s" : ""}` : ""} · ${fdate(e.filing_date)}</div></div>
-      <div class="v">${money(e.value)}</div><div class="o"><span class="${cls(r)}">${r == null ? "–" : pct(r)}</span><small>${o.net21 != null ? "21 days" : o.net5 != null ? "5 days" : "too early"}</small></div></button>`; }).join("") || '<div class="empty">Nothing here yet.</div>'}</div>
-    <p class="note">Returns are measured against the Russell 2000 (IWM), from the open after the filing, net of 0.6% costs. Research signals, not financial advice.</p></div></div>`;
+    <div class="h"><h2>Insider buys</h2></div>
+    <p class="lead">When an executive buys shares of their own company, they must report it to the SEC within two days. Every report lands here, with a score from the AI.</p>
+    <div class="how"><span>${sc({ ai: { score: 72 } })} 65 or more: worth a closer look</span><span>${sc({ ai: { score: 50 } })} below 65: nothing special</span><span>${sc(null)} not scored yet</span></div>
+    <div class="seg">${[["all", "All buys"], ["strong", "Worth a look"], ["cluster", "Several insiders"]].map(([k, l]) => `<button data-f="${k}" aria-pressed="${S.f === k}">${l}<span>${S.ev.filter(F[k]).length}</span></button>`).join("")}</div>
+    <div class="cols"><span>Score</span><span>Company and buyer</span><span>Amount</span><span>Since, vs market</span></div>
+    ${days.map((d) => `<div class="day">${dayName(d.date)}<span>${many(d.list.length, "buy", "buys")}</span></div><div class="list">${d.list.map(item).join("")}</div>`).join("") || `<div class="empty">${S.f === "strong" ? "No buy has scored 65 or more yet. They will show up here." : "Nothing here yet."}</div>`}
+    <p class="note">Tap a buy to see why the AI gave that score. “Since, vs market” is the stock's return minus the Russell 2000, from the day after the report, net of 0.6% trading costs. Not financial advice.</p></div></div>`;
   $$("[data-f]").forEach((b) => (b.onclick = () => { S.f = b.dataset.f; vBuys(); }));
   $$("[data-co]").forEach((b) => (b.onclick = () => openCompany(b.dataset.co)));
 }
@@ -255,22 +280,32 @@ function vBuys() {
 /* ---------- Results ---------- */
 function vResults() {
   const st = S.st || {}, H = st.horizons || {}, tgt = st.target_events || 3600, n21 = H["21"]?.n || 0, P = S.mk?.paper;
-  const row = (h) => { const x = H[h] || { n: 0 }, a = x.ai?.terciles, b = x.baseline?.terciles; return `<tr><td>${h} days</td><td>${x.n}</td><td class="${cls(a?.spread)}">${pct(a?.spread, 2)}</td><td class="${cls(b?.spread)}">${pct(b?.spread, 2)}</td></tr>`; };
+  if (!S.rh) S.rh = ["21", "5"].find((h) => (H[h]?.n || 0) >= 30) || "5";
+  const h = H[S.rh] || { n: 0 };
+  const sides = [["AI score", h.ai?.terciles], ["Simple rule", h.baseline?.terciles]];
+  const mx = Math.max(0.02, ...sides.flatMap(([, t]) => (t ? [Math.abs(t.top), Math.abs(t.bottom)] : [])));
+  const bar = (v) => v == null ? "" : `<div class="db"><i class="${v >= 0 ? "p" : "n"}" style="width:${(Math.abs(v) / mx) * 50}%;${v >= 0 ? "left:50%" : "right:50%"}"></i></div>`;
+  const verdict = (t) => !t ? "No data yet." : Math.abs(t.t) < 2 ? "No clear difference yet: could be luck." : t.spread > 0 ? "Its best-rated buys clearly did better." : "Its best-rated buys clearly did worse.";
   $("#view").innerHTML = `<div class="page"><div class="wrap">
-    <div class="h"><h2>Results</h2></div><p class="lead">Does the AI pick better buys than a simple rule? Each buy is scored when it is filed, then we wait and compare what happened.</p>
-    <div class="stats"><div><b>${S.ev.length}</b><span>Buys tracked</span></div><div><b>${S.ev.filter((e) => e.ai).length}</b><span>Scored by the AI</span></div><div><b class="${S.ev.some((e) => tier(e) === "s") ? "pos" : ""}">${S.ev.filter((e) => tier(e) === "s").length}</b><span>Scored 65 or more</span></div><div><b>${n21}</b><span>With a 21-day result</span></div></div>
-    <h3>AI vs simple rule</h3>
-    <p class="mut" style="margin:0 0 6px;font-size:13px">Spread = return of the top third of scores minus the bottom third, net, vs IWM. Positive means the ranking works.</p>
-    <div class="tw"><table><thead><tr><th>Horizon</th><th>Buys with a result</th><th>AI spread</th><th>Rule spread</th></tr></thead><tbody>${row("5")}${row("21")}${row("63")}</tbody></table></div>
-    <div class="bar"><i style="width:${Math.max(0.5, (n21 / tgt) * 100)}%"></i></div>
-    <p class="mut" style="margin:0;font-size:12.5px">${n21} of ${tgt.toLocaleString("en-US")} buys needed for a reliable answer at 21 days, roughly 12 to 24 months. Until then, treat these numbers as noise.</p>
-    <h3>Paper portfolio</h3>
-    <p class="mut" style="margin:0 0 6px;font-size:13px">A simulation, no real money: every buy scored 65+ is bought at the next open and held 21 trading days.</p>
-    ${P?.n ? `<div class="stats" style="margin-bottom:10px"><div><b>${P.n}</b><span>Positions</span></div><div><b class="${cls(P.avg_ret)}">${pct(P.avg_ret, 2)}</b><span>Average return</span></div><div><b class="${cls(P.avg_bench)}">${pct(P.avg_bench, 2)}</b><span>IWM, same dates</span></div><div><b>${Math.round(P.hit * 100)}%</b><span>Beat the index</span></div></div>
-      <div class="tw"><table><thead><tr><th>Company</th><th>AI</th><th>Entry</th><th>Days</th><th>Return</th><th>vs IWM</th></tr></thead><tbody>${P.positions.map((p) => `<tr class="c" data-co="${esc(p.ticker)}"><td><span class="mono">${esc(p.ticker)}</span></td><td>${p.score}</td><td>${fdate(p.entry_date)}</td><td>${p.days}${p.open ? " · open" : ""}</td><td class="${cls(p.ret)}">${pct(p.ret)}</td><td class="${cls(p.bench == null ? null : p.ret - p.bench)}">${p.bench == null ? "–" : pct(p.ret - p.bench)}</td></tr>`).join("")}</tbody></table></div>`
-      : '<div class="empty" style="padding:24px 0;text-align:left">No buy has scored 65 or more yet, so the portfolio is empty.</div>'}
-    <p class="note">Research only, not financial advice. Prices: Yahoo Finance daily closes. Filings: SEC Form 4 via Finnhub. Scores: Claude.</p></div></div>`;
-  $$("tr[data-co]").forEach((r) => (r.onclick = () => openCompany(r.dataset.co)));
+    <div class="h"><h2>Is the AI right?</h2></div>
+    <p class="lead">Each buy is scored on the day it is reported. Weeks later we check what the stock did. If the AI is useful, its best-rated buys should beat its worst-rated ones, and beat a simple rule.</p>
+    <div class="answer"><b>${n21 >= 300 ? "First answer available." : "Too early to tell."}</b><span>A reliable answer needs about ${tgt.toLocaleString("en-US")} buys with a 21-day result, roughly 12 to 24 months. We have ${n21}.</span><div class="bar"><i style="width:${Math.max(0.6, (n21 / tgt) * 100)}%"></i></div></div>
+    <h3>Best-rated vs worst-rated buys</h3>
+    <div class="seg">${["5", "21", "63"].map((k) => `<button data-h="${k}" aria-pressed="${S.rh === k}">After ${k} days<span>${H[k]?.n || 0}</span></button>`).join("")}</div>
+    ${h.n ? `<div class="cmp">${sides.map(([name, t]) => `<div class="cb"><h4>${name}</h4>
+        <div class="cr"><span>Top third</span>${bar(t?.top)}<b class="${cls(t?.top)}">${pct(t?.top)}</b></div>
+        <div class="cr"><span>Bottom third</span>${bar(t?.bottom)}<b class="${cls(t?.bottom)}">${pct(t?.bottom)}</b></div>
+        <p>${verdict(t)}</p></div>`).join("")}</div>
+      <p class="mut" style="font-size:12.5px;margin:10px 0 0">Average return vs the Russell 2000 after ${S.rh} days, net of costs, on ${many(h.n, "buy", "buys")}.</p>`
+      : `<div class="empty" style="text-align:left;padding:18px 0">No buy is ${S.rh} days old yet.</div>`}
+    <h3>If you had followed the AI</h3>
+    <p class="mut" style="margin:0 0 12px;font-size:13px">A simulation, no real money: buy every stock scored 65 or more at the next open, hold it 21 trading days.</p>
+    ${P?.n ? `<div class="stats"><div><b>${P.n}</b><span>Positions</span></div><div><b class="${cls(P.avg_ret)}">${pct(P.avg_ret, 1)}</b><span>Average return</span></div><div><b class="${cls(P.avg_bench)}">${pct(P.avg_bench, 1)}</b><span>Market, same days</span></div><div><b>${Math.round(P.hit * 100)}%</b><span>Beat the market</span></div></div>
+      <div class="list">${P.positions.map((p) => `<button class="it pp" data-co="${esc(p.ticker)}">${sc({ ai: { score: p.score } })}<div><div class="l1"><span class="t">${esc(p.ticker)}</span><span class="n">${esc(cname(p.issuer))}</span></div><div class="s">Bought ${fdate(p.entry_date)} at $${p.entry.toFixed(2)} · day ${p.days}${p.open ? " of 21" : ", closed"}</div></div><div class="v ${cls(p.ret)}">${pct(p.ret)}</div><div class="o"><span class="${cls(p.bench == null ? null : p.ret - p.bench)}">${p.bench == null ? "–" : pct(p.ret - p.bench)}</span><small>vs market</small></div></button>`).join("")}</div>`
+      : '<div class="answer quiet"><b>Nothing bought yet.</b><span>No buy has scored 65 or more so far. The first one will appear here automatically.</span></div>'}
+    <p class="note">Research only, not financial advice. Prices: Yahoo Finance daily closes. Reports: SEC Form 4 via Finnhub. Scores: Claude.</p></div></div>`;
+  $$("[data-h]").forEach((b) => (b.onclick = () => { S.rh = b.dataset.h; vResults(); }));
+  $$("[data-co]").forEach((r) => (r.onclick = () => openCompany(r.dataset.co)));
 }
 
 if ("serviceWorker" in navigator) navigator.serviceWorker.register("sw.js").catch(() => {});

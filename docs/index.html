@@ -10,9 +10,9 @@
 <meta name="mobile-web-app-capable" content="yes">
 <meta name="apple-mobile-web-app-status-bar-style" content="black-translucent">
 <meta name="apple-mobile-web-app-title" content="Insider">
-<link rel="apple-touch-icon" href="apple-touch-icon.png?v=8">
-<link rel="icon" type="image/png" href="icon-192.png?v=8">
-<link rel="manifest" href="manifest.json?v=8">
+<link rel="apple-touch-icon" href="apple-touch-icon.png?v=9">
+<link rel="icon" type="image/png" href="icon-192.png?v=9">
+<link rel="manifest" href="manifest.json?v=9">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Geist:wght@400;500;600&family=Geist+Mono:wght@400;500&display=swap">
@@ -146,6 +146,53 @@ tr.c{cursor:pointer}tr.c:hover{background:rgba(174,187,183,.04)}
 .btn{display:inline-flex;align-items:center;gap:6px;color:var(--em);text-decoration:none;font-size:13.5px}
 .btn:hover{text-decoration:underline}
 
+/* home detail column */
+.side{position:absolute;left:24px;top:20px;bottom:64px;width:330px;z-index:5;display:flex;flex-direction:column;gap:18px;overflow-y:auto;transition:opacity .2s}
+.net.open .side{opacity:.25;pointer-events:none}
+.side h2{margin:0;font-size:22px;font-weight:500;letter-spacing:-.015em}
+.side>p{margin:-10px 0 0;color:var(--tx2);font-size:13.5px;line-height:20px}
+.nums{display:grid;grid-template-columns:repeat(3,1fr);border-top:1px solid var(--line);border-bottom:1px solid var(--line)}
+.nums>div{padding:12px 0}.nums>div+div{padding-left:14px;border-left:1px solid var(--line)}
+.nums b{display:block;font-family:var(--mono);font-weight:400;font-size:20px;letter-spacing:-.02em}
+.nums span{font-size:12px;color:var(--mut)}
+.sl h4{margin:0 0 4px;font-size:12px;font-weight:500;color:var(--mut)}
+.sr{width:100%;display:grid;grid-template-columns:40px minmax(0,1fr) auto;gap:12px;align-items:center;padding:7px 0;border:0;border-bottom:1px solid var(--line);background:transparent;text-align:left}
+.sr:hover .t{color:var(--em)}
+.sr .v{font-family:var(--mono);font-size:12.5px;color:var(--tx2)}
+.l1{display:flex;align-items:baseline;gap:8px;min-width:0}
+.l1 .t{font-family:var(--mono);font-weight:500;font-size:13.5px;flex:none}
+.l1 .n{color:var(--tx2);white-space:nowrap;overflow:hidden;text-overflow:ellipsis;margin:0}
+.sr .s,.it .s{font-size:12px;color:var(--mut);white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+/* buys */
+.how{display:flex;flex-wrap:wrap;gap:8px 22px;margin:0 0 22px;font-size:13px;color:var(--tx2)}
+.how span{display:flex;align-items:center;gap:9px}.how .sc{width:34px;height:22px;font-size:11.5px}
+.cols{display:grid;grid-template-columns:44px minmax(0,1fr) 110px 110px;gap:16px;padding:14px 4px 8px;font-size:12px;color:var(--mut);border-bottom:1px solid var(--line)}
+.cols span:nth-child(n+3){text-align:right}
+.it{grid-template-columns:44px minmax(0,1fr) 110px 110px}
+.day{display:flex;justify-content:space-between;padding:22px 4px 8px;font-size:13px;font-weight:500;color:var(--tx)}
+.day span{font-weight:400;color:var(--mut);font-size:12px}
+.day+.list{border-top:1px solid var(--line)}
+/* results */
+.answer{padding:18px 20px;border:1px solid var(--line2);border-radius:10px;background:var(--s1);margin-bottom:8px}
+.answer b{display:block;font-size:17px;font-weight:500;margin-bottom:3px}
+.answer span{color:var(--tx2);font-size:13.5px}
+.answer.quiet{background:transparent}
+.cmp{display:grid;grid-template-columns:1fr 1fr;gap:14px}
+.cb{padding:16px 18px;border:1px solid var(--line);border-radius:10px}
+.cb h4{margin:0 0 12px;font-size:14px;font-weight:500}
+.cr{display:grid;grid-template-columns:88px minmax(0,1fr) 64px;gap:10px;align-items:center;padding:5px 0;font-size:13px;color:var(--tx2)}
+.cr b{text-align:right;font-family:var(--mono);font-weight:400}
+.db{position:relative;height:8px;border-radius:4px;background:rgba(174,187,183,.07)}
+.db::after{content:"";position:absolute;left:50%;top:-3px;bottom:-3px;width:1px;background:var(--line2)}
+.db i{position:absolute;top:0;bottom:0;border-radius:4px}.db i.p{background:var(--em)}.db i.n{background:var(--neg)}
+.cb p{margin:12px 0 0;font-size:13px;color:var(--tx)}
+.it.pp .v{font-family:var(--mono)}
+@media (max-width:900px){
+  .side{left:16px;right:16px;top:14px;bottom:auto;width:auto;gap:12px;overflow:visible}
+  .side>p,.sl{display:none}
+  .nfil{top:auto;bottom:62px;left:16px;right:auto}
+  .cols,.it{grid-template-columns:40px minmax(0,1fr) 70px 90px;gap:12px}.it .o{display:block}
+  .cmp{grid-template-columns:1fr}}
 @media (max-width:900px){header{gap:12px;padding:0 16px}.upd{display:none}.search{width:170px}.page{padding:22px 16px 40px}
   .it{grid-template-columns:40px minmax(0,1fr) 80px;gap:12px}.it .o{display:none}.stats{grid-template-columns:repeat(2,minmax(0,1fr))}.stats>div:nth-child(3){padding-left:0;border-left:0;border-top:1px solid var(--line)}.stats>div:nth-child(4){border-top:1px solid var(--line)}
   .key{max-width:260px}.key p{display:none}}
@@ -163,6 +210,6 @@ tr.c{cursor:pointer}tr.c:hover{background:rgba(174,187,183,.04)}
   </header>
   <main id="view"></main>
 </div>
-<script src="app.js?v=8"></script>
+<script src="app.js?v=9"></script>
 </body>
 </html>
