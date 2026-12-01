@@ -52,6 +52,9 @@ def _key(t, name, fdate):
 def purchases(uni, since: date, log=print):
     """All open-market purchases filed on/after `since`, grouped per (ticker, insider, filing date).
     Also returns, per ticker, every purchase of the last 45 days (for cluster detection)."""
+    import os
+    if not os.environ.get("FINNHUB_API_KEY"):
+        raise RuntimeError("Clé FINNHUB_API_KEY absente : collecte impossible")
     frm = (since - timedelta(days=45)).isoformat()
     events, history = [], {}
     for i, (t, meta) in enumerate(sorted(uni.items())):
@@ -59,6 +62,8 @@ def purchases(uni, since: date, log=print):
             data = (finnhub("/stock/insider-transactions", symbol=t, **{"from": frm}) or {}).get("data") or []
         except Exception as e:
             log(f"  {t}: {e}")
+            if "HTTP 401" in str(e) or "HTTP 403" in str(e):
+                raise  # bad key: stop instead of failing 1000 times
             continue
         buys = [d for d in data if d.get("transactionCode") == "P" and not d.get("isDerivative")
                 and (d.get("change") or 0) > 0 and (d.get("transactionPrice") or 0) > 0 and d.get("filingDate")]
