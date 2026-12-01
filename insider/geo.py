@@ -18,7 +18,7 @@ def _load(name, default):
         return default
 
 
-SEC_UA = "InsiderIA research tool 286902017+RaphaelHSG@users.noreply.github.com"
+SEC_UA = UA
 
 
 def _cik(ticker):
@@ -48,11 +48,40 @@ def profile(ticker):
 NON_US = set()
 
 
+def wikidata(tickers):
+    """Headquarters coordinates from Wikidata for US-listed tickers (NYSE, Nasdaq, NYSE American). One query."""
+    if not tickers:
+        return {}
+    vals = " ".join('"%s"' % t for t in tickers if t.replace(".", "").replace("-", "").isalnum())
+    q = ("SELECT ?t ?coord ?hqLabel WHERE { VALUES ?t { %s } VALUES ?ex { wd:Q13677 wd:Q82059 wd:Q846626 } "
+         "?c p:P414 ?x . ?x ps:P414 ?ex ; pq:P249 ?t . ?c wdt:P159 ?hq . ?hq wdt:P625 ?coord . "
+         "SERVICE wikibase:label { bd:serviceParam wikibase:language \"en\". } }") % vals
+    r = requests.get("https://query.wikidata.org/sparql", params={"query": q, "format": "json"},
+                     headers={"User-Agent": UA}, timeout=90)
+    r.raise_for_status()
+    out = {}
+    for b in r.json()["results"]["bindings"]:
+        lon, lat = b["coord"]["value"].replace("Point(", "").rstrip(")").split()[:2]
+        out.setdefault(b["t"]["value"], {"city": b["hqLabel"]["value"], "state": None, "country": None,
+                                         "lat": round(float(lat), 3), "lon": round(float(lon), 3), "src": "wikidata"})
+    return out
+
+
 def locate(tickers, log=print, max_new=200):
     """Returns {ticker: {city, state, lat, lon}} for the given tickers, looking up unknown ones (cached)."""
     cache = _load("hq.json", {})
     zips = None
     new = 0
+    todo = [t for t in tickers if not cache.get(t)]
+    try:
+        wd = wikidata(todo)
+    except Exception as e:
+        log("wikidata failed", e)
+        wd = {}
+    for t, v in wd.items():
+        if -170 < v["lon"] < -60 and 18 < v["lat"] < 72:
+            cache[t] = v
+            new += 1
     for t in tickers:
         if cache.get(t) or new >= max_new:
             continue
