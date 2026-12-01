@@ -1,1 +1,396 @@
-{}
+{
+"ADTN": {
+"city": "Huntsville",
+"country": null,
+"lat": 34.714,
+"lon": -86.586,
+"src": "wikidata",
+"state": null
+},
+"ALG": {
+"city": "Seguin",
+"country": null,
+"lat": 29.574,
+"lon": -97.965,
+"src": "wikidata",
+"state": null
+},
+"ANAB": {
+"city": "San Diego",
+"country": "United States",
+"lat": 32.897,
+"lon": -117.202,
+"state": "CA"
+},
+"APC": {
+"city": "The Woodlands",
+"country": null,
+"lat": 30.177,
+"lon": -95.504,
+"src": "wikidata",
+"state": null
+},
+"BCML": {
+"city": "Walnut Creek",
+"country": "United States",
+"lat": 37.889,
+"lon": -122.037,
+"state": "CA"
+},
+"BH": {
+"city": "San Antonio",
+"country": null,
+"lat": 29.425,
+"lon": -98.494,
+"src": "wikidata",
+"state": null
+},
+"BHRB": {
+"city": "Alexandria",
+"country": "United States",
+"lat": 38.807,
+"lon": -77.056,
+"state": "VA"
+},
+"BUR": {
+"city": "New York City",
+"country": null,
+"lat": 40.713,
+"lon": -74.006,
+"src": "wikidata",
+"state": null
+},
+"BWFG": {
+"city": "New Canaan",
+"country": "United States",
+"lat": 41.16,
+"lon": -73.5,
+"state": "CT"
+},
+"CBAN": {
+"city": "Fitzgerald",
+"country": "United States",
+"lat": 31.736,
+"lon": -83.215,
+"state": "GA"
+},
+"CBK": {
+"city": "Harrogate",
+"country": "United States",
+"lat": 36.576,
+"lon": -83.547,
+"state": "TN"
+},
+"CCAP": {
+"city": "Los Angeles",
+"country": "United States",
+"lat": 34.045,
+"lon": -118.446,
+"state": "CA"
+},
+"CTEV": {
+"city": "McLean",
+"country": null,
+"lat": 38.928,
+"lon": -77.175,
+"src": "wikidata",
+"state": null
+},
+"DGICA": {
+"city": "Marietta",
+"country": "United States",
+"lat": 40.071,
+"lon": -76.585,
+"state": "PA"
+},
+"ECVT": {
+"city": "Wayne",
+"country": "United States",
+"lat": 40.062,
+"lon": -75.4,
+"state": "PA"
+},
+"ENOV": {
+"city": "Annapolis Junction",
+"country": null,
+"lat": 39.2,
+"lon": -76.833,
+"src": "wikidata",
+"state": null
+},
+"EOSE": {
+"city": "Pittsburgh",
+"country": "United States",
+"lat": 40.457,
+"lon": -79.995,
+"state": "PA"
+},
+"FBYD": {
+"city": "Orlando",
+"country": "United States",
+"lat": 28.522,
+"lon": -81.486,
+"state": "FL"
+},
+"FISI": {
+"city": "Warsaw",
+"country": "United States",
+"lat": 42.75,
+"lon": -78.169,
+"state": "NY"
+},
+"FRAF": {
+"city": "Chambersburg",
+"country": "United States",
+"lat": 39.96,
+"lon": -77.657,
+"state": "PA"
+},
+"FRMI": {
+"city": "Dallas",
+"country": "United States",
+"lat": 32.788,
+"lon": -96.8,
+"state": "TX"
+},
+"FSBW": {
+"city": "Mountlake Terrace",
+"country": "United States",
+"lat": 47.794,
+"lon": -122.303,
+"state": "WA"
+},
+"FUN": {
+"city": "Charlotte",
+"country": null,
+"lat": 35.227,
+"lon": -80.843,
+"src": "wikidata",
+"state": null
+},
+"GNL": {
+"city": "New York",
+"country": "United States",
+"lat": 40.766,
+"lon": -73.985,
+"state": "NY"
+},
+"GRNT": {
+"city": "Dallas",
+"country": "United States",
+"lat": 32.837,
+"lon": -96.797,
+"state": "TX"
+},
+"HOS": {
+"city": "Covington",
+"country": null,
+"lat": 30.479,
+"lon": -90.104,
+"src": "wikidata",
+"state": null
+},
+"HSHP": {
+"city": "Hamilton",
+"country": "D0",
+"lat": null,
+"lon": null,
+"state": "D0"
+},
+"HYLN": {
+"city": "Cedar Park",
+"country": "United States",
+"lat": 30.507,
+"lon": -97.819,
+"state": "TX"
+},
+"KMT": {
+"city": "Latrobe",
+"country": null,
+"lat": 40.315,
+"lon": -79.381,
+"src": "wikidata",
+"state": null
+},
+"KYN": {
+"city": "Houston",
+"country": "United States",
+"lat": 29.757,
+"lon": -95.366,
+"state": "TX"
+},
+"LEO": {
+"city": "New York",
+"country": "United States",
+"lat": null,
+"lon": null,
+"state": "NY"
+},
+"LPTH": {
+"city": "Orlando",
+"country": "United States",
+"lat": 28.58,
+"lon": -81.189,
+"state": "FL"
+},
+"MOBI": {
+"city": "Austin",
+"country": "United States",
+"lat": 30.307,
+"lon": -97.989,
+"state": "TX"
+},
+"MPB": {
+"city": "Harrisburg",
+"country": "United States",
+"lat": 40.323,
+"lon": -76.888,
+"state": "PA"
+},
+"MPLT": {
+"city": "Redwood City",
+"country": "United States",
+"lat": 37.493,
+"lon": -122.196,
+"state": "CA"
+},
+"NANO": {
+"city": "Thornton",
+"country": "United States",
+"lat": 39.929,
+"lon": -104.954,
+"state": "CO"
+},
+"NGS": {
+"city": "Midland",
+"country": "United States",
+"lat": 32.104,
+"lon": -102.06,
+"state": "TX"
+},
+"NMFC": {
+"city": "New York",
+"country": "United States",
+"lat": 40.766,
+"lon": -73.985,
+"state": "NY"
+},
+"NPCE": {
+"city": "Mountain View",
+"country": "United States",
+"lat": 37.412,
+"lon": -122.069,
+"state": "CA"
+},
+"NRGV": {
+"city": "Westlake Villiage",
+"country": "United States",
+"lat": 34.192,
+"lon": -118.819,
+"state": "CA"
+},
+"OIG": {
+"city": "Melbourne",
+"country": "United States",
+"lat": 28.079,
+"lon": -80.622,
+"state": "FL"
+},
+"PCT": {
+"city": "Orlando",
+"country": "United States",
+"lat": 28.542,
+"lon": -81.374,
+"state": "FL"
+},
+"RDW": {
+"city": "Q16568",
+"country": null,
+"lat": 30.317,
+"lon": -81.65,
+"src": "wikidata",
+"state": null
+},
+"RMIX": {
+"city": "Tulsa",
+"country": "United States",
+"lat": null,
+"lon": null,
+"state": "OK"
+},
+"SFST": {
+"city": "Greenville",
+"country": "United States",
+"lat": 34.81,
+"lon": -82.329,
+"state": "SC"
+},
+"SNDA": {
+"city": "Dallas",
+"country": null,
+"lat": 32.779,
+"lon": -96.809,
+"src": "wikidata",
+"state": null
+},
+"THFF": {
+"city": "Terre Haute",
+"country": null,
+"lat": 39.47,
+"lon": -87.39,
+"src": "wikidata",
+"state": null
+},
+"TMS": {
+"city": "New York",
+"country": "United States",
+"lat": 40.726,
+"lon": -73.998,
+"state": "NY"
+},
+"TRIN": {
+"city": "Phoenix",
+"country": "United States",
+"lat": 33.452,
+"lon": -112.07,
+"state": "AZ"
+},
+"TROX": {
+"city": "Oklahoma City",
+"country": null,
+"lat": 35.482,
+"lon": -97.535,
+"src": "wikidata",
+"state": null
+},
+"TRTX": {
+"city": "San Francisco",
+"country": "United States",
+"lat": 37.791,
+"lon": -122.402,
+"state": "CA"
+},
+"UMH": {
+"city": "Freehold Township",
+"country": null,
+"lat": 40.236,
+"lon": -74.295,
+"src": "wikidata",
+"state": null
+},
+"UNIT": {
+"city": "Little Rock",
+"country": null,
+"lat": 34.744,
+"lon": -92.288,
+"src": "wikidata",
+"state": null
+},
+"WEST": {
+"city": "Little Rock",
+"country": "United States",
+"lat": 34.786,
+"lon": -92.415,
+"state": "AR"
+}
+}
