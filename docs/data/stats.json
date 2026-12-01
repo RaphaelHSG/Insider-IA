@@ -1,0 +1,35 @@
+{
+ "events_total": 0,
+ "events_universe": 0,
+ "events_ai_scored": 0,
+ "target_events": 3600,
+ "horizons": {
+  "5": {
+   "n": 0
+  },
+  "21": {
+   "n": 0
+  },
+  "63": {
+   "n": 0
+  }
+ },
+ "last_run": {
+  "started": "2026-12-01T14:54:40+00:00",
+  "new_events": 0,
+  "new_universe": 0,
+  "ai_scored": 0,
+  "dates": [],
+  "errors": [
+   "2026-11-24: SEC request failed after retries: https://www.sec.gov/Archives/edgar/daily-index/2026/QTR4/form.20261124.idx",
+   "2026-11-25: SEC request failed after retries: https://www.sec.gov/Archives/edgar/daily-index/2026/QTR4/form.20261125.idx",
+   "2026-11-26: SEC request failed after retries: https://www.sec.gov/Archives/edgar/daily-index/2026/QTR4/form.20261126.idx",
+   "2026-11-27: SEC request failed after retries: https://www.sec.gov/Archives/edgar/daily-index/2026/QTR4/form.20261127.idx",
+   "2026-11-30: SEC request failed after retries: https://www.sec.gov/Archives/edgar/daily-index/2026/QTR4/form.20261130.idx",
+   "Clé ANTHROPIC_API_KEY absente : notation IA en attente"
+  ],
+  "seconds": 183
+ },
+ "updated": "2026-12-01T14:57:43+00:00",
+ "excluded_counts": {}
+}
