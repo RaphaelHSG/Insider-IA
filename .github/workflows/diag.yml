@@ -6,8 +6,9 @@ jobs:
     steps:
       - run: |
           UA="InsiderIA research tool"
-          t(){ curl -s -o /tmp/o -w "$1: %{http_code} %{size_download}B\n" -A "$UA" "$2"; }
+          t(){ curl -s -m 20 -o /tmp/o -w "$1: %{http_code} %{size_download}B\n" -A "$UA" "$2" || true; }
           t openinsider "http://openinsider.com/screener?s=&o=&pl=&ph=&ll=&lh=&fd=7&fdr=&td=0&tdr=&fdlyl=&fdlyh=&daysago=&xp=1&vl=&vh=&ocl=&och=&sic1=-1&sicl=100&sich=9999&grp=0&nfl=&nfh=&nil=&nih=&nol=&noh=&v2l=&v2h=&oc2l=&oc2h=&sortcol=0&cnt=100&page=1"
+          t openinsider_https "https://openinsider.com/latest-insider-purchases-25k"
           grep -c "tinytable" /tmp/o || true
           t yahoo_chart "https://query1.finance.yahoo.com/v8/finance/chart/IWM?range=1mo&interval=1d"
           t yahoo_chart2 "https://query2.finance.yahoo.com/v8/finance/chart/IWM?range=1mo&interval=1d"
