@@ -108,31 +108,31 @@ function vMap() {
   const since = new Date(Date.now() - 60 * 864e5).toISOString().slice(0, 10);
   let all = Object.values(S.co).filter((c) => c.last.filing_date >= since);
   if (!all.length) all = Object.values(S.co);
-  // only the ten closest to the 65 threshold (plus anything already above it), ranked by score then amount
-  const ranked = all.filter((c) => c.best).sort((a, b) => b.best.ai.score - a.best.ai.score || b.value - a.value).filter((c, i) => c.best.ai.score >= 65 || i < 10);
+  // the ten closest to the 65 threshold (plus anything already above it) lead; the next 20 follow, smaller and unlabeled
+  const sorted = all.filter((c) => c.best).sort((a, b) => b.best.ai.score - a.best.ai.score || b.value - a.value);
+  const nTop = Math.max(10, sorted.filter((c) => c.best.ai.score >= 65).length), ranked = sorted.slice(0, nTop + 20);
   S.topList = ranked.map((c) => c.ticker);
-  const top = new Set(S.topList), cos = ranked;
+  const top = new Set(S.topList.slice(0, nTop)), cos = ranked;
   const placed = cos.filter((c) => c.last.hq), missing = cos.length - placed.length;
-  $("#view").innerHTML = `<div class="net" id="net"><div class="layer" id="layer"><svg id="msvg"><g id="world"></g><g id="dots"></g></svg></div>
-    <div class="cap"><b>Top ${cos.length}</b> insider buys closest to a signal, last 60 days. Tap one to open it.</div>
-    <div class="legend"><span><i style="background:${EM}"></i>AI 65+, passes</span><span><i style="background:#ECF1EF"></i>55 to 64, close</span><span>Size = amount bought</span>${missing ? `<span>${missing} not on the map (no address)</span>` : ""}</div>
+  $("#view").innerHTML = `<div class="net" id="net"><div class="layer" id="layer"><svg id="msvg"><g id="world"></g><g id="leads"></g><g id="dots"></g></svg></div>
+    <div class="cap"><b>Top ${top.size}</b> insider buys closest to a signal, last 60 days, then the next ${cos.length - top.size} in small. Tap one to open it.</div>
+    <div class="legend"><span><i style="background:${EM}"></i>AI 65+, passes</span><span><i style="background:#ECF1EF"></i>55 to 64, close</span><span><i style="width:6px;height:6px;border:1.2px solid #8A9A96"></i>Next ${cos.length - top.size}</span><span>Size = amount bought</span>${missing ? `<span>${missing} not on the map (no address)</span>` : ""}</div>
     <div class="zoom"><button id="zi" aria-label="Zoom in">+</button><button id="zo" aria-label="Zoom out">−</button><button id="zf" aria-label="Fit">⤢</button></div></div>`;
   loadStates().then((d) => {
     if (S.view !== "map" || !$("#world")) return;
     $("#world").innerHTML = `<path class="land" d="${d}"/>`;
     const pts = placed.map((c) => { const [x, y] = proj(c.last.hq.lon, c.last.hq.lat); return { c, x, y }; });
-    const groups = {};
-    pts.forEach((p) => (groups[Math.round(p.x / 6) + ":" + Math.round(p.y / 6)] ||= []).push(p));
-    Object.values(groups).forEach((g) => { if (g.length > 1) g.forEach((p, i) => { const a = (i / g.length) * 2 * Math.PI; p.x += Math.cos(a) * 5; p.y += Math.sin(a) * 5; }); });
-    const vmax = Math.max(1, ...pts.map((p) => p.c.value));
-    pts.forEach((p) => { p.r = 4 + 10 * Math.sqrt(p.c.value / vmax); p.s = p.c.best?.ai.score ?? null; p.top = top.has(p.c.ticker); });
+    pts.forEach((p) => { p.top = top.has(p.c.ticker); p.s = p.c.best?.ai.score ?? null; });
+    const vmax = Math.max(1, ...pts.filter((p) => p.top).map((p) => p.c.value));
+    pts.forEach((p) => { p.r = p.top ? 5 + 9 * Math.sqrt(Math.min(1, p.c.value / vmax)) : 3.2; });
     pts.sort((a, b) => (a.top - b.top) || ((a.s ?? 0) - (b.s ?? 0)));
     S.pts = pts;
+    $("#leads").innerHTML = pts.map(() => `<g class="ld"><line/><circle r="1.4"/></g>`).join("");
     $("#dots").innerHTML = pts.map((p, i) => {
       const t = p.s == null ? "n" : p.s >= 65 ? "s" : p.s >= 55 ? "c" : "w";
       const lab = p.top ? (() => { const txt = `${p.c.ticker} ${p.s}`, w = txt.length * 6.7 + 14; p.w = w; return `<g class="pill" transform="translate(${f1(p.r + 4)} ${f1(-p.r - 15)})"><rect width="${f1(w)}" height="19" rx="5"/><text x="7" y="13"><tspan class="tk">${esc(p.c.ticker)}</tspan> <tspan class="sv">${p.s}</tspan></text></g>`; })()
         : `<text class="lb" y="${f1(-p.r - 5)}" text-anchor="middle">${esc(p.c.ticker)}</text>`;
-      return `<g class="dot ${t}${p.top ? " top" : ""}" data-i="${i}" data-t="${esc(p.c.ticker)}"><circle class="hit" r="${f1(p.r + 8)}"/><circle class="b" r="${f1(p.r)}"/>${lab}</g>`;
+      return `<g class="dot ${t}${p.top ? " top" : " sub"}" data-i="${i}" data-t="${esc(p.c.ticker)}"><circle class="hit" r="${f1(p.r + 8)}"/><circle class="b" r="${f1(p.r)}"/>${lab}</g>`;
     }).join("");
     mapInteract();
     $("#net").classList.add("ready");
@@ -150,17 +150,54 @@ function mapInteract() {
     T.x = Math.min(W - m - B.x0 * T.k, Math.max(m - B.x1 * T.k, T.x)); T.y = Math.min(H - m - B.y0 * T.k, Math.max(m - B.y1 * T.k, T.y)); };
   const commit = () => {
     world.setAttribute("transform", `translate(${f1(T.x)} ${f1(T.y)}) scale(${T.k.toFixed(4)})`);
-    for (const el of $("#dots").children) { const p = S.pts[+el.dataset.i]; el.setAttribute("transform", `translate(${f1(p.x * T.k + T.x)} ${f1(p.y * T.k + T.y)})`); }
-    placePills();
+    declutter();
+    const dots = $("#dots").children, leads = $("#leads").children;
+    S.pts.forEach((p, i) => {
+      dots[i].setAttribute("transform", `translate(${f1(p.qx)} ${f1(p.qy)})`);
+      const moved = Math.hypot(p.qx - p.ax, p.qy - p.ay) > 1.5, [ln, cc] = leads[i].children;
+      leads[i].style.display = moved ? "" : "none";
+      if (moved) { ln.setAttribute("x1", f1(p.ax)); ln.setAttribute("y1", f1(p.ay)); ln.setAttribute("x2", f1(p.qx)); ln.setAttribute("y2", f1(p.qy)); cc.setAttribute("cx", f1(p.ax)); cc.setAttribute("cy", f1(p.ay)); }
+    });
     Object.assign(R, T); layer.style.transform = ""; net.classList.toggle("zin", T.k > S.kfit * 1.6);
+  };
+  // screen-space declutter: dots that would overlap are pushed apart (top 10 barely move, the others give way)
+  // and the small ones are kept out of the top-10 labels; a thin leader line points back to the real location
+  const declutter = () => {
+    const P = S.pts;
+    P.forEach((p) => { p.ax = p.x * T.k + T.x; p.ay = p.y * T.k + T.y; p.qx = p.ax; p.qy = p.ay; });
+    const relax = (n) => { for (let it = 0; it < n; it++) { let calm = true;
+      for (let i = 0; i < P.length; i++) for (let j = i + 1; j < P.length; j++) {
+        const a = P[i], b = P[j], need = a.r + b.r + (a.top || b.top ? 5 : 3);
+        let dx = b.qx - a.qx, dy = b.qy - a.qy, d = Math.hypot(dx, dy);
+        if (d >= need) continue;
+        calm = false;
+        if (d < 0.01) { dx = Math.cos(i + j); dy = Math.sin(i + j); d = 1; }
+        const push = need - d, wa = a.top === b.top ? 0.5 : a.top ? 0.08 : 0.92, wb = 1 - wa;
+        a.qx -= (dx / d) * push * wa; a.qy -= (dy / d) * push * wa; b.qx += (dx / d) * push * wb; b.qy += (dy / d) * push * wb;
+      }
+      if (calm) break; } };
+    relax(40);
+    placePills();
+    for (let round = 0; round < 3; round++) {
+      P.forEach((p) => { if (p.top) return;
+        S.boxes.forEach((b) => {
+          const cx = Math.max(b[0], Math.min(p.qx, b[2])), cy = Math.max(b[1], Math.min(p.qy, b[3]));
+          if (Math.hypot(p.qx - cx, p.qy - cy) >= p.r + 2) return;
+          const opts = [[b[0] - p.r - 3 - p.qx, 0], [b[2] + p.r + 3 - p.qx, 0], [0, b[1] - p.r - 3 - p.qy], [0, b[3] + p.r + 3 - p.qy]];
+          const [mx, my] = opts.sort((u, v) => Math.hypot(...u) - Math.hypot(...v))[0];
+          p.qx += mx; p.qy += my;
+        }); });
+      relax(10);
+    }
   };
   // greedy label placement: try the four corners around each labeled dot, best scores first
   const placePills = () => {
-    const boxes = [];
+    const boxes = (S.boxes = []);
     S.pts.filter((p) => p.top).sort((a, b) => (b.s ?? 0) - (a.s ?? 0)).forEach((p) => {
-      const X = p.x * T.k + T.x, Y = p.y * T.k + T.y, w = p.w, h = 19, r = p.r;
+      const X = p.qx, Y = p.qy, w = p.w, h = 19, r = p.r;
       const c = [[r + 4, -r - 15], [r + 4, r - 4], [-r - 4 - w, -r - 15], [-r - 4 - w, r - 4], [-w / 2, -r - 24], [-w / 2, r + 4]];
-      const hit = (dx, dy) => boxes.some((b) => X + dx < b[2] && X + dx + w > b[0] && Y + dy < b[3] && Y + dy + h > b[1]);
+      const tops = S.pts.filter((q) => q.top && q !== p).map((q) => [q.qx - q.r, q.qy - q.r, q.qx + q.r, q.qy + q.r]);
+      const hit = (dx, dy) => boxes.concat(tops).some((b) => X + dx < b[2] && X + dx + w > b[0] && Y + dy < b[3] && Y + dy + h > b[1]);
       const [dx, dy] = c.find(([a, b]) => !hit(a, b)) || c[0];
       boxes.push([X + dx - 2, Y + dy - 2, X + dx + w + 2, Y + dy + h + 2]);
       p.el ||= $(`#dots .dot[data-i="${S.pts.indexOf(p)}"] .pill`);
@@ -239,7 +276,7 @@ function selectDot(t) {
   clearSel(); el.classList.add("sel"); $("#net").classList.add("focus");
   const p = S.pts[+el.dataset.i], net = $("#net"), W = net.clientWidth, H = net.clientHeight, wide = W - 420 >= 300, T = S.T;
   const k = Math.max(T.k, S.kfit * 1.6);
-  S.anim({ k, x: W / 2 - p.x * k, y: H / 2 - p.y * k });
+  S.anim({ k, x: W / 2 - p.x * k, y: H / 2 - p.y * k }, 420);
   openNet(t);
 }
 
