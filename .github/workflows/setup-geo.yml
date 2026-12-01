@@ -1,41 +1,33 @@
-name: Setup map data
+name: Locate company headquarters
 on: workflow_dispatch
 permissions:
   contents: write
 jobs:
-  geo:
+  hq:
     runs-on: ubuntu-latest
     steps:
       - uses: actions/checkout@v4
-      - name: Fetch US states outline and ZIP centroids
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - run: pip install -q requests
+      - name: Look up headquarters of tracked companies
         run: |
-          mkdir -p docs/geo data/geo /tmp/g
-          curl -sSfL https://cdn.jsdelivr.net/npm/us-atlas@3.0.1/states-10m.json -o docs/geo/states.json
-          curl -sSfL https://www2.census.gov/geo/docs/maps-data/data/gazetteer/2023_Gazetteer/2023_Gaz_zcta_national.zip -o /tmp/g/z.zip
-          (cd /tmp/g && unzip -o -q z.zip)
           python3 - <<'P'
-          import json, glob
-          f = glob.glob('/tmp/g/*.txt')[0]
-          out = {}
-          with open(f) as fh:
-              head = fh.readline().strip().split('\t')
-              hi = {h.strip(): i for i, h in enumerate(head)}
-              for line in fh:
-                  p = line.rstrip('\n').split('\t')
-                  out[p[hi['GEOID']]] = [round(float(p[hi['INTPTLAT']]), 3), round(float(p[hi['INTPTLONG']].strip()), 3)]
-          json.dump(out, open('data/geo/zip.json', 'w'), separators=(',', ':'))
-          print(len(out), 'zips')
+          import json
+          from insider import geo
+          ev = json.load(open("docs/data/events.json"))
+          ts = sorted({e["ticker"] for e in ev})
+          out = geo.locate(ts)
+          ok = {t: v for t, v in out.items() if v and v.get("lat")}
+          print(len(ts), "tickers,", len(ok), "placed")
+          for t in ts[:8]:
+              print(t, out[t])
           P
-          ls -la docs/geo data/geo
-      - name: Test Nasdaq company profile
-        run: |
-          for t in NPCE DGICA HOS; do
-            curl -s -m 30 -A "InsiderIA research tool" -H "Accept: application/json" "https://api.nasdaq.com/api/company/$t/company-profile" | head -c 1500; echo; echo ----
-          done
       - name: Commit
         run: |
           git config user.name "github-actions[bot]"
           git config user.email "41898699+github-actions[bot]@users.noreply.github.com"
-          git add docs/geo data/geo
-          git commit -m "Map data: US states outline and ZIP centroids" || exit 0
+          git add data/geo
+          git commit -m "Company headquarters" || exit 0
           for i in 1 2 3; do git pull --rebase -X theirs origin main && git push && break; sleep 5; done
