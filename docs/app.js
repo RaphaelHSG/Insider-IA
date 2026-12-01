@@ -52,24 +52,23 @@ function band() {
   const strong = ev.filter((e) => tier(e) === "s").length, pend = ev.filter((e) => !e.ai).length;
   const n21 = st?.horizons?.["21"]?.n || 0, tgt = st?.target_events || 3600;
   const upd = st?.updated ? new Date(st.updated) : null;
+  const topSig = ev.filter((e) => tier(e) === "s").sort((a, b) => b.ai.score - a.ai.score).slice(0, 4);
   const fresh = upd && Date.now() - upd < 3 * 864e5;
   $("#band").innerHTML = `
     <div class="date">${(() => { const d = new Date().toLocaleDateString("fr-FR", { weekday: "short", day: "numeric", month: "long" }); return d[0].toUpperCase() + d.slice(1); })()}</div>
     <div class="vsep"></div>
-    <div class="eyebrow">SMALL CAPS US · FORM 4 · ACHATS D'INITIÉS</div>
-    <div class="chips">
-      <div class="chip"><i></i>${ev.length}<span>signaux</span></div>
-      <div class="chip"><i style="background:${ACC}"></i>${strong}<span>forts</span></div>
-      <div class="chip"><i style="background:transparent;box-shadow:inset 0 0 0 1px #6A6A73"></i>${pend}<span>en attente IA</span></div>
-    </div>
+    <div class="eyebrow">${topSig.length ? "SIGNAUX FORTS" : "SMALL CAPS US · FORM 4"}</div>
+    <div class="chips">${topSig.length ? topSig.map((e) => `<button class="chip" data-i="${S.events.indexOf(e)}"><i style="background:${ACC}"></i><span>${esc(e.ticker)}</span>${e.ai.score}</button>`).join("") :
+      `<div class="chip"><i></i>${ev.length}<span>signaux</span></div><div class="chip"><i style="background:transparent;box-shadow:inset 0 0 0 1px #6A6A73"></i>${pend}<span>en attente IA</span></div>`}</div>
     <div class="fx"></div>
-    <div class="rev"><span class="num">TEST <b>${n21}</b>/${tgt}</span><div class="meter"><b style="width:${Math.min(100, (n21 / tgt) * 100)}%"></b></div></div>
+    <div class="rev"><span class="eyebrow">TEST IA</span><div class="meter"><b style="width:${Math.max(1.5, Math.min(100, (n21 / tgt) * 100))}%"></b></div><span class="num"><b>${n21}</b> / ${tgt} achats mûrs</span></div><div class="rev" hidden><div class="meter"><b style="width:${Math.min(100, (n21 / tgt) * 100)}%"></b></div></div>
     <div class="vsep"></div>
-    <div class="live ${fresh ? "" : "off"}"><i></i>${upd ? "MAJ " + upd.toLocaleString("fr-FR", { day: "numeric", month: "short", hour: "2-digit", minute: "2-digit" }) : S.offline ? "HORS LIGNE" : "EN ATTENTE"}</div>`;
+    <div class="live ${fresh ? "" : "off"}" style="height:32px;padding:0 10px;border:1px solid #26262B;border-radius:7px;background:var(--card)"><i></i>${upd ? "MAJ " + upd.toLocaleString("fr-FR", { day: "numeric", month: "short", hour: "2-digit", minute: "2-digit" }) : S.offline ? "HORS LIGNE" : "EN ATTENTE"}</div>`;
 }
 
 function render() {
   rail(); band();
+  document.querySelectorAll("#band .chip[data-i]").forEach((b) => (b.onclick = () => openSheet(S.events[+b.dataset.i])));
   ({ hub: viewHub, signaux: viewSignals, recherche: viewResearch, journal: viewLog })[S.view]();
   if (S.sel) sheet(S.sel);
 }
@@ -88,9 +87,9 @@ function nodeSvg(x, y, t, d) {
   const X = f1(x), Y = f1(y);
   let pre = "", inner;
   if (t === "s") { pre = `<circle class="p" style="animation-delay:${d + 400}ms" cx="${X}" cy="${Y}" r="6" fill="${ACC}"/>`; inner = `<circle cx="${X}" cy="${Y}" r="11" fill="${ACC}" fill-opacity=".16"/><circle cx="${X}" cy="${Y}" r="5.5" fill="${ACC}"/>`; }
-  else if (t === "m") inner = `<circle cx="${X}" cy="${Y}" r="8.5" fill="#0A0A0B" stroke="#EDEDEF" stroke-width="1.25"/><circle cx="${X}" cy="${Y}" r="3.8" fill="#EDEDEF"/>`;
-  else if (t === "w") inner = `<circle cx="${X}" cy="${Y}" r="4" fill="#6A6A73"/>`;
-  else inner = `<circle cx="${X}" cy="${Y}" r="4.5" fill="#0A0A0B" stroke="#5A5A62" stroke-width="1.25" stroke-dasharray="2 2"/>`;
+  else if (t === "m") inner = `<circle cx="${X}" cy="${Y}" r="9.5" fill="#0A0A0B" stroke="#EDEDEF" stroke-width="1.25"/><circle cx="${X}" cy="${Y}" r="4.5" fill="#EDEDEF"/>`;
+  else if (t === "w") inner = `<circle cx="${X}" cy="${Y}" r="4" fill="#A1A1AA"/>`;
+  else inner = `<circle cx="${X}" cy="${Y}" r="4" fill="#0A0A0B" stroke="#6A6A73" stroke-width="1.25"/>`;
   return pre + `<g class="lec pop" style="animation-delay:${d}ms">${inner}</g>`;
 }
 
@@ -100,58 +99,66 @@ function viewHub() {
   const host = $("#host");
   const draw = () => {
     const W = host.clientWidth, H = host.clientHeight;
-    const recent = S.events.filter((e) => e.filing_date >= new Date(Date.now() - 45 * 864e5).toISOString().slice(0, 10));
+    const since = new Date(Date.now() - 45 * 864e5).toISOString().slice(0, 10);
+    const recent = S.events.filter((e) => e.filing_date >= since);
     const pool = recent.length ? recent : S.events.slice(0, 80);
     const groups = {};
     pool.forEach((e) => (groups[e.sector_broad || "Autres"] ||= []).push(e));
     let clusters = Object.entries(groups).sort((a, b) => b[1].length - a[1].length);
-    if (clusters.length > 8) { const rest = clusters.slice(7).flatMap((c) => c[1]); clusters = clusters.slice(0, 7).concat([["Autres", rest]]); }
-    const panel = W > 1100 ? 320 : 0, Wg = W - panel;
-    const C = [Wg / 2, H * 0.5];
-    const rx = Math.min(Wg / 2 - 130, 440), ry = Math.min(H / 2 - 150, 300);
-    const n = clusters.length;
+    if (clusters.length > 7) { const rest = clusters.slice(6).flatMap((c) => c[1]); clusters = clusters.slice(0, 6).concat([["Autres", rest]]); }
+    const C = [W / 2, H * 0.5 + 10];
+        const port = H > W * 1.1;
+    if (port && clusters.length > 6) { const rest = clusters.slice(5).flatMap((c) => c[1]); clusters = clusters.slice(0, 5).concat([["Autres", rest]]); }
+    const rx = port ? W / 2 - 150 : Math.min(W / 2 - 190, 560), ry = port ? Math.min(H / 2 - 210, 420) : Math.min(H / 2 - 170, 360);
+    const k = port ? 0.8 : 1;
+    const n = Math.max(clusters.length, 1);
     const cl = clusters.map(([name, evs], i) => {
-      const a = -Math.PI / 2 + (i / Math.max(n, 1)) * Math.PI * 2 + (n % 2 ? 0 : Math.PI / n);
-      const nodes = evs.sort((x, y) => (y.ai?.score ?? -1) - (x.ai?.score ?? -1) || y.value - x.value).slice(0, 9);
+      const a = -Math.PI / 2 + (i / n) * Math.PI * 2;
+      const nodes = evs.slice().sort((x, y) => (y.filing_date > x.filing_date ? 1 : -1)).slice(0, 12);
       const sc = evs.filter((e) => e.ai).map((e) => e.ai.score);
-      return { k: "c" + i, name: sect(name)[1], code: sect(name)[0], evs, nodes, pos: [C[0] + rx * Math.cos(a), C[1] + ry * Math.sin(a)], avg: sc.length ? sc.reduce((s, x) => s + x, 0) / sc.length : null, strong: evs.filter((e) => tier(e) === "s").length };
+      return { k: "c" + i, name: sect(name)[1], code: sect(name)[0], evs, nodes, pos: [C[0] + rx * Math.cos(a), C[1] + ry * Math.sin(a)],
+        avg: sc.length ? sc.reduce((s, x) => s + x, 0) / sc.length : null, strong: evs.filter((e) => tier(e) === "s").length };
     });
     let svg = "", html = "";
     cl.forEach((c, ci) => {
-      const P = c.pos, pts = arc(C, P, c.nodes.length, Math.min(150, 40 + c.nodes.length * 14), 62, 84), b = ci * 140;
+      const P = c.pos, m = c.nodes.length;
+      const pts = arc(C, P, m, Math.min(160, 60 + m * 14), 84 * k, 116 * k), b = ci * 140;
       let g = `<g class="cl" data-k="${c.k}"><line class="hubl" x1="${f1(C[0])}" y1="${f1(C[1])}" x2="${f1(P[0])}" y2="${f1(P[1])}" stroke-width="1.25"/>`;
-      pts.forEach((p) => (g += `<line x1="${f1(P[0])}" y1="${f1(P[1])}" x2="${f1(p[0])}" y2="${f1(p[1])}" stroke="#1F1F23" stroke-width="1"/>`));
-      for (let i = 0; i < pts.length - 1; i++) g += `<line x1="${f1(pts[i][0])}" y1="${f1(pts[i][1])}" x2="${f1(pts[i + 1][0])}" y2="${f1(pts[i + 1][1])}" stroke="#202024" stroke-width="1"/>`;
+      pts.forEach((p) => (g += `<line x1="${f1(P[0])}" y1="${f1(P[1])}" x2="${f1(p[0])}" y2="${f1(p[1])}" stroke="#232327" stroke-width="1"/>`));
+      for (let i = 0; i < m - 1; i++) g += `<line x1="${f1(pts[i][0])}" y1="${f1(pts[i][1])}" x2="${f1(pts[i + 1][0])}" y2="${f1(pts[i + 1][1])}" stroke="#55555D" stroke-width="1"/>`;
       const circ = 2 * Math.PI * 29;
       g += `<circle cx="${f1(P[0])}" cy="${f1(P[1])}" r="29" fill="none" stroke="#1F1F23" stroke-width="2"/>`;
-      if (c.avg != null) g += `<circle cx="${f1(P[0])}" cy="${f1(P[1])}" r="29" fill="none" stroke="${c.strong ? ACC : "#A1A1AA"}" stroke-width="2" stroke-linecap="round" stroke-dasharray="${f1((circ * c.avg) / 100)} ${f1(circ)}" transform="rotate(-90 ${f1(P[0])} ${f1(P[1])})"/>`;
+      if (c.avg != null) g += `<circle cx="${f1(P[0])}" cy="${f1(P[1])}" r="29" fill="none" stroke="#A1A1AA" stroke-width="2" stroke-linecap="round" stroke-dasharray="${f1((circ * c.avg) / 100)} ${f1(circ)}" transform="rotate(-90 ${f1(P[0])} ${f1(P[1])})"/>`;
+      // labels only on what matters: strong signals, plus the best-rated one when none is strong
+      const best = c.nodes.filter((e) => e.ai).sort((x, y) => y.ai.score - x.ai.score)[0];
       pts.forEach((p, i) => {
-        const e = c.nodes[i], t = tier(e), d = b + 500 + i * 45;
-        const idx = S.events.indexOf(e);
+        const e = c.nodes[i], t = tier(e), d = b + 500 + i * 45, idx = S.events.indexOf(e);
         g += `<g class="node" data-i="${idx}" tabindex="0" role="button" aria-label="${esc(e.ticker)}"><circle cx="${f1(p[0])}" cy="${f1(p[1])}" r="15" fill="transparent" pointer-events="all"/>${nodeSvg(p[0], p[1], t, d)}</g>`;
-        const ux = Math.cos(p[2]), uy = Math.sin(p[2]);
-        const anchor = ux > 0.3 ? "start" : ux < -0.3 ? "end" : "middle";
-        const lx = p[0] + ux * 17, ly = p[1] + uy * 17 + (anchor === "middle" ? (uy > 0 ? 10 : -4) : 3.5);
-        g += `<text x="${f1(lx)}" y="${f1(ly)}" text-anchor="${anchor}" fill="${t === "s" ? "#9DBEFF" : t === "m" ? "#D4D4D8" : "#6A6A73"}" font-family="Geist Mono, ui-monospace, monospace" font-size="10.5" pointer-events="none">${esc(e.ticker)}</text>`;
+        if (t === "s" || (!c.strong && e === best)) {
+          const ux = Math.cos(p[2]), uy = Math.sin(p[2]);
+          const anchor = ux > 0.25 ? "start" : ux < -0.25 ? "end" : "middle";
+          const lx = p[0] + ux * 18, ly = p[1] + uy * 18 + (anchor === "middle" ? (uy > 0 ? 12 : -6) : 3.5);
+          g += `<text x="${f1(lx)}" y="${f1(ly)}" text-anchor="${anchor}" fill="${t === "s" ? ACC : "#D4D4D8"}" font-family="Geist Mono, ui-monospace, monospace" font-size="11" pointer-events="none">${esc(e.ticker)} · ${e.ai.score}</text>`;
+        }
       });
       svg += g + "</g>";
       html += `<div class="pkw" data-k="${c.k}"><div class="pk ${c.strong ? "b" : ""}" style="offset-path:path('M ${f1(C[0])} ${f1(C[1])} L ${f1(P[0])} ${f1(P[1])}');animation-delay:${1200 + ci * 700}ms"></div></div>`;
-      const d0 = Math.hypot(C[0] - P[0], C[1] - P[1]) || 1, ux = (C[0] - P[0]) / d0, uy = (C[1] - P[1]) / d0;
-      const side = Math.abs(uy) < 0.6;
-      const lcx = side ? P[0] : P[0] + ux * 58, lcy = side ? P[1] + 58 : P[1] + uy * 50;
       html += `<button class="sc" data-k="${c.k}" aria-label="${esc(c.name)}" style="left:${f1(P[0] - 22)}px;top:${f1(P[1] - 22)}px">${c.code}</button>`;
-      html += `<div class="sl" data-k="${c.k}" style="left:${f1(lcx - 75)}px;top:${f1(lcy - 20)}px;width:150px">${esc(c.name)}<small>${c.evs.length} achat${c.evs.length > 1 ? "s" : ""}${c.avg != null ? " · IA " + Math.round(c.avg) : ""}${c.strong ? " · " + c.strong + " fort" + (c.strong > 1 ? "s" : "") : ""}</small></div>`;
+      const toHub = C[0] - P[0], dd = Math.hypot(C[0] - P[0], C[1] - P[1]) || 1, vy = (C[1] - P[1]) / dd;
+      const vert = port ? Math.abs(vy) > 0.45 : Math.abs(toHub) < 40;
+      const left = toHub < 0;
+      const pos = vert ? `left:${f1(P[0] + ((C[0] - P[0]) / dd) * 60 - 80)}px;width:160px;text-align:center;top:${f1(P[1] + vy * 62 - 19)}px;background:rgba(10,10,11,.9);border-radius:6px;padding:2px 0`
+        : `${left ? `right:${f1(W - P[0] + 40)}px;text-align:right` : `left:${f1(P[0] + 40)}px`};top:${f1(P[1] - 19)}px`;
+      html += `<div class="sl" data-k="${c.k}" style="${pos}">${esc(c.name)}<small>${c.evs.length} achat${c.evs.length > 1 ? "s" : ""}${c.avg != null ? " · IA " + Math.round(c.avg) : ""}</small></div>`;
     });
     const total = S.events.length;
     html += `<button class="hub" id="hubb" aria-label="Voir tous les signaux" style="left:${f1(C[0] - 30)}px;top:${f1(C[1] - 30)}px">${ic("hub", 24, 2)}</button>
-      <div class="hubt" style="left:${f1(C[0] - 120)}px;top:${f1(C[1] + 42)}px"><b>INSIDER IA</b>${recent.length ? "45 derniers jours" : total ? "derniers signaux" : "en attente de données"}</div>`;
+      <div class="hubt" style="left:${f1(C[0] - 120)}px;top:${f1(C[1] + 44)}px">${total ? "Insider IA · 45 jours" : "En attente de données"}</div>`;
     const st = S.stats;
-    const top = [...S.events].filter((e) => e.ai).sort((a, b) => b.ai.score - a.ai.score || (b.filing_date > a.filing_date ? 1 : -1)).slice(0, 5);
-    host.innerHTML = `<div class="grid"></div><svg width="${W}" height="${H}" viewBox="0 0 ${W} ${H}">${svg}</svg>${html}
-      <div class="corner">UNIVERS <b>${st?.last_run?.universe_size ?? "–"}</b> SMALL CAPS<br>ACHATS SUIVIS <b>${st?.events_universe ?? total}</b> · NOTÉS IA <b>${st?.events_ai_scored ?? 0}</b></div>
-      <div class="legend"><span>${legendDot("s")}IA ≥ 65</span><span>${legendDot("m")}45 – 64</span><span>${legendDot("w")}&lt; 45</span><span>${legendDot("n")}en attente</span></div>
-      ${top.length && W > 1100 ? `<div class="top"><h4>Meilleurs signaux</h4>${top.map(rowMini).join("")}</div>` : ""}
-      ${!total ? `<div class="tip" style="left:${f1(C[0] - 150)}px;top:${f1(C[1] + 84)}px;max-width:300px;text-align:center">Le réseau se remplit au premier passage quotidien.<small>Collecte chaque matin, 06:30 heure de Paris</small></div>` : ""}`;
+    host.innerHTML = `<svg width="${W}" height="${H}" viewBox="0 0 ${W} ${H}">${svg}</svg>${html}
+      <div class="corner">RÉSEAU · ${cl.length} SECTEUR${cl.length > 1 ? "S" : ""} · ${st?.last_run?.universe_size ?? "–"} SMALL CAPS SUIVIES</div>
+      <div class="legend"><span>${legendDot("s")}IA ≥ 65</span><span>${legendDot("m")}IA 45 – 64</span><span>${legendDot("w")}IA &lt; 45</span><span>${legendDot("n")}En attente</span></div>
+      ${!total ? `<div class="tip" style="left:${f1(C[0] - 150)}px;top:${f1(C[1] + 84)}px;max-width:300px;text-align:center">Le réseau se remplit au premier passage.<small>Collecte chaque matin vers 06:30, heure de Paris</small></div>` : ""}`;
     wireHub(host, cl);
   };
   draw();
@@ -159,7 +166,7 @@ function viewHub() {
   window.onresize = () => { clearTimeout(S.rt); S.rt = setTimeout(() => S.view === "hub" && draw(), 150); };
 }
 function legendDot(t) {
-  const m = { s: `<circle cx="7" cy="7" r="5" fill="${ACC}"/>`, m: '<circle cx="7" cy="7" r="5" fill="#0A0A0B" stroke="#EDEDEF" stroke-width="1.2"/><circle cx="7" cy="7" r="2.2" fill="#EDEDEF"/>', w: '<circle cx="7" cy="7" r="3.5" fill="#6A6A73"/>', n: '<circle cx="7" cy="7" r="4" fill="none" stroke="#5A5A62" stroke-width="1.2" stroke-dasharray="2 2"/>' };
+  const m = { s: `<circle cx="7" cy="7" r="5" fill="${ACC}"/>`, m: '<circle cx="7" cy="7" r="5.5" fill="#0A0A0B" stroke="#EDEDEF" stroke-width="1.2"/><circle cx="7" cy="7" r="2.5" fill="#EDEDEF"/>', w: '<circle cx="7" cy="7" r="3.5" fill="#A1A1AA"/>', n: '<circle cx="7" cy="7" r="3.5" fill="none" stroke="#6A6A73" stroke-width="1.2"/>' };
   return `<svg width="14" height="14" viewBox="0 0 14 14" aria-hidden="true">${m[t]}</svg>`;
 }
 function rowMini(e) {

@@ -17,13 +17,13 @@ permissions:
   pages: write
   id-token: write
 
-concurrency:
-  group: daily
-  cancel-in-progress: false
 
 jobs:
   collect:
     if: github.event_name != 'push'
+    concurrency:
+      group: collect
+      cancel-in-progress: false
     runs-on: ubuntu-latest
     timeout-minutes: 150
     steps:
@@ -50,6 +50,9 @@ jobs:
 
   deploy:
     needs: [collect]
+    concurrency:
+      group: pages
+      cancel-in-progress: true
     if: always() && (needs.collect.result == 'success' || needs.collect.result == 'skipped')
     runs-on: ubuntu-latest
     environment:
