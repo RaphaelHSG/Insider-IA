@@ -13,6 +13,7 @@ _last = [0.0]
 
 def sec_get(url, as_json=False, allow_404=False):
     """GET a sec.gov / data.sec.gov URL, max ~8 requests/s (SEC limit is 10/s)."""
+    last_err = ""
     for attempt in range(5):
         wait = 0.125 - (time.time() - _last[0])
         if wait > 0:
@@ -20,17 +21,19 @@ def sec_get(url, as_json=False, allow_404=False):
         _last[0] = time.time()
         try:
             r = _session.get(url, headers={"User-Agent": SEC_UA, "Accept-Encoding": "gzip, deflate"}, timeout=30)
-        except requests.RequestException:
+        except requests.RequestException as e:
+            last_err = str(e)[:150]
             time.sleep(2 ** attempt)
             continue
         if r.status_code == 404 and allow_404:
             return None
         if r.status_code in (403, 429, 500, 502, 503):
+            last_err = f"HTTP {r.status_code}: {r.text[:150]!r}"
             time.sleep(2 ** attempt + 1)
             continue
         r.raise_for_status()
         return r.json() if as_json else r.text
-    raise RuntimeError(f"SEC request failed after retries: {url}")
+    raise RuntimeError(f"SEC request failed ({last_err}): {url}")
 
 
 _price_cache = {}
