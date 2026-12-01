@@ -1,0 +1,12 @@
+name: Test notification
+on: workflow_dispatch
+jobs:
+  t:
+    runs-on: ubuntu-latest
+    steps:
+      - env:
+          NTFY_TOPIC: ${{ secrets.NTFY_TOPIC }}
+        run: |
+          test -n "$NTFY_TOPIC" || { echo "NTFY_TOPIC manquant"; exit 1; }
+          curl -sf -H "Title: Insider IA · test" -H "Tags: white_check_mark" -H "Click: https://raphaelhsg.github.io/Insider-IA/" \
+            -d "Les notifications fonctionnent. Tu recevras une alerte dès que l'IA note un achat d'initié 65 ou plus." "https://ntfy.sh/$NTFY_TOPIC" >/dev/null && echo sent
