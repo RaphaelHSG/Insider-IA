@@ -6,7 +6,7 @@ import requests
 
 # SEC asks automated clients to declare who they are. Default is generic; set the SEC_USER_AGENT
 # repository variable (e.g. "insider-ai contact@yourdomain.com") if SEC ever starts refusing requests.
-SEC_UA = os.environ.get("SEC_USER_AGENT") or "insider-ai research tool (github insider-ai) admin@insider-ai.invalid"
+SEC_UA = os.environ.get("SEC_USER_AGENT") or "InsiderIA 286902017+RaphaelHSG@users.noreply.github.com"
 _session = requests.Session()
 _last = [0.0]
 
