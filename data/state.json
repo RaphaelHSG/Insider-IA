@@ -80,6 +80,20 @@
     "Cl\u00e9 ANTHROPIC_API_KEY absente : notation IA en attente"
    ],
    "seconds": 1
+  },
+  {
+   "started": "2026-12-01T16:14:20+00:00",
+   "new_events": 74,
+   "new_universe": 74,
+   "ai_scored": 60,
+   "dates": [
+    "2026-11-23",
+    "2026-11-24",
+    "2026-11-27"
+   ],
+   "errors": [],
+   "universe_size": 1129,
+   "seconds": 1838
   }
  ]
 }
