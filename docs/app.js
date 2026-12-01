@@ -45,7 +45,13 @@ async function load() {
 const VIEWS = [["map", "Map"], ["signals", "Signals"]];
 function render() {
   $("#tabs").innerHTML = VIEWS.map(([k, l]) => `<button data-v="${k}" ${S.view === k ? 'aria-current="page"' : ""}>${l}</button>`).join("");
-  $$("#tabs button").forEach((b) => (b.onclick = () => { if (S.view !== b.dataset.v) { S.view = b.dataset.v; render(); } }));
+  $$("#tabs button").forEach((b) => (b.onclick = () => {
+    if (S.view === b.dataset.v || S.switching) return;
+    S.switching = true;
+    $$("#tabs button").forEach((x) => x.toggleAttribute("aria-current", x === b));
+    const v = $("#view"); v.classList.add("leave");
+    setTimeout(() => { S.view = b.dataset.v; v.classList.remove("leave"); render(); v.classList.remove("enter"); void v.offsetWidth; v.classList.add("enter"); S.switching = false; }, 200);
+  }));
   closePanel(); ({ map: vMap, signals: vSignals })[S.view]();
 }
 
@@ -122,7 +128,7 @@ function vMap() {
   const placed = cos.filter((c) => c.last.hq), missing = cos.length - placed.length;
   $("#view").innerHTML = `<div class="net" id="net"><div class="layer" id="layer"><svg id="msvg"><g id="world"></g><g id="leads"></g><g id="dots"></g></svg></div>
     <button class="back" id="back" aria-label="Back to the whole map"><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M15 18l-6-6 6-6"/></svg>Back to map</button>
-    <div class="legend"><span><i style="background:${EM}"></i>AI 65+, passes</span><span><i style="background:#ECF1EF"></i>55 to 64, close</span><span><i style="width:6px;height:6px;border:1.2px solid #8A9A96"></i>Next ${cos.length - top.size}</span><span>Size = amount bought</span>${missing ? `<span>${missing} not on the map (no address)</span>` : ""}</div>
+    <div class="legend"><span><i style="background:#FF3B30;box-shadow:0 0 8px #FF3B30"></i>AI 65+, passes</span><span><i style="background:#ECF1EF"></i>55 to 64, close</span><span><i style="width:6px;height:6px;border:1.2px solid #8A9A96"></i>Next ${cos.length - top.size}</span><span>Size = amount bought</span>${missing ? `<span>${missing} not on the map (no address)</span>` : ""}</div>
     <div class="zoom"><button id="zi" aria-label="Zoom in">+</button><button id="zo" aria-label="Zoom out">−</button><button id="zf" aria-label="Fit">⤢</button></div></div>`;
   loadStates().then((d) => {
     if (S.view !== "map" || !$("#world")) return;
@@ -531,17 +537,7 @@ function vSignals() {
     ${rs.length ? `<div class="rows">${rs.map(row).join("")}</div>` : `<div class="empty"><i></i>${empty}</div>`}</section>`;
   $("#view").innerHTML = `<div class="page sig"><div class="wrap">
     <section class="hero">
-      <div class="hl">
-        <div class="eb"><i></i>Live · last 30 days · ${many(rows.length, "company", "companies")} scored</div>
-        <h1>${word(pass.length)} ${pass.length === 1 ? "buy passes" : "buys pass"}.<br><span>${word(close.length)} ${close.length === 1 ? "is" : "are"} close.</span></h1>
-        <p>Every insider buy is scored by the AI. At 65 you get a notification and it is yours to act on. The closer a company sits to the core of the radar, the closer it is to that line.</p>
-        <div class="kp">
-          <div><span>Closest</span><b>${lead ? esc(lead.c.ticker) + " <em>" + lead.best.ai.score + "</em>" : "–"}</b></div>
-          <div><span>Close, 55 to 64</span><b>${close.length}</b></div>
-          <div><span>Measured at 21 days</span><b>${h21}</b></div>
-        </div>
-      </div>
-      <div class="rd">${rows.length ? radar(rows) : ""}<div class="rleg"><span><i class="s"></i>65+</span><span><i class="c"></i>55 to 64</span><span><i class="w"></i>Below 55</span><span><i class="l"></i>Shared insider</span></div></div>
+      <div class="rd">${rows.length ? radar(rows) : ""}<div class="rleg"><span><i class="s"></i>65+, passes</span><span><i class="c"></i>55 to 64</span><span><i class="w"></i>Below 55</span><span><i class="l"></i>Shared insider</span></div></div>
     </section>
     ${sect_("Pass the criteria", "AI score 65 or more. Each one triggers a notification.", pass, "Nothing has crossed 65 yet. The first one will reach your phone within 20 minutes of the filing.")}
     ${sect_("Close", "AI score 55 to 64. Another insider buying the same stock often pushes it over.", close, "Nothing in this range right now.")}
