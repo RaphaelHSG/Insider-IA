@@ -44,7 +44,8 @@ def yahoo_daily(ticker, rng="2y"):
     key = (ticker, rng)
     if key in _price_cache:
         return _price_cache[key]
-    sym = ticker.replace(".", "-")
+    from urllib.parse import quote
+    sym = quote(ticker.replace(".", "-"), safe="-")
     url = f"https://query1.finance.yahoo.com/v8/finance/chart/{sym}?range={rng}&interval=1d&events=split,div"
     out = []
     for attempt in range(3):

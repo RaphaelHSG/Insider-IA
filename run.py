@@ -8,7 +8,7 @@ import sys
 import time
 from datetime import date, datetime, timedelta, timezone
 
-from insider import collect, enrich, outcomes, score
+from insider import collect, enrich, markets, outcomes, score
 
 ROOT = os.path.dirname(os.path.abspath(__file__))
 MASTER = os.path.join(ROOT, "data", "events")
@@ -173,6 +173,13 @@ def main():
     for e in evs:
         if not e.get("in_universe"):
             st["excluded_counts"][e.get("excluded", "?")] = st["excluded_counts"].get(e.get("excluded", "?"), 0) + 1
+    try:
+        mk = markets.snapshot(evs, log)
+        mk["updated"] = st["updated"]
+        with open(os.path.join(SITE, "markets.json"), "w") as fh:
+            json.dump(mk, fh, ensure_ascii=False, separators=(",", ":"))
+    except Exception as e:
+        run["errors"].append(f"marchés: {e}"[:200])
     with open(os.path.join(SITE, "stats.json"), "w") as fh:
         json.dump(st, fh, ensure_ascii=False, indent=1)
     os.makedirs(os.path.dirname(STATE), exist_ok=True)
