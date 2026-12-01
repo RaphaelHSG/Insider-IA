@@ -18,6 +18,11 @@ jobs:
           python3 - <<'P'
           import json
           from insider import geo
+          from insider.net import finnhub
+          rows = finnhub("/stock/filings", symbol="NPCE") or []
+          print("FH", len(rows), rows[:1])
+          r = geo._s.get("https://data.sec.gov/submissions/CIK0001614806.json", headers={"User-Agent": geo.SEC_UA}, timeout=20)
+          print("SECSTAT", r.status_code, r.text[:300])
           ev = json.load(open("docs/data/events.json"))
           ts = sorted({e["ticker"] for e in ev})
           out = geo.locate(ts)
