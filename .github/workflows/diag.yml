@@ -1,0 +1,10 @@
+name: diag
+on: workflow_dispatch
+jobs:
+  d:
+    runs-on: ubuntu-latest
+    steps:
+      - run: |
+          curl -sI https://raphaelhsg.github.io/Insider-IA/ | grep -i "http/\|cache-control\|last-modified\|location"
+          curl -sL https://raphaelhsg.github.io/Insider-IA/ | grep -o "Geist\|app.js?v=4\|VOICE" | sort | uniq -c
+          curl -sL "https://raphaelhsg.github.io/Insider-IA/app.js?v=4" | grep -c "mark:"
