@@ -57,7 +57,7 @@ def add_cluster_fields(ev, hist):
 def lite(e):
     keys = ("accession", "ticker", "issuer", "filing_date", "trade_last", "value", "avg_price", "pct_own_increase",
             "market_cap", "n_insiders_30d", "insiders_30d", "plan_10b5_1", "url", "baseline", "outcome", "scored_at",
-            "sector")
+            "sector", "sector_broad")
     x = {k: e.get(k) for k in keys}
     x["owners"] = [{"name": o["name"], "title": o.get("title") or ""} for o in e["owners"]]
     p = (e.get("ctx") or {}).get("price") or {}

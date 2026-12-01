@@ -88,7 +88,7 @@ def purchases(uni, since: date, log=print):
                 "trade_first": tdates[0] if tdates else None, "trade_last": tdates[-1] if tdates else None,
                 "n_tx": len(bs), "shares": shares, "value": round(value, 2), "avg_price": round(value / shares, 4),
                 "owned_after": after, "pct_own_increase": round(pct, 2) if pct is not None else None,
-                "plan_10b5_1": None, "market_cap": meta["market_cap"], "sector": meta["industry"] or meta["sector"],
+                "plan_10b5_1": None, "market_cap": meta["market_cap"], "sector": meta["industry"] or meta["sector"], "sector_broad": meta["sector"] or "Autres",
                 "url": f"https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK={t}&type=4&dateb=&owner=include&count=40",
             })
         if i and i % 300 == 0:
