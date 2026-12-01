@@ -11,9 +11,9 @@ jobs:
         with:
           python-version: "3.12"
       - run: pip install -q requests
-      - name: Probe sources
-        run: python3 tools/geo_probe.py || true
       - name: Look up headquarters of tracked companies
+        env:
+          FINNHUB_API_KEY: ${{ secrets.FINNHUB_API_KEY || secrets.SECONDKEY }}
         run: |
           python3 - <<'P'
           import json

@@ -11,39 +11,34 @@ from .net import UA
 ROOT = os.path.join(os.path.dirname(__file__), "..", "data", "geo")
 _s = requests.Session()
 _s.headers.update({"User-Agent": UA})
-_crumb = [None]
+SEC_UA = "InsiderIA research tool 286902017+RaphaelHSG@users.noreply.github.com"
 
 
-def _load(name, default):
-    try:
-        return json.load(open(os.path.join(ROOT, name)))
-    except Exception:
-        return default
-
-
-def _crumb_get():
-    if _crumb[0] is None:
-        try:
-            _s.get("https://fc.yahoo.com", timeout=15)
-        except requests.RequestException:
-            pass
-        r = _s.get("https://query1.finance.yahoo.com/v1/test/getcrumb", timeout=15)
-        _crumb[0] = r.text.strip() if r.ok and r.text and "<" not in r.text else ""
-    return _crumb[0]
+def _cik(ticker):
+    from .net import finnhub
+    rows = finnhub("/stock/filings", symbol=ticker) or []
+    for r in rows:
+        if r.get("cik"):
+            return str(r["cik"]).zfill(10)
+    return None
 
 
 def profile(ticker):
-    c = _crumb_get()
-    sym = ticker.replace(".", "-")
-    r = _s.get(f"https://query2.finance.yahoo.com/v10/finance/quoteSummary/{sym}",
-               params={"modules": "assetProfile", "crumb": c}, timeout=20)
+    """Business address from the company's SEC filings (data.sec.gov submissions), CIK found via Finnhub."""
+    cik = _cik(ticker)
+    if not cik:
+        return None
+    r = _s.get(f"https://data.sec.gov/submissions/CIK{cik}.json", headers={"User-Agent": SEC_UA}, timeout=20)
     if r.status_code != 200:
         return None
-    res = (r.json().get("quoteSummary") or {}).get("result") or []
-    if not res:
-        return None
-    a = res[0].get("assetProfile") or {}
-    return {"city": a.get("city"), "state": a.get("state"), "zip": (a.get("zip") or "")[:5], "country": a.get("country")}
+    a = (r.json().get("addresses") or {}).get("business") or {}
+    st = a.get("stateOrCountry") or ""
+    return {"city": (a.get("city") or "").title(), "state": st, "zip": (a.get("zipCode") or "")[:5],
+            "country": "United States" if len(st) == 2 and st.isalpha() and st.isupper() and st not in NON_US else st}
+
+
+# EDGAR state codes that are not US states (Canadian provinces etc. use letter+digit codes, e.g. A6)
+NON_US = set()
 
 
 def locate(tickers, log=print, max_new=200):
