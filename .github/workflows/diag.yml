@@ -1,0 +1,12 @@
+name: diag
+on: workflow_dispatch
+jobs:
+  d:
+    runs-on: ubuntu-latest
+    steps:
+      - run: |
+          UA="InsiderIA 286902017+RaphaelHSG@users.noreply.github.com"
+          U="https://www.sec.gov/Archives/edgar/daily-index/2026/QTR4/form.20261130.idx"
+          curl -s -o /tmp/o -w "www: %{http_code}\n" -A "$UA" "$U"
+          sed 's/<[^>]*>//g' /tmp/o | grep -v '^\s*$' | head -20
+          curl -s -o /dev/null -w "data.sec.gov: %{http_code}\n" -A "$UA" https://data.sec.gov/submissions/CIK0000320193.json
