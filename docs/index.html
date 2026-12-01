@@ -10,9 +10,9 @@
 <meta name="mobile-web-app-capable" content="yes">
 <meta name="apple-mobile-web-app-status-bar-style" content="black-translucent">
 <meta name="apple-mobile-web-app-title" content="Meridian">
-<link rel="apple-touch-icon" href="apple-touch-icon.png?v=17">
-<link rel="icon" type="image/png" href="icon-192.png?v=17">
-<link rel="manifest" href="manifest.json?v=17">
+<link rel="apple-touch-icon" href="apple-touch-icon.png?v=18">
+<link rel="icon" type="image/png" href="icon-192.png?v=18">
+<link rel="manifest" href="manifest.json?v=18">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Geist:wght@400;500;600&family=Geist+Mono:wght@400;500&display=swap">
@@ -243,6 +243,20 @@ tr.c{cursor:pointer}tr.c:hover{background:rgba(174,187,183,.04)}
 /* passing dots pulse red on the map */
 .dot.s .b{animation:redp 1.8s ease-in-out infinite}
 @keyframes redp{50%{filter:drop-shadow(0 0 12px rgba(255,59,48,1))}}
+/* signals top bar */
+.sig.page{padding-top:0}
+.sbar{position:sticky;top:0;z-index:5;margin:0 -24px 8px;padding:0 24px;border-bottom:1px solid var(--line);background:linear-gradient(180deg,rgba(14,20,21,.97),rgba(11,15,16,.94));-webkit-backdrop-filter:blur(12px);backdrop-filter:blur(12px)}
+.sbi{max-width:1120px;margin:0 auto;height:64px;display:flex;align-items:center;gap:24px}
+.sbl{display:flex;align-items:center;gap:12px}
+.sbl b{font-size:12.5px;font-weight:600;letter-spacing:.42em}
+.sbl span{padding-left:12px;border-left:1px solid var(--line2);font-family:var(--mono);font-size:11px;letter-spacing:.12em;text-transform:uppercase;color:var(--em)}
+.sbr{margin-left:auto;display:flex;align-items:stretch}
+.sbr>div{padding:0 18px;border-left:1px solid var(--line)}
+.sbr span{display:block;font-size:10.5px;letter-spacing:.04em;color:var(--mut);margin-bottom:3px}
+.sbr b{font-family:var(--mono);font-weight:400;font-size:15px}
+.sbr .hot b{color:#FF3B30}
+@media (max-width:900px){.sbar{margin:0 -16px 8px;padding:0 16px}.sbr>div{padding:0 12px}.sbr>div:nth-child(1){display:none}}
+@media (max-width:600px){.sbr>div:nth-child(3){display:none}.sbl span{display:none}}
 /* tab transition */
 #view>*{transition:opacity .2s ease,transform .2s ease}
 #view.leave>*{opacity:0;transform:translateY(6px) scale(.995)}
@@ -423,6 +437,6 @@ a.btn2{text-decoration:none}
   <main id="view"></main>
   </div>
 </div>
-<script src="app.js?v=17"></script>
+<script src="app.js?v=18"></script>
 </body>
 </html>

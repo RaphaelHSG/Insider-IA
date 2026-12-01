@@ -351,7 +351,7 @@ async function openChart(t) {
     if (data) PX[t] = data;
   }
   if (!el.isConnected) return;
-  if (!data?.d?.length) { $("#chb", el).innerHTML = `<div class="chm">No price history yet. It is added with the next daily update, after the US close.</div>`; return; }
+  if (!data?.d?.length) { $("#chb", el).innerHTML = `<div class="chm">Prices for this company are being downloaded. They appear here within the next update, usually in under 30 minutes.</div>`; return; }
   let n = 63;
   const draw = () => drawChart(el, c, data.d.slice(-n));
   $$(".chtf button", el).forEach((b) => (b.onclick = () => { n = +b.dataset.n; $$(".chtf button", el).forEach((x) => x.setAttribute("aria-pressed", x === b)); draw(); }));
@@ -535,7 +535,11 @@ function vSignals() {
   };
   const sect_ = (title_, sub, rs, empty) => `<section class="blk2"><header><h3>${title_}</h3><span>${sub}</span><span class="ct">${rs.length}</span></header>
     ${rs.length ? `<div class="rows">${rs.map(row).join("")}</div>` : `<div class="empty"><i></i>${empty}</div>`}</section>`;
-  $("#view").innerHTML = `<div class="page sig"><div class="wrap">
+  $("#view").innerHTML = `<div class="page sig"><div class="sbar"><div class="sbi">
+      <div class="sbl"><svg aria-hidden="true" width="22" height="22" viewBox="0 0 32 32"><circle cx="16" cy="16" r="12.5" fill="none" stroke="#ECF1EF" stroke-width="1.6"/><path d="M16 3.5v25" stroke="#ECF1EF" stroke-width="1.6"/><path d="M16 3.5c-5.5 3.5-5.5 21.5 0 25" fill="none" stroke="#ECF1EF" stroke-width="1.2" opacity=".55"/><circle cx="16" cy="11" r="3" fill="#00C896"/></svg><b>MERIDIAN</b><span>Signals</span></div>
+      <div class="sbr"><div><span>Scored, 30 days</span><b>${rows.length}</b></div><div class="${pass.length ? "hot" : ""}"><span>Pass 65+</span><b>${pass.length}</b></div>
+        <div><span>Close, 55 to 64</span><b>${close.length}</b></div><div><span>Closest</span><b>${lead ? esc(lead.c.ticker) + " " + lead.best.ai.score : "–"}</b></div></div></div></div>
+    <div class="wrap">
     <section class="hero">
       <div class="rd">${rows.length ? radar(rows) : ""}<div class="rleg"><span><i class="s"></i>65+, passes</span><span><i class="c"></i>55 to 64</span><span><i class="w"></i>Below 55</span><span><i class="l"></i>Shared insider</span></div></div>
     </section>
