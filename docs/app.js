@@ -108,17 +108,15 @@ function vMap() {
   const since = new Date(Date.now() - 60 * 864e5).toISOString().slice(0, 10);
   let all = Object.values(S.co).filter((c) => c.last.filing_date >= since);
   if (!all.length) all = Object.values(S.co);
-  const F = { all: () => true, pass: (c) => (c.best?.ai.score ?? 0) >= 65, close: (c) => { const v = c.best?.ai.score ?? 0; return v >= 55 && v < 65; } };
-  const cos = all.filter(F[S.nf] || F.all);
+  // only the ten closest to the 65 threshold (plus anything already above it), ranked by score then amount
+  const ranked = all.filter((c) => c.best).sort((a, b) => b.best.ai.score - a.best.ai.score || b.value - a.value).filter((c, i) => c.best.ai.score >= 65 || i < 10);
+  S.topList = ranked.map((c) => c.ticker);
+  const top = new Set(S.topList), cos = ranked;
   const placed = cos.filter((c) => c.last.hq), missing = cos.length - placed.length;
-  // the ten closest to the 65 threshold (plus everything already above it) get a label on the map
-  const top = new Set(all.filter((c) => c.best).sort((a, b) => b.best.ai.score - a.best.ai.score).filter((c, i) => c.best.ai.score >= 65 || i < 10).map((c) => c.ticker));
   $("#view").innerHTML = `<div class="net" id="net"><div class="layer" id="layer"><svg id="msvg"><g id="world"></g><g id="dots"></g></svg></div>
-    <div class="cap"><b>${many(cos.length, "company", "companies")}</b> with insider buying in the last 60 days. Labeled: the 10 closest to a signal.</div>
-    <div class="nfil seg">${[["all", "All", all.length], ["pass", "AI 65+", all.filter(F.pass).length], ["close", "Close, 55 to 64", all.filter(F.close).length]].map(([k, l, n]) => `<button data-nf="${k}" aria-pressed="${S.nf === k}">${l}<span>${n}</span></button>`).join("")}</div>
-    <div class="legend"><span><i style="background:${EM}"></i>AI 65+, passes</span><span><i style="background:#ECF1EF"></i>55 to 64, close</span><span><i style="border:1.3px solid #6E7F7B"></i>Below 55</span><span>Size = amount bought</span>${missing ? `<span>${missing} not on the map (no address)</span>` : ""}</div>
+    <div class="cap"><b>Top ${cos.length}</b> insider buys closest to a signal, last 60 days. Tap one to open it.</div>
+    <div class="legend"><span><i style="background:${EM}"></i>AI 65+, passes</span><span><i style="background:#ECF1EF"></i>55 to 64, close</span><span>Size = amount bought</span>${missing ? `<span>${missing} not on the map (no address)</span>` : ""}</div>
     <div class="zoom"><button id="zi" aria-label="Zoom in">+</button><button id="zo" aria-label="Zoom out">−</button><button id="zf" aria-label="Fit">⤢</button></div></div>`;
-  $$("[data-nf]").forEach((b) => (b.onclick = () => { S.nf = b.dataset.nf; closePanel(); vMap(); }));
   loadStates().then((d) => {
     if (S.view !== "map" || !$("#world")) return;
     $("#world").innerHTML = `<path class="land" d="${d}"/>`;
@@ -237,16 +235,79 @@ function mapInteract() {
 function clearSel() { $$("#dots .sel").forEach((x) => x.classList.remove("sel")); $("#net")?.classList.remove("focus"); }
 function selectDot(t) {
   const el = $(`#dots .dot[data-t="${CSS.escape(t)}"]`);
-  if (!el) { openCompany(t); return; }
+  if (!el) { openNet(t); return; }
   clearSel(); el.classList.add("sel"); $("#net").classList.add("focus");
   const p = S.pts[+el.dataset.i], net = $("#net"), W = net.clientWidth, H = net.clientHeight, wide = W - 420 >= 300, T = S.T;
-  const k = Math.max(T.k, S.kfit * 2);
-  S.anim({ k, x: (wide ? (W - 420) / 2 : W / 2) - p.x * k, y: (wide ? H / 2 : H * 0.3) - p.y * k });
-  openCompany(t, true);
+  const k = Math.max(T.k, S.kfit * 1.6);
+  S.anim({ k, x: W / 2 - p.x * k, y: H / 2 - p.y * k });
+  openNet(t);
+}
+
+/* ---------- Company network: opens over the map, the company in the middle and its facts wired around it ---------- */
+function openNet(t) {
+  const c = S.co[t]; if (!c) return;
+  closePanel();
+  const e = c.top, a = e.ai || {}, o = c.last.outcome || {}, h = c.last.hq, v = a.score;
+  const list = S.topList || [], idx = list.indexOf(t);
+  const li = (xs) => (xs || []).slice(0, 3).map((x) => `<li>${esc(x)}</li>`).join("");
+  const status = v == null ? "Not scored yet" : v >= 65 ? "Passes the criteria" : `${65 - v} point${65 - v > 1 ? "s" : ""} short of 65`;
+  const R = 62, C = 2 * Math.PI * R, fr = Math.max(0, Math.min(1, (v || 0) / 100)), tk = (65 / 100) * 2 * Math.PI - Math.PI / 2;
+  const ring = `<svg class="ring" viewBox="0 0 160 160"><circle cx="80" cy="80" r="${R}" class="r0"/><circle cx="80" cy="80" r="${R}" class="r1${v >= 65 ? " s" : ""}" stroke-dasharray="${f1(C * fr)} ${f1(C)}" transform="rotate(-90 80 80)"/>
+    <line x1="${f1(80 + Math.cos(tk) * (R - 7))}" y1="${f1(80 + Math.sin(tk) * (R - 7))}" x2="${f1(80 + Math.cos(tk) * (R + 7))}" y2="${f1(80 + Math.sin(tk) * (R + 7))}" class="r65"/></svg>`;
+  const card = (n, label, body, cls_ = "") => `<section class="nk ${cls_}" style="--i:${n}"><h4><span>${String(n).padStart(2, "0")}</span>${label}</h4>${body}</section>`;
+  const buys = c.events.slice(0, 4).map((x) => `<div><b>${esc(title(x.owners.map((w) => w.name).join(", ")))}</b><small>${fdate(x.filing_date)} · ${money(x.value)}${x.avg_price ? " at $" + x.avg_price.toFixed(2) : ""}${x.pct_own_increase == null ? "" : x.pct_own_increase >= 999 ? " · new position" : " · stake +" + Math.round(x.pct_own_increase) + "%"}</small></div>`).join("");
+  const L = [
+    card(1, "Why", `<p class="clamp">${esc(a.these || "The AI has not read this buy yet.")}</p>`),
+    card(2, "Against", a.signaux_negatifs?.length ? `<ul>${li(a.signaux_negatifs)}</ul>` : `<p class="mut">Nothing flagged.</p>`, "neg"),
+    card(3, "Who bought", `<div class="bys">${buys}</div>`),
+  ];
+  const Rr = [
+    card(4, "For", a.signaux_positifs?.length ? `<ul>${li(a.signaux_positifs)}</ul>` : `<p class="mut">Nothing flagged.</p>`, "pos"),
+    card(5, "Numbers", `<div class="kv2"><div><span>Market cap</span><b>${money(c.mcap)}</b></div><div><span>Insider buying</span><b>${money(c.value)}</b></div>
+      <div><span>Stock, 20 days before</span><b class="${cls(e.ret_20d)}">${pct(e.ret_20d)}</b></div><div><span>From 52-week high</span><b>${pct(e.pct_from_52w_high)}</b></div>
+      <div><span>5 days vs market</span><b class="${cls(o.net5)}">${pct(o.net5)}</b></div><div><span>21 days vs market</span><b class="${cls(o.net21)}">${pct(o.net21)}</b></div></div>`),
+    card(6, "Type and catalyst", `<p>${a.type_achat ? esc(TYPES[a.type_achat] || a.type_achat) + " buy · dilution risk " + esc(DIL[a.risque_dilution] || a.risque_dilution) : ""}</p>
+      ${a.catalyseur && !/^(none|aucun)/i.test(a.catalyseur) ? `<p class="mut clamp3">${esc(a.catalyseur)}</p>` : ""}
+      ${c.last.url ? `<a class="go" href="${esc(c.last.url)}" target="_blank" rel="noopener">Filing on SEC EDGAR ↗</a>` : ""}`),
+  ];
+  const el = document.createElement("div");
+  el.className = "cn";
+  el.innerHTML = `<svg class="wires"></svg>
+    <div class="col l">${L.join("")}</div>
+    <div class="hub"><div class="node">${ring}<div class="in"><b>${esc(c.ticker)}</b><span class="sv${v >= 65 ? " s" : ""}">${v ?? "–"}</span></div></div>
+      <h3>${esc(cname(c.issuer))}</h3><p>${esc(c.sector)}${h ? " · " + esc(h.city || "") + (h.state ? ", " + esc(h.state) : "") : ""}</p>
+      <div class="st${v >= 65 ? " s" : ""}">${status}</div>
+      ${idx >= 0 ? `<div class="nav"><button data-step="-1" aria-label="Previous">‹</button><span>${idx + 1} of ${list.length}</span><button data-step="1" aria-label="Next">›</button></div>` : ""}</div>
+    <div class="col r">${Rr.join("")}</div>
+    <button class="x cx" aria-label="Close">${X}</button>`;
+  $("#view").appendChild(el);
+  const close = () => { el.classList.add("out"); clearSel(); setTimeout(() => el.remove(), 180); };
+  $(".cx", el).onclick = close;
+  el.addEventListener("click", (ev) => { if (ev.target === el || ev.target.classList.contains("col")) close(); });
+  $$("[data-step]", el).forEach((b) => (b.onclick = () => { const n = list[(idx + +b.dataset.step + list.length) % list.length]; el.remove(); selectDot(n); }));
+  // wires: one curve from the hub to the inner edge of each card, drawn after layout
+  const draw = () => {
+    if (!el.isConnected) return;
+    const box = el.getBoundingClientRect(), hub = $(".node", el).getBoundingClientRect();
+    const hx = hub.left + hub.width / 2 - box.left, hy = hub.top + hub.height / 2 - box.top, hr = hub.width / 2 + 6;
+    const stack = getComputedStyle(el).getPropertyValue("--stack").trim() === "1";
+    const svg = $(".wires", el); svg.setAttribute("viewBox", `0 0 ${box.width} ${el.scrollHeight}`); svg.style.height = el.scrollHeight + "px";
+    svg.innerHTML = $$(".nk", el).map((k, i) => {
+      const r = k.getBoundingClientRect(), left = r.left + r.width / 2 < hub.left + hub.width / 2;
+      if (stack) return "";
+      const x = (left ? r.right : r.left) - box.left, y = r.top + Math.min(r.height / 2, 40) - box.top + el.scrollTop;
+      const ang = Math.atan2(y - hy, x - hx), sx = hx + Math.cos(ang) * hr, sy = hy + Math.sin(ang) * hr, mx = (sx + x) / 2;
+      return `<path class="w" style="--i:${i}" d="M${f1(sx)} ${f1(sy)}C${f1(mx)} ${f1(sy)} ${f1(mx)} ${f1(y)} ${f1(x)} ${f1(y)}"/><circle class="wd" style="--i:${i}" cx="${f1(x)}" cy="${f1(y)}" r="3"/><circle class="wd" style="--i:${i}" cx="${f1(sx)}" cy="${f1(sy)}" r="2"/>`;
+    }).join("");
+    $$(".nk", el).forEach((k, i) => { k.onpointerenter = () => $$(`.w[style="--i:${i}"]`, el).forEach((w) => w.classList.add("hi")); k.onpointerleave = () => $$(".w.hi", el).forEach((w) => w.classList.remove("hi")); });
+  };
+  requestAnimationFrame(draw);
+  if (document.fonts) document.fonts.ready.then(draw);
+  el._ro = new ResizeObserver(draw); el._ro.observe(el);
 }
 
 /* ---------- panel ---------- */
-function closePanel() { $$(".panel,.scrim").forEach((x) => x.remove()); }
+function closePanel() { $$(".panel,.scrim,.cn").forEach((x) => { x._ro?.disconnect(); x.remove(); }); }
 function panel(head, body, overlay) {
   closePanel();
   const host = $("#view");
