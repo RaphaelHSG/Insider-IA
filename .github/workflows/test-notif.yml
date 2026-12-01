@@ -8,5 +8,6 @@ jobs:
           NTFY_TOPIC: ${{ secrets.NTFY_TOPIC }}
         run: |
           test -n "$NTFY_TOPIC" || { echo "NTFY_TOPIC manquant"; exit 1; }
+          echo "longueur: ${#NTFY_TOPIC}  empreinte: $(printf %s "$NTFY_TOPIC" | sha256sum | cut -c1-12)"
           curl -sf -H "Title: Insider IA · test" -H "Tags: white_check_mark" -H "Click: https://raphaelhsg.github.io/Insider-IA/" \
-            -d "Les notifications fonctionnent. Tu recevras une alerte dès que l'IA note un achat d'initié 65 ou plus." "https://ntfy.sh/$NTFY_TOPIC" >/dev/null && echo sent
+            -d "Les notifications fonctionnent. Tu recevras une alerte dès que l'IA note un achat d'initié 65 ou plus." "https://ntfy.sh/$NTFY_TOPIC" | python3 -c "import json,sys;d=json.load(sys.stdin);print('ntfy id',d.get('id'),'event',d.get('event'))"
