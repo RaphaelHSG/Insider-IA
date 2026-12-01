@@ -4,7 +4,7 @@
 import json
 import os
 
-PROMPT_VERSION = "v1.1-2026-12-01"
+PROMPT_VERSION = "v1.2-2026-12-01"  # v1.2: text fields in English only, scoring instructions unchanged
 MODEL = os.environ.get("AI_MODEL", "claude-opus-5-5")
 
 
@@ -38,7 +38,7 @@ runway under a year, going-concern language, delisting or late-filing notices.
 The insider's role (CEO, director, 10% owner...) and 10b5-1 status are not in the data; you may infer them only
 from strong hints (for example a fund name as the buyer suggests a 10% owner). News headlines may be incomplete.
 You only see the data given. Do not invent facts or news. If something important is unknown, say so and stay
-closer to 50. Write the text fields in French, short and concrete."""
+closer to 50. Write the text fields in English, short and concrete."""
 
 SCHEMA = {
     "type": "object",
@@ -46,10 +46,10 @@ SCHEMA = {
         "score": {"type": "integer", "description": "0-100, 50 = no edge vs IWM over 21 trading days"},
         "type_achat": {"type": "string", "enum": ["opportuniste", "routine", "symbolique", "lie_a_une_emission", "fonds_10pct", "incertain"]},
         "risque_dilution": {"type": "string", "enum": ["faible", "moyen", "eleve", "inconnu"]},
-        "these": {"type": "string", "description": "2-4 phrases en français"},
+        "these": {"type": "string", "description": "2-4 sentences in English"},
         "signaux_positifs": {"type": "array", "items": {"type": "string"}},
         "signaux_negatifs": {"type": "array", "items": {"type": "string"}},
-        "catalyseur": {"type": "string", "description": "catalyseur connu à venir, ou 'aucun connu'"},
+        "catalyseur": {"type": "string", "description": "known upcoming catalyst, or 'none known'"},
     },
     "required": ["score", "type_achat", "risque_dilution", "these", "signaux_positifs", "signaux_negatifs", "catalyseur"],
     "additionalProperties": False,
@@ -86,3 +86,37 @@ def ai_score(ev):
     out["prompt_version"] = PROMPT_VERSION
     out["tokens"] = {"in": resp.usage.input_tokens, "out": resp.usage.output_tokens}
     return out
+
+
+TR_SCHEMA = {
+    "type": "object",
+    "properties": {
+        "these": {"type": "string"},
+        "signaux_positifs": {"type": "array", "items": {"type": "string"}},
+        "signaux_negatifs": {"type": "array", "items": {"type": "string"}},
+        "catalyseur": {"type": "string"},
+    },
+    "required": ["these", "signaux_positifs", "signaux_negatifs", "catalyseur"],
+    "additionalProperties": False,
+}
+
+
+def translate_text(ai):
+    """One-off: English version of the text fields of a judgement written in French (v1.1).
+    Only the wording changes; the score and labels are never touched."""
+    import anthropic
+
+    client = anthropic.Anthropic()
+    src = {k: ai.get(k) for k in TR_SCHEMA["properties"]}
+    resp = client.beta.messages.create(
+        model=MODEL,
+        max_tokens=4000,
+        betas=["server-side-fallback-2026-07-01"],
+        fallbacks="default",
+        output_config={"effort": "low", "format": {"type": "json_schema", "schema": TR_SCHEMA}},
+        messages=[{"role": "user", "content": "Translate these text fields from French to concise, natural English. "
+                   "Keep every fact and number exactly; do not add anything.\n" + json.dumps(src, ensure_ascii=False)}],
+    )
+    if resp.stop_reason == "refusal":
+        raise RuntimeError("model refused")
+    return json.loads(next(b.text for b in resp.content if b.type == "text"))

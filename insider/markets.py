@@ -5,10 +5,10 @@ from datetime import date, timedelta
 from .net import yahoo_daily
 
 WATCH = [
-    ("SPY", "S&P 500", "Indice"), ("QQQ", "Nasdaq 100", "Indice"), ("IWM", "Russell 2000", "Indice"),
-    ("DIA", "Dow Jones", "Indice"), ("^VIX", "VIX", "Volatilité"), ("XLV", "Santé", "Secteur"),
-    ("XLK", "Technologie", "Secteur"), ("XLF", "Finance", "Secteur"), ("XLE", "Énergie", "Secteur"),
-    ("GLD", "Or", "Matière"), ("TLT", "Oblig. 20 ans", "Taux"), ("BTC-USD", "Bitcoin", "Crypto"),
+    ("SPY", "S&P 500", "Index"), ("QQQ", "Nasdaq 100", "Index"), ("IWM", "Russell 2000", "Index"),
+    ("DIA", "Dow Jones", "Index"), ("^VIX", "VIX", "Volatility"), ("XLV", "Health Care", "Sector"),
+    ("XLK", "Technology", "Sector"), ("XLF", "Finance", "Sector"), ("XLE", "Energy", "Sector"),
+    ("GLD", "Gold", "Commodity"), ("TLT", "20Y Treasuries", "Rates"), ("BTC-USD", "Bitcoin", "Crypto"),
     ("ETH-USD", "Ethereum", "Crypto"), ("SOL-USD", "Solana", "Crypto"),
 ]
 

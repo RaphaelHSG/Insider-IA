@@ -58,11 +58,11 @@ def notify(topic, ev):
     import requests
     a = ev["ai"]
     who = ev["owners"][0]["name"] if ev["owners"] else ""
-    body = (f"{ev['issuer']} · achat de {ev['value'] / 1e3:,.0f} k$ par {who}"
-            + (f" · {ev['n_insiders_30d']} initiés en 30 j" if ev.get("n_insiders_30d", 1) >= 2 else "")
-            + f"\n{a['these'][:300]}").replace(",", " ")
+    body = (f"{ev['issuer']} · ${ev['value'] / 1e3:,.0f}k bought by {who}"
+            + (f" · {ev['n_insiders_30d']} insiders in 30 days" if ev.get("n_insiders_30d", 1) >= 2 else "")
+            + f"\n{a['these'][:300]}")
     r = requests.post(f"https://ntfy.sh/{topic}", data=body.encode("utf-8"), timeout=20, headers={
-        "Title": f"{ev['ticker']} · IA {a['score']} · signal fort".encode("utf-8"),
+        "Title": f"{ev['ticker']} · AI {a['score']} · strong signal".encode("utf-8"),
         "Tags": "chart_with_upwards_trend", "Priority": "high" if a["score"] >= 75 else "default",
         "Click": "https://raphaelhsg.github.io/Insider-IA/"})
     r.raise_for_status()
@@ -137,9 +137,18 @@ def main():
                 ev["ai_failures"] = ev.get("ai_failures", 0) + 1
                 run["errors"].append(f"AI {ev['ticker']}: {e}"[:200])
                 log("AI failed", ev["ticker"], e)
+        # one-off: English wording for judgements written in French before v1.2 (scores untouched)
+        for ev in [e for e in evs if e.get("ai") and str(e["ai"].get("prompt_version", "")).startswith("v1.1")
+                   and not e["ai"].get("text_en") and e["ai"].get("tr_failures", 0) < 3][:80]:
+            try:
+                ev["ai"].update(score.translate_text(ev["ai"]))
+                ev["ai"]["text_en"] = True
+            except Exception as e:
+                ev["ai"]["tr_failures"] = ev["ai"].get("tr_failures", 0) + 1
+                log("translation failed", ev["ticker"], e)
     elif not a.no_ai:
         log("ANTHROPIC_API_KEY not set: AI scoring skipped (baseline only)")
-        run["errors"].append("Clé ANTHROPIC_API_KEY absente : notation IA en attente")
+        run["errors"].append("ANTHROPIC_API_KEY missing: AI scoring pending")
 
     # 2b. push notification for strong new signals (ntfy.sh topic kept in the NTFY_TOPIC secret)
     topic = os.environ.get("NTFY_TOPIC")
