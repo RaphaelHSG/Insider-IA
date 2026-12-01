@@ -52,7 +52,7 @@ def locate(tickers, log=print, max_new=200):
     zips = None
     new = 0
     for t in tickers:
-        if t in cache or new >= max_new:
+        if cache.get(t) or new >= max_new:
             continue
         new += 1
         try:
@@ -62,7 +62,6 @@ def locate(tickers, log=print, max_new=200):
             p = None
         time.sleep(0.4)
         if not p:
-            cache[t] = None
             continue
         if zips is None:
             zips = _load("zip.json", {})
