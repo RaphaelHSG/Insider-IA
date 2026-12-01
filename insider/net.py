@@ -1,39 +1,39 @@
-"""HTTP helpers: SEC EDGAR (rate-limited, declared User-Agent) and Yahoo Finance daily prices."""
+"""HTTP helpers: Finnhub (rate-limited, free plan = 60 calls/min) and Yahoo Finance daily prices."""
 import os
 import time
 
 import requests
 
-# SEC asks automated clients to declare who they are. Default is generic; set the SEC_USER_AGENT
-# repository variable (e.g. "insider-ai contact@yourdomain.com") if SEC ever starts refusing requests.
-SEC_UA = os.environ.get("SEC_USER_AGENT") or "InsiderIA 286902017+RaphaelHSG@users.noreply.github.com"
+UA = "InsiderIA research tool"
 _session = requests.Session()
 _last = [0.0]
 
 
-def sec_get(url, as_json=False, allow_404=False):
-    """GET a sec.gov / data.sec.gov URL, max ~8 requests/s (SEC limit is 10/s)."""
+def finnhub(path, **params):
+    key = os.environ.get("FINNHUB_API_KEY")
+    if not key:
+        raise RuntimeError("FINNHUB_API_KEY manquante")
     last_err = ""
     for attempt in range(5):
-        wait = 0.125 - (time.time() - _last[0])
+        wait = 1.05 - (time.time() - _last[0])  # stay under 60 calls/min
         if wait > 0:
             time.sleep(wait)
         _last[0] = time.time()
         try:
-            r = _session.get(url, headers={"User-Agent": SEC_UA, "Accept-Encoding": "gzip, deflate"}, timeout=30)
+            r = _session.get("https://finnhub.io/api/v1" + path, params={**params, "token": key}, timeout=30)
         except requests.RequestException as e:
-            last_err = str(e)[:150]
+            last_err = str(e)[:120]
             time.sleep(2 ** attempt)
             continue
-        if r.status_code == 404 and allow_404:
-            return None
-        if r.status_code in (403, 429, 500, 502, 503):
-            last_err = f"HTTP {r.status_code}: {r.text[:150]!r}"
-            time.sleep(2 ** attempt + 1)
+        if r.status_code == 429 or r.status_code >= 500:
+            last_err = f"HTTP {r.status_code}"
+            time.sleep(10 * (attempt + 1))
             continue
+        if r.status_code in (401, 403):
+            raise RuntimeError(f"Finnhub HTTP {r.status_code}: {r.text[:120]}")
         r.raise_for_status()
-        return r.json() if as_json else r.text
-    raise RuntimeError(f"SEC request failed ({last_err}): {url}")
+        return r.json()
+    raise RuntimeError(f"Finnhub failed ({last_err}): {path}")
 
 
 _price_cache = {}
@@ -49,7 +49,7 @@ def yahoo_daily(ticker, rng="2y"):
     out = []
     for attempt in range(3):
         try:
-            r = _session.get(url, headers={"User-Agent": "Mozilla/5.0"}, timeout=20)
+            r = _session.get(url, headers={"User-Agent": UA}, timeout=20)
             if r.status_code == 404:
                 break
             r.raise_for_status()

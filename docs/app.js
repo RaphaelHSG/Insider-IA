@@ -70,7 +70,7 @@ function detail(e) {
       <div><span>Montant acheté</span>${money(e.value)} à ${e.avg_price?.toFixed(2)} $</div>
       <div><span>Hausse de sa position</span>${e.pct_own_increase == null ? "–" : e.pct_own_increase >= 999 ? "nouvelle position" : e.pct_own_increase.toFixed(1) + " %"}</div>
       <div><span>Initiés acheteurs (30 j)</span>${e.n_insiders_30d ?? "–"}</div>
-      <div><span>Plan 10b5-1</span>${e.plan_10b5_1 ? "oui" : "non"}</div>
+      <div><span>Plan 10b5-1</span>${e.plan_10b5_1 == null ? "inconnu" : e.plan_10b5_1 ? "oui" : "non"}</div>
       <div><span>Cours 20 j avant</span><span class="${cls(e.ret_20d)}" style="color:inherit">${pct(e.ret_20d)}</span></div>
       <div><span>Écart au plus haut 52 sem.</span>${pct(e.pct_from_52w_high)}</div>
       <div><span>Capitalisation</span>${money(e.market_cap)}</div>

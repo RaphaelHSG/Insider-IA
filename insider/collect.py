@@ -1,136 +1,92 @@
-"""Collect open-market insider purchases (Form 4, transaction code P) from the SEC EDGAR daily index."""
-import re
-import xml.etree.ElementTree as ET
-from datetime import date
+"""Collect open-market insider purchases (Form 4, code P) for US small caps.
+SEC EDGAR blocks GitHub's network, so: universe from Nasdaq's stock screener, Form 4 data from Finnhub (which
+republishes SEC Form 4 filings)."""
+import hashlib
+import time
+from datetime import date, timedelta
 
-from .net import sec_get
+import requests
 
+from .net import finnhub, UA
 
-def daily_index(d: date):
-    """Return the list of Form 4 filing paths filed on day d, or None if the index does not exist (yet)."""
-    q = (d.month - 1) // 3 + 1
-    url = f"https://www.sec.gov/Archives/edgar/daily-index/{d.year}/QTR{q}/form.{d:%Y%m%d}.idx"
-    txt = sec_get(url, allow_404=True)
-    if txt is None:
-        return None
-    paths = set()
-    for line in txt.splitlines():
-        if line.startswith("4 ") or line.startswith("4/A "):
-            if line.startswith("4/A"):
-                continue  # amendments: skip, they would double count
-            m = re.search(r"(edgar/data/\S+\.txt)\s*$", line)
-            if m:
-                paths.add(m.group(1))
-    return sorted(paths)
+MCAP_MIN, MCAP_MAX = 300e6, 2e9
 
 
-def _v(el, path):
-    if el is None:
-        return None
-    x = el.find(path)
-    if x is None:
-        return None
-    v = x.find("value")
-    t = (v.text if v is not None else x.text) or ""
-    return t.strip() or None
-
-
-def _rel(rel, tag):
-    return rel is not None and (rel.findtext(tag) or "").strip().lower() in ("1", "true")
-
-
-def _num(t):
-    try:
-        return float(str(t).replace(",", ""))
-    except (TypeError, ValueError):
-        return None
-
-
-def parse_form4(txt: str, path: str):
-    """Parse one Form 4 submission (.txt). Returns a purchase event dict or None if no open-market purchase."""
-    m = re.search(r"<XML>(.*?)</XML>", txt, re.S)
-    if not m:
-        return None
-    xml = m.group(1).strip()
-    try:
-        root = ET.fromstring(xml)
-    except ET.ParseError:
-        return None
-    buys = []
-    for tr in root.findall("./nonDerivativeTable/nonDerivativeTransaction"):
-        code = (tr.findtext("./transactionCoding/transactionCode") or "").strip()
-        if code != "P":
-            continue
-        sh = _num(_v(tr, "./transactionAmounts/transactionShares"))
-        px = _num(_v(tr, "./transactionAmounts/transactionPricePerShare"))
-        after = _num(_v(tr, "./postTransactionAmounts/sharesOwnedFollowingTransaction"))
-        if not sh or not px or px <= 0:
-            continue
-        buys.append({"date": _v(tr, "./transactionDate"), "shares": sh, "price": px, "after": after,
-                     "direct": _v(tr, "./ownershipNature/directOrIndirectOwnership") or "D",
-                     "security": _v(tr, "./securityTitle")})
-    if not buys:
-        return None
-    iss = root.find("issuer")
-    owners = []
-    for ro in root.findall("reportingOwner"):
-        rel = ro.find("reportingOwnerRelationship")
-        owners.append({
-            "cik": (ro.findtext("./reportingOwnerId/rptOwnerCik") or "").strip(),
-            "name": (ro.findtext("./reportingOwnerId/rptOwnerName") or "").strip(),
-            "director": _rel(rel, "isDirector"),
-            "officer": _rel(rel, "isOfficer"),
-            "ten_pct": _rel(rel, "isTenPercentOwner"),
-            "title": (rel.findtext("officerTitle") or "").strip() if rel is not None else "",
-        })
-    shares = sum(b["shares"] for b in buys)
-    value = sum(b["shares"] * b["price"] for b in buys)
-    # holdings after the last purchase (direct line if any) -> % increase of the insider's position
-    direct = [b for b in buys if b["direct"] == "D" and b["after"]]
-    after = direct[-1]["after"] if direct else (buys[-1]["after"] or None)
-    sh_direct = sum(b["shares"] for b in buys if b["direct"] == "D")
-    before = (after - sh_direct) if (after and direct) else None
-    pct_own = (sh_direct / before * 100) if before and before > 0 else (999.0 if before == 0 else None)
-    tdates = sorted(b["date"][:10] for b in buys if b["date"])
-    acc = path.rsplit("/", 1)[-1].replace(".txt", "")
-    plan_10b5_1 = (root.findtext("aff10b5One") or "").strip().lower() in ("1", "true")
-    fn = " ".join(x.text or "" for x in root.iter("footnote")).lower()
-    return {
-        "accession": acc,
-        "issuer_cik": (iss.findtext("issuerCik") or "").strip().lstrip("0") if iss is not None else "",
-        "issuer": (iss.findtext("issuerName") or "").strip() if iss is not None else "",
-        "ticker": (iss.findtext("issuerTradingSymbol") or "").strip().upper() if iss is not None else "",
-        "owners": owners,
-        "trade_first": tdates[0] if tdates else None,
-        "trade_last": tdates[-1] if tdates else None,
-        "n_tx": len(buys),
-        "shares": shares,
-        "value": round(value, 2),
-        "avg_price": round(value / shares, 4),
-        "owned_after": after,
-        "pct_own_increase": round(pct_own, 2) if pct_own is not None else None,
-        "plan_10b5_1": plan_10b5_1 or "10b5-1" in fn,
-        "footnotes": fn[:1200],
-        "url": f"https://www.sec.gov/Archives/{path}",
-    }
-
-
-def purchases_on(d: date, log=print):
-    paths = daily_index(d)
-    if paths is None:
-        return None
-    log(f"{d}: {len(paths)} Form 4 filings")
-    out = []
-    for i, p in enumerate(paths):
+def universe(log=print):
+    """US-listed common stocks with market cap 300M-2B USD (Nasdaq screener: NYSE, Nasdaq, NYSE American)."""
+    for attempt in range(3):
         try:
-            ev = parse_form4(sec_get("https://www.sec.gov/Archives/" + p), p)
-        except Exception as e:  # one bad filing must not stop the run
-            log(f"  skip {p}: {e}")
+            r = requests.get("https://api.nasdaq.com/api/screener/stocks?tableonly=true&download=true",
+                             headers={"User-Agent": UA, "Accept": "application/json"}, timeout=60)
+            rows = r.json()["data"]["rows"]
+            break
+        except Exception as e:
+            log("nasdaq screener retry", e)
+            time.sleep(10)
+    else:
+        raise RuntimeError("Nasdaq screener unavailable")
+    out = {}
+    for x in rows:
+        sym = (x.get("symbol") or "").strip()
+        try:
+            mc = float(x.get("marketCap") or 0)
+        except ValueError:
             continue
-        if ev:
-            ev["filing_date"] = d.isoformat()
-            out.append(ev)
-        if i and i % 250 == 0:
-            log(f"  {i}/{len(paths)} parsed, {len(out)} purchases so far")
-    log(f"{d}: {len(out)} filings with open-market purchases")
+        if not sym or any(c in sym for c in "^/ ") or not (MCAP_MIN <= mc <= MCAP_MAX):
+            continue
+        if x.get("country") not in ("United States", "", None):
+            continue
+        name = x.get("name") or ""
+        if any(k in name for k in ("Warrant", "Preferred", "Depositary", " Units", " Right", "Notes due")):
+            continue
+        out[sym] = {"market_cap": round(mc), "name": name, "sector": x.get("sector"), "industry": x.get("industry"),
+                    "last": x.get("lastsale")}
+    log(f"universe: {len(out)} US small caps (300M-2B$) out of {len(rows)} listed")
     return out
+
+
+def _key(t, name, fdate):
+    return hashlib.sha1(f"{t}|{name}|{fdate}".encode()).hexdigest()[:16]
+
+
+def purchases(uni, since: date, log=print):
+    """All open-market purchases filed on/after `since`, grouped per (ticker, insider, filing date).
+    Also returns, per ticker, every purchase of the last 45 days (for cluster detection)."""
+    frm = (since - timedelta(days=45)).isoformat()
+    events, history = [], {}
+    for i, (t, meta) in enumerate(sorted(uni.items())):
+        try:
+            data = (finnhub("/stock/insider-transactions", symbol=t, **{"from": frm}) or {}).get("data") or []
+        except Exception as e:
+            log(f"  {t}: {e}")
+            continue
+        buys = [d for d in data if d.get("transactionCode") == "P" and not d.get("isDerivative")
+                and (d.get("change") or 0) > 0 and (d.get("transactionPrice") or 0) > 0 and d.get("filingDate")]
+        if buys:
+            history[t] = [{"name": b["name"], "filing_date": b["filingDate"][:10],
+                           "value": b["change"] * b["transactionPrice"]} for b in buys]
+        groups = {}
+        for b in buys:
+            if b["filingDate"][:10] < since.isoformat():
+                continue
+            groups.setdefault((b["name"], b["filingDate"][:10]), []).append(b)
+        for (name, fd), bs in groups.items():
+            shares = sum(b["change"] for b in bs)
+            value = sum(b["change"] * b["transactionPrice"] for b in bs)
+            after = max((b.get("share") or 0) for b in bs) or None
+            before = (after - shares) if after else None
+            pct = (shares / before * 100) if before and before > 0 else (999.0 if before == 0 else None)
+            tdates = sorted(b["transactionDate"][:10] for b in bs if b.get("transactionDate"))
+            events.append({
+                "accession": _key(t, name, fd), "ticker": t, "issuer": meta["name"], "filing_date": fd,
+                "owners": [{"name": name, "title": ""}],
+                "trade_first": tdates[0] if tdates else None, "trade_last": tdates[-1] if tdates else None,
+                "n_tx": len(bs), "shares": shares, "value": round(value, 2), "avg_price": round(value / shares, 4),
+                "owned_after": after, "pct_own_increase": round(pct, 2) if pct is not None else None,
+                "plan_10b5_1": None, "market_cap": meta["market_cap"], "sector": meta["industry"] or meta["sector"],
+                "url": f"https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK={t}&type=4&dateb=&owner=include&count=40",
+            })
+        if i and i % 300 == 0:
+            log(f"  {i}/{len(uni)} tickers checked, {len(events)} purchase events")
+    log(f"purchases filed since {since}: {len(events)}")
+    return events, history

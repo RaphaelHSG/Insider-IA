@@ -4,29 +4,20 @@
 import json
 import os
 
-PROMPT_VERSION = "v1-2026-12-01"
+PROMPT_VERSION = "v1.1-2026-12-01"
 MODEL = os.environ.get("AI_MODEL", "claude-opus-5-5")
 
 
-def is_ceo_cfo(ev):
-    t = " ".join(o["title"] for o in ev["owners"]).lower()
-    return any(k in t for k in ("ceo", "chief executive", "cfo", "chief financial", "president"))
-
-
 def baseline_score(ev):
-    """0..100. Points from the 2017-2021 backtest findings (cluster, top officer, conviction, size)."""
+    """0..100, fixed in advance from the 2017-2021 backtest: cluster of insiders, conviction, size, buying a dip."""
     pts = 0.0
     pts += 2.0 if ev.get("n_insiders_30d", 1) >= 2 else 0
-    pts += 1.0 if is_ceo_cfo(ev) else 0
     p = ev.get("pct_own_increase")
     pts += 1.0 if p is not None and p >= 10 else 0
     pts += 1.0 if ev["value"] >= 100_000 else 0
-    r20 = (ev.get("ctx", {}).get("price") or {}).get("ret_20d")
+    r20 = ((ev.get("ctx") or {}).get("price") or {}).get("ret_20d")
     pts += 0.5 if r20 is not None and r20 < -0.10 else 0
-    only_10pct = all(o["ten_pct"] and not o["officer"] and not o["director"] for o in ev["owners"])
-    pts -= 1.0 if only_10pct else 0
-    pts -= 1.0 if ev.get("plan_10b5_1") else 0
-    return round(max(0.0, min(100.0, (pts + 2) / 7.5 * 100)), 1)
+    return round(pts / 4.5 * 100, 1)
 
 
 SYSTEM = """You are an equity research analyst who specialises in US small caps and in reading SEC insider filings.
@@ -44,6 +35,8 @@ plans, purchases tied to an offering (insiders buying in a registered offering o
 averaging down, tiny amounts, a recent or pending share registration (S-1/S-3/424B) that signals dilution, cash
 runway under a year, going-concern language, delisting or late-filing notices.
 
+The insider's role (CEO, director, 10% owner...) and 10b5-1 status are not in the data; you may infer them only
+from strong hints (for example a fund name as the buyer suggests a 10% owner). News headlines may be incomplete.
 You only see the data given. Do not invent facts or news. If something important is unknown, say so and stay
 closer to 50. Write the text fields in French, short and concrete."""
 
@@ -65,8 +58,7 @@ SCHEMA = {
 
 def _brief(ev):
     keep = {k: ev[k] for k in ("ticker", "issuer", "filing_date", "trade_first", "trade_last", "n_tx", "shares",
-                               "value", "avg_price", "owned_after", "pct_own_increase", "plan_10b5_1", "footnotes",
-                               "owners", "market_cap", "n_insiders_30d", "insiders_30d", "value_30d_all_insiders")}
+                               "value", "avg_price", "owned_after", "pct_own_increase", "owners", "market_cap", "sector", "n_insiders_30d", "insiders_30d", "value_30d_all_insiders")}
     keep["context"] = ev.get("ctx", {})
     return json.dumps(keep, ensure_ascii=False, default=str)
 

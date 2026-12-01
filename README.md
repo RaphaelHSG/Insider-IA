@@ -10,10 +10,11 @@ les achats que la règle simple.
 ## Comment ça marche
 
 1. `run.py` tourne chaque matin sur GitHub Actions (`.github/workflows/daily.yml`).
-2. Il lit l'index quotidien EDGAR, télécharge chaque Form 4 et garde les achats en bourse (`insider/collect.py`).
-3. Il calcule la capitalisation (cours Yahoo x actions en circulation XBRL) et garde 300 M$ à 2 Md$.
-4. Il fige le contexte connu le jour du dépôt : comportement du cours, 8-K récents, enregistrements S-1/S-3/424B
-   (risque de dilution), trésorerie et résultats (`insider/enrich.py`).
+2. Univers : actions US de 300 M$ à 2 Md$ de capitalisation (screener Nasdaq), puis pour chacune les Form 4
+   récents via Finnhub, qui republie les dépôts SEC (la SEC bloque les machines de GitHub). On garde les achats
+   en bourse, code P (`insider/collect.py`).
+3. Il fige le contexte connu le jour du dépôt : comportement du cours (Yahoo), dépôts récents dont S-1/S-3/424B
+   (risque de dilution), news des 30 derniers jours, ratios financiers (`insider/enrich.py`).
 5. Note simple fixée à l'avance + note IA avec thèse, signaux pour/contre (`insider/score.py`).
 6. Mesure des performances nettes de frais et comparaison IA vs règle (`insider/outcomes.py`).
 7. Les résultats sont écrits dans `data/` (complet) et `docs/data/` (pour l'app), puis l'app est publiée sur GitHub Pages.
@@ -21,7 +22,7 @@ les achats que la règle simple.
 ## Réglages (Settings > Secrets and variables > Actions)
 
 - Secret `ANTHROPIC_API_KEY` : clé API Claude (sans elle, seule la règle simple est calculée).
-- Variable `SEC_USER_AGENT` (facultatif) : identité déclarée à la SEC, par ex. `insider-ia contact@exemple.com`.
+- Secret `FINNHUB_API_KEY` : clé gratuite finnhub.io (indispensable pour la collecte).
 - Variable `MAX_AI_PER_RUN` (facultatif, 60 par défaut) : plafond de notations IA par jour, pour maîtriser le coût.
 
 Lancement manuel : onglet Actions > « Collecte quotidienne » > Run workflow.

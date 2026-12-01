@@ -14,7 +14,6 @@ ROOT = os.path.dirname(os.path.abspath(__file__))
 MASTER = os.path.join(ROOT, "data", "events")
 SITE = os.path.join(ROOT, "docs", "data")
 STATE = os.path.join(ROOT, "data", "state.json")
-MCAP_MIN, MCAP_MAX = 300e6, 2e9
 
 
 def log(*a):
@@ -43,58 +42,26 @@ def load_state():
     try:
         return json.load(open(STATE))
     except FileNotFoundError:
-        return {"done_dates": [], "runs": []}
+        return {"runs": []}
 
 
-def add_universe_fields(ev):
-    asof = ev["filing_date"]
-    ev["in_universe"] = False
-    if not ev["ticker"] or not ev["issuer_cik"]:
-        ev["excluded"] = "pas de ticker"
-        return
-    try:
-        pxf = enrich.price_features(ev["ticker"], asof)
-        sh = enrich.shares_outstanding(ev["issuer_cik"], asof)
-    except Exception as e:
-        ev["excluded"] = f"erreur données: {e}"[:120]
-        return
-    if not pxf:
-        ev["excluded"] = "pas de cours"
-        return
-    if not sh:
-        ev["excluded"] = "nb d'actions inconnu"
-        return
-    ev["market_cap"] = round(pxf["last_close"] * sh)
-    if pxf["last_close"] < 1:
-        ev["excluded"] = "penny stock (<1$)"
-    elif not (MCAP_MIN <= ev["market_cap"] <= MCAP_MAX):
-        ev["excluded"] = "hors small cap 300M-2B$"
-    else:
-        ev["in_universe"] = True
-        ev["ctx"] = enrich.context(ev, asof)
-
-
-def add_cluster_fields(ev, all_evs):
+def add_cluster_fields(ev, hist):
     d0 = enrich.add_days(ev["filing_date"], -30)
-    same = [e for e in all_evs if e["issuer_cik"] == ev["issuer_cik"] and d0 <= e["filing_date"] <= ev["filing_date"]]
-    names = {}
-    for e in same:
-        for o in e["owners"]:
-            names[o["cik"]] = o["name"]
+    same = [h for h in hist.get(ev["ticker"], []) if d0 <= h["filing_date"] <= ev["filing_date"]]
+    names = sorted({h["name"] for h in same} | {o["name"] for o in ev["owners"]})
     ev["n_insiders_30d"] = len(names)
-    ev["insiders_30d"] = sorted(names.values())[:12]
-    ev["value_30d_all_insiders"] = round(sum(e["value"] for e in same))
+    ev["insiders_30d"] = names[:12]
+    ev["value_30d_all_insiders"] = round(sum(h["value"] for h in same))
 
 
 def lite(e):
     keys = ("accession", "ticker", "issuer", "filing_date", "trade_last", "value", "avg_price", "pct_own_increase",
-            "market_cap", "n_insiders_30d", "plan_10b5_1", "url", "baseline", "outcome", "scored_at")
+            "market_cap", "n_insiders_30d", "insiders_30d", "plan_10b5_1", "url", "baseline", "outcome", "scored_at",
+            "sector")
     x = {k: e.get(k) for k in keys}
-    x["owners"] = [{"name": o["name"], "title": o["title"] or ("Director" if o["director"] else "10% owner" if o["ten_pct"] else "")}
-                   for o in e["owners"]]
+    x["owners"] = [{"name": o["name"], "title": o.get("title") or ""} for o in e["owners"]]
     p = (e.get("ctx") or {}).get("price") or {}
     x["ret_20d"], x["pct_from_52w_high"] = p.get("ret_20d"), p.get("pct_from_52w_high")
-    x["sector"] = ((e.get("ctx") or {}).get("filings") or {}).get("sic")
     if e.get("ai"):
         x["ai"] = {k: e["ai"][k] for k in ("score", "type_achat", "risque_dilution", "these", "signaux_positifs",
                                             "signaux_negatifs", "catalyseur", "model")}
@@ -116,40 +83,31 @@ def main():
     run = {"started": datetime.now(timezone.utc).isoformat(timespec="seconds"), "new_events": 0, "new_universe": 0,
            "ai_scored": 0, "dates": [], "errors": []}
 
-    # 1. collect every day not yet done in the window (index for day D is complete the next morning)
-    for k in range(a.days, 0, -1):
-        d = today - timedelta(days=k)
-        if d.isoformat() in state["done_dates"] or d.weekday() >= 5:
-            continue
-        try:
-            got = collect.purchases_on(d, log)
-        except Exception as e:
-            run["errors"].append(f"{d}: {e}"[:200])
-            log("collect failed", d, e)
-            continue
-        if got is None:
-            if (today - d).days >= 4:  # holiday: no index will ever appear
-                state["done_dates"].append(d.isoformat())
-            continue
-        new = [g for g in got if g["accession"] not in seen]
-        for i, ev in enumerate(new):
-            add_universe_fields(ev)
-            seen.add(ev["accession"])
-            if not ev["in_universe"]:  # keep only what clustering needs, the repo must stay small
-                new[i] = {k: ev.get(k) for k in ("accession", "issuer_cik", "issuer", "ticker", "filing_date", "value",
-                                                 "market_cap", "excluded", "in_universe")}
-                new[i]["owners"] = [{"cik": o["cik"], "name": o["name"]} for o in ev["owners"]]
-        evs += new
+    # 1. collect purchases filed in the window (re-reads a few days back: Finnhub can lag the SEC)
+    since = today - timedelta(days=a.days)
+    try:
+        uni = collect.universe(log)
+        got, hist = collect.purchases(uni, since, log)
+        new = [g for g in got if g["accession"] not in seen and g["filing_date"] < today.isoformat()]
         for ev in new:
-            add_cluster_fields(ev, evs)
-            if ev["in_universe"]:
-                ev["baseline"] = score.baseline_score(ev)
-        run["new_events"] += len(new)
-        run["new_universe"] += sum(1 for e in new if e["in_universe"])
-        run["dates"].append(d.isoformat())
-        state["done_dates"].append(d.isoformat())
-        save_events(evs)  # checkpoint
-        log(f"{d}: {len(new)} new purchase filings, {sum(1 for e in new if e['in_universe'])} in small-cap universe")
+            seen.add(ev["accession"])
+            ev["in_universe"] = True
+            add_cluster_fields(ev, hist)
+            ev["ctx"] = enrich.context(ev, ev["filing_date"])
+            pxf = ev["ctx"].get("price") or {}
+            if pxf.get("last_close") is not None and pxf["last_close"] < 1:
+                ev["in_universe"], ev["excluded"] = False, "penny stock (<1$)"
+            ev["baseline"] = score.baseline_score(ev)
+        evs += new
+        run["new_events"] = len(new)
+        run["new_universe"] = sum(1 for e in new if e["in_universe"])
+        run["dates"] = sorted({e["filing_date"] for e in new})
+        run["universe_size"] = len(uni)
+        save_events(evs)
+        log(f"{len(new)} new purchase events")
+    except Exception as e:
+        run["errors"].append(f"collecte: {e}"[:200])
+        log("collect failed", e)
 
     # 2. AI scoring (only uses the context frozen at collection time)
     if not a.no_ai and os.environ.get("ANTHROPIC_API_KEY"):
@@ -180,7 +138,6 @@ def main():
     with open(os.path.join(SITE, "events.json"), "w") as fh:
         json.dump([lite(e) for e in uni], fh, ensure_ascii=False, separators=(",", ":"), default=str)
     run["seconds"] = round(time.time() - t0)
-    state["done_dates"] = sorted(set(state["done_dates"]))[-400:]
     state["runs"] = (state.get("runs", []) + [run])[-60:]
     st["last_run"] = run
     st["updated"] = datetime.now(timezone.utc).isoformat(timespec="seconds")

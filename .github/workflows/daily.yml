@@ -25,7 +25,7 @@ jobs:
   collect:
     if: github.event_name != 'push'
     runs-on: ubuntu-latest
-    timeout-minutes: 90
+    timeout-minutes: 150
     steps:
       - uses: actions/checkout@v4
       - uses: actions/setup-python@v5
@@ -36,7 +36,7 @@ jobs:
       - name: Collecter, noter, mesurer
         env:
           ANTHROPIC_API_KEY: ${{ secrets.ANTHROPIC_API_KEY }}
-          SEC_USER_AGENT: ${{ vars.SEC_USER_AGENT }}
+          FINNHUB_API_KEY: ${{ secrets.FINNHUB_API_KEY }}
           MAX_AI_PER_RUN: ${{ vars.MAX_AI_PER_RUN || '60' }}
           BACKFILL_DAYS: ${{ github.event.inputs.days || '7' }}
         run: python run.py
