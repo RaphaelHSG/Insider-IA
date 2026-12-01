@@ -15,6 +15,7 @@ const sect = (s) => SECT[s] || ["DIV", "Autres"];
 
 const ICON = {
   hub: '<circle cx="12" cy="12" r="3"/><circle cx="5" cy="5" r="2"/><circle cx="19" cy="5" r="2"/><circle cx="5" cy="19" r="2"/><circle cx="19" cy="19" r="2"/><path d="m6.5 6.5 3.4 3.4M17.5 6.5l-3.4 3.4M6.5 17.5l3.4-3.4M17.5 17.5l-3.4-3.4"/>',
+  mark: '<path d="M4.5 17.5 9.5 12l3 2.5 5-7" stroke-width="2"/><circle cx="4.5" cy="17.5" r="1.6" fill="currentColor" stroke="none"/><circle cx="9.5" cy="12" r="1.3" fill="currentColor" stroke="none"/><circle cx="12.5" cy="14.5" r="1.3" fill="currentColor" stroke="none"/><circle cx="18" cy="7" r="3" fill="#4F8CFF" stroke="none"/>',
   list: '<path d="M8 6h13M8 12h13M8 18h13"/><circle cx="3.5" cy="6" r="1"/><circle cx="3.5" cy="12" r="1"/><circle cx="3.5" cy="18" r="1"/>',
   lab: '<path d="M9 3h6M10 3v6.5L4.6 18.4A1.7 1.7 0 0 0 6 21h12a1.7 1.7 0 0 0 1.4-2.6L14 9.5V3"/><path d="M7.5 15h9"/>',
   log: '<path d="M3 12h4l3-8 4 16 3-8h4"/>',
@@ -40,7 +41,7 @@ async function load() {
 /* ---------- shell ---------- */
 function rail() {
   const items = [["hub", "Hub", "hub"], ["signaux", "Signaux", "list"], ["recherche", "Recherche", "lab"], ["journal", "Journal", "log"]];
-  $("#rail").innerHTML = `<div class="logo" aria-hidden="true">${ic("hub", 18, 2)}</div>` +
+  $("#rail").innerHTML = `<div class="logo" aria-hidden="true">${ic("mark", 20, 2)}</div>` +
     items.map(([k, l, i]) => `<button class="ri" data-go="${k}" aria-label="${l}" title="${l}" ${S.view === k ? 'aria-current="page"' : ""}>${ic(i)}</button>`).join("") +
     `<div class="rfill"></div><button class="ri" id="reload" aria-label="Actualiser" title="Actualiser">${ic("refresh")}</button>`;
   $("#rail").querySelectorAll("[data-go]").forEach((b) => (b.onclick = () => { S.view = b.dataset.go; S.focus = null; render(); }));
