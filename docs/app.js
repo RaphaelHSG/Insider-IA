@@ -1,6 +1,6 @@
 "use strict";
-/* Insider: three views (Network, Buys, Results) and one detail panel. All data comes from the pipeline in data/. */
-const S = { ev: [], st: null, mk: null, view: "network", f: "all", nf: "all" };
+/* Insider: two views (Map, Signals) and one detail panel. All data comes from the pipeline in data/. */
+const S = { ev: [], st: null, mk: null, view: "map", nf: "all" };
 const $ = (s, r = document) => r.querySelector(s);
 const $$ = (s, r = document) => [...r.querySelectorAll(s)];
 const esc = (s) => String(s ?? "").replace(/[&<>"']/g, (c) => ({ "&": "&amp;", "<": "&lt;", ">": "&gt;", '"': "&quot;", "'": "&#39;" }[c]));
@@ -42,11 +42,11 @@ async function load() {
   render();
 }
 
-const VIEWS = [["network", "Network"], ["buys", "Buys"], ["results", "Results"]];
+const VIEWS = [["map", "Map"], ["signals", "Signals"]];
 function render() {
   $("#tabs").innerHTML = VIEWS.map(([k, l]) => `<button data-v="${k}" ${S.view === k ? 'aria-current="page"' : ""}>${l}</button>`).join("");
   $$("#tabs button").forEach((b) => (b.onclick = () => { if (S.view !== b.dataset.v) { S.view = b.dataset.v; render(); } }));
-  ({ network: vNetwork, buys: vBuys, results: vResults })[S.view]();
+  closePanel(); ({ map: vMap, signals: vSignals })[S.view]();
 }
 
 function search() {
@@ -59,7 +59,7 @@ function search() {
     box.innerHTML = cos.map((c) => `<button data-c="${esc(c.ticker)}">${sc(c.top)}<div><span class="mono">${esc(c.ticker)}</span><small>${esc(cname(c.issuer))}</small></div></button>`).join("") +
       ins.map((n) => `<button data-i="${esc(n)}"><div style="width:40px"></div><div>${esc(title(n))}<small>Insider · ${esc(S.ins[n].join(", "))}</small></div></button>`).join("") || '<div class="empty" style="padding:14px">No match</div>';
     box.hidden = false;
-    $$("[data-c]", box).forEach((b) => (b.onclick = () => { box.hidden = true; q.value = ""; q.blur(); openCompany(b.dataset.c); }));
+    $$("[data-c]", box).forEach((b) => (b.onclick = () => { box.hidden = true; q.value = ""; q.blur(); if (S.view === "map") selectDot(b.dataset.c); else openCompany(b.dataset.c); }));
     $$("[data-i]", box).forEach((b) => (b.onclick = () => { box.hidden = true; q.value = ""; q.blur(); openInsider(b.dataset.i); }));
   };
   q.onblur = () => setTimeout(() => (box.hidden = true), 200);
@@ -67,109 +67,98 @@ function search() {
 }
 document.addEventListener("keydown", (e) => { if (e.key === "Escape") { closePanel(); clearSel(); } });
 
-/* ---------- Network ---------- */
-function vNetwork() {
+/* ---------- Map ---------- */
+/* Albers USA (same construction as d3.geoAlbersUsa): conic equal-area for the lower 48, with Alaska and Hawaii insets. */
+const RAD = Math.PI / 180;
+function conic(p0, p1, rot, center, k, tx, ty) {
+  const s0 = Math.sin(p0 * RAD), n = (s0 + Math.sin(p1 * RAD)) / 2, c = 1 + s0 * (2 * n - s0), r0 = Math.sqrt(c) / n;
+  const raw = (l, f) => { const r = Math.sqrt(Math.max(0, c - 2 * n * Math.sin(f))) / n, a = l * n; return [r * Math.sin(a), r0 - r * Math.cos(a)]; };
+  const cc = raw(center[0] * RAD, center[1] * RAD);
+  return (lon, lat) => { let l = (lon + rot) * RAD; if (l > Math.PI) l -= 2 * Math.PI; if (l < -Math.PI) l += 2 * Math.PI; const p = raw(l, lat * RAD); return [tx + k * (p[0] - cc[0]), ty - k * (p[1] - cc[1])]; };
+}
+const MK = 1070, MX = 480, MY = 250;
+const PJ = {
+  l48: conic(29.5, 45.5, 96, [-0.6, 38.7], MK, MX, MY),
+  ak: conic(55, 65, 154, [-2, 58.5], MK * 0.35, MX - 0.307 * MK, MY + 0.201 * MK),
+  hi: conic(8, 18, 157, [-3, 19.9], MK, MX - 0.205 * MK, MY + 0.212 * MK),
+};
+const proj = (lon, lat) => (lat > 50 && lon < -129 ? PJ.ak : lat < 23 && lon < -150 ? PJ.hi : PJ.l48)(lon, lat);
+let STATES = null;
+async function loadStates() {
+  if (STATES) return STATES;
+  const topo = await fetch("geo/states.json").then((r) => r.json()).catch(() => null);
+  if (!topo) return (STATES = "");
+  const [sx, sy] = topo.transform.scale, [tx, ty] = topo.transform.translate;
+  const arcs = topo.arcs.map((a) => { let x = 0, y = 0; return a.map(([dx, dy]) => { x += dx; y += dy; return [x * sx + tx, y * sy + ty]; }); });
+  const ring = (ids) => { const pts = []; ids.forEach((i, j) => { const a = i < 0 ? arcs[~i].slice().reverse() : arcs[i]; pts.push(...(j ? a.slice(1) : a)); }); return pts; };
+  let d = "";
+  for (const g of topo.objects.states.geometries) {
+    if (["60", "66", "69", "72", "78"].includes(g.id)) continue;
+    const pj = g.id === "02" ? PJ.ak : g.id === "15" ? PJ.hi : PJ.l48;
+    const polys = g.type === "Polygon" ? [g.arcs] : g.type === "MultiPolygon" ? g.arcs : [];
+    for (const poly of polys) for (const r of poly) {
+      const pts = ring(r).map(([lo, la]) => pj(lo, la));
+      d += "M" + pts.map((p) => f1(p[0]) + " " + f1(p[1])).join("L") + "Z";
+    }
+  }
+  return (STATES = d);
+}
+
+function vMap() {
   const since = new Date(Date.now() - 60 * 864e5).toISOString().slice(0, 10);
   let all = Object.values(S.co).filter((c) => c.last.filing_date >= since);
   if (!all.length) all = Object.values(S.co);
-  const strongN = all.filter((c) => c.best?.ai.score >= 65).length, clusterN = all.filter((c) => c.insiders.size >= 2).length;
-  let cos = S.nf === "strong" ? all.filter((c) => c.best?.ai.score >= 65) : S.nf === "cluster" ? all.filter((c) => c.insiders.size >= 2) : all;
-  cos = cos.slice(0, 160);
-  $("#view").innerHTML = `<div class="net" id="net"><svg><g id="world"></g></svg>
-    ${homeSide(all)}
-    <div class="nfil seg">${[["all", "All", all.length], ["strong", "AI 65+", strongN], ["cluster", "Several insiders", clusterN]].map(([k, l, n]) => `<button data-nf="${k}" aria-pressed="${S.nf === k}">${l}<span>${n}</span></button>`).join("")}</div>
-    <div class="legend"><span><i style="background:${EM}"></i>AI 65+</span><span><i style="border:1.3px solid #ECF1EF"></i>Scored below 65</span><span><i style="border:1.3px dashed #6E7F7B"></i>Not scored yet</span><span><i style="background:#56676A;width:6px;height:6px"></i>Insider</span></div>
+  const F = { all: () => true, pass: (c) => (c.best?.ai.score ?? 0) >= 65, close: (c) => { const v = c.best?.ai.score ?? 0; return v >= 55 && v < 65; } };
+  const cos = all.filter(F[S.nf] || F.all);
+  const placed = cos.filter((c) => c.last.hq), missing = cos.length - placed.length;
+  $("#view").innerHTML = `<div class="net" id="net"><svg id="msvg"><g id="world"></g><g id="dots"></g></svg>
+    <div class="cap"><b>${many(cos.length, "company", "companies")}</b> with insider buying in the last 60 days</div>
+    <div class="nfil seg">${[["all", "All", all.length], ["pass", "AI 65+", all.filter(F.pass).length], ["close", "Close, 55 to 64", all.filter(F.close).length]].map(([k, l, n]) => `<button data-nf="${k}" aria-pressed="${S.nf === k}">${l}<span>${n}</span></button>`).join("")}</div>
+    <div class="legend"><span><i style="background:${EM}"></i>AI 65+, passes</span><span><i style="background:#ECF1EF"></i>55 to 64, close</span><span><i style="border:1.3px solid #6E7F7B"></i>Below 55</span><span>Size = amount bought</span>${missing ? `<span>${missing} not on the map (no address)</span>` : ""}</div>
     <div class="zoom"><button id="zi" aria-label="Zoom in">+</button><button id="zo" aria-label="Zoom out">−</button><button id="zf" aria-label="Fit">⤢</button></div></div>`;
-  $$("[data-nf]").forEach((b) => (b.onclick = () => { S.nf = b.dataset.nf; closePanel(); vNetwork(); }));
-  $$("[data-sel]").forEach((b) => (b.onclick = () => (S.g?.idx["c:" + b.dataset.sel] != null ? select("c:" + b.dataset.sel) : openCompany(b.dataset.sel))));
-  if (!cos.length) { $("#net").insertAdjacentHTML("beforeend", '<div class="empty" style="position:absolute;inset:0;display:flex;align-items:center;justify-content:center">No buys in this filter yet.</div>'); return; }
-
-  let seed = 7; const rnd = () => ((seed = (seed * 16807) % 2147483647) / 2147483647);
-  const N = [], E = [], idx = {};
-  const add = (n) => { idx[n.id] = N.length; N.push(Object.assign({ vx: 0, vy: 0 }, n)); };
-  const sectors = [...new Set(cos.map((c) => c.sector))].sort((a, b) => cos.filter((c) => c.sector === b).length - cos.filter((c) => c.sector === a).length);
-  const R0 = 110 + Math.sqrt(cos.length) * 21;
-  sectors.forEach((s, i) => { const a = -Math.PI / 2 + (i / sectors.length) * Math.PI * 2; add({ id: "s:" + s, t: "sct", label: s, x: R0 * Math.cos(a), y: R0 * Math.sin(a), fixed: true, r: 4, n: cos.filter((c) => c.sector === s).length }); });
-  cos.forEach((c) => {
-    const s = N[idx["s:" + c.sector]], a = rnd() * 6.28, r = Math.max(5, Math.min(14, 3.5 + Math.sqrt(c.value) / 75));
-    add({ id: "c:" + c.ticker, t: "co", label: c.ticker, x: s.x * 1.4 + Math.cos(a) * 30, y: s.y * 1.4 + Math.sin(a) * 30, ax: s.x * 1.42, ay: s.y * 1.42, r, c });
-    E.push({ a: "s:" + c.sector, b: "c:" + c.ticker, k: "sec", len: 55 + r * 2.5 });
+  $$("[data-nf]").forEach((b) => (b.onclick = () => { S.nf = b.dataset.nf; closePanel(); vMap(); }));
+  loadStates().then((d) => {
+    if (S.view !== "map" || !$("#world")) return;
+    $("#world").innerHTML = `<path class="land" d="${d}"/>`;
+    // dots: projected HQ, colocated companies spread on a small circle
+    const pts = placed.map((c) => { const [x, y] = proj(c.last.hq.lon, c.last.hq.lat); return { c, x, y }; });
+    const groups = {};
+    pts.forEach((p) => (groups[Math.round(p.x / 6) + ":" + Math.round(p.y / 6)] ||= []).push(p));
+    Object.values(groups).forEach((g) => { if (g.length > 1) g.forEach((p, i) => { const a = (i / g.length) * 2 * Math.PI; p.x += Math.cos(a) * 5; p.y += Math.sin(a) * 5; }); });
+    const vmax = Math.max(1, ...pts.map((p) => p.c.value));
+    pts.forEach((p) => { p.r = 4 + 10 * Math.sqrt(p.c.value / vmax); p.s = p.c.best?.ai.score ?? null; });
+    pts.sort((a, b) => (a.s ?? 0) - (b.s ?? 0));
+    S.pts = pts;
+    $("#dots").innerHTML = pts.map((p, i) => { const t = p.s == null ? "n" : p.s >= 65 ? "s" : p.s >= 55 ? "c" : "w";
+      return `<g class="dot ${t}" data-i="${i}" data-t="${esc(p.c.ticker)}"><circle class="hit" r="${f1(p.r + 8)}"/><circle class="b" r="${f1(p.r)}"/><text y="${f1(-p.r - 5)}" text-anchor="middle">${esc(p.c.ticker)}</text></g>`; }).join("");
+    mapInteract();
+    if (S.focus) { const t = S.focus; S.focus = null; selectDot(t); }
   });
-  const use = {};
-  cos.forEach((c) => c.insiders.forEach((n) => (use[n] ||= []).push(c.ticker)));
-  Object.entries(use).forEach(([n, ts]) => {
-    const c0 = N[idx["c:" + ts[0]]], a = rnd() * 6.28;
-    add({ id: "i:" + n, t: "ins", label: title(n), x: c0.x + Math.cos(a) * 30, y: c0.y + Math.sin(a) * 30, r: ts.length > 1 ? 3.5 : 2.5, multi: ts.length > 1 });
-    ts.forEach((t) => E.push({ a: "i:" + n, b: "c:" + t, k: "ins", len: 26 + rnd() * 10 }));
-  });
-  for (let it = 0; it < 240; it++) {
-    const al = 1 - it / 240;
-    for (let i = 0; i < N.length; i++) for (let j = i + 1; j < N.length; j++) {
-      const p = N[i], q = N[j]; let dx = q.x - p.x, dy = q.y - p.y; const d2 = dx * dx + dy * dy + 0.01;
-      if (d2 > 60000) continue;
-      const rr = p.r + q.r + 12, f = (p.t === "ins" && q.t === "ins" ? 200 : 750) / d2 + (d2 < rr * rr ? 0.8 : 0), d = Math.sqrt(d2);
-      dx /= d; dy /= d; p.vx -= dx * f; p.vy -= dy * f; q.vx += dx * f; q.vy += dy * f;
-    }
-    for (const e of E) {
-      const p = N[idx[e.a]], q = N[idx[e.b]]; let dx = q.x - p.x, dy = q.y - p.y; const d = Math.sqrt(dx * dx + dy * dy) || 1, f = (d - e.len) * 0.05;
-      dx /= d; dy /= d; if (!p.fixed) { p.vx += dx * f; p.vy += dy * f; } if (!q.fixed) { q.vx -= dx * f; q.vy -= dy * f; }
-    }
-    for (const p of N) { if (p.fixed) continue; if (p.t === "co") { p.vx += (p.ax - p.x) * 0.02; p.vy += (p.ay - p.y) * 0.02; } const sp = Math.hypot(p.vx, p.vy), k = Math.min(12, sp) / (sp || 1); p.x += p.vx * k * al; p.y += p.vy * k * al; p.vx *= 0.5; p.vy *= 0.5; }
-  }
-  S.g = { N, E, idx };
-  const curve = (p, q, b) => { const mx = (p.x + q.x) / 2, my = (p.y + q.y) / 2, dx = q.x - p.x, dy = q.y - p.y; return `M${f1(p.x)} ${f1(p.y)}Q${f1(mx - dy * b)} ${f1(my + dx * b)} ${f1(q.x)} ${f1(q.y)}`; };
-  let g = "", lab = "";
-  E.forEach((e, k) => { g += `<path class="edge${e.k === "sec" ? " sec" : ""}" data-e="${k}" d="${curve(N[idx[e.a]], N[idx[e.b]], e.k === "sec" ? 0.08 : 0.18)}"/>`; });
-  N.forEach((p) => {
-    const x = f1(p.x), y = f1(p.y);
-    if (p.t === "sct") {
-      const L = Math.hypot(p.x, p.y) || 1, ux = p.x / L, uy = p.y / L, lx = p.x - ux * 22, ly = p.y - uy * 22 + (uy < -0.3 ? 8 : uy > 0.3 ? -6 : 2);
-      g += `<g class="nd sct" data-n="${esc(p.id)}"><circle cx="${x}" cy="${y}" r="12" fill="transparent"/><circle cx="${x}" cy="${y}" r="3.5" fill="#6E7F7B"/></g>`;
-      lab += `<g class="slab"><text x="${f1(lx)}" y="${f1(ly)}" text-anchor="middle">${esc(p.label)}</text><text class="sn" x="${f1(lx)}" y="${f1(ly + 13)}" text-anchor="middle">${p.n}</text></g>`;
-    } else if (p.t === "co") {
-      const t = tier(p.c.top);
-      const st = t === "s" ? `fill="${EM}" stroke="${EM}"` : t === "m" ? `fill="#0B0F10" stroke="#ECF1EF" stroke-width="1.3"` : `fill="#0B0F10" stroke="#6E7F7B" stroke-width="1.2" stroke-dasharray="2 2"`;
-      g += `<g class="nd co ${t}" data-n="${esc(p.id)}"><circle cx="${x}" cy="${y}" r="${f1(p.r + 6)}" fill="transparent"/><circle cx="${x}" cy="${y}" r="${f1(p.r)}" ${st}/><text x="${x}" y="${f1(p.y - p.r - 6)}" text-anchor="middle">${esc(p.label)}</text></g>`;
-    } else {
-      g += `<g class="nd ins" data-n="${esc(p.id)}"><circle cx="${x}" cy="${y}" r="9" fill="transparent"/><circle cx="${x}" cy="${y}" r="${p.r}" fill="${p.multi ? "#AEBBB7" : "#56676A"}"/><text class="il" x="${f1(p.x + 6)}" y="${f1(p.y + 3.5)}">${esc(p.label)}</text></g>`;
-    }
-  });
-  $("#world").innerHTML = g + lab;
-  interact();
 }
-function homeSide(cos) {
-  const evs = cos.flatMap((c) => c.events), val = cos.reduce((a, c) => a + c.value, 0);
-  const top = cos.filter((c) => c.best).sort((a, b) => b.best.ai.score - a.best.ai.score).slice(0, 5);
-  const big = cos.slice().sort((a, b) => b.value - a.value).slice(0, 4);
-  const row = (c, right) => `<button class="sr" data-sel="${esc(c.ticker)}">${sc(c.top)}<div><div class="l1"><span class="t">${esc(c.ticker)}</span><span class="n">${esc(cname(c.issuer))}</span></div><div class="s">${many(c.insiders.size, "insider", "insiders")} · ${fdate(c.last.filing_date)}</div></div><span class="v">${right}</span></button>`;
-  return `<aside class="side"><h2>Who is buying their own stock</h2>
-    <p>Executives of US small caps buying shares of their own company, with their own money, over the last 60 days. The AI scores each buy out of 100.</p>
-    <div class="nums"><div><b>${evs.length}</b><span>Buys</span></div><div><b>${cos.length}</b><span>Companies</span></div><div><b>${money(val)}</b><span>Invested</span></div></div>
-    <div class="sl"><h4>Highest AI scores</h4>${top.map((c) => row(c, "")).join("") || '<p class="mut">Waiting for scores.</p>'}</div>
-    <div class="sl"><h4>Biggest buys</h4>${big.map((c) => row(c, money(c.value))).join("")}</div></aside>`;
-}
-function interact() {
-  const net = $("#net"), world = $("#world"), { N } = S.g, T = (S.T = { k: 1, x: 0, y: 0 });
-  const xs = N.map((p) => p.x), ys = N.map((p) => p.y), B = { x0: Math.min(...xs) - 50, x1: Math.max(...xs) + 50, y0: Math.min(...ys) - 50, y1: Math.max(...ys) + 60 };
-  const clampPan = () => { const W = net.clientWidth, H = net.clientHeight, m = 160;
+function mapInteract() {
+  const net = $("#net"), world = $("#world"), T = (S.T = { k: 1, x: 0, y: 0 });
+  const B = { x0: 0, x1: 960, y0: 30, y1: 500 };
+  const place = () => { $$("#dots .dot").forEach((el) => { const p = S.pts[+el.dataset.i]; el.setAttribute("transform", `translate(${f1(p.x * T.k + T.x)} ${f1(p.y * T.k + T.y)})`); }); net.classList.toggle("zin", T.k > S.kfit * 1.6); };
+  const clampPan = () => { const W = net.clientWidth, H = net.clientHeight, m = 140;
     T.x = Math.min(W - m - B.x0 * T.k, Math.max(m - B.x1 * T.k, T.x)); T.y = Math.min(H - m - B.y0 * T.k, Math.max(m - B.y1 * T.k, T.y)); };
-  const apply = () => { clampPan(); world.setAttribute("transform", `translate(${f1(T.x)} ${f1(T.y)}) scale(${T.k.toFixed(3)})`); net.classList.toggle("zin", T.k > 1.7); };
+  const apply = () => { clampPan(); world.setAttribute("transform", `translate(${f1(T.x)} ${f1(T.y)}) scale(${T.k.toFixed(4)})`); place(); };
   S.apply = apply;
   const fit = () => {
-    const W = net.clientWidth, H = net.clientHeight, wide = W > 900, L = wide ? 370 : 0, top = wide ? 70 : ($(".side")?.offsetHeight || 120) + 30;
-    T.k = Math.min((W - L - 20) / (B.x1 - B.x0), (H - top - 50) / (B.y1 - B.y0), 1.8); T.x = L + (W - L) / 2 - ((B.x0 + B.x1) / 2) * T.k; T.y = top + (H - top - 50) / 2 - ((B.y0 + B.y1) / 2) * T.k;
-    S.kmin = T.k * 0.8; S.kmax = Math.max(4, T.k * 4); apply();
+    const W = net.clientWidth, H = net.clientHeight, top = 70, bot = 60;
+    T.k = Math.min((W - 40) / (B.x1 - B.x0), (H - top - bot) / (B.y1 - B.y0)); T.x = (W - (B.x1 - B.x0) * T.k) / 2 - B.x0 * T.k; T.y = top + (H - top - bot - (B.y1 - B.y0) * T.k) / 2 - B.y0 * T.k;
+    S.kfit = T.k; S.kmin = T.k * 0.9; S.kmax = T.k * 8; apply();
   };
-  const zoomAt = (f, cx, cy) => { const k = Math.max(S.kmin || 0.3, Math.min(S.kmax || 5, T.k * f)); T.x = cx - ((cx - T.x) * k) / T.k; T.y = cy - ((cy - T.y) * k) / T.k; T.k = k; apply(); };
-  const ease = (fn) => { world.classList.add("ease"); fn(); setTimeout(() => world.classList.remove("ease"), 500); };
+  const zoomAt = (f, cx, cy) => { const k = Math.max(S.kmin, Math.min(S.kmax, T.k * f)); T.x = cx - ((cx - T.x) * k) / T.k; T.y = cy - ((cy - T.y) * k) / T.k; T.k = k; apply(); };
+  const anim = (to) => { const from = { ...T }, t0 = performance.now(); const step = (t) => { const a = Math.min(1, (t - t0) / 380), e = 1 - Math.pow(1 - a, 3); T.k = from.k + (to.k - from.k) * e; T.x = from.x + (to.x - from.x) * e; T.y = from.y + (to.y - from.y) * e; apply(); if (a < 1) requestAnimationFrame(step); }; requestAnimationFrame(step); };
+  S.anim = anim;
   fit();
-  $("#zi").onclick = () => ease(() => zoomAt(1.4, net.clientWidth / 2, net.clientHeight / 2));
-  $("#zo").onclick = () => ease(() => zoomAt(1 / 1.4, net.clientWidth / 2, net.clientHeight / 2));
-  $("#zf").onclick = () => ease(fit);
-  S.ease = ease;
+  const zc = (f) => { const W = net.clientWidth, H = net.clientHeight, k = Math.max(S.kmin, Math.min(S.kmax, T.k * f)); anim({ k, x: W / 2 - ((W / 2 - T.x) * k) / T.k, y: H / 2 - ((H / 2 - T.y) * k) / T.k }); };
+  $("#zi").onclick = () => zc(1.6);
+  $("#zo").onclick = () => zc(1 / 1.6);
+  $("#zf").onclick = () => { const c = { ...T }; fit(); const to = { ...T }; Object.assign(T, c); anim(to); };
   net.addEventListener("wheel", (e) => { e.preventDefault(); const r = net.getBoundingClientRect(); zoomAt(Math.exp(-e.deltaY * 0.0015), e.clientX - r.left, e.clientY - r.top); }, { passive: false });
   const ptr = new Map(); let last = null, moved = 0, pinch = null;
-  net.addEventListener("pointerdown", (e) => { $(".tip", net)?.remove(); if (e.target.closest(".zoom,.nfil,.panel,.side")) return; ptr.set(e.pointerId, [e.clientX, e.clientY]); last = [e.clientX, e.clientY]; moved = 0; if (ptr.size === 2) { const [a, b] = [...ptr.values()]; pinch = { d: Math.hypot(a[0] - b[0], a[1] - b[1]), k: T.k }; } });
+  net.addEventListener("pointerdown", (e) => { $(".tip", net)?.remove(); if (e.target.closest(".zoom,.nfil,.panel")) return; ptr.set(e.pointerId, [e.clientX, e.clientY]); last = [e.clientX, e.clientY]; moved = 0; if (ptr.size === 2) { const [a, b] = [...ptr.values()]; pinch = { d: Math.hypot(a[0] - b[0], a[1] - b[1]), k: T.k }; } });
   net.addEventListener("pointermove", (e) => {
     if (!ptr.has(e.pointerId)) return hover(e);
     ptr.set(e.pointerId, [e.clientX, e.clientY]);
@@ -180,34 +169,30 @@ function interact() {
   const up = (e) => {
     if (!ptr.has(e.pointerId)) return;
     ptr.delete(e.pointerId); if (ptr.size < 2) pinch = null; net.classList.remove("drag");
-    if (moved <= 5 && e.type === "pointerup" && !ptr.size) { const el = document.elementFromPoint(e.clientX, e.clientY)?.closest(".nd"); if (el) select(el.dataset.n); else { clearSel(); closePanel(); } }
+    if (moved <= 5 && e.type === "pointerup" && !ptr.size) { const el = document.elementFromPoint(e.clientX, e.clientY)?.closest(".dot"); if (el) selectDot(el.dataset.t); else { clearSel(); closePanel(); } }
   };
   net.addEventListener("pointerup", up); net.addEventListener("pointercancel", up);
   let tip = null;
   function hover(e) {
     tip?.remove(); tip = null;
-    const el = e.target.closest?.(".nd"); if (!el || e.pointerType === "touch") return;
-    const p = S.g.N[S.g.idx[el.dataset.n]], r = net.getBoundingClientRect();
+    const el = e.target.closest?.(".dot"); if (!el || e.pointerType === "touch") return;
+    const c = S.co[el.dataset.t], h = c.last.hq, r = net.getBoundingClientRect();
     tip = document.createElement("div"); tip.className = "tip";
-    tip.innerHTML = p.t === "co" ? `<span class="mono">${esc(p.c.ticker)}</span> ${esc(cname(p.c.issuer))}<small>${p.c.top.ai ? "AI " + p.c.top.ai.score : "Not scored yet"} · ${money(p.c.value)} · ${many(p.c.insiders.size, "insider", "insiders")}</small>`
-      : p.t === "ins" ? `${esc(p.label)}<small>${esc(S.ins[p.id.slice(2)].join(", "))}</small>` : `${esc(p.label)}<small>${many(p.n, "company", "companies")}</small>`;
+    tip.innerHTML = `<span class="mono">${esc(c.ticker)}</span> ${esc(cname(c.issuer))}<small>${c.best ? "AI " + c.best.ai.score : "Not scored yet"} · ${money(c.value)} · ${esc(h.city || "")}${h.state ? ", " + esc(h.state) : ""}</small>`;
     net.appendChild(tip); tip.style.left = Math.min(e.clientX - r.left + 14, r.width - 270) + "px"; tip.style.top = e.clientY - r.top + 14 + "px";
   }
   net.addEventListener("pointerleave", () => { tip?.remove(); tip = null; });
-  window.onresize = () => S.view === "network" && fit();
+  window.onresize = () => S.view === "map" && fit();
 }
-function clearSel() { $("#net")?.classList.remove("open"); $$("#world .dim,#world .sel,#world .on").forEach((x) => x.classList.remove("dim", "sel", "on")); $("#net")?.classList.remove("focus"); }
-function select(id) {
-  const G = S.g; if (!G || G.idx[id] == null) return;
-  clearSel();
-  const nb = new Set([id]);
-  G.E.forEach((e, k) => { if (e.a === id || e.b === id) { nb.add(e.a); nb.add(e.b); $(`[data-e="${k}"]`).classList.add("on"); } });
-  $$("#world .nd").forEach((el) => { const on = nb.has(el.dataset.n); el.classList.toggle("dim", !on); el.classList.toggle("sel", on); });
-  $$("#world .edge:not(.on)").forEach((el) => el.classList.add("dim"));
-  $("#net").classList.add("focus", "open");
-  const p = G.N[G.idx[id]], net = $("#net"), W = net.clientWidth, wide = W > 900, T = S.T;
-  S.ease(() => { T.k = Math.max(T.k, 1.25); T.x = (wide ? (W - 420) / 2 : W / 2) - p.x * T.k; T.y = net.clientHeight * (wide ? 0.5 : 0.3) - p.y * T.k; S.apply(); });
-  if (p.t === "co") openCompany(p.c.ticker, true); else if (p.t === "ins") openInsider(id.slice(2), true); else openSector(id.slice(2));
+function clearSel() { $$("#dots .sel").forEach((x) => x.classList.remove("sel")); $("#net")?.classList.remove("focus"); }
+function selectDot(t) {
+  const el = $(`#dots .dot[data-t="${CSS.escape(t)}"]`);
+  if (!el) { openCompany(t); return; }
+  clearSel(); el.classList.add("sel"); $("#net").classList.add("focus");
+  const p = S.pts[+el.dataset.i], net = $("#net"), W = net.clientWidth, H = net.clientHeight, wide = W > 900, T = S.T;
+  const k = Math.max(T.k, S.kfit * 1.8);
+  S.anim({ k, x: (wide ? (W - 420) / 2 : W / 2) - p.x * k, y: (wide ? H / 2 : H * 0.3) - p.y * k });
+  openCompany(t, true);
 }
 
 /* ---------- panel ---------- */
@@ -220,92 +205,62 @@ function panel(head, body, overlay) {
   el.innerHTML = `<div class="ph"><div>${head}</div><button class="x" aria-label="Close">${X}</button></div><div class="pb">${body}</div>`;
   host.appendChild(el);
   $(".x", el).onclick = () => { closePanel(); clearSel(); };
-  $$("[data-co]", el).forEach((b) => (b.onclick = () => (S.view === "network" && S.g?.idx["c:" + b.dataset.co] != null ? select("c:" + b.dataset.co) : openCompany(b.dataset.co))));
-  $$("[data-in]", el).forEach((b) => (b.onclick = () => (S.view === "network" && S.g?.idx["i:" + b.dataset.in] != null ? select("i:" + b.dataset.in) : openInsider(b.dataset.in))));
+  $$("[data-co]", el).forEach((b) => (b.onclick = () => (S.view === "map" ? selectDot(b.dataset.co) : openCompany(b.dataset.co))));
+  $$("[data-in]", el).forEach((b) => (b.onclick = () => openInsider(b.dataset.in, S.view === "map")));
 }
-function openCompany(t, inNet) {
+function openCompany(t, inMap) {
   const c = S.co[t]; if (!c) return;
-  const e = c.top, a = e.ai, o = c.last.outcome || {};
+  const e = c.top, a = e.ai, o = c.last.outcome || {}, h = c.last.hq;
   const li = (xs) => (xs || []).map((x) => `<li>${esc(x)}</li>`).join("");
-  panel(`<h2><span class="mono">${esc(c.ticker)}</span> · ${esc(cname(c.issuer))}</h2><p>${esc(c.sector)}${c.industry && c.industry !== c.sector ? " · " + esc(title(c.industry)) : ""}</p>`, `
-    <div class="score">${sc(e)}<div><b>${a ? (a.score >= 65 ? "Strong signal" : "Below the 65 threshold") : "Not scored yet"}</b><span>${a ? esc(TYPES[a.type_achat] || a.type_achat) + " · dilution risk " + esc(DIL[a.risque_dilution] || a.risque_dilution) + " · simple rule " + Math.round(e.baseline ?? 0) : "Rule score " + Math.round(e.baseline ?? 0)}</span></div></div>
+  const v = a?.score;
+  const status = v == null ? "Not scored yet" : v >= 65 ? "Passes the criteria" : v >= 55 ? `Close: ${65 - v} point${65 - v > 1 ? "s" : ""} short of 65` : "Below the criteria";
+  panel(`<h2><span class="mono">${esc(c.ticker)}</span> · ${esc(cname(c.issuer))}</h2><p>${esc(c.sector)}${h ? " · " + esc(h.city || "") + (h.state ? ", " + esc(h.state) : "") : ""}</p>`, `
+    <div class="score">${sc(e)}<div><b>${status}</b><span>${a ? esc(TYPES[a.type_achat] || a.type_achat) + " · dilution risk " + esc(DIL[a.risque_dilution] || a.risque_dilution) : ""}</span></div></div>
     ${a ? `<div class="blk"><h4>Why</h4><p>${esc(a.these)}</p></div>
       ${a.signaux_positifs?.length ? `<div class="blk"><h4>For</h4><ul>${li(a.signaux_positifs)}</ul></div>` : ""}
       ${a.signaux_negatifs?.length ? `<div class="blk"><h4>Against</h4><ul>${li(a.signaux_negatifs)}</ul></div>` : ""}
       ${a.catalyseur && !/^(none|aucun)/i.test(a.catalyseur) ? `<div class="blk"><h4>Catalyst</h4><p>${esc(a.catalyseur)}</p></div>` : ""}` : ""}
     <div class="blk"><h4>Numbers</h4><div class="kv"><div><span>Market cap</span><b>${money(c.mcap)}</b></div><div><span>Insider buying</span><b>${money(c.value)}</b></div>
       <div><span>Stock, 20 days before</span><b class="${cls(e.ret_20d)}">${pct(e.ret_20d)}</b></div><div><span>From 52-week high</span><b>${pct(e.pct_from_52w_high)}</b></div>
-      <div><span>After 5 days, vs IWM</span><b class="${cls(o.net5)}">${pct(o.net5)}</b></div><div><span>After 21 days, vs IWM</span><b class="${cls(o.net21)}">${pct(o.net21)}</b></div></div></div>
+      <div><span>After 5 days, vs market</span><b class="${cls(o.net5)}">${pct(o.net5)}</b></div><div><span>After 21 days, vs market</span><b class="${cls(o.net21)}">${pct(o.net21)}</b></div></div></div>
     <div class="blk"><h4>Purchases</h4><div class="tx">${c.events.slice(0, 8).map((x) => `<div>${esc(title(x.owners.map((w) => w.name).join(", ")))}<small>${fdate(x.filing_date)} · ${money(x.value)}${x.avg_price ? " at $" + x.avg_price.toFixed(2) : ""}${x.pct_own_increase == null ? "" : x.pct_own_increase >= 999 ? " · new position" : " · stake +" + Math.round(x.pct_own_increase) + "%"}</small></div>`).join("")}</div></div>
     ${[...c.insiders].some((n) => S.ins[n].length > 1) ? `<div class="blk"><h4>Insiders also buying elsewhere</h4><div class="lnk">${[...c.insiders].filter((n) => S.ins[n].length > 1).map((n) => `<button data-in="${esc(n)}">${esc(title(n))}<span>${S.ins[n].length} companies</span></button>`).join("")}</div></div>` : ""}
-    ${c.last.url ? `<a class="btn" href="${esc(c.last.url)}" target="_blank" rel="noopener">Filings on SEC EDGAR ↗</a>` : ""}`, !inNet);
+    ${c.last.url ? `<a class="btn" href="${esc(c.last.url)}" target="_blank" rel="noopener">Filings on SEC EDGAR ↗</a>` : ""}`, !inMap);
 }
-function openInsider(n, inNet) {
+function openInsider(n, inMap) {
   const ts = S.ins[n]; if (!ts) return;
   panel(`<h2>${esc(title(n))}</h2><p>Insider · ${many(ts.length, "company", "companies")}</p>`,
-    `<div class="lnk">${ts.map((t) => S.co[t]).map((c) => `<button data-co="${esc(c.ticker)}"><span style="color:var(--tx)"><span class="mono">${esc(c.ticker)}</span> ${esc(cname(c.issuer))}</span><span>${c.top.ai ? "AI " + c.top.ai.score : "–"}</span></button>`).join("")}</div>
-    <p class="note" style="margin:0">The insider's exact role is not in the current data source.</p>`, !inNet);
-}
-function openSector(s) {
-  const cos = Object.values(S.co).filter((c) => c.sector === s).sort((a, b) => (b.top.ai?.score ?? 0) - (a.top.ai?.score ?? 0));
-  panel(`<h2>${esc(s)}</h2><p>${many(cos.length, "company", "companies")} with insider buying</p>`,
-    `<div class="lnk">${cos.map((c) => `<button data-co="${esc(c.ticker)}"><span style="color:var(--tx)"><span class="mono">${esc(c.ticker)}</span> ${esc(cname(c.issuer))}</span><span>${c.top.ai ? "AI " + c.top.ai.score : "–"}</span></button>`).join("")}</div>`);
+    `<div class="lnk">${ts.map((t) => S.co[t]).map((c) => `<button data-co="${esc(c.ticker)}"><span style="color:var(--tx)"><span class="mono">${esc(c.ticker)}</span> ${esc(cname(c.issuer))}</span><span>${c.best ? "AI " + c.best.ai.score : "–"}</span></button>`).join("")}</div>`, !inMap);
 }
 
-/* ---------- Buys ---------- */
-function vBuys() {
-  const F = { all: () => true, strong: (e) => tier(e) === "s", cluster: (e) => e.n_insiders_30d >= 2 };
-  const ev = S.ev.filter(F[S.f]).slice().sort((a, b) => (b.filing_date > a.filing_date ? 1 : b.filing_date < a.filing_date ? -1 : (b.ai?.score ?? 0) - (a.ai?.score ?? 0)));
-  const days = [];
-  ev.slice(0, 400).forEach((e) => { const d = days[days.length - 1]; if (d && d.date === e.filing_date) d.list.push(e); else days.push({ date: e.filing_date, list: [e] }); });
-  const dayName = (d) => new Date(d + "T12:00:00").toLocaleDateString("en-US", { weekday: "long", month: "long", day: "numeric" });
-  const item = (e) => {
-    const o = e.outcome || {}, r = o.net21 ?? o.net5, others = e.n_insiders_30d >= 2 ? ` + ${many(e.n_insiders_30d - 1, "other", "others")}` : "";
-    return `<button class="it" data-co="${esc(e.ticker)}">${sc(e)}
-      <div><div class="l1"><span class="t">${esc(e.ticker)}</span><span class="n">${esc(cname(e.issuer))}</span></div><div class="s">Bought by ${esc(title(e.owners[0]?.name))}${others}</div></div>
-      <div class="v">${money(e.value)}</div><div class="o"><span class="${cls(r)}">${r == null ? "–" : pct(r)}</span><small>${o.net21 != null ? "after 21 days" : o.net5 != null ? "after 5 days" : "too early"}</small></div></button>`;
+/* ---------- Signals ---------- */
+function vSignals() {
+  const since = new Date(Date.now() - 30 * 864e5).toISOString().slice(0, 10);
+  // one row per company: its best-scored buy in the last 30 days, with all its recent buys summed
+  const rows = Object.values(S.co).map((c) => {
+    const rec = c.events.filter((e) => e.filing_date >= since), sc_ = rec.filter((e) => e.ai);
+    if (!sc_.length) return null;
+    const best = sc_.reduce((m, e) => (e.ai.score > m.ai.score ? e : m));
+    return { c, best, value: rec.reduce((t, e) => t + (e.value || 0), 0), last: rec[0].filing_date, people: new Set(rec.flatMap((e) => e.owners.map((o) => o.name))).size };
+  }).filter(Boolean).sort((a, b) => b.best.ai.score - a.best.ai.score || (b.last > a.last ? 1 : -1));
+  const pass = rows.filter((r) => r.best.ai.score >= 65), close = rows.filter((r) => r.best.ai.score >= 55 && r.best.ai.score < 65);
+  const st = S.st || {}, h21 = st.horizons?.["21"]?.n || 0;
+  const item = (r) => {
+    const o = r.best.outcome || {}, v = o.net21 ?? o.net5;
+    return `<button class="it" data-co="${esc(r.c.ticker)}">${sc(r.best)}
+      <div><div class="l1"><span class="t">${esc(r.c.ticker)}</span><span class="n">${esc(cname(r.c.issuer))}</span></div><div class="s">${many(r.people, "insider", "insiders")} buying · last report ${fdate(r.last)}</div></div>
+      <div class="v">${money(r.value)}</div><div class="o"><span class="${cls(v)}">${v == null ? "–" : pct(v)}</span><small>${o.net21 != null ? "after 21 days" : o.net5 != null ? "after 5 days" : "too early"}</small></div></button>`;
   };
   $("#view").innerHTML = `<div class="page"><div class="wrap">
-    <div class="h"><h2>Insider buys</h2></div>
-    <p class="lead">When an executive buys shares of their own company, they must report it to the SEC within two days. Every report lands here, with a score from the AI.</p>
-    <div class="how"><span>${sc({ ai: { score: 72 } })} 65 or more: worth a closer look</span><span>${sc({ ai: { score: 50 } })} below 65: nothing special</span><span>${sc(null)} not scored yet</span></div>
-    <div class="seg">${[["all", "All buys"], ["strong", "Worth a look"], ["cluster", "Several insiders"]].map(([k, l]) => `<button data-f="${k}" aria-pressed="${S.f === k}">${l}<span>${S.ev.filter(F[k]).length}</span></button>`).join("")}</div>
-    <div class="cols"><span>Score</span><span>Company and buyer</span><span>Amount</span><span>Since, vs market</span></div>
-    ${days.map((d) => `<div class="day">${dayName(d.date)}<span>${many(d.list.length, "buy", "buys")}</span></div><div class="list">${d.list.map(item).join("")}</div>`).join("") || `<div class="empty">${S.f === "strong" ? "No buy has scored 65 or more yet. They will show up here." : "Nothing here yet."}</div>`}
-    <p class="note">Tap a buy to see why the AI gave that score. “Since, vs market” is the stock's return minus the Russell 2000, from the day after the report, net of 0.6% trading costs. Not financial advice.</p></div></div>`;
-  $$("[data-f]").forEach((b) => (b.onclick = () => { S.f = b.dataset.f; vBuys(); }));
+    <section class="grp"><div class="gh"><h2>Pass the criteria</h2><span class="tag pass">AI 65+</span><span class="cnt">${pass.length}</span></div>
+      <p class="lead">Buys the AI rates 65 or more. Each one also sends you a notification.</p>
+      ${pass.length ? `<div class="list">${pass.map(item).join("")}</div>` : '<div class="none">None in the last 30 days. You will get a notification as soon as one appears.</div>'}</section>
+    <section class="grp"><div class="gh"><h2>Close</h2><span class="tag">AI 55 to 64</span><span class="cnt">${close.length}</span></div>
+      <p class="lead">Interesting buys that fall just short. Worth watching: another insider buying the same stock often pushes the score up.</p>
+      ${close.length ? `<div class="list">${close.map(item).join("")}</div>` : '<div class="none">None in the last 30 days.</div>'}</section>
+    <p class="note">Last 30 days. Tap a buy for the AI's reasoning. “After 5 / 21 days” is the stock's return minus the Russell 2000 from the day after the report, net of costs.
+      AI track record: ${h21} of ~${(st.target_events || 3600).toLocaleString("en-US")} buys measured at 21 days, too early to trust the score blindly. Not financial advice.</p></div></div>`;
   $$("[data-co]").forEach((b) => (b.onclick = () => openCompany(b.dataset.co)));
-}
-
-/* ---------- Results ---------- */
-function vResults() {
-  const st = S.st || {}, H = st.horizons || {}, tgt = st.target_events || 3600, n21 = H["21"]?.n || 0, P = S.mk?.paper;
-  if (!S.rh) S.rh = ["21", "5"].find((h) => (H[h]?.n || 0) >= 30) || "5";
-  const h = H[S.rh] || { n: 0 };
-  const sides = [["AI score", h.ai?.terciles], ["Simple rule", h.baseline?.terciles]];
-  const mx = Math.max(0.02, ...sides.flatMap(([, t]) => (t ? [Math.abs(t.top), Math.abs(t.bottom)] : [])));
-  const bar = (v) => v == null ? "" : `<div class="db"><i class="${v >= 0 ? "p" : "n"}" style="width:${(Math.abs(v) / mx) * 50}%;${v >= 0 ? "left:50%" : "right:50%"}"></i></div>`;
-  const verdict = (t) => !t ? "No data yet." : Math.abs(t.t) < 2 ? "No clear difference yet: could be luck." : t.spread > 0 ? "Its best-rated buys clearly did better." : "Its best-rated buys clearly did worse.";
-  $("#view").innerHTML = `<div class="page"><div class="wrap">
-    <div class="h"><h2>Is the AI right?</h2></div>
-    <p class="lead">Each buy is scored on the day it is reported. Weeks later we check what the stock did. If the AI is useful, its best-rated buys should beat its worst-rated ones, and beat a simple rule.</p>
-    <div class="answer"><b>${n21 >= 300 ? "First answer available." : "Too early to tell."}</b><span>A reliable answer needs about ${tgt.toLocaleString("en-US")} buys with a 21-day result, roughly 12 to 24 months. We have ${n21}.</span><div class="bar"><i style="width:${Math.max(0.6, (n21 / tgt) * 100)}%"></i></div></div>
-    <h3>Best-rated vs worst-rated buys</h3>
-    <div class="seg">${["5", "21", "63"].map((k) => `<button data-h="${k}" aria-pressed="${S.rh === k}">After ${k} days<span>${H[k]?.n || 0}</span></button>`).join("")}</div>
-    ${h.n ? `<div class="cmp">${sides.map(([name, t]) => `<div class="cb"><h4>${name}</h4>
-        <div class="cr"><span>Top third</span>${bar(t?.top)}<b class="${cls(t?.top)}">${pct(t?.top)}</b></div>
-        <div class="cr"><span>Bottom third</span>${bar(t?.bottom)}<b class="${cls(t?.bottom)}">${pct(t?.bottom)}</b></div>
-        <p>${verdict(t)}</p></div>`).join("")}</div>
-      <p class="mut" style="font-size:12.5px;margin:10px 0 0">Average return vs the Russell 2000 after ${S.rh} days, net of costs, on ${many(h.n, "buy", "buys")}.</p>`
-      : `<div class="empty" style="text-align:left;padding:18px 0">No buy is ${S.rh} days old yet.</div>`}
-    <h3>If you had followed the AI</h3>
-    <p class="mut" style="margin:0 0 12px;font-size:13px">A simulation, no real money: buy every stock scored 65 or more at the next open, hold it 21 trading days.</p>
-    ${P?.n ? `<div class="stats"><div><b>${P.n}</b><span>Positions</span></div><div><b class="${cls(P.avg_ret)}">${pct(P.avg_ret, 1)}</b><span>Average return</span></div><div><b class="${cls(P.avg_bench)}">${pct(P.avg_bench, 1)}</b><span>Market, same days</span></div><div><b>${Math.round(P.hit * 100)}%</b><span>Beat the market</span></div></div>
-      <div class="list">${P.positions.map((p) => `<button class="it pp" data-co="${esc(p.ticker)}">${sc({ ai: { score: p.score } })}<div><div class="l1"><span class="t">${esc(p.ticker)}</span><span class="n">${esc(cname(p.issuer))}</span></div><div class="s">Bought ${fdate(p.entry_date)} at $${p.entry.toFixed(2)} · day ${p.days}${p.open ? " of 21" : ", closed"}</div></div><div class="v ${cls(p.ret)}">${pct(p.ret)}</div><div class="o"><span class="${cls(p.bench == null ? null : p.ret - p.bench)}">${p.bench == null ? "–" : pct(p.ret - p.bench)}</span><small>vs market</small></div></button>`).join("")}</div>`
-      : '<div class="answer quiet"><b>Nothing bought yet.</b><span>No buy has scored 65 or more so far. The first one will appear here automatically.</span></div>'}
-    <p class="note">Research only, not financial advice. Prices: Yahoo Finance daily closes. Reports: SEC Form 4 via Finnhub. Scores: Claude.</p></div></div>`;
-  $$("[data-h]").forEach((b) => (b.onclick = () => { S.rh = b.dataset.h; vResults(); }));
-  $$("[data-co]").forEach((r) => (r.onclick = () => openCompany(r.dataset.co)));
 }
 
 if ("serviceWorker" in navigator) navigator.serviceWorker.register("sw.js").catch(() => {});

@@ -8,7 +8,7 @@ import sys
 import time
 from datetime import date, datetime, timedelta, timezone
 
-from insider import collect, enrich, markets, outcomes, score
+from insider import collect, enrich, geo, markets, outcomes, score
 
 ROOT = os.path.dirname(os.path.abspath(__file__))
 MASTER = os.path.join(ROOT, "data", "events")
@@ -172,8 +172,20 @@ def main():
     # 4. site data
     os.makedirs(SITE, exist_ok=True)
     uni = sorted([e for e in evs if e.get("in_universe")], key=lambda e: (e["filing_date"], e.get("value", 0)), reverse=True)
+    try:  # headquarters for the map (cached; new tickers only)
+        hq = geo.locate(sorted({e["ticker"] for e in uni}), log, max_new=80)
+    except Exception as e:
+        hq = {}
+        run["errors"].append(f"hq: {e}"[:200])
+    rows = []
+    for e in uni:
+        x = lite(e)
+        h = hq.get(e["ticker"])
+        if h and h.get("lat") is not None:
+            x["hq"] = {"city": h.get("city"), "state": h.get("state"), "lat": h["lat"], "lon": h["lon"]}
+        rows.append(x)
     with open(os.path.join(SITE, "events.json"), "w") as fh:
-        json.dump([lite(e) for e in uni], fh, ensure_ascii=False, separators=(",", ":"), default=str)
+        json.dump(rows, fh, ensure_ascii=False, separators=(",", ":"), default=str)
     run["seconds"] = round(time.time() - t0)
     state["runs"] = (state.get("runs", []) + [run])[-60:]
     st["last_run"] = run
