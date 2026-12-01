@@ -5,13 +5,9 @@ jobs:
     runs-on: ubuntu-latest
     steps:
       - run: |
-          UA="InsiderIA 286902017+RaphaelHSG@users.noreply.github.com"
-          t(){ curl -sL -m 20 -o /tmp/$1 -w "$1: %{http_code} %{size_download}B\n" -A "$UA" "$2" || true; }
-          t efts "https://efts.sec.gov/LATEST/search-index?q=%22open%20market%22&forms=4"
-          t secform4 "https://www.secform4.com/insider-trading/buying.htm"
-          t insiderscreener "https://www.insiderscreener.com/en/explore/us"
-          t nasdaq_ins "https://api.nasdaq.com/api/company/AAPL/insider-trades?limit=5&type=ALL"
-          t finviz "https://finviz.com/insidertrading.ashx?tc=1"
-          t gurufocus "https://www.gurufocus.com/insider/summary"
-          for f in secform4 finviz; do echo "--$f"; grep -o "Form 4\|Purchase\|Buy" /tmp/$f | sort | uniq -c | head -3; done
-          head -c 400 /tmp/nasdaq_ins; echo
+          UA="InsiderIA research tool"
+          t(){ curl -sL -m 30 -o /tmp/$1 -w "$1: %{http_code} %{size_download}B\n" -A "$UA" "$2" || true; }
+          t finnhub "https://finnhub.io/api/v1/stock/insider-transactions?symbol=AAPL"
+          t nasdaq_screener "https://api.nasdaq.com/api/screener/stocks?tableonly=true&download=true"
+          head -c 300 /tmp/finnhub; echo
+          python3 -c "import json;d=json.load(open('/tmp/nasdaq_screener'))['data']['rows'];print(len(d),d[0])" || true
