@@ -10,9 +10,9 @@
 <meta name="mobile-web-app-capable" content="yes">
 <meta name="apple-mobile-web-app-status-bar-style" content="black-translucent">
 <meta name="apple-mobile-web-app-title" content="Insider">
-<link rel="apple-touch-icon" href="apple-touch-icon.png?v=12">
-<link rel="icon" type="image/png" href="icon-192.png?v=12">
-<link rel="manifest" href="manifest.json?v=12">
+<link rel="apple-touch-icon" href="apple-touch-icon.png?v=13">
+<link rel="icon" type="image/png" href="icon-192.png?v=13">
+<link rel="manifest" href="manifest.json?v=13">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Geist:wght@400;500;600&family=Geist+Mono:wght@400;500&display=swap">
@@ -308,6 +308,12 @@ tr.c{cursor:pointer}tr.c:hover{background:rgba(174,187,183,.04)}
 @media (max-width:900px){.hero{grid-template-columns:1fr;gap:6px}.rd{order:-1;max-width:560px;margin:0 auto;width:100%}
   .rw{grid-template-columns:26px minmax(0,1fr) 110px 40px;gap:12px}.amt{display:none}.blk2 header span:not(.ct){display:none}}
 @media (max-width:600px){.rw{grid-template-columns:24px minmax(0,1fr) 40px}.gp{display:none}}
+.back{position:absolute;left:20px;top:16px;z-index:5;height:36px;display:flex;align-items:center;gap:6px;padding:0 14px 0 10px;border:1px solid var(--line2);border-radius:18px;background:rgba(14,19,20,.9);-webkit-backdrop-filter:blur(10px);backdrop-filter:blur(10px);color:var(--tx);font-size:13.5px;
+  opacity:0;transform:translateX(-8px);pointer-events:none;transition:opacity .25s,transform .25s}
+.net.focus .back{opacity:1;transform:none;pointer-events:auto}
+.back:hover{border-color:var(--em)}
+.net .back svg{position:static;inset:auto;width:16px;height:16px;flex:none}
+.cap{transition:opacity .25s}.net.focus .cap{opacity:0}
 /* company card, right side */
 .cn2{position:absolute;top:16px;right:16px;max-height:calc(100% - 32px);z-index:30;width:min(380px,calc(100% - 32px));display:flex;flex-direction:column;padding:22px 22px 18px;overflow-y:auto;-webkit-overflow-scrolling:touch;
   border:1px solid var(--line2);border-radius:16px;background:rgba(14,19,20,.9);-webkit-backdrop-filter:blur(14px);backdrop-filter:blur(14px);box-shadow:0 24px 60px rgba(0,0,0,.45);animation:cn2in .32s cubic-bezier(.2,.8,.2,1) both}
@@ -355,6 +361,6 @@ tr.c{cursor:pointer}tr.c:hover{background:rgba(174,187,183,.04)}
   </header>
   <main id="view"></main>
 </div>
-<script src="app.js?v=12"></script>
+<script src="app.js?v=13"></script>
 </body>
 </html>

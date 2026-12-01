@@ -65,7 +65,13 @@ function search() {
   q.onblur = () => setTimeout(() => (box.hidden = true), 200);
   q.onkeydown = (e) => { if (e.key === "Enter") $("button", box)?.click(); };
 }
-document.addEventListener("keydown", (e) => { if (e.key === "Escape") { closePanel(); clearSel(); } });
+document.addEventListener("keydown", (e) => { if (e.key === "Escape") { if ($(".cn2")) unfocus(); else { closePanel(); clearSel(); } } });
+// leave a company: the card slides out and the map glides back to the whole US
+function unfocus() {
+  const el = $(".cn2"); if (el) { el.classList.add("out"); setTimeout(() => el.remove(), 180); }
+  clearSel();
+  if (S.view === "map" && S.home) S.home();
+}
 
 /* ---------- Map ---------- */
 /* Albers USA (same construction as d3.geoAlbersUsa): conic equal-area for the lower 48, with Alaska and Hawaii insets. */
@@ -115,6 +121,7 @@ function vMap() {
   const top = new Set(S.topList.slice(0, nTop)), cos = ranked;
   const placed = cos.filter((c) => c.last.hq), missing = cos.length - placed.length;
   $("#view").innerHTML = `<div class="net" id="net"><div class="layer" id="layer"><svg id="msvg"><g id="world"></g><g id="leads"></g><g id="dots"></g></svg></div>
+    <button class="back" id="back" aria-label="Back to the whole map"><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M15 18l-6-6 6-6"/></svg>Back to map</button>
     <div class="cap"><b>Top ${top.size}</b> insider buys closest to a signal, last 60 days, then the next ${cos.length - top.size} in small. Tap one to open it.</div>
     <div class="legend"><span><i style="background:${EM}"></i>AI 65+, passes</span><span><i style="background:#ECF1EF"></i>55 to 64, close</span><span><i style="width:6px;height:6px;border:1.2px solid #8A9A96"></i>Next ${cos.length - top.size}</span><span>Size = amount bought</span>${missing ? `<span>${missing} not on the map (no address)</span>` : ""}</div>
     <div class="zoom"><button id="zi" aria-label="Zoom in">+</button><button id="zo" aria-label="Zoom out">−</button><button id="zf" aria-label="Fit">⤢</button></div></div>`;
@@ -222,6 +229,8 @@ function mapInteract() {
     animId = requestAnimationFrame(step);
   };
   S.anim = anim;
+  S.home = () => anim(fitT(), 760);
+  $("#back").onclick = unfocus;
   fit();
   const zc = (f) => { const W = net.clientWidth, H = net.clientHeight, k = Math.max(S.kmin, Math.min(S.kmax, T.k * f)); anim({ k, x: W / 2 - ((W / 2 - T.x) * k) / T.k, y: H / 2 - ((H / 2 - T.y) * k) / T.k }, 380); };
   $("#zi").onclick = () => zc(1.8);
@@ -230,7 +239,7 @@ function mapInteract() {
   net.addEventListener("wheel", (e) => { e.preventDefault(); const r = net.getBoundingClientRect(); zoomAt(Math.exp(-e.deltaY * 0.002), e.clientX - r.left, e.clientY - r.top); update(); }, { passive: false });
   const ptr = new Map(); let last = null, moved = 0, pinch = null;
   net.addEventListener("pointerdown", (e) => {
-    $(".tip", net)?.remove(); if (e.target.closest(".zoom,.nfil,.panel")) return;
+    $(".tip", net)?.remove(); if (e.target.closest(".zoom,.nfil,.panel,.back")) return;
     cancelAnimationFrame(animId); busy = true; net.setPointerCapture?.(e.pointerId);
     ptr.set(e.pointerId, [e.clientX, e.clientY]); last = [e.clientX, e.clientY]; moved = 0;
     if (ptr.size === 2) { const [a, b] = [...ptr.values()]; pinch = { d: Math.hypot(a[0] - b[0], a[1] - b[1]), k: T.k, m: [(a[0] + b[0]) / 2, (a[1] + b[1]) / 2] }; }
@@ -254,7 +263,7 @@ function mapInteract() {
     if (ptr.size) return;
     net.classList.remove("drag"); busy = false;
     if (moved > 5) { clearTimeout(settle); settle = setTimeout(commit, 60); return; }
-    if (e.type === "pointerup") { const el = document.elementFromPoint(e.clientX, e.clientY)?.closest(".dot"); if (el) selectDot(el.dataset.t); else { clearSel(); closePanel(); } }
+    if (e.type === "pointerup") { const el = document.elementFromPoint(e.clientX, e.clientY)?.closest(".dot"); if (el) selectDot(el.dataset.t); else if ($(".cn2")) unfocus(); }
   };
   net.addEventListener("pointerup", up); net.addEventListener("pointercancel", up);
   let tip = null;
@@ -275,9 +284,9 @@ function selectDot(t) {
   if (!el) { openNet(t); return; }
   clearSel(); el.classList.add("sel"); $("#net").classList.add("focus");
   const p = S.pts[+el.dataset.i], net = $("#net"), W = net.clientWidth, H = net.clientHeight, wide = W - 420 >= 300, T = S.T;
-  const k = Math.max(T.k, S.kfit * 1.6);
+  const k = S.kfit * 2.6;
   const side = W - 412 >= 300 ? 412 : 0, bottom = side ? 0 : H * 0.45;
-  S.anim({ k, x: (W - side) / 2 - p.x * k, y: (H - bottom) / 2 - p.y * k }, 420);
+  S.anim({ k, x: (W - side) / 2 - p.x * k, y: (H - bottom) / 2 - p.y * k }, 760);
   openNet(t);
 }
 
@@ -310,7 +319,7 @@ function openNet(t) {
     <div class="ft2">${c.last.url ? `<a class="go" href="${esc(c.last.url)}" target="_blank" rel="noopener">Filing on SEC ↗</a>` : "<span></span>"}
       ${idx >= 0 ? `<div class="nav"><button data-step="-1" aria-label="Previous">‹</button><span>${idx + 1} / ${list.length}</span><button data-step="1" aria-label="Next">›</button></div>` : ""}</div>`;
   $("#view").appendChild(el);
-  $(".cx", el).onclick = () => { el.classList.add("out"); clearSel(); setTimeout(() => el.remove(), 180); };
+  $(".cx", el).onclick = unfocus;
   $$("[data-step]", el).forEach((b) => (b.onclick = () => { const n = list[(idx + +b.dataset.step + list.length) % list.length]; selectDot(n); }));
 }
 
