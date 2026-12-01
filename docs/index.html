@@ -10,9 +10,9 @@
 <meta name="mobile-web-app-capable" content="yes">
 <meta name="apple-mobile-web-app-status-bar-style" content="black-translucent">
 <meta name="apple-mobile-web-app-title" content="Meridian">
-<link rel="apple-touch-icon" href="apple-touch-icon.png?v=14">
-<link rel="icon" type="image/png" href="icon-192.png?v=14">
-<link rel="manifest" href="manifest.json?v=14">
+<link rel="apple-touch-icon" href="apple-touch-icon.png?v=15">
+<link rel="icon" type="image/png" href="icon-192.png?v=15">
+<link rel="manifest" href="manifest.json?v=15">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Geist:wght@400;500;600&family=Geist+Mono:wght@400;500&display=swap">
@@ -355,6 +355,45 @@ tr.c{cursor:pointer}tr.c:hover{background:rgba(174,187,183,.04)}
 .ft2 .nav{display:flex;align-items:center;gap:10px;font-family:var(--mono);font-size:11.5px;color:var(--mut)}
 .ft2 .nav button{width:30px;height:30px;border:1px solid var(--line2);border-radius:50%;background:transparent;color:var(--tx);font-size:16px;line-height:1}
 @media (max-width:720px){.cn2{top:auto;max-height:70%;right:8px;left:8px;bottom:8px;width:auto}}
+/* price chart */
+.chart{position:absolute;inset:12px;z-index:40;display:flex;flex-direction:column;border:1px solid var(--line2);border-radius:16px;background:rgba(12,17,18,.97);-webkit-backdrop-filter:blur(14px);backdrop-filter:blur(14px);box-shadow:0 30px 80px rgba(0,0,0,.55);animation:chin .3s cubic-bezier(.2,.8,.2,1) both;overflow:hidden}
+.chart.out{animation:chout .18s ease-in both}
+@keyframes chin{from{opacity:0;transform:translateY(14px) scale(.99)}to{opacity:1;transform:none}}@keyframes chout{to{opacity:0;transform:translateY(8px)}}
+.chd{display:flex;align-items:center;gap:22px;padding:16px 18px 14px 22px;border-bottom:1px solid var(--line)}
+.chd>div:first-child b{font-family:var(--mono);font-weight:500;font-size:15px;color:var(--em);margin-right:10px}
+.chd>div:first-child span{font-size:15px}
+.chq{display:flex;align-items:baseline;gap:10px}.chq b{font-family:var(--mono);font-weight:400;font-size:18px}.chq span{font-family:var(--mono);font-size:12px}
+.chtf{margin-left:auto;display:flex;gap:4px}
+.chx{width:34px;height:34px;border:1px solid var(--line);border-radius:50%;background:transparent;display:flex;align-items:center;justify-content:center;color:var(--tx2)}
+.chb{position:relative;flex:1;min-height:0;margin:10px 6px 0 10px;touch-action:none}
+.chb svg{display:block}
+.chm{display:flex;height:100%;align-items:center;justify-content:center;color:var(--mut);font-size:14px;text-align:center;padding:20px}
+.chb .g{stroke:rgba(174,187,183,.07)}.chb .g.v{stroke-dasharray:2 4}
+.chb .ya,.chb .xa,.chb .avgt{font-family:var(--mono);font-size:10.5px;fill:var(--mut)}
+.chb .avgt{fill:var(--em)}
+.cd .up line,.cd .up rect:not(.vol){stroke:#ECF1EF;fill:#ECF1EF}
+.cd .dn line,.cd .dn rect:not(.vol){stroke:#7C8C88;fill:#0B0F10}
+.cd rect:not(.vol){stroke-width:1}
+.cd .vol{fill:rgba(174,187,183,.16);stroke:none}
+.chb .win{fill:rgba(0,200,150,.06);stroke:rgba(0,200,150,.25);stroke-dasharray:3 3}
+.chb .avg{stroke:var(--em);stroke-dasharray:5 4;stroke-width:1}
+.chb .buy line{stroke:rgba(0,200,150,.45);stroke-width:1}
+.chb .buy path{fill:var(--em)}
+.chb .cx{stroke:rgba(236,241,239,.35);stroke-dasharray:3 3;pointer-events:none}
+.cht{position:absolute;z-index:2;display:flex;flex-direction:column;gap:3px;padding:9px 11px;border:1px solid var(--line2);border-radius:9px;background:rgba(17,23,24,.96);font-size:12px;pointer-events:none;max-width:240px}
+.cht b{font-weight:500}.cht span{font-family:var(--mono);font-size:11px;color:var(--tx2)}.cht em{font-style:normal;font-size:11.5px;color:var(--em)}
+.chl{display:flex;flex-wrap:wrap;gap:6px 18px;padding:10px 22px 14px;font-size:11.5px;color:var(--mut)}
+.chl span{display:inline-flex;align-items:center;gap:7px}
+.chl i{display:inline-block}
+.chl i.buy{width:0;height:0;border-left:5px solid transparent;border-right:5px solid transparent;border-bottom:8px solid var(--em)}
+.chl i.avg{width:16px;border-top:1px dashed var(--em)}
+.chl i.win{width:14px;height:10px;background:rgba(0,200,150,.1);border:1px dashed rgba(0,200,150,.4)}
+.btn2{display:inline-flex;height:32px;align-items:center;gap:7px;padding:0 12px;border:1px solid var(--line2);border-radius:8px;background:transparent;color:var(--tx);font-size:13px}
+a.btn2{text-decoration:none}
+.btn2:hover{border-color:var(--em);color:var(--em)}
+.ft2 .acts{display:flex;gap:8px}
+@media (max-width:720px){.chd{flex-wrap:wrap;gap:10px 16px}.chtf{margin-left:0}.chart{inset:6px}}
+.acts2{display:flex;gap:8px;margin:-4px 0 22px}.btn2.big{border-color:var(--em);color:var(--em)}
 @media (max-width:900px){.cap{left:16px;top:16px;right:16px}.nfil{top:auto;bottom:58px;left:16px;right:auto}.legend{left:16px;right:70px}}
 </style>
 </head>
@@ -376,6 +415,6 @@ tr.c{cursor:pointer}tr.c:hover{background:rgba(174,187,183,.04)}
   <main id="view"></main>
   </div>
 </div>
-<script src="app.js?v=14"></script>
+<script src="app.js?v=15"></script>
 </body>
 </html>

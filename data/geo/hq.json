@@ -222,8 +222,8 @@
 "LEO": {
 "city": "New York",
 "country": "United States",
-"lat": null,
-"lon": null,
+"lat": 40.754,
+"lon": -73.984,
 "state": "NY"
 },
 "LPTH": {
@@ -314,8 +314,8 @@
 "RMIX": {
 "city": "Tulsa",
 "country": "United States",
-"lat": null,
-"lon": null,
+"lat": 36.154,
+"lon": -95.993,
 "state": "OK"
 },
 "SFST": {

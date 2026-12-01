@@ -63,7 +63,9 @@ def yahoo_daily(ticker, rng="2y"):
                 if o is None or c is None or a is None or c <= 0:
                     continue
                 f = a / c  # adjust open the same way as close (splits/dividends)
+                hi, lo = (q.get("high") or [None] * len(ts))[i], (q.get("low") or [None] * len(ts))[i]
                 out.append({"date": time.strftime("%Y-%m-%d", time.gmtime(t + 4 * 3600)), "open": o * f,
+                            "high": (hi if hi is not None else max(o, c)) * f, "low": (lo if lo is not None else min(o, c)) * f,
                             "close": a, "raw_close": c, "volume": q["volume"][i] or 0})
             break
         except Exception:

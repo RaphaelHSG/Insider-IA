@@ -65,7 +65,7 @@ function search() {
   q.onblur = () => setTimeout(() => (box.hidden = true), 200);
   q.onkeydown = (e) => { if (e.key === "Enter") $("button", box)?.click(); };
 }
-document.addEventListener("keydown", (e) => { if (e.key === "Escape") { if ($(".cn2")) unfocus(); else { closePanel(); clearSel(); } } });
+document.addEventListener("keydown", (e) => { if (e.key === "Escape") { const ch = $(".chart"); if (ch) ch._close(); else if ($(".cn2")) unfocus(); else { closePanel(); clearSel(); } } });
 // leave a company: the card slides out and the map glides back to the whole US
 function unfocus() {
   const el = $(".cn2"); if (el) { el.classList.add("out"); setTimeout(() => el.remove(), 180); }
@@ -316,15 +316,93 @@ function openNet(t) {
       <div class="hid"><b>${esc(c.ticker)}</b><h3>${esc(cname(c.issuer))}</h3><p>${esc(c.sector)}${h ? " · " + esc(h.city || "") + (h.state ? ", " + esc(h.state) : "") : ""}</p></div></div>
     <div class="st2${v >= 65 ? " s" : ""}">${status}</div>
     <div class="spine">${pts.map(([l, b, k], i) => `<section class="kp2 ${k}" style="--i:${i}"><h4>${l}</h4>${b}</section>`).join("")}</div>
-    <div class="ft2">${c.last.url ? `<a class="go" href="${esc(c.last.url)}" target="_blank" rel="noopener">Filing on SEC ↗</a>` : "<span></span>"}
+    <div class="ft2"><div class="acts"><button class="btn2" data-chart="${esc(t)}"><svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"><path d="M7 4v16M17 6v12M12 9v6"/><rect x="5" y="8" width="4" height="7" rx="1"/><rect x="15" y="9" width="4" height="5" rx="1"/></svg>Chart</button>${c.last.url ? `<a class="btn2" href="${esc(c.last.url)}" target="_blank" rel="noopener">SEC ↗</a>` : ""}</div>
       ${idx >= 0 ? `<div class="nav"><button data-step="-1" aria-label="Previous">‹</button><span>${idx + 1} / ${list.length}</span><button data-step="1" aria-label="Next">›</button></div>` : ""}</div>`;
   $("#view").appendChild(el);
+  $("[data-chart]", el).onclick = () => openChart(t);
   $(".cx", el).onclick = unfocus;
   $$("[data-step]", el).forEach((b) => (b.onclick = () => { const n = list[(idx + +b.dataset.step + list.length) % list.length]; selectDot(n); }));
 }
 
+/* ---------- Price chart: daily candles, insider buys marked, the 21-day holding window shaded ---------- */
+const PX = {};
+async function openChart(t) {
+  const c = S.co[t]; if (!c) return;
+  $(".chart")?.remove();
+  const el = document.createElement("div");
+  el.className = "chart";
+  el.innerHTML = `<div class="chd"><div><b>${esc(c.ticker)}</b><span>${esc(cname(c.issuer))}</span></div><div class="chq" id="chq"></div>
+    <div class="seg chtf">${[["3M", 63], ["6M", 126], ["1Y", 252]].map(([l, n]) => `<button data-n="${n}" aria-pressed="${n === 63}">${l}</button>`).join("")}</div>
+    <button class="x chx" aria-label="Close chart">${X}</button></div>
+    <div class="chb" id="chb"><div class="chm">Loading prices…</div></div>
+    <div class="chl"><span><i class="buy"></i>Insider buy</span><span><i class="avg"></i>Insiders' average price</span><span><i class="win"></i>21 days after the report (the horizon the AI is judged on)</span><span>Daily candles</span></div>`;
+  $("#view").appendChild(el);
+  const close = () => { el.classList.add("out"); setTimeout(() => el.remove(), 180); };
+  $(".chx", el).onclick = close;
+  el._close = close;
+  let data = PX[t];
+  if (!data) {
+    data = await fetch(`data/px/${encodeURIComponent(t)}.json`, { cache: "no-store" }).then((r) => (r.ok ? r.json() : null)).catch(() => null);
+    if (data) PX[t] = data;
+  }
+  if (!el.isConnected) return;
+  if (!data?.d?.length) { $("#chb", el).innerHTML = `<div class="chm">No price history yet. It is added with the next daily update, after the US close.</div>`; return; }
+  let n = 63;
+  const draw = () => drawChart(el, c, data.d.slice(-n));
+  $$(".chtf button", el).forEach((b) => (b.onclick = () => { n = +b.dataset.n; $$(".chtf button", el).forEach((x) => x.setAttribute("aria-pressed", x === b)); draw(); }));
+  draw();
+  new ResizeObserver(() => el.isConnected && draw()).observe($("#chb", el));
+}
+function drawChart(el, c, d) {
+  const box = $("#chb", el), W = box.clientWidth, H = box.clientHeight;
+  if (W < 50 || H < 50) return;
+  const padL = 8, padR = 58, padT = 16, volH = Math.round(H * 0.14), padB = 26, plotH = H - padT - padB - volH - 10;
+  const lo = Math.min(...d.map((r) => r[3])), hi = Math.max(...d.map((r) => r[2]));
+  const buys = c.events.filter((e) => e.trade_last || e.filing_date);
+  const avg = buys.length ? buys.reduce((s, e) => s + (e.avg_price || 0) * (e.value || 0), 0) / Math.max(1, buys.reduce((s, e) => s + (e.avg_price ? e.value || 0 : 0), 0)) : null;
+  const ymin = Math.min(lo, avg || lo) * 0.985, ymax = Math.max(hi, avg || hi) * 1.015;
+  const step = (W - padL - padR) / d.length, cw = Math.max(1.5, Math.min(9, step * 0.62));
+  const X_ = (i) => padL + step * (i + 0.5), Y = (v) => padT + (1 - (v - ymin) / (ymax - ymin)) * plotH;
+  const vmax = Math.max(1, ...d.map((r) => r[5])), vY = H - padB, VH = (v) => (v / vmax) * volH;
+  const idx = {}; d.forEach((r, i) => (idx[r[0]] = i));
+  const near = (day) => { if (idx[day] != null) return idx[day]; const j = d.findIndex((r) => r[0] >= day); return j < 0 ? null : j; };
+  // y grid: 4 round levels
+  const span = ymax - ymin, mag = Math.pow(10, Math.floor(Math.log10(span / 4))), stp = [1, 2, 2.5, 5, 10].map((m) => m * mag).find((s) => span / s <= 5);
+  let grid = "";
+  for (let v = Math.ceil(ymin / stp) * stp; v <= ymax; v += stp) grid += `<line class="g" x1="${padL}" x2="${W - padR}" y1="${f1(Y(v))}" y2="${f1(Y(v))}"/><text class="ya" x="${W - padR + 8}" y="${f1(Y(v) + 4)}">${v < 10 ? v.toFixed(2) : v.toFixed(v < 100 ? 1 : 0)}</text>`;
+  // x labels: month starts
+  let xl = "", lastM = "";
+  d.forEach((r, i) => { const m = r[0].slice(0, 7); if (m !== lastM) { if (lastM) xl += `<line class="g v" x1="${f1(X_(i) - step / 2)}" x2="${f1(X_(i) - step / 2)}" y1="${padT}" y2="${vY}"/><text class="xa" x="${f1(X_(i) - step / 2 + 4)}" y="${H - 8}">${new Date(r[0] + "T12:00:00").toLocaleDateString("en-US", { month: "short" })}</text>`; lastM = m; } });
+  // holding window after the latest report
+  const lastF = c.last.filing_date, wi = near(lastF);
+  const win = wi == null ? "" : `<rect class="win" x="${f1(X_(wi) + step / 2)}" y="${padT}" width="${f1(Math.min(21, d.length - wi - 1) * step + (d.length - wi - 1 < 21 ? step / 2 : 0))}" height="${vY - padT}"/>`;
+  const candles = d.map((r, i) => { const [, o, h, l, cl, v] = r, up = cl >= o, x = X_(i);
+    return `<g class="${up ? "up" : "dn"}"><line x1="${f1(x)}" x2="${f1(x)}" y1="${f1(Y(h))}" y2="${f1(Y(l))}"/><rect x="${f1(x - cw / 2)}" y="${f1(Y(Math.max(o, cl)))}" width="${f1(cw)}" height="${f1(Math.max(1, Math.abs(Y(o) - Y(cl))))}"/>
+      <rect class="vol" x="${f1(x - cw / 2)}" y="${f1(vY - VH(v))}" width="${f1(cw)}" height="${f1(VH(v))}"/></g>`; }).join("");
+  const marks = buys.map((e) => { const i = near(e.trade_last || e.filing_date); if (i == null) return ""; const x = X_(i), y = Y(d[i][3]) + 10;
+    return `<g class="buy"><line x1="${f1(x)}" x2="${f1(x)}" y1="${padT}" y2="${vY}"/><path d="M${f1(x)} ${f1(y)}l5 8h-10z"/></g>`; }).join("");
+  const avgL = avg ? `<line class="avg" x1="${padL}" x2="${W - padR}" y1="${f1(Y(avg))}" y2="${f1(Y(avg))}"/><text class="avgt" x="${W - padR + 8}" y="${f1(Y(avg) + 4)}">${avg.toFixed(2)}</text>` : "";
+  const last = d[d.length - 1], first = d[0], ch = last[4] / first[4] - 1;
+  $("#chq", el).innerHTML = `<b>$${last[4].toFixed(2)}</b><span class="${cls(ch)}">${pct(ch)} over the period</span>`;
+  box.innerHTML = `<svg width="${W}" height="${H}" viewBox="0 0 ${W} ${H}">${grid}${xl}${win}${avgL}<g class="cd">${candles}</g>${marks}
+    <line class="cx" id="cxv" y1="${padT}" y2="${vY}" style="display:none"/><line class="cx" id="cxh" x1="${padL}" x2="${W - padR}" style="display:none"/></svg><div class="cht" id="cht" hidden></div>`;
+  const svg = $("svg", box), tip = $("#cht", box), cv = $("#cxv", box), chz = $("#cxh", box);
+  const move = (ev) => {
+    const r = svg.getBoundingClientRect(), x = ev.clientX - r.left, i = Math.max(0, Math.min(d.length - 1, Math.floor((x - padL) / step)));
+    const [dt, o, h, l, cl, v] = d[i], xx = X_(i);
+    cv.setAttribute("x1", xx); cv.setAttribute("x2", xx); cv.style.display = "";
+    chz.setAttribute("y1", Y(cl)); chz.setAttribute("y2", Y(cl)); chz.style.display = "";
+    const b = buys.filter((e) => near(e.trade_last || e.filing_date) === i);
+    tip.hidden = false;
+    tip.innerHTML = `<b>${fdate(dt)}</b><span>O ${o.toFixed(2)} · H ${h.toFixed(2)} · L ${l.toFixed(2)} · C ${cl.toFixed(2)}</span><span>Vol ${(v / 1e3).toFixed(0)}k</span>${b.map((e) => `<em>Buy ${money(e.value)} · ${esc(title(e.owners.map((w) => w.name).join(", ")))}</em>`).join("")}`;
+    tip.style.left = Math.min(xx + 12, W - 250) + "px"; tip.style.top = "12px";
+  };
+  svg.onpointermove = move; svg.onpointerdown = move;
+  svg.onpointerleave = () => { tip.hidden = true; cv.style.display = chz.style.display = "none"; };
+}
+
 /* ---------- panel ---------- */
-function closePanel() { $$(".panel,.scrim,.cn2").forEach((x) => x.remove()); }
+function closePanel() { $$(".panel,.scrim,.cn2,.chart").forEach((x) => x.remove()); }
 function panel(head, body, overlay) {
   closePanel();
   const host = $("#view");
@@ -335,6 +413,7 @@ function panel(head, body, overlay) {
   $(".x", el).onclick = () => { closePanel(); clearSel(); };
   $$("[data-co]", el).forEach((b) => (b.onclick = () => (S.view === "map" ? selectDot(b.dataset.co) : openCompany(b.dataset.co))));
   $$("[data-in]", el).forEach((b) => (b.onclick = () => openInsider(b.dataset.in, S.view === "map")));
+  $$("[data-chart]", el).forEach((b) => (b.onclick = () => openChart(b.dataset.chart)));
 }
 function openCompany(t, inMap) {
   const c = S.co[t]; if (!c) return;
@@ -344,6 +423,7 @@ function openCompany(t, inMap) {
   const status = v == null ? "Not scored yet" : v >= 65 ? "Passes the criteria" : v >= 55 ? `Close: ${65 - v} point${65 - v > 1 ? "s" : ""} short of 65` : "Below the criteria";
   panel(`<h2><span class="mono">${esc(c.ticker)}</span> · ${esc(cname(c.issuer))}</h2><p>${esc(c.sector)}${h ? " · " + esc(h.city || "") + (h.state ? ", " + esc(h.state) : "") : ""}</p>`, `
     <div class="score">${sc(e)}<div><b>${status}</b><span>${a ? esc(TYPES[a.type_achat] || a.type_achat) + " · dilution risk " + esc(DIL[a.risque_dilution] || a.risque_dilution) : ""}</span></div></div>
+    <div class="acts2"><button class="btn2 big" data-chart="${esc(t)}"><svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"><path d="M7 4v16M17 6v12M12 9v6"/><rect x="5" y="8" width="4" height="7" rx="1"/><rect x="15" y="9" width="4" height="5" rx="1"/></svg>Open the chart</button>${c.last.url ? `<a class="btn2" href="${esc(c.last.url)}" target="_blank" rel="noopener">Filings on SEC ↗</a>` : ""}</div>
     ${a ? `<div class="blk"><h4>Why</h4><p>${esc(a.these)}</p></div>
       ${a.signaux_positifs?.length ? `<div class="blk"><h4>For</h4><ul>${li(a.signaux_positifs)}</ul></div>` : ""}
       ${a.signaux_negatifs?.length ? `<div class="blk"><h4>Against</h4><ul>${li(a.signaux_negatifs)}</ul></div>` : ""}
@@ -352,8 +432,7 @@ function openCompany(t, inMap) {
       <div><span>Stock, 20 days before</span><b class="${cls(e.ret_20d)}">${pct(e.ret_20d)}</b></div><div><span>From 52-week high</span><b>${pct(e.pct_from_52w_high)}</b></div>
       <div><span>After 5 days, vs market</span><b class="${cls(o.net5)}">${pct(o.net5)}</b></div><div><span>After 21 days, vs market</span><b class="${cls(o.net21)}">${pct(o.net21)}</b></div></div></div>
     <div class="blk"><h4>Purchases</h4><div class="tx">${c.events.slice(0, 8).map((x) => `<div>${esc(title(x.owners.map((w) => w.name).join(", ")))}<small>${fdate(x.filing_date)} · ${money(x.value)}${x.avg_price ? " at $" + x.avg_price.toFixed(2) : ""}${x.pct_own_increase == null ? "" : x.pct_own_increase >= 999 ? " · new position" : " · stake +" + Math.round(x.pct_own_increase) + "%"}</small></div>`).join("")}</div></div>
-    ${[...c.insiders].some((n) => S.ins[n].length > 1) ? `<div class="blk"><h4>Insiders also buying elsewhere</h4><div class="lnk">${[...c.insiders].filter((n) => S.ins[n].length > 1).map((n) => `<button data-in="${esc(n)}">${esc(title(n))}<span>${S.ins[n].length} companies</span></button>`).join("")}</div></div>` : ""}
-    ${c.last.url ? `<a class="btn" href="${esc(c.last.url)}" target="_blank" rel="noopener">Filings on SEC EDGAR ↗</a>` : ""}`, !inMap);
+    ${[...c.insiders].some((n) => S.ins[n].length > 1) ? `<div class="blk"><h4>Insiders also buying elsewhere</h4><div class="lnk">${[...c.insiders].filter((n) => S.ins[n].length > 1).map((n) => `<button data-in="${esc(n)}">${esc(title(n))}<span>${S.ins[n].length} companies</span></button>`).join("")}</div></div>` : ""}`, !inMap);
 }
 function openInsider(n, inMap) {
   const ts = S.ins[n]; if (!ts) return;

@@ -67,6 +67,16 @@ def wikidata(tickers):
     return out
 
 
+def _zip_ll(zips, z):
+    """Centroid of a ZIP; new or PO-box ZIPs missing from the Census list fall back to their 3-digit area."""
+    if not z:
+        return None
+    if z in zips:
+        return zips[z]
+    near = [v for k, v in zips.items() if k[:3] == z[:3]]
+    return [round(sum(v[0] for v in near) / len(near), 3), round(sum(v[1] for v in near) / len(near), 3)] if near else None
+
+
 def locate(tickers, log=print, max_new=200):
     """Returns {ticker: {city, state, lat, lon}} for the given tickers, looking up unknown ones (cached)."""
     cache = _load("hq.json", {})
@@ -96,8 +106,8 @@ def locate(tickers, log=print, max_new=200):
             continue
         if zips is None:
             zips = _load("zip.json", {})
-        ll = zips.get(p["zip"]) if p.get("country") in (None, "United States") else None
-        cache[t] = {"city": p.get("city"), "state": p.get("state"), "country": p.get("country"),
+        ll = _zip_ll(zips, p["zip"]) if p.get("country") in (None, "United States") else None
+        cache[t] = {"city": p.get("city"), "state": p.get("state"), "country": p.get("country"), "zip": p.get("zip"),
                     "lat": ll[0] if ll else None, "lon": ll[1] if ll else None}
     if new:
         os.makedirs(ROOT, exist_ok=True)

@@ -186,6 +186,10 @@ def main():
         rows.append(x)
     with open(os.path.join(SITE, "events.json"), "w") as fh:
         json.dump(rows, fh, ensure_ascii=False, separators=(",", ":"), default=str)
+    try:
+        write_prices(sorted({e["ticker"] for e in uni}), log)
+    except Exception as e:
+        run["errors"].append(f"prices: {e}"[:200])
     run["seconds"] = round(time.time() - t0)
     state["runs"] = (state.get("runs", []) + [run])[-60:]
     st["last_run"] = run
@@ -206,6 +210,34 @@ def main():
     os.makedirs(os.path.dirname(STATE), exist_ok=True)
     json.dump(state, open(STATE, "w"), indent=1)
     log(json.dumps(run, ensure_ascii=False))
+
+
+def write_prices(tickers, log=print):
+    """docs/data/px/<T>.json: about one year of daily candles for the company chart. Refreshed once per UTC day
+    after 21:00 (US close), or when missing, so the 20-minute runs do not rewrite them."""
+    from insider.net import yahoo_daily
+    d = os.path.join(SITE, "px")
+    os.makedirs(d, exist_ok=True)
+    now = datetime.now(timezone.utc)
+    n = 0
+    for t in tickers:
+        f = os.path.join(d, t.replace("/", "-") + ".json")
+        try:
+            old = json.load(open(f)).get("asof")
+        except Exception:
+            old = None
+        if old and (old == now.date().isoformat() or now.hour < 21):
+            continue
+        px = yahoo_daily(t, "1y")
+        if not px:
+            continue
+        r2 = lambda v: round(v, 4 if v < 10 else 2)
+        rows = [[p["date"], r2(p["open"]), r2(p["high"]), r2(p["low"]), r2(p["close"]), int(p["volume"])] for p in px]
+        with open(f, "w") as fh:
+            json.dump({"t": t, "asof": now.date().isoformat(), "d": rows}, fh, separators=(",", ":"))
+        n += 1
+    if n:
+        log(f"prices: {n} chart files written")
 
 
 if __name__ == "__main__":
