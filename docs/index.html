@@ -1,0 +1,70 @@
+<!doctype html>
+<html lang="fr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Insider IA</title>
+<meta name="description" content="Achats d'initiés sur les small caps US, notés par une IA et par une règle simple.">
+<meta name="theme-color" content="#101828">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<meta name="mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-status-bar-style" content="black-translucent">
+<meta name="apple-mobile-web-app-title" content="Insider IA">
+<link rel="apple-touch-icon" href="apple-touch-icon.png">
+<link rel="manifest" href="manifest.json">
+<style>
+:root{--bg:#f6f7f9;--card:#fff;--ink:#101828;--mute:#667085;--line:#e4e7ec;--acc:#0e9384;--accbg:#e6f6f4;--neg:#d92d20;--negbg:#fdecea;--mid:#b54708;--midbg:#fef4e6}
+@media (prefers-color-scheme:dark){:root{--bg:#0b111c;--card:#141c2b;--ink:#e6e9ef;--mute:#98a2b3;--line:#243045;--acc:#5eead4;--accbg:#123733;--neg:#f97066;--negbg:#3a1714;--mid:#fdb022;--midbg:#3a2a0d}}
+*{box-sizing:border-box}
+body{margin:0;background:var(--bg);color:var(--ink);font:15px/1.45 -apple-system,BlinkMacSystemFont,"SF Pro Text",system-ui,sans-serif;padding:env(safe-area-inset-top) 0 calc(64px + env(safe-area-inset-bottom))}
+header{padding:18px 16px 6px;max-width:920px;margin:auto}
+h1{font-size:24px;margin:0}
+.sub{color:var(--mute);font-size:13px}
+main{max-width:920px;margin:auto;padding:0 16px}
+nav{position:fixed;bottom:0;left:0;right:0;background:var(--card);border-top:1px solid var(--line);display:flex;padding-bottom:env(safe-area-inset-bottom);z-index:5}
+nav button{flex:1;background:none;border:0;color:var(--mute);font:inherit;font-size:13px;padding:10px 0 12px}
+nav button.on{color:var(--acc);font-weight:600}
+.bar{display:flex;gap:8px;flex-wrap:wrap;margin:10px 0}
+.chip{border:1px solid var(--line);background:var(--card);color:var(--ink);border-radius:999px;padding:6px 12px;font:inherit;font-size:13px}
+.chip.on{background:var(--acc);border-color:var(--acc);color:#fff}
+.card{background:var(--card);border:1px solid var(--line);border-radius:14px;padding:14px;margin:10px 0}
+.ev{display:grid;grid-template-columns:auto 1fr auto;gap:12px;align-items:center;cursor:pointer}
+.score{width:52px;height:52px;border-radius:12px;display:grid;place-items:center;font-weight:700;font-size:19px}
+.hi{background:var(--accbg);color:var(--acc)}.md{background:var(--midbg);color:var(--mid)}.lo{background:var(--negbg);color:var(--neg)}.na{background:var(--line);color:var(--mute)}
+.tk{font-weight:700;font-size:16px}
+.small{font-size:12.5px;color:var(--mute)}
+.right{text-align:right;font-variant-numeric:tabular-nums}
+.pos{color:var(--acc)}.neg{color:var(--neg)}
+table{width:100%;border-collapse:collapse;font-variant-numeric:tabular-nums;font-size:14px}
+th,td{padding:7px 4px;border-bottom:1px solid var(--line);text-align:right}
+th:first-child,td:first-child{text-align:left}
+th{color:var(--mute);font-weight:500;font-size:12.5px}
+.prog{height:8px;background:var(--line);border-radius:9px;overflow:hidden;margin:8px 0}
+.prog i{display:block;height:100%;background:var(--acc)}
+dialog{border:0;border-radius:16px;padding:0;width:min(640px,calc(100vw - 24px));max-height:88vh;background:var(--card);color:var(--ink)}
+dialog::backdrop{background:#0008}
+.dlg{padding:18px;overflow:auto;max-height:88vh}
+.x{float:right;background:var(--line);border:0;border-radius:99px;width:30px;height:30px;font-size:16px;color:var(--ink)}
+ul{padding-left:18px;margin:6px 0}
+a{color:var(--acc)}
+.warn{background:var(--midbg);color:var(--mid);border-radius:10px;padding:10px 12px;font-size:13.5px}
+.empty{color:var(--mute);text-align:center;padding:40px 0}
+.kv{display:grid;grid-template-columns:1fr 1fr;gap:8px 16px;font-size:14px}
+.kv div span{display:block;color:var(--mute);font-size:12px}
+</style>
+</head>
+<body>
+<header>
+  <h1>Insider IA</h1>
+  <div class="sub" id="upd">Chargement…</div>
+</header>
+<main id="view"></main>
+<nav>
+  <button data-tab="signaux" class="on">Signaux</button>
+  <button data-tab="recherche">Recherche</button>
+  <button data-tab="etat">État</button>
+</nav>
+<dialog id="dlg"><div class="dlg" id="dlgc"></div></dialog>
+<script src="app.js"></script>
+</body>
+</html>
