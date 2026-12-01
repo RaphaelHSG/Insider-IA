@@ -54,6 +54,20 @@ def add_cluster_fields(ev, hist):
     ev["value_30d_all_insiders"] = round(sum(h["value"] for h in same))
 
 
+def notify(topic, ev):
+    import requests
+    a = ev["ai"]
+    who = ev["owners"][0]["name"] if ev["owners"] else ""
+    body = (f"{ev['issuer']} · achat de {ev['value'] / 1e3:,.0f} k$ par {who}"
+            + (f" · {ev['n_insiders_30d']} initiés en 30 j" if ev.get("n_insiders_30d", 1) >= 2 else "")
+            + f"\n{a['these'][:300]}").replace(",", " ")
+    r = requests.post(f"https://ntfy.sh/{topic}", data=body.encode("utf-8"), timeout=20, headers={
+        "Title": f"{ev['ticker']} · IA {a['score']} · signal fort".encode("utf-8"),
+        "Tags": "chart_with_upwards_trend", "Priority": "high" if a["score"] >= 75 else "default",
+        "Click": "https://raphaelhsg.github.io/Insider-IA/"})
+    r.raise_for_status()
+
+
 def lite(e):
     keys = ("accession", "ticker", "issuer", "filing_date", "trade_last", "value", "avg_price", "pct_own_increase",
             "market_cap", "n_insiders_30d", "insiders_30d", "plan_10b5_1", "url", "baseline", "outcome", "scored_at",
@@ -126,6 +140,20 @@ def main():
     elif not a.no_ai:
         log("ANTHROPIC_API_KEY not set: AI scoring skipped (baseline only)")
         run["errors"].append("Clé ANTHROPIC_API_KEY absente : notation IA en attente")
+
+    # 2b. push notification for strong new signals (ntfy.sh topic kept in the NTFY_TOPIC secret)
+    topic = os.environ.get("NTFY_TOPIC")
+    if topic:
+        thr = int(os.environ.get("NOTIFY_MIN", "65"))
+        recent = (today - timedelta(days=4)).isoformat()
+        for ev in evs:
+            if ev.get("ai") and not ev.get("notified") and ev["ai"]["score"] >= thr and ev["filing_date"] >= recent:
+                try:
+                    notify(topic, ev)
+                    ev["notified"] = True
+                    run["notified"] = run.get("notified", 0) + 1
+                except Exception as e:
+                    run["errors"].append(f"notification {ev['ticker']}: {e}"[:200])
 
     # 3. outcomes + stats
     outcomes.update_outcomes(evs, log)

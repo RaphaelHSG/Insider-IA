@@ -1,8 +1,12 @@
-name: Collecte quotidienne
+name: Collecte continue
 
 on:
   schedule:
-    - cron: "30 5 * * 2-6"   # 05:30 UTC (06:30 Paris en hiver), mardi-samedi : traite les dépôts de la veille
+    # Toutes les 20 minutes pendant que la SEC publie (environ 7h-22h heure de New York), lundi-vendredi,
+    # plus une passe le matin pour finir la veille.
+    - cron: "*/20 11-23 * * 1-5"
+    - cron: "*/20 0-3 * * 2-6"
+    - cron: "30 6 * * 2-6"
   workflow_dispatch:
     inputs:
       days:
@@ -25,7 +29,7 @@ jobs:
       group: collect
       cancel-in-progress: false
     runs-on: ubuntu-latest
-    timeout-minutes: 150
+    timeout-minutes: 60
     steps:
       - uses: actions/checkout@v4
       - uses: actions/setup-python@v5
@@ -37,8 +41,10 @@ jobs:
         env:
           ANTHROPIC_API_KEY: ${{ secrets.ANTHROPIC_API_KEY || secrets.CLAUDE_API }}
           FINNHUB_API_KEY: ${{ secrets.FINNHUB_API_KEY || secrets.SECONDKEY }}
+          NTFY_TOPIC: ${{ secrets.NTFY_TOPIC }}
+          NOTIFY_MIN: ${{ vars.NOTIFY_MIN || '65' }}
           MAX_AI_PER_RUN: ${{ vars.MAX_AI_PER_RUN || '60' }}
-          BACKFILL_DAYS: ${{ github.event.inputs.days || '7' }}
+          BACKFILL_DAYS: ${{ github.event.inputs.days || '5' }}
         run: python run.py
       - name: Enregistrer les résultats
         run: |
