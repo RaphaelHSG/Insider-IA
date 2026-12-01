@@ -12,7 +12,7 @@ jobs:
           mkdir -p docs/geo data/geo /tmp/g
           curl -sSfL https://cdn.jsdelivr.net/npm/us-atlas@3.0.1/states-10m.json -o docs/geo/states.json
           curl -sSfL https://www2.census.gov/geo/docs/maps-data/data/gazetteer/2023_Gazetteer/2023_Gaz_zcta_national.zip -o /tmp/g/z.zip
-          cd /tmp/g && unzip -o -q z.zip && ls -la
+          (cd /tmp/g && unzip -o -q z.zip)
           python3 - <<'P'
           import json, glob
           f = glob.glob('/tmp/g/*.txt')[0]
