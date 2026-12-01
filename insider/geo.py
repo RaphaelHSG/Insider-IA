@@ -11,6 +11,13 @@ from .net import UA
 ROOT = os.path.join(os.path.dirname(__file__), "..", "data", "geo")
 _s = requests.Session()
 _s.headers.update({"User-Agent": UA})
+def _load(name, default):
+    try:
+        return json.load(open(os.path.join(ROOT, name)))
+    except Exception:
+        return default
+
+
 SEC_UA = "InsiderIA research tool 286902017+RaphaelHSG@users.noreply.github.com"
 
 
