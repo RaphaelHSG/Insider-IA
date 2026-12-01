@@ -3,21 +3,21 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
-<title>Insider</title>
+<title>Meridian</title>
 <meta name="description" content="Insider buying in US small caps, scored by AI.">
 <meta name="theme-color" content="#0B0F10">
 <meta name="apple-mobile-web-app-capable" content="yes">
 <meta name="mobile-web-app-capable" content="yes">
 <meta name="apple-mobile-web-app-status-bar-style" content="black-translucent">
-<meta name="apple-mobile-web-app-title" content="Insider">
-<link rel="apple-touch-icon" href="apple-touch-icon.png?v=13">
-<link rel="icon" type="image/png" href="icon-192.png?v=13">
-<link rel="manifest" href="manifest.json?v=13">
+<meta name="apple-mobile-web-app-title" content="Meridian">
+<link rel="apple-touch-icon" href="apple-touch-icon.png?v=14">
+<link rel="icon" type="image/png" href="icon-192.png?v=14">
+<link rel="manifest" href="manifest.json?v=14">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Geist:wght@400;500;600&family=Geist+Mono:wght@400;500&display=swap">
 <style>
-/* Insider: a tool, not a platform. One background, one surface, one accent. */
+/* Meridian: a tool, not a platform. One background, one surface, one accent. */
 :root{--bg:#0B0F10;--s1:#121819;--tx:#ECF1EF;--tx2:#AEBBB7;--mut:#6E7F7B;--line:rgba(174,187,183,.12);--line2:rgba(174,187,183,.2);
   --em:#00C896;--neg:#E5796E;--mono:'Geist Mono',ui-monospace,SFMono-Regular,Menlo,monospace;color-scheme:dark}
 *{box-sizing:border-box;min-width:0}
@@ -29,7 +29,7 @@ button{cursor:pointer}
 .mono{font-family:var(--mono);font-feature-settings:"tnum"}
 .mut{color:var(--mut)}.pos{color:var(--em)}.neg{color:var(--neg)}
 
-#app{display:flex;flex-direction:column;height:100%;padding:env(safe-area-inset-top) env(safe-area-inset-right) env(safe-area-inset-bottom) env(safe-area-inset-left)}
+#app{display:flex;flex-direction:row;height:100%;padding:env(safe-area-inset-top) env(safe-area-inset-right) env(safe-area-inset-bottom) env(safe-area-inset-left)}
 @media (display-mode:standalone){#app{padding-top:calc(env(safe-area-inset-top,0px) + 18px)}}
 header{height:56px;flex:none;display:flex;align-items:center;gap:24px;padding:0 24px;border-bottom:1px solid var(--line)}
 .wm{display:flex;align-items:center;gap:10px;font-weight:600;font-size:15px;letter-spacing:-.01em}
@@ -49,6 +49,14 @@ header{height:56px;flex:none;display:flex;align-items:center;gap:24px;padding:0 
 .sres small{display:block;color:var(--mut);font-size:12px}
 
 main{flex:1;min-height:0;position:relative}
+.main2{flex:1;min-width:0;display:flex;flex-direction:column;position:relative}
+.rail{flex:none;width:60px;display:flex;flex-direction:column;align-items:center;padding:16px 0 22px;border-right:1px solid var(--line);background:linear-gradient(180deg,#0E1415,#0B0F10)}
+.rmark{height:24px;display:flex;align-items:center}
+.rline{flex:1;width:1px;margin:22px 0 18px;background:linear-gradient(180deg,var(--line2),rgba(0,200,150,.5) 70%,var(--line2))}
+.rname{writing-mode:vertical-rl;transform:rotate(180deg);font-size:12px;font-weight:600;letter-spacing:.42em;color:var(--tx)}
+.rsub{margin-top:16px;writing-mode:vertical-rl;transform:rotate(180deg);font-family:var(--mono);font-size:9.5px;letter-spacing:.14em;text-transform:uppercase;color:var(--mut)}
+@media (max-width:600px){.rail{width:44px}.rsub{display:none}}
+
 .page{position:absolute;inset:0;overflow-y:auto;-webkit-overflow-scrolling:touch;padding:28px 24px 48px}
 .wrap{max-width:1040px;margin:0 auto}
 .h{display:flex;align-items:baseline;gap:12px;margin:0 0 6px}
@@ -352,15 +360,22 @@ tr.c{cursor:pointer}tr.c:hover{background:rgba(174,187,183,.04)}
 </head>
 <body>
 <div id="app">
+  <aside class="rail" aria-label="Meridian">
+    <div class="rmark"><svg aria-hidden="true" width="26" height="26" viewBox="0 0 32 32"><circle cx="16" cy="16" r="12.5" fill="none" stroke="#ECF1EF" stroke-width="1.6"/><path d="M16 3.5v25" stroke="#ECF1EF" stroke-width="1.6"/><path d="M16 3.5c-5.5 3.5-5.5 21.5 0 25" fill="none" stroke="#ECF1EF" stroke-width="1.2" opacity=".55"/><circle cx="16" cy="11" r="3" fill="#00C896"/></svg></div>
+    <div class="rline"></div>
+    <div class="rname">MERIDIAN</div>
+    <div class="rsub">Form 4 · AI</div>
+  </aside>
+  <div class="main2">
   <header>
-    <div class="wm"><svg aria-hidden="true" width="24" height="24" viewBox="0 0 32 32"><path d="M7 22 13 15l4.5 3.5L24 10" fill="none" stroke="#ECF1EF" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/><circle cx="24" cy="10" r="3.4" fill="#00C896"/></svg><span>Insider</span></div>
     <nav class="tabs" id="tabs" aria-label="Sections"></nav>
     <div class="fx"></div>
     <div class="upd" id="upd"></div>
     <div class="search"><input id="q" type="search" placeholder="Search" autocomplete="off" spellcheck="false" aria-label="Search company, ticker or insider"><div class="sres" id="sres" hidden></div></div>
   </header>
   <main id="view"></main>
+  </div>
 </div>
-<script src="app.js?v=13"></script>
+<script src="app.js?v=14"></script>
 </body>
 </html>

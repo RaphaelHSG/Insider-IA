@@ -1,5 +1,5 @@
 "use strict";
-/* Insider: two views (Map, Signals) and one detail panel. All data comes from the pipeline in data/. */
+/* Meridian: two views (Map, Signals) and one detail panel. All data comes from the pipeline in data/. */
 const S = { ev: [], st: null, mk: null, view: "map", nf: "all" };
 const $ = (s, r = document) => r.querySelector(s);
 const $$ = (s, r = document) => [...r.querySelectorAll(s)];

@@ -1,6 +1,6 @@
 {
-  "name": "Insider",
-  "short_name": "Insider",
+  "name": "Meridian",
+  "short_name": "Meridian",
   "description": "Insider buying in US small caps, scored by AI",
   "start_url": "./",
   "scope": "./",
