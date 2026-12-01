@@ -339,8 +339,7 @@ async function openChart(t) {
   el.innerHTML = `<div class="chd"><div><b>${esc(c.ticker)}</b><span>${esc(cname(c.issuer))}</span></div><div class="chq" id="chq"></div>
     <div class="seg chtf">${[["3M", 63], ["6M", 126], ["1Y", 252]].map(([l, n]) => `<button data-n="${n}" aria-pressed="${n === 63}">${l}</button>`).join("")}</div>
     <button class="x chx" aria-label="Close chart">${X}</button></div>
-    <div class="chb" id="chb"><div class="chm">Loading prices…</div></div>
-    <div class="chl"><span><i class="buy"></i>Insider buy</span><span><i class="avg"></i>Insiders' average price</span><span><i class="win"></i>21 days after the report (the horizon the AI is judged on)</span><span>Daily candles</span></div>`;
+    <div class="chb" id="chb"><div class="chm">Loading prices…</div></div>`;
   $("#view").appendChild(el);
   const close = () => { el.classList.add("out"); setTimeout(() => el.remove(), 180); };
   $(".chx", el).onclick = close;
@@ -361,11 +360,11 @@ async function openChart(t) {
 function drawChart(el, c, d) {
   const box = $("#chb", el), W = box.clientWidth, H = box.clientHeight;
   if (W < 50 || H < 50) return;
-  const padL = 8, padR = 58, padT = 16, volH = Math.round(H * 0.14), padB = 26, plotH = H - padT - padB - volH - 10;
+  const padL = 8, padR = 58, padT = 16, volH = 0, padB = 26, plotH = H - padT - padB;
   const lo = Math.min(...d.map((r) => r[3])), hi = Math.max(...d.map((r) => r[2]));
   const buys = c.events.filter((e) => e.trade_last || e.filing_date);
   const avg = buys.length ? buys.reduce((s, e) => s + (e.avg_price || 0) * (e.value || 0), 0) / Math.max(1, buys.reduce((s, e) => s + (e.avg_price ? e.value || 0 : 0), 0)) : null;
-  const ymin = Math.min(lo, avg || lo) * 0.985, ymax = Math.max(hi, avg || hi) * 1.015;
+  const ymin = lo * 0.985, ymax = hi * 1.015;
   const step = (W - padL - padR) / d.length, cw = Math.max(1.5, Math.min(9, step * 0.62));
   const X_ = (i) => padL + step * (i + 0.5), Y = (v) => padT + (1 - (v - ymin) / (ymax - ymin)) * plotH;
   const vmax = Math.max(1, ...d.map((r) => r[5])), vY = H - padB, VH = (v) => (v / vmax) * volH;
@@ -382,14 +381,13 @@ function drawChart(el, c, d) {
   const lastF = c.last.filing_date, wi = near(lastF);
   const win = wi == null ? "" : `<rect class="win" x="${f1(X_(wi) + step / 2)}" y="${padT}" width="${f1(Math.min(21, d.length - wi - 1) * step + (d.length - wi - 1 < 21 ? step / 2 : 0))}" height="${vY - padT}"/>`;
   const candles = d.map((r, i) => { const [, o, h, l, cl, v] = r, up = cl >= o, x = X_(i);
-    return `<g class="${up ? "up" : "dn"}"><line x1="${f1(x)}" x2="${f1(x)}" y1="${f1(Y(h))}" y2="${f1(Y(l))}"/><rect x="${f1(x - cw / 2)}" y="${f1(Y(Math.max(o, cl)))}" width="${f1(cw)}" height="${f1(Math.max(1, Math.abs(Y(o) - Y(cl))))}"/>
-      <rect class="vol" x="${f1(x - cw / 2)}" y="${f1(vY - VH(v))}" width="${f1(cw)}" height="${f1(VH(v))}"/></g>`; }).join("");
+    return `<g class="${up ? "up" : "dn"}"><line x1="${f1(x)}" x2="${f1(x)}" y1="${f1(Y(h))}" y2="${f1(Y(l))}"/><rect x="${f1(x - cw / 2)}" y="${f1(Y(Math.max(o, cl)))}" width="${f1(cw)}" height="${f1(Math.max(1, Math.abs(Y(o) - Y(cl))))}"/></g>`; }).join("");
   const marks = buys.map((e) => { const i = near(e.trade_last || e.filing_date); if (i == null) return ""; const x = X_(i), y = Y(d[i][3]) + 10;
     return `<g class="buy"><line x1="${f1(x)}" x2="${f1(x)}" y1="${padT}" y2="${vY}"/><path d="M${f1(x)} ${f1(y)}l5 8h-10z"/></g>`; }).join("");
   const avgL = avg ? `<line class="avg" x1="${padL}" x2="${W - padR}" y1="${f1(Y(avg))}" y2="${f1(Y(avg))}"/><text class="avgt" x="${W - padR + 8}" y="${f1(Y(avg) + 4)}">${avg.toFixed(2)}</text>` : "";
   const last = d[d.length - 1], first = d[0], ch = last[4] / first[4] - 1;
   $("#chq", el).innerHTML = `<b>$${last[4].toFixed(2)}</b><span class="${cls(ch)}">${pct(ch)} over the period</span>`;
-  box.innerHTML = `<svg width="${W}" height="${H}" viewBox="0 0 ${W} ${H}">${grid}${xl}${win}${avgL}<g class="cd">${candles}</g>${marks}
+  box.innerHTML = `<svg width="${W}" height="${H}" viewBox="0 0 ${W} ${H}">${grid}${xl}<g class="cd">${candles}</g>
     <line class="cx" id="cxv" y1="${padT}" y2="${vY}" style="display:none"/><line class="cx" id="cxh" x1="${padL}" x2="${W - padR}" style="display:none"/></svg><div class="cht" id="cht" hidden></div>`;
   const svg = $("svg", box), tip = $("#cht", box), cv = $("#cxv", box), chz = $("#cxh", box);
   const move = (ev) => {
@@ -399,7 +397,7 @@ function drawChart(el, c, d) {
     chz.setAttribute("y1", Y(cl)); chz.setAttribute("y2", Y(cl)); chz.style.display = "";
     const b = buys.filter((e) => near(e.trade_last || e.filing_date) === i);
     tip.hidden = false;
-    tip.innerHTML = `<b>${fdate(dt)}</b><span>O ${o.toFixed(2)} · H ${h.toFixed(2)} · L ${l.toFixed(2)} · C ${cl.toFixed(2)}</span><span>Vol ${(v / 1e3).toFixed(0)}k</span>${b.map((e) => `<em>Buy ${money(e.value)} · ${esc(title(e.owners.map((w) => w.name).join(", ")))}</em>`).join("")}`;
+    tip.innerHTML = `<b>${fdate(dt)}</b><span>O ${o.toFixed(2)} · H ${h.toFixed(2)} · L ${l.toFixed(2)} · C ${cl.toFixed(2)}</span><span>Vol ${(v / 1e3).toFixed(0)}k</span>`;
     tip.style.left = Math.min(xx + 12, W - 250) + "px"; tip.style.top = "12px";
   };
   svg.onpointermove = move; svg.onpointerdown = move;
@@ -536,7 +534,7 @@ function vSignals() {
   const sect_ = (title_, sub, rs, empty) => `<section class="blk2"><header><h3>${title_}</h3><span>${sub}</span><span class="ct">${rs.length}</span></header>
     ${rs.length ? `<div class="rows">${rs.map(row).join("")}</div>` : `<div class="empty"><i></i>${empty}</div>`}</section>`;
   $("#view").innerHTML = `<div class="page sig"><div class="sbar"><div class="sbi">
-      <div class="sbl"><svg aria-hidden="true" width="22" height="22" viewBox="0 0 32 32"><circle cx="16" cy="16" r="12.5" fill="none" stroke="#ECF1EF" stroke-width="1.6"/><path d="M16 3.5v25" stroke="#ECF1EF" stroke-width="1.6"/><path d="M16 3.5c-5.5 3.5-5.5 21.5 0 25" fill="none" stroke="#ECF1EF" stroke-width="1.2" opacity=".55"/><circle cx="16" cy="11" r="3" fill="#00C896"/></svg><b>MERIDIAN</b><span>Signals</span></div>
+      <div class="sbl"><span class="sbt">Signals</span><span>Last 30 days</span></div><div class="sbl" hidden><svg aria-hidden="true" width="22" height="22" viewBox="0 0 32 32"><circle cx="16" cy="16" r="12.5" fill="none" stroke="#ECF1EF" stroke-width="1.6"/><path d="M16 3.5v25" stroke="#ECF1EF" stroke-width="1.6"/><path d="M16 3.5c-5.5 3.5-5.5 21.5 0 25" fill="none" stroke="#ECF1EF" stroke-width="1.2" opacity=".55"/><circle cx="16" cy="11" r="3" fill="#00C896"/></svg><b>MERIDIAN</b><span>Signals</span></div>
       <div class="sbr"><div><span>Scored, 30 days</span><b>${rows.length}</b></div><div class="${pass.length ? "hot" : ""}"><span>Pass 65+</span><b>${pass.length}</b></div>
         <div><span>Close, 55 to 64</span><b>${close.length}</b></div><div><span>Closest</span><b>${lead ? esc(lead.c.ticker) + " " + lead.best.ai.score : "–"}</b></div></div></div></div>
     <div class="wrap">
