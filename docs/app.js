@@ -111,8 +111,10 @@ function vMap() {
   const F = { all: () => true, pass: (c) => (c.best?.ai.score ?? 0) >= 65, close: (c) => { const v = c.best?.ai.score ?? 0; return v >= 55 && v < 65; } };
   const cos = all.filter(F[S.nf] || F.all);
   const placed = cos.filter((c) => c.last.hq), missing = cos.length - placed.length;
-  $("#view").innerHTML = `<div class="net" id="net"><svg id="msvg"><g id="world"></g><g id="dots"></g></svg>
-    <div class="cap"><b>${many(cos.length, "company", "companies")}</b> with insider buying in the last 60 days</div>
+  // the ten closest to the 65 threshold (plus everything already above it) get a label on the map
+  const top = new Set(all.filter((c) => c.best).sort((a, b) => b.best.ai.score - a.best.ai.score).filter((c, i) => c.best.ai.score >= 65 || i < 10).map((c) => c.ticker));
+  $("#view").innerHTML = `<div class="net" id="net"><div class="layer" id="layer"><svg id="msvg"><g id="world"></g><g id="dots"></g></svg></div>
+    <div class="cap"><b>${many(cos.length, "company", "companies")}</b> with insider buying in the last 60 days. Labeled: the 10 closest to a signal.</div>
     <div class="nfil seg">${[["all", "All", all.length], ["pass", "AI 65+", all.filter(F.pass).length], ["close", "Close, 55 to 64", all.filter(F.close).length]].map(([k, l, n]) => `<button data-nf="${k}" aria-pressed="${S.nf === k}">${l}<span>${n}</span></button>`).join("")}</div>
     <div class="legend"><span><i style="background:${EM}"></i>AI 65+, passes</span><span><i style="background:#ECF1EF"></i>55 to 64, close</span><span><i style="border:1.3px solid #6E7F7B"></i>Below 55</span><span>Size = amount bought</span>${missing ? `<span>${missing} not on the map (no address)</span>` : ""}</div>
     <div class="zoom"><button id="zi" aria-label="Zoom in">+</button><button id="zo" aria-label="Zoom out">−</button><button id="zf" aria-label="Fit">⤢</button></div></div>`;
@@ -120,56 +122,104 @@ function vMap() {
   loadStates().then((d) => {
     if (S.view !== "map" || !$("#world")) return;
     $("#world").innerHTML = `<path class="land" d="${d}"/>`;
-    // dots: projected HQ, colocated companies spread on a small circle
     const pts = placed.map((c) => { const [x, y] = proj(c.last.hq.lon, c.last.hq.lat); return { c, x, y }; });
     const groups = {};
     pts.forEach((p) => (groups[Math.round(p.x / 6) + ":" + Math.round(p.y / 6)] ||= []).push(p));
     Object.values(groups).forEach((g) => { if (g.length > 1) g.forEach((p, i) => { const a = (i / g.length) * 2 * Math.PI; p.x += Math.cos(a) * 5; p.y += Math.sin(a) * 5; }); });
     const vmax = Math.max(1, ...pts.map((p) => p.c.value));
-    pts.forEach((p) => { p.r = 4 + 10 * Math.sqrt(p.c.value / vmax); p.s = p.c.best?.ai.score ?? null; });
-    pts.sort((a, b) => (a.s ?? 0) - (b.s ?? 0));
+    pts.forEach((p) => { p.r = 4 + 10 * Math.sqrt(p.c.value / vmax); p.s = p.c.best?.ai.score ?? null; p.top = top.has(p.c.ticker); });
+    pts.sort((a, b) => (a.top - b.top) || ((a.s ?? 0) - (b.s ?? 0)));
     S.pts = pts;
-    $("#dots").innerHTML = pts.map((p, i) => { const t = p.s == null ? "n" : p.s >= 65 ? "s" : p.s >= 55 ? "c" : "w";
-      return `<g class="dot ${t}" data-i="${i}" data-t="${esc(p.c.ticker)}"><circle class="hit" r="${f1(p.r + 8)}"/><circle class="b" r="${f1(p.r)}"/><text y="${f1(-p.r - 5)}" text-anchor="middle">${esc(p.c.ticker)}</text></g>`; }).join("");
+    $("#dots").innerHTML = pts.map((p, i) => {
+      const t = p.s == null ? "n" : p.s >= 65 ? "s" : p.s >= 55 ? "c" : "w";
+      const lab = p.top ? (() => { const txt = `${p.c.ticker} ${p.s}`, w = txt.length * 6.7 + 14; p.w = w; return `<g class="pill" transform="translate(${f1(p.r + 4)} ${f1(-p.r - 15)})"><rect width="${f1(w)}" height="19" rx="5"/><text x="7" y="13"><tspan class="tk">${esc(p.c.ticker)}</tspan> <tspan class="sv">${p.s}</tspan></text></g>`; })()
+        : `<text class="lb" y="${f1(-p.r - 5)}" text-anchor="middle">${esc(p.c.ticker)}</text>`;
+      return `<g class="dot ${t}${p.top ? " top" : ""}" data-i="${i}" data-t="${esc(p.c.ticker)}"><circle class="hit" r="${f1(p.r + 8)}"/><circle class="b" r="${f1(p.r)}"/>${lab}</g>`;
+    }).join("");
     mapInteract();
+    $("#net").classList.add("ready");
     if (S.focus) { const t = S.focus; S.focus = null; selectDot(t); }
   });
 }
+/* Smooth pan/zoom: during a gesture only a CSS transform on one GPU layer changes; the SVG is re-laid out
+   once the gesture settles, so dots and strokes stay crisp at any zoom. */
 function mapInteract() {
-  const net = $("#net"), world = $("#world"), T = (S.T = { k: 1, x: 0, y: 0 });
+  const net = $("#net"), layer = $("#layer"), world = $("#world");
+  const T = (S.T = { k: 1, x: 0, y: 0 }), R = { k: 1, x: 0, y: 0 };
   const B = { x0: 0, x1: 960, y0: 30, y1: 500 };
-  const place = () => { $$("#dots .dot").forEach((el) => { const p = S.pts[+el.dataset.i]; el.setAttribute("transform", `translate(${f1(p.x * T.k + T.x)} ${f1(p.y * T.k + T.y)})`); }); net.classList.toggle("zin", T.k > S.kfit * 1.6); };
+  let raf = 0, settle = 0, busy = false;
   const clampPan = () => { const W = net.clientWidth, H = net.clientHeight, m = 140;
     T.x = Math.min(W - m - B.x0 * T.k, Math.max(m - B.x1 * T.k, T.x)); T.y = Math.min(H - m - B.y0 * T.k, Math.max(m - B.y1 * T.k, T.y)); };
-  const apply = () => { clampPan(); world.setAttribute("transform", `translate(${f1(T.x)} ${f1(T.y)}) scale(${T.k.toFixed(4)})`); place(); };
-  S.apply = apply;
-  const fit = () => {
-    const W = net.clientWidth, H = net.clientHeight, top = 70, bot = 60;
-    T.k = Math.min((W - 40) / (B.x1 - B.x0), (H - top - bot) / (B.y1 - B.y0)); T.x = (W - (B.x1 - B.x0) * T.k) / 2 - B.x0 * T.k; T.y = top + (H - top - bot - (B.y1 - B.y0) * T.k) / 2 - B.y0 * T.k;
-    S.kfit = T.k; S.kmin = T.k * 0.9; S.kmax = T.k * 8; apply();
+  const commit = () => {
+    world.setAttribute("transform", `translate(${f1(T.x)} ${f1(T.y)}) scale(${T.k.toFixed(4)})`);
+    for (const el of $("#dots").children) { const p = S.pts[+el.dataset.i]; el.setAttribute("transform", `translate(${f1(p.x * T.k + T.x)} ${f1(p.y * T.k + T.y)})`); }
+    placePills();
+    Object.assign(R, T); layer.style.transform = ""; net.classList.toggle("zin", T.k > S.kfit * 1.6);
   };
-  const zoomAt = (f, cx, cy) => { const k = Math.max(S.kmin, Math.min(S.kmax, T.k * f)); T.x = cx - ((cx - T.x) * k) / T.k; T.y = cy - ((cy - T.y) * k) / T.k; T.k = k; apply(); };
-  const anim = (to) => { const from = { ...T }, t0 = performance.now(); const step = (t) => { const a = Math.min(1, (t - t0) / 380), e = 1 - Math.pow(1 - a, 3); T.k = from.k + (to.k - from.k) * e; T.x = from.x + (to.x - from.x) * e; T.y = from.y + (to.y - from.y) * e; apply(); if (a < 1) requestAnimationFrame(step); }; requestAnimationFrame(step); };
+  // greedy label placement: try the four corners around each labeled dot, best scores first
+  const placePills = () => {
+    const boxes = [];
+    S.pts.filter((p) => p.top).sort((a, b) => (b.s ?? 0) - (a.s ?? 0)).forEach((p) => {
+      const X = p.x * T.k + T.x, Y = p.y * T.k + T.y, w = p.w, h = 19, r = p.r;
+      const c = [[r + 4, -r - 15], [r + 4, r - 4], [-r - 4 - w, -r - 15], [-r - 4 - w, r - 4], [-w / 2, -r - 24], [-w / 2, r + 4]];
+      const hit = (dx, dy) => boxes.some((b) => X + dx < b[2] && X + dx + w > b[0] && Y + dy < b[3] && Y + dy + h > b[1]);
+      const [dx, dy] = c.find(([a, b]) => !hit(a, b)) || c[0];
+      boxes.push([X + dx - 2, Y + dy - 2, X + dx + w + 2, Y + dy + h + 2]);
+      p.el ||= $(`#dots .dot[data-i="${S.pts.indexOf(p)}"] .pill`);
+      p.el?.setAttribute("transform", `translate(${f1(dx)} ${f1(dy)})`);
+    });
+  };
+  const live = () => { const s = T.k / R.k; layer.style.transform = `translate3d(${(T.x - R.x * s).toFixed(2)}px,${(T.y - R.y * s).toFixed(2)}px,0) scale(${s.toFixed(5)})`; };
+  const frame = () => { raf = 0; clampPan(); live(); clearTimeout(settle); if (!busy) settle = setTimeout(commit, 160); };
+  const update = () => { if (!raf) raf = requestAnimationFrame(frame); };
+  S.apply = () => { clampPan(); commit(); };
+  const fitT = () => { const W = net.clientWidth, H = net.clientHeight, top = 80, bot = 60, k = Math.min((W - 40) / (B.x1 - B.x0), (H - top - bot) / (B.y1 - B.y0));
+    return { k, x: (W - (B.x1 - B.x0) * k) / 2 - B.x0 * k, y: top + (H - top - bot - (B.y1 - B.y0) * k) / 2 - B.y0 * k }; };
+  const fit = () => { const f = fitT(); S.kfit = f.k; S.kmin = f.k * 0.9; S.kmax = f.k * 8; Object.assign(T, f); S.apply(); };
+  const zoomAt = (f, cx, cy) => { const k = Math.max(S.kmin, Math.min(S.kmax, T.k * f)); T.x = cx - ((cx - T.x) * k) / T.k; T.y = cy - ((cy - T.y) * k) / T.k; T.k = k; };
+  let animId = 0;
+  const anim = (to, ms = 520) => {
+    cancelAnimationFrame(animId); busy = true;
+    const from = { ...T }, t0 = performance.now();
+    const step = (t) => { const a = Math.min(1, (t - t0) / ms), e = a < 0.5 ? 4 * a * a * a : 1 - Math.pow(-2 * a + 2, 3) / 2;
+      T.k = from.k * Math.pow(to.k / from.k, e); T.x = from.x + (to.x - from.x) * e; T.y = from.y + (to.y - from.y) * e; clampPan(); live();
+      if (a < 1) animId = requestAnimationFrame(step); else { busy = false; commit(); } };
+    animId = requestAnimationFrame(step);
+  };
   S.anim = anim;
   fit();
-  const zc = (f) => { const W = net.clientWidth, H = net.clientHeight, k = Math.max(S.kmin, Math.min(S.kmax, T.k * f)); anim({ k, x: W / 2 - ((W / 2 - T.x) * k) / T.k, y: H / 2 - ((H / 2 - T.y) * k) / T.k }); };
-  $("#zi").onclick = () => zc(1.6);
-  $("#zo").onclick = () => zc(1 / 1.6);
-  $("#zf").onclick = () => { const c = { ...T }; fit(); const to = { ...T }; Object.assign(T, c); anim(to); };
-  net.addEventListener("wheel", (e) => { e.preventDefault(); const r = net.getBoundingClientRect(); zoomAt(Math.exp(-e.deltaY * 0.0015), e.clientX - r.left, e.clientY - r.top); }, { passive: false });
+  const zc = (f) => { const W = net.clientWidth, H = net.clientHeight, k = Math.max(S.kmin, Math.min(S.kmax, T.k * f)); anim({ k, x: W / 2 - ((W / 2 - T.x) * k) / T.k, y: H / 2 - ((H / 2 - T.y) * k) / T.k }, 380); };
+  $("#zi").onclick = () => zc(1.8);
+  $("#zo").onclick = () => zc(1 / 1.8);
+  $("#zf").onclick = () => { const f = fitT(); anim(f); };
+  net.addEventListener("wheel", (e) => { e.preventDefault(); const r = net.getBoundingClientRect(); zoomAt(Math.exp(-e.deltaY * 0.002), e.clientX - r.left, e.clientY - r.top); update(); }, { passive: false });
   const ptr = new Map(); let last = null, moved = 0, pinch = null;
-  net.addEventListener("pointerdown", (e) => { $(".tip", net)?.remove(); if (e.target.closest(".zoom,.nfil,.panel")) return; ptr.set(e.pointerId, [e.clientX, e.clientY]); last = [e.clientX, e.clientY]; moved = 0; if (ptr.size === 2) { const [a, b] = [...ptr.values()]; pinch = { d: Math.hypot(a[0] - b[0], a[1] - b[1]), k: T.k }; } });
+  net.addEventListener("pointerdown", (e) => {
+    $(".tip", net)?.remove(); if (e.target.closest(".zoom,.nfil,.panel")) return;
+    cancelAnimationFrame(animId); busy = true; net.setPointerCapture?.(e.pointerId);
+    ptr.set(e.pointerId, [e.clientX, e.clientY]); last = [e.clientX, e.clientY]; moved = 0;
+    if (ptr.size === 2) { const [a, b] = [...ptr.values()]; pinch = { d: Math.hypot(a[0] - b[0], a[1] - b[1]), k: T.k, m: [(a[0] + b[0]) / 2, (a[1] + b[1]) / 2] }; }
+  });
   net.addEventListener("pointermove", (e) => {
     if (!ptr.has(e.pointerId)) return hover(e);
     ptr.set(e.pointerId, [e.clientX, e.clientY]);
-    if (ptr.size === 2 && pinch) { const [a, b] = [...ptr.values()], r = net.getBoundingClientRect(); zoomAt((pinch.k * Math.hypot(a[0] - b[0], a[1] - b[1])) / pinch.d / T.k, (a[0] + b[0]) / 2 - r.left, (a[1] + b[1]) / 2 - r.top); moved += 10; return; }
+    const r = net.getBoundingClientRect();
+    if (ptr.size === 2 && pinch) {
+      const [a, b] = [...ptr.values()], m = [(a[0] + b[0]) / 2, (a[1] + b[1]) / 2];
+      T.x += m[0] - pinch.m[0]; T.y += m[1] - pinch.m[1]; pinch.m = m;
+      zoomAt((pinch.k * Math.hypot(a[0] - b[0], a[1] - b[1])) / pinch.d / T.k, m[0] - r.left, m[1] - r.top); moved += 10; update(); return;
+    }
     const dx = e.clientX - last[0], dy = e.clientY - last[1]; moved += Math.abs(dx) + Math.abs(dy); last = [e.clientX, e.clientY];
-    if (moved > 5) { net.classList.add("drag"); T.x += dx; T.y += dy; apply(); }
+    if (moved > 5) { net.classList.add("drag"); T.x += dx; T.y += dy; update(); }
   });
   const up = (e) => {
     if (!ptr.has(e.pointerId)) return;
-    ptr.delete(e.pointerId); if (ptr.size < 2) pinch = null; net.classList.remove("drag");
-    if (moved <= 5 && e.type === "pointerup" && !ptr.size) { const el = document.elementFromPoint(e.clientX, e.clientY)?.closest(".dot"); if (el) selectDot(el.dataset.t); else { clearSel(); closePanel(); } }
+    ptr.delete(e.pointerId); if (ptr.size < 2) pinch = null;
+    if (ptr.size === 1) last = [...ptr.values()][0];
+    if (ptr.size) return;
+    net.classList.remove("drag"); busy = false;
+    if (moved > 5) { clearTimeout(settle); settle = setTimeout(commit, 60); return; }
+    if (e.type === "pointerup") { const el = document.elementFromPoint(e.clientX, e.clientY)?.closest(".dot"); if (el) selectDot(el.dataset.t); else { clearSel(); closePanel(); } }
   };
   net.addEventListener("pointerup", up); net.addEventListener("pointercancel", up);
   let tip = null;
@@ -189,8 +239,8 @@ function selectDot(t) {
   const el = $(`#dots .dot[data-t="${CSS.escape(t)}"]`);
   if (!el) { openCompany(t); return; }
   clearSel(); el.classList.add("sel"); $("#net").classList.add("focus");
-  const p = S.pts[+el.dataset.i], net = $("#net"), W = net.clientWidth, H = net.clientHeight, wide = W > 900, T = S.T;
-  const k = Math.max(T.k, S.kfit * 1.8);
+  const p = S.pts[+el.dataset.i], net = $("#net"), W = net.clientWidth, H = net.clientHeight, wide = W - 420 >= 300, T = S.T;
+  const k = Math.max(T.k, S.kfit * 2);
   S.anim({ k, x: (wide ? (W - 420) / 2 : W / 2) - p.x * k, y: (wide ? H / 2 : H * 0.3) - p.y * k });
   openCompany(t, true);
 }
@@ -234,6 +284,69 @@ function openInsider(n, inMap) {
 }
 
 /* ---------- Signals ---------- */
+// Radar: the 65 threshold is the core; every scored company of the last 30 days orbits it at a distance equal to its gap to 65.
+function radar(rows) {
+  const W = 600, H = 600, cx = 300, cy = 300, R0 = 56, R1 = 250, LO = 40;
+  const rad = (s) => (s >= 65 ? R0 * 0.55 : R0 + Math.pow((65 - Math.max(LO, s)) / (65 - LO), 0.72) * (R1 - R0));
+  const by = {};
+  rows.forEach((r) => (by[r.c.sector] ||= []).push(r));
+  const secs = Object.entries(by).sort((a, b) => b[1].length - a[1].length);
+  const gap = 0.07, top0 = 0.3, tot = 2 * Math.PI - gap * (secs.length - 1) - top0;
+  let a0 = -Math.PI / 2 + top0 / 2;
+  const vmax = Math.max(1, ...rows.map((r) => r.value));
+  const nodes = [], arcs = [];
+  const raw = secs.map(([, rs]) => Math.max(0.16, (rs.length / rows.length) * tot)), fitk = tot / raw.reduce((a, b) => a + b, 0);
+  secs.forEach(([name, rs], si) => {
+    const span = raw[si] * fitk;
+    rs.sort((a, b) => b.best.ai.score - a.best.ai.score).forEach((r, i) => {
+      const a = a0 + span * ((i + 0.5) / rs.length) + (i % 2 ? 0.02 : -0.02);
+      const d = rad(r.best.ai.score) + (i % 3) * 4;
+      nodes.push({ r, a, x: cx + Math.cos(a) * d, y: cy + Math.sin(a) * d, s: 3 + 8 * Math.sqrt(r.value / vmax) });
+    });
+    arcs.push({ name, a: a0, b: a0 + span });
+    a0 += span + gap;
+  });
+  const N = {}; nodes.forEach((n) => (N[n.r.c.ticker] = n));
+  // companies sharing an insider are linked through the core, like a routing diagram
+  const links = [];
+  Object.values(S.ins).forEach((ts) => { const p = ts.filter((t) => N[t]); for (let i = 0; i < p.length; i++) for (let j = i + 1; j < p.length; j++) links.push([N[p[i]], N[p[j]]]); });
+  const top = new Set(rows.slice(0, 10).map((r) => r.c.ticker));
+  const arcP = (r, a, b) => `M${f1(cx + Math.cos(a) * r)} ${f1(cy + Math.sin(a) * r)}A${r} ${r} 0 ${b - a > Math.PI ? 1 : 0} 1 ${f1(cx + Math.cos(b) * r)} ${f1(cy + Math.sin(b) * r)}`;
+  const rings = [60, 55, 50, 45].map((s) => `<circle class="rg${s === 55 ? " k" : ""}" cx="${cx}" cy="${cy}" r="${f1(rad(s))}"/><text class="rl" x="${cx}" y="${f1(cy - rad(s) + 3.5)}" text-anchor="middle">${s}</text>`).join("");
+  const sects = arcs.map((s) => { const m = (s.a + s.b) / 2, lx = cx + Math.cos(m) * (R1 + 18), ly = cy + Math.sin(m) * (R1 + 18), c = Math.cos(m);
+    return `<path class="sa" d="${arcP(R1 + 6, s.a + 0.01, s.b - 0.01)}"/>${s.b - s.a > 0.3 ? `<text class="sl" x="${f1(lx)}" y="${f1(ly + 4)}" text-anchor="${c > 0.3 ? "start" : c < -0.3 ? "end" : "middle"}">${esc(s.name)}</text>` : ""}`; }).join("");
+  const spokes = nodes.map((n) => `<line class="sp${top.has(n.r.c.ticker) ? " t" : ""}" data-t="${esc(n.r.c.ticker)}" x1="${f1(cx + Math.cos(n.a) * R0)}" y1="${f1(cy + Math.sin(n.a) * R0)}" x2="${f1(n.x)}" y2="${f1(n.y)}"/>`).join("");
+  const lk = links.map(([p, q]) => `<path class="lk" d="M${f1(p.x)} ${f1(p.y)}Q${f1((p.x + q.x) / 2 * 0.5 + cx * 0.5)} ${f1((p.y + q.y) / 2 * 0.5 + cy * 0.5)} ${f1(q.x)} ${f1(q.y)}"/>`).join("");
+  const lbl = radarLabels(nodes.filter((n) => top.has(n.r.c.ticker)), nodes, cx, cy, R0);
+  const nd = nodes.sort((a, b) => top.has(a.r.c.ticker) - top.has(b.r.c.ticker)).map((n, i) => {
+    const v = n.r.best.ai.score, t = v >= 65 ? "s" : v >= 55 ? "c" : "w", lab = top.has(n.r.c.ticker), right = Math.cos(n.a) >= -0.15;
+    return `<g class="rn ${t}${lab ? " top" : ""}" data-co="${esc(n.r.c.ticker)}" transform="translate(${f1(n.x)} ${f1(n.y)})" style="--d:${(i * 18) % 900}ms">
+      <circle class="h" r="${f1(n.s + 9)}"/><circle class="o" r="${f1(n.s)}"/>${lab ? `<text x="${f1(lbl.get(n).x)}" y="${f1(lbl.get(n).y)}" text-anchor="${lbl.get(n).anchor}"><tspan class="tk">${esc(n.r.c.ticker)}</tspan> <tspan class="sv">${v}</tspan></text>` : ""}</g>`;
+  }).join("");
+  return `<svg class="radar" viewBox="-40 -10 ${W + 80} ${H + 20}" role="img" aria-label="Signals radar">
+    <defs><radialGradient id="core"><stop offset="0" stop-color="${EM}" stop-opacity=".32"/><stop offset="1" stop-color="${EM}" stop-opacity="0"/></radialGradient></defs>
+    <circle cx="${cx}" cy="${cy}" r="${R1}" class="disc"/>${rings}${sects}
+    <g class="lks">${lk}</g><g class="sps">${spokes}</g>
+    <circle cx="${cx}" cy="${cy}" r="${R0 * 1.9}" fill="url(#core)"/>
+    <circle class="pulse" cx="${cx}" cy="${cy}" r="${R0}"/><circle class="core" cx="${cx}" cy="${cy}" r="${R0}"/>
+    <text class="c1" x="${cx}" y="${cy + 6}" text-anchor="middle">65</text><text class="c2" x="${cx}" y="${cy + 24}" text-anchor="middle">THRESHOLD</text>
+    <g class="nds">${nd}</g></svg>`;
+}
+function radarLabels(ns, all, cx, cy, R0) {
+  const out = new Map(), boxes = [[cx - R0 - 4, cy - R0 - 4, cx + R0 + 4, cy + R0 + 4]];
+  const dots = all.map((m) => [m.x - m.s - 1, m.y - m.s - 1, m.x + m.s + 1, m.y + m.s + 1]);
+  ns.sort((a, b) => b.r.best.ai.score - a.r.best.ai.score).forEach((n) => {
+    const w = (n.r.c.ticker.length + 3) * 6.7, h = 13, out_ = Math.cos(n.a) >= 0 ? 1 : -1;
+    const c = [];
+    [out_, -out_].forEach((side) => [0, -12, 12, -22, 22].forEach((dy) => c.push({ side, dy })));
+    const box = (o) => { const x0 = n.x + (o.side > 0 ? n.s + 5 : -n.s - 5 - w); return [x0, n.y + o.dy - 9, x0 + w, n.y + o.dy - 9 + h]; };
+    const hit = (b) => boxes.concat(dots).some((q) => b[0] < q[2] && b[2] > q[0] && b[1] < q[3] && b[3] > q[1]);
+    const o = c.find((o) => !hit(box(o))) || c[0];
+    boxes.push(box(o));
+    out.set(n, { x: o.side > 0 ? n.s + 5 : -n.s - 5, y: o.dy + 4, anchor: o.side > 0 ? "start" : "end" });
+  });
+  return out;
+}
 function vSignals() {
   const since = new Date(Date.now() - 30 * 864e5).toISOString().slice(0, 10);
   // one row per company: its best-scored buy in the last 30 days, with all its recent buys summed
@@ -241,26 +354,53 @@ function vSignals() {
     const rec = c.events.filter((e) => e.filing_date >= since), sc_ = rec.filter((e) => e.ai);
     if (!sc_.length) return null;
     const best = sc_.reduce((m, e) => (e.ai.score > m.ai.score ? e : m));
-    return { c, best, value: rec.reduce((t, e) => t + (e.value || 0), 0), last: rec[0].filing_date, people: new Set(rec.flatMap((e) => e.owners.map((o) => o.name))).size };
-  }).filter(Boolean).sort((a, b) => b.best.ai.score - a.best.ai.score || (b.last > a.last ? 1 : -1));
-  const pass = rows.filter((r) => r.best.ai.score >= 65), close = rows.filter((r) => r.best.ai.score >= 55 && r.best.ai.score < 65);
-  const st = S.st || {}, h21 = st.horizons?.["21"]?.n || 0;
-  const item = (r) => {
-    const o = r.best.outcome || {}, v = o.net21 ?? o.net5;
-    return `<button class="it" data-co="${esc(r.c.ticker)}">${sc(r.best)}
-      <div><div class="l1"><span class="t">${esc(r.c.ticker)}</span><span class="n">${esc(cname(r.c.issuer))}</span></div><div class="s">${many(r.people, "insider", "insiders")} buying · last report ${fdate(r.last)}</div></div>
-      <div class="v">${money(r.value)}</div><div class="o"><span class="${cls(v)}">${v == null ? "–" : pct(v)}</span><small>${o.net21 != null ? "after 21 days" : o.net5 != null ? "after 5 days" : "too early"}</small></div></button>`;
+    return { c, best, value: rec.reduce((t, e) => t + (e.value || 0), 0), last: rec[0].filing_date, n: rec.length, people: new Set(rec.flatMap((e) => e.owners.map((o) => o.name))).size };
+  }).filter(Boolean).sort((a, b) => b.best.ai.score - a.best.ai.score || b.value - a.value);
+  const pass = rows.filter((r) => r.best.ai.score >= 65), close = rows.filter((r) => r.best.ai.score >= 55 && r.best.ai.score < 65), rest = rows.filter((r) => r.best.ai.score < 55);
+  const st = S.st || {}, h21 = st.horizons?.["21"]?.n || 0, lead = rows[0];
+  const word = (n) => ["No", "One", "Two", "Three", "Four", "Five", "Six", "Seven", "Eight", "Nine"][n] || String(n);
+  let rank = 0;
+  const row = (r) => {
+    rank++;
+    const v = r.best.ai.score, g = 65 - v, w = Math.max(0, Math.min(1, (v - 40) / 30)), h = r.best.hq || r.c.last.hq;
+    return `<button class="rw ${v >= 65 ? "s" : v >= 55 ? "c" : "w"}" data-co="${esc(r.c.ticker)}">
+      <span class="rk">${String(rank).padStart(2, "0")}</span>
+      <span class="id"><span class="l1"><b>${esc(r.c.ticker)}</b><span>${esc(cname(r.c.issuer))}</span></span>
+        <span class="l2">${esc(r.c.sector)}${h?.city ? " · " + esc(h.city) + (h.state ? ", " + esc(h.state) : "") : ""} · ${many(r.people, "insider", "insiders")}</span></span>
+      <span class="amt">${money(r.value)}<small>${fdate(r.last)}</small></span>
+      <span class="gp"><span class="tr"><i style="width:${(w * 100).toFixed(1)}%"></i><em style="left:${((25 / 30) * 100).toFixed(1)}%"></em></span><small>${g <= 0 ? "passes" : g + " to go"}</small></span>
+      <span class="num">${v}</span></button>`;
   };
-  $("#view").innerHTML = `<div class="page"><div class="wrap">
-    <section class="grp"><div class="gh"><h2>Pass the criteria</h2><span class="tag pass">AI 65+</span><span class="cnt">${pass.length}</span></div>
-      <p class="lead">Buys the AI rates 65 or more. Each one also sends you a notification.</p>
-      ${pass.length ? `<div class="list">${pass.map(item).join("")}</div>` : '<div class="none">None in the last 30 days. You will get a notification as soon as one appears.</div>'}</section>
-    <section class="grp"><div class="gh"><h2>Close</h2><span class="tag">AI 55 to 64</span><span class="cnt">${close.length}</span></div>
-      <p class="lead">Interesting buys that fall just short. Worth watching: another insider buying the same stock often pushes the score up.</p>
-      ${close.length ? `<div class="list">${close.map(item).join("")}</div>` : '<div class="none">None in the last 30 days.</div>'}</section>
-    <p class="note">Last 30 days. Tap a buy for the AI's reasoning. “After 5 / 21 days” is the stock's return minus the Russell 2000 from the day after the report, net of costs.
-      AI track record: ${h21} of ~${(st.target_events || 3600).toLocaleString("en-US")} buys measured at 21 days, too early to trust the score blindly. Not financial advice.</p></div></div>`;
-  $$("[data-co]").forEach((b) => (b.onclick = () => openCompany(b.dataset.co)));
+  const sect_ = (title_, sub, rs, empty) => `<section class="blk2"><header><h3>${title_}</h3><span>${sub}</span><span class="ct">${rs.length}</span></header>
+    ${rs.length ? `<div class="rows">${rs.map(row).join("")}</div>` : `<div class="empty"><i></i>${empty}</div>`}</section>`;
+  $("#view").innerHTML = `<div class="page sig"><div class="wrap">
+    <section class="hero">
+      <div class="hl">
+        <div class="eb"><i></i>Live · last 30 days · ${many(rows.length, "company", "companies")} scored</div>
+        <h1>${word(pass.length)} ${pass.length === 1 ? "buy passes" : "buys pass"}.<br><span>${word(close.length)} ${close.length === 1 ? "is" : "are"} close.</span></h1>
+        <p>Every insider buy is scored by the AI. At 65 you get a notification and it is yours to act on. The closer a company sits to the core of the radar, the closer it is to that line.</p>
+        <div class="kp">
+          <div><span>Closest</span><b>${lead ? esc(lead.c.ticker) + " <em>" + lead.best.ai.score + "</em>" : "–"}</b></div>
+          <div><span>Close, 55 to 64</span><b>${close.length}</b></div>
+          <div><span>Measured at 21 days</span><b>${h21}</b></div>
+        </div>
+      </div>
+      <div class="rd">${rows.length ? radar(rows) : ""}<div class="rleg"><span><i class="s"></i>65+</span><span><i class="c"></i>55 to 64</span><span><i class="w"></i>Below 55</span><span><i class="l"></i>Shared insider</span></div></div>
+    </section>
+    ${sect_("Pass the criteria", "AI score 65 or more. Each one triggers a notification.", pass, "Nothing has crossed 65 yet. The first one will reach your phone within 20 minutes of the filing.")}
+    ${sect_("Close", "AI score 55 to 64. Another insider buying the same stock often pushes it over.", close, "Nothing in this range right now.")}
+    ${rest.length ? `<section class="blk2 more" hidden>${`<div class="rows">${rest.map(row).join("")}</div>`}</section><button class="showall">Show the ${rest.length} below 55</button>` : ""}
+    <p class="note">Scores come from Claude reading each Form 4 with the company's news and numbers. Results are tracked against the Russell 2000, net of costs: ${h21} of ~${(st.target_events || 3600).toLocaleString("en-US")} buys measured at 21 days so far, too early to trust the score blindly. Not financial advice.</p>
+  </div></div>`;
+  const sa = $(".showall"); if (sa) sa.onclick = () => { $(".blk2.more").hidden = false; sa.remove(); bind(); };
+  function bind() {
+    $$("[data-co]").forEach((b) => {
+      b.onclick = () => openCompany(b.dataset.co);
+      b.onpointerenter = () => $$(`[data-co="${CSS.escape(b.dataset.co)}"], .sp[data-t="${CSS.escape(b.dataset.co)}"]`).forEach((x) => x.classList.add("hi"));
+      b.onpointerleave = () => $$(".hi").forEach((x) => x.classList.remove("hi"));
+    });
+  }
+  bind();
 }
 
 if ("serviceWorker" in navigator) navigator.serviceWorker.register("sw.js").catch(() => {});
