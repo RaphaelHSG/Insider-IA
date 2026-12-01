@@ -531,7 +531,7 @@ function vSignals() {
       <span class="gp"><span class="tr"><i style="width:${(w * 100).toFixed(1)}%"></i><em style="left:${((25 / 30) * 100).toFixed(1)}%"></em></span><small>${g <= 0 ? "passes" : g + " to go"}</small></span>
       <span class="num">${v}</span></button>`;
   };
-  const sect_ = (title_, sub, rs, empty) => `<section class="blk2"><header><h3>${title_}</h3><span>${sub}</span><span class="ct">${rs.length}</span></header>
+  const sect_ = (title_, sub, rs, empty, k = "") => `<section class="blk2 ${k}"><header><h3>${title_}</h3><span>${sub}</span><span class="ct">${rs.length}</span></header>
     ${rs.length ? `<div class="rows">${rs.map(row).join("")}</div>` : `<div class="empty"><i></i>${empty}</div>`}</section>`;
   $("#view").innerHTML = `<div class="page sig"><div class="sbar"><div class="sbi">
       <div class="sbl"><span class="sbt">Signals</span><span>Last 30 days</span></div><div class="sbl" hidden><svg aria-hidden="true" width="22" height="22" viewBox="0 0 32 32"><circle cx="16" cy="16" r="12.5" fill="none" stroke="#ECF1EF" stroke-width="1.6"/><path d="M16 3.5v25" stroke="#ECF1EF" stroke-width="1.6"/><path d="M16 3.5c-5.5 3.5-5.5 21.5 0 25" fill="none" stroke="#ECF1EF" stroke-width="1.2" opacity=".55"/><circle cx="16" cy="11" r="3" fill="#00C896"/></svg><b>MERIDIAN</b><span>Signals</span></div>
@@ -541,8 +541,9 @@ function vSignals() {
     <section class="hero">
       <div class="rd">${rows.length ? radar(rows) : ""}<div class="rleg"><span><i class="s"></i>65+, passes</span><span><i class="c"></i>55 to 64</span><span><i class="w"></i>Below 55</span><span><i class="l"></i>Shared insider</span></div></div>
     </section>
-    ${sect_("Pass the criteria", "AI score 65 or more. Each one triggers a notification.", pass, "Nothing has crossed 65 yet. The first one will reach your phone within 20 minutes of the filing.")}
-    ${sect_("Close", "AI score 55 to 64. Another insider buying the same stock often pushes it over.", close, "Nothing in this range right now.")}
+    ${sect_("Pass the criteria", "AI score 65 or more. Each one triggers a notification.", pass, "Nothing has crossed 65 yet. The first one will reach your phone within 20 minutes of the filing.", "pz")}
+    <div class="thr"><span>65 · threshold</span></div>
+    ${sect_("Not passing yet", "Closest first, AI score 55 to 64. Another insider buying the same stock often pushes it over.", close, "Nothing in this range right now.", "nz")}
     ${rest.length ? `<section class="blk2 more" hidden>${`<div class="rows">${rest.map(row).join("")}</div>`}</section><button class="showall">Show the ${rest.length} below 55</button>` : ""}
     <p class="note">Scores come from Claude reading each Form 4 with the company's news and numbers. Results are tracked against the Russell 2000, net of costs: ${h21} of ~${(st.target_events || 3600).toLocaleString("en-US")} buys measured at 21 days so far, too early to trust the score blindly. Not financial advice.</p>
   </div></div>`;

@@ -10,9 +10,9 @@
 <meta name="mobile-web-app-capable" content="yes">
 <meta name="apple-mobile-web-app-status-bar-style" content="black-translucent">
 <meta name="apple-mobile-web-app-title" content="Meridian">
-<link rel="apple-touch-icon" href="apple-touch-icon.png?v=19">
-<link rel="icon" type="image/png" href="icon-192.png?v=19">
-<link rel="manifest" href="manifest.json?v=19">
+<link rel="apple-touch-icon" href="apple-touch-icon.png?v=20">
+<link rel="icon" type="image/png" href="icon-192.png?v=20">
+<link rel="manifest" href="manifest.json?v=20">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Geist:wght@400;500;600&family=Geist+Mono:wght@400;500&display=swap">
@@ -259,6 +259,15 @@ tr.c{cursor:pointer}tr.c:hover{background:rgba(174,187,183,.04)}
 .sbr .hot b{color:#FF3B30}
 @media (max-width:900px){.sbar{margin:0 -16px 8px;padding:0 16px}.sbr>div{padding:0 12px}.sbr>div:nth-child(1){display:none}}
 @media (max-width:600px){.sbr>div:nth-child(3){display:none}.sbl span{display:none}}
+/* pass / not pass separation */
+.blk2.pz{margin-top:30px;padding:18px 20px 4px;border:1px solid rgba(255,59,48,.38);border-radius:14px;background:linear-gradient(180deg,rgba(255,59,48,.07),rgba(255,59,48,.02))}
+.blk2.pz>header{border-bottom-color:rgba(255,59,48,.3)}
+.blk2.pz h3{color:#FF5A4F}
+.blk2.pz .rw:last-child,.blk2.pz .empty{border-bottom:0}
+.thr{display:flex;align-items:center;gap:14px;margin:34px 0 0;font-family:var(--mono);font-size:11px;letter-spacing:.12em;text-transform:uppercase;color:var(--mut)}
+.thr::before,.thr::after{content:"";flex:1;height:0;border-top:1px dashed rgba(174,187,183,.3)}
+.blk2.nz{margin-top:22px}
+.blk2.nz h3{color:var(--tx2)}
 /* tab transition */
 #view>*{transition:opacity .2s ease,transform .2s ease}
 #view.leave>*{opacity:0;transform:translateY(6px) scale(.995)}
@@ -439,6 +448,6 @@ a.btn2{text-decoration:none}
   <main id="view"></main>
   </div>
 </div>
-<script src="app.js?v=19"></script>
+<script src="app.js?v=20"></script>
 </body>
 </html>
