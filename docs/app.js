@@ -534,7 +534,7 @@ function vSignals() {
   const sect_ = (title_, sub, rs, empty, k = "") => `<section class="blk2 ${k}"><header><h3>${title_}</h3><span>${sub}</span><span class="ct">${rs.length}</span></header>
     ${rs.length ? `<div class="rows">${rs.map(row).join("")}</div>` : `<div class="empty"><i></i>${empty}</div>`}</section>`;
   $("#view").innerHTML = `<div class="page sig"><div class="sbar"><div class="sbi">
-      <div class="sbl"><span class="sbt">Signals</span><span>Last 30 days</span></div><div class="sbl" hidden><svg aria-hidden="true" width="22" height="22" viewBox="0 0 32 32"><circle cx="16" cy="16" r="12.5" fill="none" stroke="#ECF1EF" stroke-width="1.6"/><path d="M16 3.5v25" stroke="#ECF1EF" stroke-width="1.6"/><path d="M16 3.5c-5.5 3.5-5.5 21.5 0 25" fill="none" stroke="#ECF1EF" stroke-width="1.2" opacity=".55"/><circle cx="16" cy="11" r="3" fill="#00C896"/></svg><b>MERIDIAN</b><span>Signals</span></div>
+      <div class="sbl"><span class="sbt">Last 30 days</span></div>
       <div class="sbr"><div><span>Scored, 30 days</span><b>${rows.length}</b></div><div class="${pass.length ? "hot" : ""}"><span>Pass 65+</span><b>${pass.length}</b></div>
         <div><span>Close, 55 to 64</span><b>${close.length}</b></div><div><span>Closest</span><b>${lead ? esc(lead.c.ticker) + " " + lead.best.ai.score : "–"}</b></div></div></div></div>
     <div class="wrap">
