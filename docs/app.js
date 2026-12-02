@@ -682,9 +682,9 @@ function vSignals() {
 const RM = [
   { k: "rule", n: "Simple rule", d: "No AI: cluster, stake, size, dip", c: "#AEBBB7" },
   { k: "model", n: "Statistical model", d: "Ridge regression, walk-forward", c: "#7FA7D9" },
-  { k: "ai1", n: "Claude, one reading", d: "First AI reading only", c: "#D8B46A" },
-  { k: "ai3", n: "Claude, 3 readings", d: "Median, the live alert method", c: "#00C896" },
-  { k: "both", n: "AI + rule", d: "Signal only if both agree", c: "#B79CF0" },
+  { k: "ai1", n: "Agent 1", d: "Claude, one reading", c: "#D8B46A" },
+  { k: "ai3", n: "Agent 2", d: "Claude, 3 readings: the live alerts", c: "#00C896" },
+  { k: "both", n: "Agent 3", d: "Agent 2 and the simple rule agree", c: "#B79CF0" },
 ];
 const RTHR = { fixed: "Score 65+", top10: "Top 10%", learned: "Learned cut-off" };
 const RS_K = "meridian.research.v1";
@@ -788,7 +788,7 @@ async function vResearch() {
 
   // ---- per-buy table (live)
   const LR = R.live_rows || [];
-  const tbl = `<div class="rtb"><div class="rtr rth"><span>Buy</span>${RM.map((m) => `<span title="${m.n}"><i style="background:${m.c}"></i>${m.k === "rule" ? "Rule" : m.k === "model" ? "Model" : m.k === "ai1" ? "AI ×1" : m.k === "ai3" ? "AI ×3" : "AI+rule"}</span>`).join("")}<span>5 d</span><span>21 d</span></div>
+  const tbl = `<div class="rtb"><div class="rtr rth"><span>Buy</span>${RM.map((m) => `<span title="${m.n}"><i style="background:${m.c}"></i>${m.k === "rule" ? "Rule" : m.k === "model" ? "Model" : m.k === "ai1" ? "Agent 1" : m.k === "ai3" ? "Agent 2" : "Agent 3"}</span>`).join("")}<span>5 d</span><span>21 d</span></div>
     ${LR.slice(0, S.rsAll ? LR.length : 25).map((r) => `<div class="rtr"><span><b class="mono">${esc(r.t)}</b><small>${fdate(r.d)}</small></span>${RM.map((m) => { const v = r.sc[m.k]; return `<span class="mono${r.sig[m.k] ? " on" : ""}" ${r.sig[m.k] ? `style="--c:${m.c}"` : ""}>${m.k === "both" ? (r.sig[m.k] ? "yes" : "·") : v == null ? "–" : Math.round(v)}</span>`; }).join("")}<span class="mono ${cls(r.net5)}">${pp(r.net5)}</span><span class="mono ${cls(r.net21)}">${pp(r.net21)}</span></div>`).join("")}
     ${LR.length > 25 && !S.rsAll ? `<button class="showall rsa">Show all ${LR.length} buys</button>` : ""}</div>`;
 
@@ -809,7 +809,7 @@ async function vResearch() {
         <section class="blk2"><header><h3>Method</h3><span>Fixed on ${fdate(P.registered)} ${P.registered.slice(0, 4)}, before any live result. Fingerprint ${esc(R.protocol_sha)}.</span></header>
           <div class="rme">
             <p class="rq">${esc(P.question)}</p>
-            <details open><summary>The five methods</summary><ol>${RM.map((m) => `<li style="--c:${m.c}">${esc(P.methods[m.k].replace(/^\d\.\s*/, ""))}</li>`).join("")}</ol></details>
+            <details open><summary>The five methods</summary><ol>${RM.map((m) => `<li style="--c:${m.c}"><b>${m.n}.</b> ${esc(P.methods[m.k].replace(/^\d\.\s*/, ""))}</li>`).join("")}</ol></details>
             <details><summary>Population, entry and exit</summary><p>${esc(P.population)}</p><p>${esc(P.entry_exit)}</p><p><b>Primary endpoint.</b> ${esc(P.primary_endpoint)}</p></details>
             <details><summary>Thresholds</summary>${Object.entries(P.thresholds).map(([k, v]) => `<p><b>${RTHR[k]}.</b> ${esc(v)}</p>`).join("")}</details>
             <details><summary>Samples</summary>${Object.entries(P.samples).map(([k, v]) => `<p><b>${k === "live" ? "Live" : "Past buys"}.</b> ${esc(v)}</p>`).join("")}</details>
