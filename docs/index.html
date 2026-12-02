@@ -10,9 +10,9 @@
 <meta name="mobile-web-app-capable" content="yes">
 <meta name="apple-mobile-web-app-status-bar-style" content="black-translucent">
 <meta name="apple-mobile-web-app-title" content="Meridian">
-<link rel="apple-touch-icon" href="apple-touch-icon.png?v=32">
-<link rel="icon" type="image/png" href="icon-192.png?v=32">
-<link rel="manifest" href="manifest.json?v=32">
+<link rel="apple-touch-icon" href="apple-touch-icon.png?v=34">
+<link rel="icon" type="image/png" href="icon-192.png?v=34">
+<link rel="manifest" href="manifest.json?v=34">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Geist:wght@400;500;600&family=Geist+Mono:wght@400;500&display=swap">
@@ -598,7 +598,9 @@ a.btn2{text-decoration:none}
 .sbar,.back,.cn2,.chart,.panel{-webkit-backdrop-filter:none!important;backdrop-filter:none!important}
 .sbar{background:#0D1213!important}
 .back{background:rgba(13,18,19,.96)!important}
-#base{position:absolute;left:0;top:0;pointer-events:none;transform:translateZ(0)}
+#base{position:absolute;left:0;top:0;pointer-events:none}
+#fullw{position:absolute;inset:0;overflow:hidden;pointer-events:none}
+#fullw canvas{position:absolute;left:0;top:0;transform-origin:0 0;will-change:transform}
 .dot.s .b{animation:none!important;filter:none!important;stroke-width:2.4}
 .radar .lk{animation:none!important}
 .radar .pulse{display:none}
@@ -608,6 +610,13 @@ a.btn2{text-decoration:none}
 .cn2{animation-duration:.24s!important}
 .page{will-change:scroll-position}
 .rn{animation:none!important}
+
+/* HTML dots: one tiny composited layer each */
+#dots{position:absolute;left:0;top:0;width:0;height:0}
+#dots .dot{position:absolute;left:0;top:0;width:0;height:0;will-change:transform}
+#dots .dsv{position:absolute;left:0;top:0;overflow:visible}
+.net.anim #links,.net.anim #leads{opacity:0!important;transition:none}
+.net #links{transition:opacity .25s ease}
 </style>
 </head>
 <body>
@@ -628,6 +637,6 @@ a.btn2{text-decoration:none}
   <main id="view"></main>
   </div>
 </div>
-<script src="app.js?v=32"></script>
+<script src="app.js?v=34"></script>
 </body>
 </html>

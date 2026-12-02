@@ -133,7 +133,7 @@ function vMap() {
   S.topList = ranked.map((c) => c.ticker);
   const top = new Set(S.topList.slice(0, nTop)), cos = ranked;
   const placed = cos.filter((c) => c.last.hq), missing = cos.length - placed.length;
-  $("#view").innerHTML = `<div class="net" id="net"><div class="layer" id="layer"><canvas id="base"></canvas><svg id="msvg"><g id="world"></g><g id="links"></g><g id="leads"></g><g id="dots"></g></svg></div>
+  $("#view").innerHTML = `<div class="net" id="net"><div id="fullw"></div><canvas id="base"></canvas><div class="layer" id="layer"><svg id="msvg"><g id="world"></g><g id="links"></g><g id="leads"></g></svg><div id="dots"></div></div>
     <button class="back" id="back" aria-label="Back to the whole map"><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M15 18l-6-6 6-6"/></svg>Back to map</button>
     <div class="legend"><span><i style="background:#FF3B30;box-shadow:0 0 8px #FF3B30"></i>AI 65+, passes</span><span><i style="background:#ECF1EF"></i>55 to 64, close</span><span><i style="width:6px;height:6px;border:1.2px solid #8A9A96"></i>Next ${cos.length - top.size}</span><span><i class="lgi"></i>Same insider</span><span><i class="lgs"></i>Same sector</span><span>Size = amount bought</span>${missing ? `<span>${missing} not on the map (no address)</span>` : ""}</div>
     <div class="zoom"><button id="zi" aria-label="Zoom in">+</button><button id="zo" aria-label="Zoom out">−</button><button id="zf" aria-label="Fit">⤢</button></div></div>`;
@@ -174,7 +174,7 @@ function vMap() {
       const t = p.s == null ? "n" : p.s >= 65 ? "s" : p.s >= 55 ? "c" : "w";
       const lab = p.top ? (() => { const bb = bbOf(p.c.ticker), txt = `${p.c.ticker} ${p.s}`, w = txt.length * 6.7 + 14 + (bb ? 50 : 0); p.w = w; return `<g class="pill${bb ? " hasbb" : ""}" transform="translate(${f1(p.r + 4)} ${f1(-p.r - 15)})"><rect width="${f1(w)}" height="19" rx="5"/><text x="7" y="13"><tspan class="tk">${esc(p.c.ticker)}</tspan> <tspan class="sv">${p.s}</tspan></text>${bb ? `<g transform="translate(${f1(txt.length * 6.7 + 12)} 3.5)"><rect class="bbr" width="46" height="12" rx="3"/><text class="bbt" x="23" y="9" text-anchor="middle">BUYBACK</text></g>` : ""}</g>`; })()
         : `<text class="lb" y="${f1(-p.r - 5)}" text-anchor="middle">${esc(p.c.ticker)}</text>`;
-      return `<g class="dot ${t}${p.top ? " top" : " sub"}" data-i="${i}" data-t="${esc(p.c.ticker)}"><circle class="hit" r="${f1(p.r + 8)}"/><circle class="b" r="${f1(p.r)}"/>${lab}</g>`;
+      return `<div class="dot ${t}${p.top ? " top" : " sub"}" data-i="${i}" data-t="${esc(p.c.ticker)}"><svg class="dsv" width="1" height="1"><circle class="hit" r="${f1(p.r + 8)}"/><circle class="b" r="${f1(p.r)}"/>${lab}</svg></div>`;
     }).join("");
     mapInteract();
     $("#net").classList.add("ready");
@@ -195,7 +195,7 @@ function mapInteract() {
     declutter();
     const dots = $("#dots").children, leads = $("#leads").children;
     S.pts.forEach((p, i) => {
-      dots[i].setAttribute("transform", `translate(${f1(p.qx)} ${f1(p.qy)})`);
+      dots[i].style.transform = `translate3d(${f1(p.qx)}px,${f1(p.qy)}px,0)`;
       const moved = Math.hypot(p.qx - p.ax, p.qy - p.ay) > 1.5, [ln, cc] = leads[i].children;
       leads[i].style.display = moved ? "" : "none";
       if (moved) { ln.setAttribute("x1", f1(p.ax)); ln.setAttribute("y1", f1(p.ay)); ln.setAttribute("x2", f1(p.qx)); ln.setAttribute("y2", f1(p.qy)); cc.setAttribute("cx", f1(p.ax)); cc.setAttribute("cy", f1(p.ay)); }
@@ -247,7 +247,14 @@ function mapInteract() {
       p.el?.setAttribute("transform", `translate(${f1(dx)} ${f1(dy)})`);
     });
   };
-  const live = () => { if (!net.classList.contains("moving")) net.classList.add("moving"); const s = T.k / R.k; layer.style.transform = `translate3d(${(T.x - R.x * s).toFixed(2)}px,${(T.y - R.y * s).toFixed(2)}px,0) scale(${s.toFixed(5)})`; };
+  const liveBase = () => { posFull(T); const cv = $("#base"); if (cv && cv.style.visibility !== "hidden") cv.style.visibility = "hidden"; };
+  // during a programmed zoom the dots keep their size and are simply moved each frame (no bitmap scaling, no snap at the end)
+  const placeDots = (e) => {
+    const dots = $("#dots").children;
+    S.pts.forEach((p, i) => { const ox = p.o0[0] + (p.o1[0] - p.o0[0]) * e, oy = p.o0[1] + (p.o1[1] - p.o0[1]) * e; p.ax = p.x * T.k + T.x; p.ay = p.y * T.k + T.y; p.qx = p.ax + ox; p.qy = p.ay + oy;
+      dots[i].style.transform = `translate3d(${f1(p.qx)}px,${f1(p.qy)}px,0)`; });
+  };
+  const live = () => { liveBase(); if (!net.classList.contains("moving")) net.classList.add("moving"); const s = T.k / R.k; layer.style.transform = `translate3d(${(T.x - R.x * s).toFixed(2)}px,${(T.y - R.y * s).toFixed(2)}px,0) scale(${s.toFixed(5)})`; };
   const frame = () => { raf = 0; clampPan(); live(); clearTimeout(settle); if (!busy) settle = setTimeout(commit, 160); };
   const update = () => { if (!raf) raf = requestAnimationFrame(frame); };
   S.apply = () => { clampPan(); commit(); };
@@ -259,9 +266,18 @@ function mapInteract() {
   const anim = (to, ms = 520) => {
     cancelAnimationFrame(animId); busy = true;
     const from = { ...T }, t0 = performance.now();
+    // one coherent motion: the SVG layer is not scaled; the base map bitmap is the one that covers more ground
+    // (zooming out: paint the destination first, so no edge of the map is ever missing)
+    if (layer.style.transform) { layer.style.transform = ""; Object.assign(R, T); }
+    // where each dot will sit once decluttered at the destination, so the offsets glide there instead of snapping
+    S.pts.forEach((p) => (p.o0 = [p.qx - p.ax, p.qy - p.ay]));
+    const keep = { ...T }; Object.assign(T, to); clampPan(); declutter(); S.pts.forEach((p) => (p.o1 = [p.qx - p.ax, p.qy - p.ay])); Object.assign(T, keep);
+    S.pts.forEach((p) => { p.ax = p.x * T.k + T.x; p.ay = p.y * T.k + T.y; p.qx = p.ax + p.o0[0]; p.qy = p.ay + p.o0[1]; });
+
+    net.classList.add("moving", "anim");
     const step = (t) => { const a = Math.min(1, (t - t0) / ms), e = a < 0.5 ? 4 * a * a * a : 1 - Math.pow(-2 * a + 2, 3) / 2;
-      T.k = from.k * Math.pow(to.k / from.k, e); T.x = from.x + (to.x - from.x) * e; T.y = from.y + (to.y - from.y) * e; clampPan(); live();
-      if (a < 1) animId = requestAnimationFrame(step); else { busy = false; commit(); } };
+      T.k = from.k * Math.pow(to.k / from.k, e); T.x = from.x + (to.x - from.x) * e; T.y = from.y + (to.y - from.y) * e; clampPan(); liveBase(); placeDots(e);
+      if (a < 1) animId = requestAnimationFrame(step); else { busy = false; commit(); net.classList.remove("anim"); } };
     animId = requestAnimationFrame(step);
   };
   S.anim = anim;
@@ -316,29 +332,58 @@ function mapInteract() {
 }
 // The decorative base map (cast shadow, slab edge, lit land, glowing halos, rim) is painted once per settled view
 // on a canvas; while the map moves it is just a bitmap the GPU slides and scales.
-function drawBase(T) {
-  const cv = $("#base"), B = S.base; if (!cv || !B) return;
-  const net = $("#net"), W = net.clientWidth, H = net.clientHeight, dpr = Math.min(1.5, window.devicePixelRatio || 1);
-  if (cv.width !== Math.round(W * dpr) || cv.height !== Math.round(H * dpr)) { cv.width = Math.round(W * dpr); cv.height = Math.round(H * dpr); cv.style.width = W + "px"; cv.style.height = H + "px"; }
-  const x = cv.getContext("2d"), P = B.path, k = T.k;
-  x.setTransform(1, 0, 0, 1, 0, 0); x.clearRect(0, 0, cv.width, cv.height);
-  const at = (dy) => x.setTransform(dpr * k, 0, 0, dpr * k, dpr * T.x, dpr * (T.y + dy * k));
-  [[16, .16], [10, .28], [6, .4]].forEach(([dy, a]) => { at(dy); x.globalAlpha = a; x.fillStyle = "#000"; x.fill(P); });
+// paint the base map with `a` device pixels per map unit, map origin at device pixel (ox, oy)
+function paintBase(x, a, ox, oy, soft) {
+  const B = S.base, P = B.path, lw = 1.5 / a; // line widths in map units, about 1 css px at the cached scale
+  const at = (dy) => x.setTransform(a, 0, 0, a, ox, oy + dy * a);
+  [[16, .16], [10, .28], [6, .4]].forEach(([dy, al]) => { at(dy); x.globalAlpha = al; x.fillStyle = "#000"; x.fill(P); });
   x.globalAlpha = 1;
   at(4); x.fillStyle = "#070A0B"; x.fill(P);
   at(2); x.fillStyle = "#0B1011"; x.fill(P);
   at(0);
   const g = x.createLinearGradient(0, 30, 0, 500); g.addColorStop(0, "#1C2627"); g.addColorStop(.55, "#151D1E"); g.addColorStop(1, "#0F1516");
   x.fillStyle = g; x.fill(P);
-  x.save(); x.clip(P); x.globalAlpha = k > (S.kfit || 1) * 1.6 ? 0.5 : 1; // softer glow when zoomed in
+  x.save(); x.clip(P); x.globalAlpha = soft ? 0.5 : 1;
   for (const h of B.glow) {
     const r = 24 + 46 * Math.sqrt(h.v / B.gmax), red = h.s >= 65, rg = x.createRadialGradient(h.x, h.y, 0, h.x, h.y, r), c = red ? "255,59,48" : "0,200,150";
     rg.addColorStop(0, `rgba(${c},${red ? .45 : .34})`); rg.addColorStop(.4, `rgba(${c},${red ? .14 : .12})`); rg.addColorStop(1, `rgba(${c},0)`);
     x.fillStyle = rg; x.beginPath(); x.arc(h.x, h.y, r, 0, 2 * Math.PI); x.fill();
   }
   x.restore(); x.globalAlpha = 1;
-  x.lineJoin = "round"; x.lineWidth = 0.7 / k; x.strokeStyle = "#33423F"; x.stroke(P);
-  at(-0.6); x.lineWidth = 0.8 / k; x.strokeStyle = "rgba(236,241,239,.07)"; x.stroke(P);
+  x.lineJoin = "round"; x.lineWidth = lw * 0.7 * 1.5; x.strokeStyle = "#33423F"; x.stroke(P);
+  at(-0.6); x.lineWidth = lw * 0.8 * 1.5; x.strokeStyle = "rgba(236,241,239,.07)"; x.stroke(P);
+}
+// The whole base map is painted once into a cached bitmap; any view is then a single drawImage (about 1 ms).
+// Only a settled, zoomed-in view is repainted from the vectors, so it stays sharp.
+const BQ = 2.5, BX0 = -20, BY0 = 10, BW = 1010, BH = 540;
+function baseCache() {
+  const key = S.base.glow.map((g) => `${g.x | 0},${g.y | 0},${g.v},${g.s}`).join(";");
+  if (S.baseImg && S.baseImg._key === key) return S.baseImg;
+  const c = document.createElement("canvas"); c.width = BW * BQ; c.height = BH * BQ;
+  paintBase(c.getContext("2d"), BQ, -BX0 * BQ, -BY0 * BQ, false);
+  c._key = key; return (S.baseImg = c);
+}
+// Base map on screen: the cached full-map bitmap, placed with a GPU transform (always complete, never repainted while
+// moving). When a settled view is zoomed in past the cache resolution, a sharp vector repaint of just that view is laid
+// on top and hidden again as soon as the map moves.
+function posFull(T) {
+  const w = $("#fullw"); if (!w || !S.base) return;
+  const c = baseCache(); if (c.parentNode !== w) { w.innerHTML = ""; w.appendChild(c); }
+  c.style.transform = `translate3d(${(T.x + BX0 * T.k).toFixed(2)}px,${(T.y + BY0 * T.k).toFixed(2)}px,0) scale(${(T.k / BQ).toFixed(5)})`;
+}
+function drawBase(T) {
+  posFull(T);
+  const cv = $("#base"); if (!cv || !S.base) return;
+  const net = $("#net"), W = net.clientWidth, H = net.clientHeight, dpr = Math.min(2, window.devicePixelRatio || 1), a = dpr * T.k;
+  cv.style.visibility = "hidden"; clearTimeout(S.sharpT);
+  if (a <= BQ * 1.25) return;
+  const V = { k: T.k, x: T.x, y: T.y };
+  // sharpen a zoomed-in view a moment after it settles, so the paint never lands on an animation frame
+  S.sharpT = setTimeout(() => { if (!S.T || S.T.k !== V.k || S.T.x !== V.x || S.T.y !== V.y || $("#net")?.classList.contains("moving")) return;
+  if (cv.width !== Math.round(W * dpr) || cv.height !== Math.round(H * dpr)) { cv.width = Math.round(W * dpr); cv.height = Math.round(H * dpr); cv.style.width = W + "px"; cv.style.height = H + "px"; }
+  const x = cv.getContext("2d"); x.setTransform(1, 0, 0, 1, 0, 0); x.clearRect(0, 0, cv.width, cv.height);
+  paintBase(x, a, dpr * V.x, dpr * V.y, V.k > (S.kfit || 1) * 1.6);
+  cv.style.visibility = ""; }, 140);
 }
 function clearSel() { $$("#dots .sel").forEach((x) => x.classList.remove("sel")); $("#net")?.classList.remove("focus"); $$("#links .on").forEach((x) => x.classList.remove("on")); }
 // gently curved links between dots, drawn at their decluttered screen positions
