@@ -154,7 +154,21 @@ def _bb_amount(text):
     return best
 
 
-def buyback(t, asof, mcap=None, days=365):
+_GENERIC = {"the", "inc", "corp", "corporation", "company", "co", "group", "holdings", "trust", "bancorp", "bancshares",
+            "financial", "global", "first", "american", "national", "new", "united", "capital"}
+
+
+def _about(h, t, name):
+    """True if the headline is about this company: its ticker (not on a foreign exchange) or a distinctive name word."""
+    if re.search(r"\b(?!NYSE|NASDAQ|Nasdaq\w*|AMEX|NYSEAMERICAN)[A-Za-z]{2,8}:\s?" + re.escape(t) + r"\b", h):
+        return False  # e.g. XTRA:CBK, another company with the same symbol
+    if re.search(r"(?<![A-Za-z])" + re.escape(t) + r"(?![A-Za-z])", h):
+        return True
+    words = [w for w in re.findall(r"[A-Za-z0-9][A-Za-z0-9'&.-]+", name or "") if w.lower().strip(".,") not in _GENERIC and len(w) >= 2]
+    return bool(words) and re.search(r"\b" + re.escape(words[0].strip(".,")) + r"\b", h, re.I) is not None
+
+
+def buyback(t, asof, mcap=None, days=365, name=None):
     """Share repurchase programmes announced in the year to `asof`, read from Finnhub company news headlines.
     Returns the latest one (date, headline, amount and amount as a share of market cap) or {"found": False}."""
     rows = finnhub("/company-news", symbol=t, **{"from": add_days(asof, -days), "to": asof}) or []
@@ -162,6 +176,8 @@ def buyback(t, asof, mcap=None, days=365):
     for r in rows:
         h, s = r.get("headline") or "", r.get("summary") or ""
         if not _BB_WORD.search(h):
+            continue
+        if not _about(h, t, name):
             continue
         if not _BB_EQUITY.search(h) or (_BB_DEBT.search(h) and not re.search(r"\bshares?\b|\bstock\b|\bbuy-?back", h, re.I)):
             continue
@@ -198,7 +214,7 @@ def context(ev, asof):
     for k, fn in (("price", lambda: price_features(t, asof)), ("filings", lambda: recent_filings(t, asof)),
                   ("news", lambda: news(t, asof)), ("metrics", lambda: metrics(t)),
                   ("insider_history", lambda: insider_history(ev, asof)), ("earnings", lambda: earnings(t, asof)),
-                  ("market", lambda: market(asof)), ("buyback", lambda: buyback(t, asof, ev.get("market_cap")))):
+                  ("market", lambda: market(asof)), ("buyback", lambda: buyback(t, asof, ev.get("market_cap"), name=ev.get("issuer")))):
         try:
             ctx[k] = fn()
         except Exception as e:

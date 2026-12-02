@@ -269,11 +269,11 @@ def write_buybacks(uni, log=print):
     mcap = {}
     for e in uni:
         if e["filing_date"] >= since:
-            mcap.setdefault(e["ticker"], e.get("market_cap"))
+            mcap.setdefault(e["ticker"], (e.get("market_cap"), e.get("issuer")))
     out, n = {}, 0
-    for t, mc in mcap.items():
+    for t, (mc, nm) in mcap.items():
         o = old.get(t)
-        if o and o.get("checked") == today:
+        if o and o.get("checked") == today and o.get("v") == 2:
             out[t] = o
             continue
         if n >= 120:  # Finnhub budget per run; the rest is picked up by the next runs
@@ -281,13 +281,13 @@ def write_buybacks(uni, log=print):
                 out[t] = o
             continue
         try:
-            b = enrich.buyback(t, today, mc)
+            b = enrich.buyback(t, today, mc, name=nm)
         except Exception:
             if o:
                 out[t] = o
             continue
         n += 1
-        out[t] = {**b, "checked": today}
+        out[t] = {**b, "checked": today, "v": 2}
     with open(f, "w") as fh:
         json.dump(out, fh, ensure_ascii=False, separators=(",", ":"))
     if n:
