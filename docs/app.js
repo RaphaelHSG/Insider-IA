@@ -55,10 +55,9 @@ function render() {
   $("#tabs").innerHTML = VIEWS.map(([k, l]) => `<button data-v="${k}" ${S.view === k ? 'aria-current="page"' : ""}>${l}</button>`).join("");
   $$("#tabs button").forEach((b) => (b.onclick = () => {
     if (S.view === b.dataset.v || S.switching) return;
-    S.switching = true;
     $$("#tabs button").forEach((x) => x.toggleAttribute("aria-current", x === b));
-    const v = $("#view"); v.classList.add("leave");
-    setTimeout(() => { S.view = b.dataset.v; v.classList.remove("leave"); render(); v.classList.remove("enter"); void v.offsetWidth; v.classList.add("enter"); S.switching = false; }, 200);
+    const v = $("#view"); S.view = b.dataset.v; render();
+    v.classList.remove("enter"); void v.offsetWidth; v.classList.add("enter");
   }));
   closePanel(); ({ map: vMap, signals: vSignals, trades: vTrades })[S.view]();
 }
@@ -134,7 +133,7 @@ function vMap() {
   S.topList = ranked.map((c) => c.ticker);
   const top = new Set(S.topList.slice(0, nTop)), cos = ranked;
   const placed = cos.filter((c) => c.last.hq), missing = cos.length - placed.length;
-  $("#view").innerHTML = `<div class="net" id="net"><div class="layer" id="layer"><svg id="msvg"><g id="world"></g><g id="links"></g><g id="leads"></g><g id="dots"></g></svg></div>
+  $("#view").innerHTML = `<div class="net" id="net"><div class="layer" id="layer"><canvas id="base"></canvas><svg id="msvg"><g id="world"></g><g id="links"></g><g id="leads"></g><g id="dots"></g></svg></div>
     <button class="back" id="back" aria-label="Back to the whole map"><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M15 18l-6-6 6-6"/></svg>Back to map</button>
     <div class="legend"><span><i style="background:#FF3B30;box-shadow:0 0 8px #FF3B30"></i>AI 65+, passes</span><span><i style="background:#ECF1EF"></i>55 to 64, close</span><span><i style="width:6px;height:6px;border:1.2px solid #8A9A96"></i>Next ${cos.length - top.size}</span><span><i class="lgi"></i>Same insider</span><span><i class="lgs"></i>Same sector</span><span>Size = amount bought</span>${missing ? `<span>${missing} not on the map (no address)</span>` : ""}</div>
     <div class="zoom"><button id="zi" aria-label="Zoom in">+</button><button id="zo" aria-label="Zoom out">−</button><button id="zf" aria-label="Fit">⤢</button></div></div>`;
@@ -144,18 +143,7 @@ function vMap() {
     // halo: every company bought in the last 60 days glows from inside the land, so busy regions light up
     const glow = all.filter((c) => c.last.hq).map((c) => { const [x, y] = proj(c.last.hq.lon, c.last.hq.lat); return { x, y, v: c.value, s: c.best?.ai.score ?? 0 }; });
     const gmax = Math.max(1, ...glow.map((g) => g.v));
-    $("#world").innerHTML = `<defs>
-        <linearGradient id="lgr" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#1C2627"/><stop offset=".55" stop-color="#151D1E"/><stop offset="1" stop-color="#0F1516"/></linearGradient>
-        <radialGradient id="hgr"><stop offset="0" stop-color="#00C896" stop-opacity=".34"/><stop offset=".4" stop-color="#00C896" stop-opacity=".12"/><stop offset="1" stop-color="#00C896" stop-opacity="0"/></radialGradient>
-        <radialGradient id="hrd"><stop offset="0" stop-color="#FF3B30" stop-opacity=".45"/><stop offset=".4" stop-color="#FF3B30" stop-opacity=".14"/><stop offset="1" stop-color="#FF3B30" stop-opacity="0"/></radialGradient>
-        <path id="lp" d="${d}"/>
-        <clipPath id="lclip"><use href="#lp"/></clipPath>
-      </defs>
-      <use href="#lp" class="lsh" transform="translate(0 16)" opacity=".16"/><use href="#lp" class="lsh" transform="translate(0 10)" opacity=".28"/><use href="#lp" class="lsh" transform="translate(0 6)" opacity=".4"/>
-      <use href="#lp" class="slab" transform="translate(0 4)"/><use href="#lp" class="slab s2" transform="translate(0 2)"/>
-      <use href="#lp" class="land"/>
-      <g class="halo" clip-path="url(#lclip)">${glow.map((g) => `<circle cx="${f1(g.x)}" cy="${f1(g.y)}" r="${f1(24 + 46 * Math.sqrt(g.v / gmax))}" fill="url(#${g.s >= 65 ? "hrd" : "hgr"})"/>`).join("")}</g>
-      <use href="#lp" class="rim" transform="translate(0 -.6)"/>`;
+    S.base = { path: (S.landPath ||= new Path2D(d)), glow, gmax };
     const pts = placed.map((c) => { const [x, y] = proj(c.last.hq.lon, c.last.hq.lat); return { c, x, y }; });
     pts.forEach((p) => { p.top = top.has(p.c.ticker); p.s = p.c.best?.ai.score ?? null; });
     const vmax = Math.max(1, ...pts.filter((p) => p.top).map((p) => p.c.value));
@@ -203,7 +191,7 @@ function mapInteract() {
   const clampPan = () => { const W = net.clientWidth, H = net.clientHeight, m = 140;
     T.x = Math.min(W - m - B.x0 * T.k, Math.max(m - B.x1 * T.k, T.x)); T.y = Math.min(H - m - B.y0 * T.k, Math.max(m - B.y1 * T.k, T.y)); };
   const commit = () => {
-    world.setAttribute("transform", `translate(${f1(T.x)} ${f1(T.y)}) scale(${T.k.toFixed(4)})`);
+    drawBase(T);
     declutter();
     const dots = $("#dots").children, leads = $("#leads").children;
     S.pts.forEach((p, i) => {
@@ -325,6 +313,32 @@ function mapInteract() {
   }
   net.addEventListener("pointerleave", () => { tip?.remove(); tip = null; });
   window.onresize = () => S.view === "map" && fit();
+}
+// The decorative base map (cast shadow, slab edge, lit land, glowing halos, rim) is painted once per settled view
+// on a canvas; while the map moves it is just a bitmap the GPU slides and scales.
+function drawBase(T) {
+  const cv = $("#base"), B = S.base; if (!cv || !B) return;
+  const net = $("#net"), W = net.clientWidth, H = net.clientHeight, dpr = Math.min(1.5, window.devicePixelRatio || 1);
+  if (cv.width !== Math.round(W * dpr) || cv.height !== Math.round(H * dpr)) { cv.width = Math.round(W * dpr); cv.height = Math.round(H * dpr); cv.style.width = W + "px"; cv.style.height = H + "px"; }
+  const x = cv.getContext("2d"), P = B.path, k = T.k;
+  x.setTransform(1, 0, 0, 1, 0, 0); x.clearRect(0, 0, cv.width, cv.height);
+  const at = (dy) => x.setTransform(dpr * k, 0, 0, dpr * k, dpr * T.x, dpr * (T.y + dy * k));
+  [[16, .16], [10, .28], [6, .4]].forEach(([dy, a]) => { at(dy); x.globalAlpha = a; x.fillStyle = "#000"; x.fill(P); });
+  x.globalAlpha = 1;
+  at(4); x.fillStyle = "#070A0B"; x.fill(P);
+  at(2); x.fillStyle = "#0B1011"; x.fill(P);
+  at(0);
+  const g = x.createLinearGradient(0, 30, 0, 500); g.addColorStop(0, "#1C2627"); g.addColorStop(.55, "#151D1E"); g.addColorStop(1, "#0F1516");
+  x.fillStyle = g; x.fill(P);
+  x.save(); x.clip(P); x.globalAlpha = k > (S.kfit || 1) * 1.6 ? 0.5 : 1; // softer glow when zoomed in
+  for (const h of B.glow) {
+    const r = 24 + 46 * Math.sqrt(h.v / B.gmax), red = h.s >= 65, rg = x.createRadialGradient(h.x, h.y, 0, h.x, h.y, r), c = red ? "255,59,48" : "0,200,150";
+    rg.addColorStop(0, `rgba(${c},${red ? .45 : .34})`); rg.addColorStop(.4, `rgba(${c},${red ? .14 : .12})`); rg.addColorStop(1, `rgba(${c},0)`);
+    x.fillStyle = rg; x.beginPath(); x.arc(h.x, h.y, r, 0, 2 * Math.PI); x.fill();
+  }
+  x.restore(); x.globalAlpha = 1;
+  x.lineJoin = "round"; x.lineWidth = 0.7 / k; x.strokeStyle = "#33423F"; x.stroke(P);
+  at(-0.6); x.lineWidth = 0.8 / k; x.strokeStyle = "rgba(236,241,239,.07)"; x.stroke(P);
 }
 function clearSel() { $$("#dots .sel").forEach((x) => x.classList.remove("sel")); $("#net")?.classList.remove("focus"); $$("#links .on").forEach((x) => x.classList.remove("on")); }
 // gently curved links between dots, drawn at their decluttered screen positions

@@ -10,9 +10,9 @@
 <meta name="mobile-web-app-capable" content="yes">
 <meta name="apple-mobile-web-app-status-bar-style" content="black-translucent">
 <meta name="apple-mobile-web-app-title" content="Meridian">
-<link rel="apple-touch-icon" href="apple-touch-icon.png?v=31">
-<link rel="icon" type="image/png" href="icon-192.png?v=31">
-<link rel="manifest" href="manifest.json?v=31">
+<link rel="apple-touch-icon" href="apple-touch-icon.png?v=32">
+<link rel="icon" type="image/png" href="icon-192.png?v=32">
+<link rel="manifest" href="manifest.json?v=32">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Geist:wght@400;500;600&family=Geist+Mono:wght@400;500&display=swap">
@@ -593,6 +593,21 @@ a.btn2{text-decoration:none}
 .age2 span{display:block;font-size:10.5px;letter-spacing:.06em;text-transform:uppercase;color:var(--mut)}
 .age2 b{display:block;margin-top:3px;font-family:var(--mono);font-weight:500;font-size:16px}
 .age2 .nw{border-color:rgba(0,200,150,.5)}.age2 .nw b{color:var(--em)}
+
+/* Performance pass 2 */
+.sbar,.back,.cn2,.chart,.panel{-webkit-backdrop-filter:none!important;backdrop-filter:none!important}
+.sbar{background:#0D1213!important}
+.back{background:rgba(13,18,19,.96)!important}
+#base{position:absolute;left:0;top:0;pointer-events:none;transform:translateZ(0)}
+.dot.s .b{animation:none!important;filter:none!important;stroke-width:2.4}
+.radar .lk{animation:none!important}
+.radar .pulse{display:none}
+.eb i{animation:none!important}
+#view.enter>.page,#view.enter>.net{animation:vin2 .2s ease-out both!important}
+@keyframes vin2{from{opacity:0;transform:translate3d(0,4px,0)}to{opacity:1;transform:none}}
+.cn2{animation-duration:.24s!important}
+.page{will-change:scroll-position}
+.rn{animation:none!important}
 </style>
 </head>
 <body>
@@ -613,6 +628,6 @@ a.btn2{text-decoration:none}
   <main id="view"></main>
   </div>
 </div>
-<script src="app.js?v=31"></script>
+<script src="app.js?v=32"></script>
 </body>
 </html>
