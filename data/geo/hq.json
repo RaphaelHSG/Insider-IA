@@ -37,6 +37,14 @@
 "lon": -122.037,
 "state": "CA"
 },
+"BFC": {
+"city": "Manitowoc",
+"country": "United States",
+"lat": 44.091,
+"lon": -87.725,
+"state": "WI",
+"zip": "54220"
+},
 "BH": {
 "city": "San Antonio",
 "country": null,
@@ -125,6 +133,14 @@
 "lon": -79.995,
 "state": "PA"
 },
+"EQBK": {
+"city": "Wichita",
+"country": "United States",
+"lat": 37.666,
+"lon": -97.23,
+"state": "KS",
+"zip": "67207"
+},
 "FBYD": {
 "city": "Orlando",
 "country": "United States",
@@ -138,6 +154,14 @@
 "lat": 42.75,
 "lon": -78.169,
 "state": "NY"
+},
+"FIVN": {
+"city": "San Ramon",
+"country": null,
+"lat": 37.78,
+"lon": -121.978,
+"src": "wikidata",
+"state": null
 },
 "FRAF": {
 "city": "Chambersburg",
@@ -204,6 +228,14 @@
 "lon": -97.819,
 "state": "TX"
 },
+"INR": {
+"city": "Morgantown",
+"country": "United States",
+"lat": 39.601,
+"lon": -79.903,
+"state": "WV",
+"zip": "26508"
+},
 "KMT": {
 "city": "Latrobe",
 "country": null,
@@ -225,6 +257,14 @@
 "lat": 40.754,
 "lon": -73.984,
 "state": "NY"
+},
+"LINC": {
+"city": "Parsippany",
+"country": "United States",
+"lat": 40.854,
+"lon": -74.402,
+"state": "NJ",
+"zip": "07054"
 },
 "LPTH": {
 "city": "Orlando",
@@ -303,6 +343,14 @@
 "lon": -81.374,
 "state": "FL"
 },
+"PFLT": {
+"city": "New York City",
+"country": null,
+"lat": 40.713,
+"lon": -74.006,
+"src": "wikidata",
+"state": null
+},
 "RDW": {
 "city": "Q16568",
 "country": null,
@@ -324,6 +372,14 @@
 "lat": 34.81,
 "lon": -82.329,
 "state": "SC"
+},
+"SHBI": {
+"city": "Easton",
+"country": "United States",
+"lat": 38.792,
+"lon": -76.088,
+"state": "MD",
+"zip": "21601"
 },
 "SNDA": {
 "city": "Dallas",
