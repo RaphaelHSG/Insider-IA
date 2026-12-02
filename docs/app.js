@@ -533,7 +533,7 @@ function panel(head, body, overlay) {
   $$("[data-co]", el).forEach((b) => (b.onclick = () => (S.view === "map" ? selectDot(b.dataset.co) : openCompany(b.dataset.co))));
   $$("[data-in]", el).forEach((b) => (b.onclick = () => openInsider(b.dataset.in, S.view === "map")));
   $$("[data-chart]", el).forEach((b) => (b.onclick = () => openChart(b.dataset.chart)));
-  $$("[data-trade]", el).forEach((b) => (b.onclick = () => openTrade(b.dataset.trade)));
+  fillTrade(el);
 }
 function openCompany(t, inMap) {
   const c = S.co[t]; if (!c) return;
@@ -544,7 +544,7 @@ function openCompany(t, inMap) {
   panel(`<h2><span class="mono">${esc(c.ticker)}</span> · ${esc(cname(c.issuer))}</h2><p>${esc(c.sector)}${h ? " · " + esc(h.city || "") + (h.state ? ", " + esc(h.state) : "") : ""}</p>`, `
     <div class="score">${sc(e)}<div><b>${status}</b><span>${a ? esc(TYPES[a.type_achat] || a.type_achat) + " · dilution risk " + esc(DIL[a.risque_dilution] || a.risque_dilution) : ""}</span></div></div>
     ${(() => { const f0 = firstSeen(c), nd = daysAgo(f0); return `<div class="age2"><div><span>Appeared</span><b>${fdate(f0)}</b></div><div class="${nd <= 2 ? "nw" : ""}"><span>Since</span><b>${nd === 0 ? "Today" : nd === 1 ? "1 day" : nd < 14 ? nd + " days" : Math.round(nd / 7) + " weeks"}</b></div></div>`; })()}
-    <div class="acts2">${v >= 65 ? `<button class="btn2 big trd2" data-trade="${esc(t)}">Trade</button>` : ""}<button class="btn2 big" data-chart="${esc(t)}"><svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"><path d="M7 4v16M17 6v12M12 9v6"/><rect x="5" y="8" width="4" height="7" rx="1"/><rect x="15" y="9" width="4" height="5" rx="1"/></svg>Open the chart</button>${c.last.url ? `<a class="btn2" href="${esc(c.last.url)}" target="_blank" rel="noopener">Filings on SEC ↗</a>` : ""}</div>
+    <div class="acts2">${v >= 65 ? `<span class="tslot big" data-ts="${esc(t)}"></span>` : ""}<button class="btn2 big" data-chart="${esc(t)}"><svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"><path d="M7 4v16M17 6v12M12 9v6"/><rect x="5" y="8" width="4" height="7" rx="1"/><rect x="15" y="9" width="4" height="5" rx="1"/></svg>Open the chart</button>${c.last.url ? `<a class="btn2" href="${esc(c.last.url)}" target="_blank" rel="noopener">Filings on SEC ↗</a>` : ""}</div>
     ${a ? `<div class="blk"><h4>Why</h4><p>${esc(a.these)}</p></div>
       ${a.signaux_positifs?.length ? `<div class="blk"><h4>For</h4><ul>${li(a.signaux_positifs)}</ul></div>` : ""}
       ${a.signaux_negatifs?.length ? `<div class="blk"><h4>Against</h4><ul>${li(a.signaux_negatifs)}</ul></div>` : ""}
@@ -643,7 +643,7 @@ function vSignals() {
     const v = r.best.ai.score, g = 65 - v, w = Math.max(0, Math.min(1, (v - 40) / 30)), h = r.best.hq || r.c.last.hq;
     return `<button class="rw ${v >= 65 ? "s" : v >= 55 ? "c" : "w"}" data-co="${esc(r.c.ticker)}">
       <span class="rk">${String(rank).padStart(2, "0")}</span>
-      <span class="id"><span class="l1"><b>${esc(r.c.ticker)}</b>${v >= 65 ? `<span class="tbn" role="button" tabindex="0" data-trade="${esc(r.c.ticker)}">Trade</span>` : ""}${daysAgo(r.first) <= 2 ? NEWTAG : ""}${bbOf(r.c.ticker) ? BBTAG : ""}<span>${esc(cname(r.c.issuer))}</span></span>
+      <span class="id"><span class="l1"><b>${esc(r.c.ticker)}</b>${v >= 65 ? `<span class="tslot" data-ts="${esc(r.c.ticker)}"></span>` : ""}${daysAgo(r.first) <= 2 ? NEWTAG : ""}${bbOf(r.c.ticker) ? BBTAG : ""}<span>${esc(cname(r.c.issuer))}</span></span>
         <span class="l2">${esc(r.c.sector)}${h?.city ? " · " + esc(h.city) + (h.state ? ", " + esc(h.state) : "") : ""} · ${many(r.people, "insider", "insiders")}</span></span>
       <span class="amt">${money(r.value)}<small title="Signal first seen ${fdate(r.first)}">${ago(r.first)}</small></span>
       <span class="gp"><span class="tr"><i style="width:${(w * 100).toFixed(1)}%"></i><em style="left:${((25 / 30) * 100).toFixed(1)}%"></em></span><small>${g <= 0 ? "passes" : g + " to go"}</small></span>
@@ -674,7 +674,7 @@ function vSignals() {
       b.onpointerleave = () => $$(".hi").forEach((x) => x.classList.remove("hi"));
     });
   }
-  bind();
+  bind(); fillTrade($("#view"));
 }
 
 /* ---------- Trades: Raphael's own buys, held 21 trading days, measured against the Russell 2000 (IWM) ----------
@@ -814,6 +814,28 @@ function buyWindow() {
   const day = d === zToday ? "Today" : d === addD(zToday, 1) ? "Tomorrow" : new Date(d + "T12:00:00").toLocaleDateString("en-US", { weekday: "long", month: "short", day: "numeric" });
   return { d, day, from: zTime(d, 9, 45), to: zTime(d, 10, 0), open: zTime(d, 9, 30), close: zTime(d, 16, 0) };
 }
+async function entry(t) {
+  const c = S.co[t], e = c.top, a = e.ai, px = await getPx(t), lastRow = px?.[px.length - 1];
+  const last = lastRow ? lastRow[4] : e.avg_price, lastD = lastRow ? lastRow[0] : null;
+  const ins = c.events.filter((x) => x.avg_price && x.filing_date >= addD(nyToday(), -30));
+  const insP = ins.length ? ins.reduce((s_, x) => s_ + x.avg_price * (x.value || 1), 0) / ins.reduce((s_, x) => s_ + (x.value || 1), 0) : e.avg_price;
+  const move = insP && last ? last / insP - 1 : null, age = daysAgo(firstSeen(c));
+  const checks = [
+    { ok: a?.score >= 65, l: "AI score", v: `${a?.score ?? "–"} / 100`, n: "65 or more", why: "Below 65" },
+    { ok: age <= 2, l: "Signal age", v: age === 0 ? "Today" : age === 1 ? "1 day" : age + " days", n: "2 days at most", why: `Signal ${age} days old` },
+    { ok: move == null || move <= 0.10, l: "Since the insider bought", v: move == null ? "–" : pct(move), n: "not up more than 10%", why: `Up ${pct(move, 0).replace("+", "")} since the insider` },
+  ];
+  return { c, e, a, last, lastD, move, age, checks, go: checks.every((x) => x.ok) };
+}
+// show the Trade button only where all 3 entry rules hold; otherwise a quiet note saying which rule fails
+function fillTrade(root) {
+  $$("[data-ts]", root).forEach(async (sl) => {
+    const t = sl.dataset.ts, E = await entry(t); if (!sl.isConnected) return;
+    if (E.go) { sl.outerHTML = sl.classList.contains("big") ? `<button class="btn2 big trd2" data-trade="${esc(t)}">Trade</button>` : `<span class="tbn" role="button" tabindex="0" data-trade="${esc(t)}">Trade</span>`;
+      $$(`[data-trade="${CSS.escape(t)}"]`, root).forEach((b) => { if (b.tagName === "BUTTON") b.onclick = () => openTrade(t); }); }
+    else sl.outerHTML = `<small class="tno">${esc(E.checks.find((x) => !x.ok).why)}</small>`;
+  });
+}
 async function openTrade(t) {
   const c = S.co[t]; if (!c) return;
   const e = c.top, a = e.ai, px = await getPx(t), lastRow = px?.[px.length - 1];
@@ -824,14 +846,9 @@ async function openTrade(t) {
   const dp = last < 1 ? 4 : 2, lim = Math.ceil(last * 1.01 * 10 ** dp) / 10 ** dp;
   let amt = 2000; try { amt = +localStorage.getItem(SZ) || 2000; } catch {}
   const W = buyWindow(), sell = sellDay(W.d);
-  const checks = [
-    { ok: a?.score >= 65, l: "AI score", v: `${a?.score ?? "–"} / 100`, n: "65 or more" },
-    { ok: age <= 2, l: "Signal age", v: age === 0 ? "Today" : age === 1 ? "1 day" : age + " days", n: "2 days at most" },
-    { ok: move == null || move <= 0.10, l: "Since the insider bought", v: move == null ? "–" : pct(move), n: "not up more than 10%" },
-  ];
-  const go = checks.every((x) => x.ok);
+  const { checks, go } = await entry(t);
   panel(`<h2><span class="mono">${esc(t)}</span> · Trade</h2><p>Starter pack for Mexem · ${esc(cname(c.issuer))}</p>`, `
-    <div class="tp-v ${go ? "go" : "wait"}"><b>${go ? "Good to go" : "Better to skip"}</b><span>${go ? "All three entry rules are met." : "One entry rule is not met. The backtest skipped these."}</span></div>
+    <div class="tp-v ${go ? "go" : "wait"}"><b>${go ? "Good to go" : "No longer a trade"}</b><span>${go ? "All three entry rules are met." : "An entry rule no longer holds. The backtest skipped these."}</span></div>
     <div class="tp-ck">${checks.map((x) => `<div class="${x.ok ? "ok" : "no"}"><i>${x.ok ? "✓" : "!"}</i><span>${x.l}<small>${x.n}</small></span><b>${x.v}</b></div>`).join("")}</div>
     <div class="blk"><h4>How much</h4>
       <label class="tp-amt"><span>$</span><input inputmode="decimal" value="${amt}" aria-label="Amount to invest, in dollars"></label>
