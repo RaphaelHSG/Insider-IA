@@ -7635,36 +7635,38 @@
 "ai": {
 "score": 50,
 "type_achat": "incertain",
-"risque_dilution": "moyen",
-"these": "Wentz bought $6.4M of FRMI at $2.90, a 10% increase in his stake and his first buy. That is a sizeable, real-money purchase into a stock down 85% in a year. But it was filed almost four weeks late, the stock has since fallen to $2.10, and the company is in governance turmoil (ousted CEO lawsuit, bylaw fight) and has heavy funding needs for Project Matador. With extreme volatility and 12 Form 144 notices in 90 days, the signal is too mixed to call an edge.",
+"risque_dilution": "eleve",
+"these": "Wentz bought $6.4M at $2.90 on Oct 28, a sizeable 10% addition to his stake, but the filing came almost four weeks late. The stock now trades at $2.10, already about 28% below his price, so the information is stale. Fermi is a pre-revenue AI-power developer with governance turmoil (ousted CEO lawsuit, bylaw fight), a cancelled TensorWave lease and large capital needs. The hyperscaler prepayment news is a real positive, but extreme volatility and likely future financing keep the edge near neutral.",
 "signaux_positifs": [
 "Large $6.4M purchase, about 10% increase in holding",
-"First open-market buy in company history",
-"Bought after an 85% collapse; entry now 28% below the insider's price",
-"Hyperscaler deal with $200M prepayment confirmed on filing date"
+"Bought after an 85% one-year collapse, near 52-week lows",
+"Hyperscaler 600 MW deal with $200M prepayment confirmed on filing date",
+"Entry now well below the insider's cost"
 ],
 "signaux_negatifs": [
-"Filed ~26 days after the trade; stale information",
-"Governance dispute and lawsuit from ousted CEO/chairman",
-"12 Form 144 filings in 90 days point to insider selling",
-"Huge capex plan with low cash per share ($0.44); future equity or debt raises likely",
-"Failed prior contracts (TensorWave, botched Amazon talks); analyst target cuts",
-"Extreme volatility (129% annualized, beta 2.9) in a falling market",
-"Insider role unknown"
+"Filing about 26 days after the trade, so the signal is stale",
+"Single insider, no cluster, role unknown",
+"12 Form 144 filings in 90 days point to heavy insider selling",
+"Ousted CEO litigation and governance disputes",
+"Massive capex needs for Project Matador, cash/share only $0.44, so future dilution is likely",
+"Previous lease failed, analysts cutting targets, very high volatility (beta about 2.9)"
 ],
-"catalyseur": "Progress or financing news on the hyperscaler prepayment and Project Matador, and governance litigation developments; no earnings within the 21-day horizon",
+"catalyseur": "Further hyperscaler or Amazon deal news and financing announcements for Project Matador; no earnings within 21 days",
 "model": "claude-opus-5-5",
 "prompt_version": "v1.3-2026-12-01",
 "tokens": {
 "in": 4529,
-"out": 865
+"out": 867
 },
 "readings": [
 50
 ],
-"score_raw": 50
+"score_raw": 50,
+"gate": [
+"high dilution risk"
+]
 },
-"scored_at": "2026-12-02T10:53:09+00:00",
+"scored_at": "2026-12-02T11:22:50+00:00",
 "outcome": {
 "entry_date": "2026-11-24",
 "entry_open": 2.06,
@@ -7919,36 +7921,38 @@
 "score": 62,
 "type_achat": "opportuniste",
 "risque_dilution": "moyen",
-"these": "Eight insiders bought about $2.0M within 30 days after the stock fell roughly 60% in 60 days and sat 71% below its 52-week high. Rees-Jones nearly doubled his stake with $649k. The drop has a partial fundamental cause: a Q3 EPS miss, a cut to full-year guidance, and analyst target cuts. The stock has also already bounced 33% in 5 days, so part of the rebound is gone before entry. Frequent 424B3 filings suggest a resale-registration overhang typical of a recent de-SPAC, and extreme volatility keeps the score just below alert level.",
+"these": "Eight insiders bought about $2.0M within 30 days after a 60% two-month collapse that followed a Q3 miss and a guidance cut. Rees-Jones nearly doubled his stake with $649k at $6.49, which signals conviction that the selloff overshot a revenue reset. Offsetting this, the stock has already bounced 33% in 5 days, so the entry price is less attractive. Repeated 424B3s, likely de-SPAC resale or warrant overhang, plus 142% volatility add risk, so the edge is real but not alert-grade.",
 "signaux_positifs": [
-"Broad cluster: 8 distinct insiders buying within 30 days, about $2.0M in total",
+"Cluster of 8 different insiders buying within 30 days, about $2.0M total",
 "Rees-Jones purchase of $649k raised his holding by 86%",
-"Buying into a roughly 60% stock-specific drawdown, far worse than IWM's -10% over 60 days",
-"Low trailing P/E (about 4.3) and P/B of about 2.6, with current ratio 2.2",
-"Purchases made in the open window soon after earnings, so the insiders bought with the bad news already known"
+"Bought into a 60% 60-day drop, 71% below the 52-week high, far worse than IWM's -10%",
+"Purchase in the open window 6 days after the earnings report, so insiders had digested Q3 and the guidance cut",
+"Low trailing P/E and P/S, current ratio 2.2, no Form 144 sales",
+"Baird kept its Outperform rating with a $9 target"
 ],
 "signaux_negatifs": [
-"The decline has a fundamental explanation: Q3 miss, FY sales guidance cut, and weak residential demand",
-"Stock already up 33% in 5 days, with the entry price around 7.08 versus the 6.49 purchase price",
-"Many 424B3 filings in 2026 point to resale or warrant share overhang and possible dilution",
-"Very high volatility (142% annualized) and no past insider buying record to check credibility",
-"Analyst targets cut sharply (Baird to $9, fair value estimate lowered to $14.50)"
+"Stock already up 33% in 5 days, entering above the insider's price",
+"Frequent 424B3 filings, including one on 2026-11-16, suggest a resale or warrant overhang, likely de-SPAC",
+"Guidance cut, EPS miss, and residential demand weakness are fundamental reasons for the drop",
+"Analyst fair value cut from $22.50 to $14.50; integration risk from acquisitions",
+"Very high volatility (142% annualized); no insider buy history to verify past track record",
+"Insider roles unknown"
 ],
-"catalyseur": "none known; next earnings likely falls outside the 21-day window",
+"catalyseur": "none known",
 "model": "claude-opus-5-5",
 "prompt_version": "v1.3-2026-12-01",
 "tokens": {
 "in": 13617,
-"out": 2750
+"out": 2627
 },
 "readings": [
-61,
 62,
-62
+62,
+63
 ],
 "score_raw": 62
 },
-"scored_at": "2026-12-02T10:53:41+00:00",
+"scored_at": "2026-12-02T11:23:19+00:00",
 "ai_history": [
 {
 "score": 62,
@@ -8156,37 +8160,40 @@
 },
 "baseline": 66.7,
 "ai": {
-"score": 51,
-"type_achat": "opportuniste",
+"score": 52,
+"type_achat": "routine",
 "risque_dilution": "faible",
-"these": "A probable director made a first-ever open-market buy of about $99k, lifting the holding 12.75%. It is part of a 3-insider cluster worth about $298k in the open window after a solid Q3 beat, a guidance raise and a new $200M buyback. The stock has already rallied about 26% in 20 days while IWM fell, so insiders are buying strength rather than a dislocation. Company insiders have a dismal record: none of 14 measured past buys beat IWM, with an average of -16% over 63 days. That record offsets most of the cluster signal.",
+"these": "Kelly Liam, likely a director, made a first-ever purchase of about $99k, adding 12.75% to the holding. It is part of a three-insider cluster worth about $298k, bought in the open window after a solid Q3 beat, a guidance raise and a new $200M buyback. However, the stock already rallied about 26% in 20 days while IWM fell, so insiders are buying strength rather than an unexplained drop. Prior insider buys at this company have uniformly lagged IWM (0 of 14 beat it, about -16% average excess). Net edge is minimal.",
 "signaux_positifs": [
-"Cluster of 3 insiders buying within 30 days",
-"First-ever purchase by this insider, +12.75% to holding",
-"Q3 beat, raised EPS/EBITDA guidance, new $200M buyback",
-"Multiple analyst price target raises; trades below book (P/B ~0.69)",
+"Cluster of 3 insiders within 30 days",
+"First-ever buy by this insider, 12.75% increase in holding",
+"Q3 beat, raised adjusted EPS/EBITDA guidance, $200M buyback (~12% of market cap)",
+"Multiple analyst price-target raises; trades at ~0.69x book",
 "No recent dilutive registration beyond a routine S-8"
 ],
 "signaux_negatifs": [
-"Company insider buys have historically lost to IWM (0% hit rate, avg -16% over 63 days)",
-"Stock already up ~26% in 20 days, so buying after a rally, not a drop",
-"Modest dollar amounts for a $1.6B company",
-"High volatility (80% annualized), meaningful debt, negative GAAP margins TTM",
-"Weak small-cap market backdrop"
+"Company insider buys have historically lost to IWM: 0/14 beat it, -16% average excess",
+"Bought after a +26% 20-day run, not into a dip",
+"Modest dollar amounts for a $1.6B company; roles unknown, likely directors",
+"High volatility (80% annualized), negative TTM GAAP net margin, low cash per share",
+"Weak small-cap market backdrop (IWM -10% over 60 days)"
 ],
-"catalyseur": "none known (next earnings likely outside 21-day window)",
+"catalyseur": "none known; next earnings likely beyond the 21-day horizon; buyback execution could support the stock",
 "model": "claude-opus-5-5",
 "prompt_version": "v1.3-2026-12-01",
 "tokens": {
 "in": 4452,
-"out": 718
+"out": 754
 },
 "readings": [
-51
+52
 ],
-"score_raw": 51
+"score_raw": 52,
+"gate": [
+"routine buy"
+]
 },
-"scored_at": "2026-12-02T10:53:49+00:00",
+"scored_at": "2026-12-02T11:23:27+00:00",
 "outcome": {
 "entry_date": "2026-11-24",
 "entry_open": 27.0,
@@ -8383,36 +8390,36 @@
 "score": 60,
 "type_achat": "opportuniste",
 "risque_dilution": "faible",
-"these": "A director-level insider (role not given) more than doubled his stake with a $150k buy near $10.19, just below the September IPO price. This follows a reported $1M purchase by founder-CEO Ken Gregg on Nov 12 and a clear Q3 beat (revenue +58%, EPS $0.14 vs $0.09), so this looks like a real cluster of conviction buying. The IPO dilution has already happened, and lockup expiry is likely beyond the 21-day window. Offsets are a rich valuation (P/B ~18, P/E ~48), high volatility, and a stock that already gained ~10% over 20 days while IWM fell.",
+"these": "Robert Deutsch, likely a director, bought $150k of OIG and lifted his stake by 142%. The buy came two months after the September IPO and 13 days after a strong first quarterly report (revenue and EPS beat, premiums in force +72%). The founder-CEO bought about $1M near $10 on Nov 12, below the IPO price, so two insiders are buying in the same zone. The edge is tempered by a very short trading history, high volatility, a rich valuation (P/B ~18) and a rising loss ratio.",
 "signaux_positifs": [
-"Stake increased 142% with own money (~$150k)",
-"CEO bought $1M below IPO price on Nov 12 per news, a cluster signal",
-"Q3 beat on revenue and EPS, managed premiums +72%",
-"Shares trade below IPO price and ~14% under 52w high",
-"Atlantic hurricane season ends, lowering near-term cat risk for a Florida property insurer"
+"Second insider buying within ~10 days of the CEO's reported $1M open-market purchase",
+"142% increase in the buyer's holding",
+"Buying just below the IPO price after a beat-and-raise style first quarter",
+"Stock outperformed IWM over 20d (+9.7% vs -4.1%) despite a weak market",
+"IPO dilution already done; no new shelf registration after the IPO"
 ],
 "signaux_negatifs": [
-"Recent IPO with only ~2 months of trading history, no past insider buy record",
-"Very high valuation multiples (P/B ~18, P/E ~48)",
-"Higher loss ratio and lower retention flagged in Q3",
-"Insider role unknown, and the amount is modest versus the $1B market cap",
-"Stock already outperformed IWM by ~14 pts over 20 days"
+"Recent IPO: thin price history, no past insider track record",
+"Dollar amount modest for a $1B company",
+"Higher loss ratio and lower retention flagged; Florida property insurer with catastrophe exposure",
+"Very high P/B (~18) and 71% annualized volatility",
+"Insider role and 10b5-1 status unknown"
 ],
-"catalyseur": "none known within 21 days; post-IPO analyst initiations possible, lockup expiry likely ~March 2027",
+"catalyseur": "none known within 21 days; IPO lockup expiry likely ~March 2027, outside horizon",
 "model": "claude-opus-5-5",
 "prompt_version": "v1.3-2026-12-01",
 "tokens": {
 "in": 12324,
-"out": 2734
+"out": 2532
 },
 "readings": [
-59,
 60,
-61
+60,
+60
 ],
 "score_raw": 60
 },
-"scored_at": "2026-12-02T10:54:19+00:00",
+"scored_at": "2026-12-02T11:23:54+00:00",
 "ai_history": [
 {
 "score": 56,
@@ -8630,27 +8637,29 @@
 },
 "ai": {
 "score": 50,
-"type_achat": "routine",
+"type_achat": "symbolique",
 "risque_dilution": "moyen",
-"these": "Pledger, likely a director, bought about $25K, which adds only 0.75% to his 444K-share holding. That is a token-sized buy after a 25% drop over 20 days that followed a Q3 revenue miss. His two past buys beat IWM, but company-wide insider buying is frequent and has underperformed on average (30% beat rate). A fresh S-3 and high leverage cap the upside, so this carries no real edge.",
+"these": "A single director-level insider (role unknown) bought $24.5k, a 0.75% addition to a 444k-share holding, after a 25% slide following a Q3 revenue/EPS miss. The drop partly reflects the miss and a weak small-cap tape, though record EBITDA, a $600M refinancing and raised analyst targets ($12-13) argue the selloff is overdone. The size is too small to carry much signal, the company's long insider-buy history has lagged IWM, and a fresh S-3 adds overhang.",
 "signaux_positifs": [
-"Stock down 25% in 20 days and 29% off its 52-week high, against an IWM drop of only about 4%",
-"This insider's 2 prior buys both beat IWM (avg +10% over 63 days)",
-"Record adjusted EBITDA, 2026 guidance reaffirmed, $600M refinancing done, and analyst targets raised to $12-13"
+"Bought after a ~25% 20-day drop, steeper than IWM's -4%",
+"This insider's two prior buys beat IWM by ~10% on average",
+"Record adjusted EBITDA, 2027 EBITDA guide ~$130M, analysts raising targets to $12-13",
+"$600M refinancing reshapes the debt profile"
 ],
 "signaux_negatifs": [
-"Tiny purchase: $24.5K, a 0.75% increase in holding",
+"Tiny purchase: $24.5k, +0.75% of holdings",
 "Single insider, no cluster",
-"S-3 filed 2026-11-10 creates dilution overhang",
-"Debt/equity 2.5, current ratio below 1, negative earnings",
-"Company insiders buy often and their buys have historically lagged IWM"
+"S-3 filed 2026-11-10 signals possible equity issuance",
+"Company-wide insider buys (44) averaged -2.8% vs IWM, only 30% beat it",
+"High leverage (D/E 2.5), current ratio <1, still loss-making",
+"Weak small-cap market backdrop"
 ],
 "catalyseur": "none known",
 "model": "claude-opus-5-5",
 "prompt_version": "v1.3-2026-12-01",
 "tokens": {
 "in": 4752,
-"out": 442
+"out": 494
 },
 "readings": [
 50
@@ -8658,10 +8667,10 @@
 "score_raw": 50,
 "gate": [
 "under $50k bought in 30 days",
-"routine buy"
+"token buy"
 ]
 },
-"scored_at": "2026-12-02T10:54:24+00:00",
+"scored_at": "2026-12-02T11:24:00+00:00",
 "ai_history": [
 {
 "score": 48,
@@ -8888,29 +8897,27 @@
 "score": 60,
 "type_achat": "opportuniste",
 "risque_dilution": "moyen",
-"these": "This director's $49K buy is small, but it is part of a broad cluster: 7 insiders put about $636K to work within 30 days, including a $200K buy by the CEO. They bought after a roughly 30% fall over 60 days, far worse than IWM's -10%, with the stock near its 52-week low after a Q3 report in which guidance was actually raised at the low end. For a low-volatility REIT, though, the edge over 21 days is modest. The 424B5 filed Nov 6 and the high leverage temper conviction.",
+"these": "Seven insiders, including the CEO with $200K, bought about $636K of stock within 30 days. The buying followed a 30% 60-day fall, far worse than IWM's -10%, which looks driven by sentiment around office exposure and dividend safety rather than a new fundamental blow. Q3 results raised the low end of AFFO guidance, and management says buybacks are funded by asset sales, not new stock. This particular purchase is small ($49K, a 2.5% increase to the holding), and a 424B5 filed on Nov 6 leaves some dilution ambiguity, so the edge is moderate rather than strong.",
 "signaux_positifs": [
-"Cluster of 7 distinct insiders buying within 30 days, about $636K in total",
-"CEO bought $200K with his own money in the same window",
-"Stock down 29.7% over 60 days vs IWM -9.9%, a stock-specific drop",
-"Trading near the 52-week low and below book value per share of $6.91",
-"Q3 raised the low end of AFFO guidance; management says buybacks are funded by asset sales, not equity issuance",
-"Oversold (RSI<30) and Cantor keeps Overweight with a $9 target"
+"Broad cluster: 7 distinct insiders buying within 30 days",
+"CEO Edward Weil bought $200K on the open market the next day",
+"Stock-specific drawdown: -29.7% over 60d vs IWM -9.9%, 33% below the 52-week high",
+"Q3 raised the low end of AFFO guidance; office exposure cut to 23%; buybacks ongoing",
+"Trades price near book value ($6.91/share); oversold RSI noted in coverage"
 ],
 "signaux_negatifs": [
-"This individual purchase is small: $49K, a 2.5% increase in the holding",
-"424B5 filed 2026-11-06 suggests possible ATM or preferred issuance capacity",
-"High leverage (debt/equity 1.78), net losses, revenue down 21.8% YoY",
-"Bearish coverage questions AFFO and dividend coverage given the 12.6% yield",
-"Past company insider buys averaged -4% vs IWM over 63 days",
-"Weak market backdrop (IWM -4% over 20 days)"
+"Individual purchase is small ($49K, +2.5% of holding)",
+"424B5 filed 2026-11-06 (possible ATM or preferred program), a dilution overhang",
+"Leverage high (debt/equity ~1.78), net losses, revenue down 22% YoY",
+"12.6% yield draws dividend-cut skepticism; Strong Sell views in coverage",
+"Past company insider buys averaged -4% vs IWM over 63 days"
 ],
-"catalyseur": "none known; next earnings likely late Feb 2027, outside the horizon; possible asset-sale and buyback updates",
+"catalyseur": "none known; next earnings likely outside the 21-day window",
 "model": "claude-opus-5-5",
 "prompt_version": "v1.3-2026-12-01",
 "tokens": {
 "in": 13266,
-"out": 2265
+"out": 2595
 },
 "readings": [
 60,
@@ -8919,7 +8926,7 @@
 ],
 "score_raw": 60
 },
-"scored_at": "2026-12-02T10:54:49+00:00",
+"scored_at": "2026-12-02T11:24:28+00:00",
 "outcome": {
 "entry_date": "2026-11-24",
 "entry_open": 6.24,
@@ -9131,40 +9138,40 @@
 },
 "baseline": 88.9,
 "ai": {
-"score": 63,
+"score": 62,
 "type_achat": "opportuniste",
 "risque_dilution": "faible",
-"these": "Fogarty, likely a director with no title given, put about $200k into ECVT and raised his stake by 54%. The buy came two days after the abrupt CEO departure knocked the stock down about 7%, and the company reaffirmed full-year guidance the same day. A second insider also bought within 30 days, all eight measured past insider buys at the company beat IWM (about +7% excess over 63 days), and there is no dilution filing while buybacks are accelerating. The unexplained CEO exit and falling analyst price targets keep this below alert level.",
+"these": "A director-level insider, likely a board member, bought about $200k two days after the stock fell on the CEO's sudden exit. The buy raised his holding by 54%, and a second insider also bought within 30 days. The company reaffirmed FY2026 guidance alongside the CEO news and recently beat and raised Q3, so the drop looks event-driven rather than fundamental. Past insider buys here have all beaten IWM, but the dollar size is modest for a $1B company and analysts keep cutting targets.",
 "signaux_positifs": [
-"53.75% increase in holding, about $200k of own money",
-"Cluster: 2 insiders buying within 30 days (about $300k total)",
-"Bought into a stock-specific 11.6% 5-day drop tied to the CEO exit while FY2026 guidance was reaffirmed",
-"Company insider buys historically 8/8 beat IWM, average +7.2% excess at 63 days",
-"Recent beat-and-raise Q3 and accelerated share repurchases; no S-3/424B dilution filings",
-"Stock 38% below its 52-week high; BMO keeps Outperform with a $14 target"
+"Buy made right after a 7% CEO-departure drop while full-year guidance was reaffirmed",
+"Holding increased 54%, which is meaningful for this insider",
+"Cluster: 2 insiders bought within 30 days (~$300k total)",
+"Company insider-buy history: 8 of 8 measured buys beat IWM, averaging +7.2% over 63 days",
+"No dilution filings; company is accelerating share repurchases",
+"Stock is 38% below its 52-week high after a Q3 beat-and-raise"
 ],
 "signaux_negatifs": [
-"Sudden CEO departure with an interim replacement; the reason is undisclosed and could hide problems",
-"Analysts cutting price targets (Citi to $12, BMO to $14)",
-"Sulfur cost pass-through is squeezing margins; trailing P/E is about 30",
-"First buy by this insider, so no personal track record",
-"Weak small-cap market backdrop (IWM -9.9% over 60 days)"
+"Modest dollar amount relative to a $1.07B market cap",
+"Leadership uncertainty with only an interim CEO in place",
+"Analyst price target cuts (Citi to $12, BMO to $14)",
+"Sulfur cost pass-throughs squeezing margins",
+"Insider's role is not confirmed and he has no buy history at this company"
 ],
-"catalyseur": "none known; the next earnings report is likely outside the 21-day window, and a permanent CEO appointment is possible",
+"catalyseur": "none known; next earnings is likely outside the 21-day window, and a permanent CEO appointment is possible",
 "model": "claude-opus-5-5",
 "prompt_version": "v1.3-2026-12-01",
 "tokens": {
 "in": 13872,
-"out": 2525
+"out": 2632
 },
 "readings": [
-63,
-63,
-64
+62,
+62,
+63
 ],
-"score_raw": 63
+"score_raw": 62
 },
-"scored_at": "2026-12-02T10:55:18+00:00",
+"scored_at": "2026-12-02T11:24:57+00:00",
 "outcome": {
 "entry_date": "2026-11-24",
 "entry_open": 9.48,
@@ -9395,40 +9402,39 @@
 },
 "baseline": 77.8,
 "ai": {
-"score": 60,
+"score": 59,
 "type_achat": "opportuniste",
 "risque_dilution": "faible",
-"these": "This is a small $26k opening buy by a director-like insider. It is part of a three-insider cluster worth about $402k, bought into a 24% 60-day drawdown that is roughly 14 points worse than IWM. The company just raised guidance and closed an EBITDA-accretive acquisition, so the fall looks more sentiment- or flow-driven than fundamental. The individual purchase is token in size, and the stock is a thinly traded, majority-controlled recent IPO, which limits conviction.",
+"these": "This is a small first purchase ($26k) by Bricks Maury, but it is part of a three-insider cluster worth about $402k in 30 days. The cluster comes after the stock fell 24% in 60 days, well beyond IWM's -10%, despite raised FY26 guidance and a closed accretive acquisition. Valuation looks undemanding (P/S 0.11, P/E about 16.5). The only prior insider buy in the company beat IWM by 15%. The individual trade is modest and the insiders' roles are unknown, so this is a mild positive edge rather than a strong one.",
 "signaux_positifs": [
-"Cluster of 3 insiders buying within 30 days (~$402k total)",
-"Stock down 24% over 60 days and 33% off its 52-week high, well beyond IWM's -10%",
-"Q3 guidance raised; acquisition closed, expected to add ~$30M annualized adjusted EBITDA",
-"Prior company insider buy beat IWM by 14.6% over 63 days",
-"Modest valuation: P/S ~0.11, P/E ~16.5; no recent Form 144 sales",
-"No earnings report within the 21-day horizon"
+"Cluster of 3 insiders buying within 30 days, about $402k total",
+"Stock-specific drop: -24% over 60d vs IWM -10%, 33% below 52w high",
+"Q3 results raised FY26 guidance; U.S. Petroleum Partners acquisition closed, adding about $30M annualized EBITDA",
+"Prior company insider buy (Feb 2026) beat IWM by 14.6% over 63d",
+"No new S-1/S-3 since the February IPO and no Form 144 sales"
 ],
 "signaux_negatifs": [
-"This insider's buy is small ($26k), likely token",
-"Recent IPO (424B4 in Feb 2026) with low daily dollar volume (~$2.6M)",
-"Moderate leverage (debt/equity ~1.2) and thin cash per share",
-"Q3 EPS slightly missed; fuel volumes declining",
-"Insider roles unknown; weak market backdrop (IWM -4% over 20 days)"
+"This insider's purchase is small ($26k), though it is a new position",
+"Insiders' roles are unknown; the CEO/CFO are not confirmed among the buyers",
+"Debt/equity about 1.2 and low cash per share; acquisition integration risk",
+"Q3 EPS slightly missed and fuel volumes declined; the stock is still in a downtrend",
+"Recently IPO'd stock (Feb 2026) with S-8 issuance and possible lockup or overhang dynamics"
 ],
-"catalyseur": "none known",
+"catalyseur": "none known; next earnings likely outside the 21-day window",
 "model": "claude-opus-5-5",
 "prompt_version": "v1.3-2026-12-01",
 "tokens": {
 "in": 14934,
-"out": 2446
+"out": 2614
 },
 "readings": [
 58,
-60,
+59,
 60
 ],
-"score_raw": 60
+"score_raw": 59
 },
-"scored_at": "2026-12-02T10:55:46+00:00",
+"scored_at": "2026-12-02T11:25:27+00:00",
 "outcome": {
 "entry_date": "2026-11-24",
 "entry_open": 13.62,
@@ -9628,42 +9634,42 @@
 "net5": 0.33385
 },
 "ai": {
-"score": 38,
+"score": 40,
 "type_achat": "symbolique",
 "risque_dilution": "eleve",
-"these": "This is a token $24k buy, adding 0.06% to a 15.65M-share stake, by a large holder, probably the founder or CEO given the size of the stake. It comes after the de-SPAC stock collapsed about 71% from its ~$10 listing reference. The size reads as a confidence signal, not a real capital commitment. A fresh S-1 filed 3 days earlier likely registers resale shares, adding supply to a typical post-de-SPAC overhang. The stock also closed at 3.06, about 17% above the 2.61 purchase price, so entry at tomorrow's open captures less of the dip.",
+"these": "Paul Lichty, likely a founder or senior insider given his 15.7M-share stake, bought only $24k, a 0.06% increase. That looks like a confidence gesture after the post-listing collapse, not a conviction bet. The stock is a recent de-SPAC-style listing (October 22, 2026), down about 71% from its high. A fresh S-1 filed November 20 likely registers resale shares, which points to continued supply overhang. Entry would also be about 17% above the insider's price after a same-day bounce, so the edge versus IWM looks negative-to-neutral.",
 "signaux_positifs": [
-"Likely founder/CEO buying with own money after a ~71% drop from the listing level",
-"Recent capital raise of over $130M reduces near-term going-concern risk",
-"Guidance reiterated and HZO acquisition just closed",
-"Very oversold: near the 52-week low, down 39% in 20 days"
+"Insider with a very large existing stake bought on the open market",
+"Stock down ~71% in 60 days and near its 52-week low",
+"Q3 report reiterated guidance and noted >$130M raised, so near-term cash runway looks adequate",
+"Bought in the open window 10 days after earnings"
 ],
 "signaux_negatifs": [
-"Tiny purchase relative to holdings (0.06% increase), symbolic",
-"S-1 filed 2026-11-20 signals a resale/dilution overhang typical of de-SPACs",
-"Single insider, no cluster",
-"Recent de-SPAC with heavy redemption and selling pressure and a high-volatility profile (155% annualized)",
-"Close of 3.06 already well above the 2.61 buy price, so the entry is less favorable",
-"Weak small-cap tape: IWM down 10% over 60 days"
+"Token size: $24k vs a ~15.7M-share holding (0.06% increase)",
+"S-1 filed 3 days earlier, likely a resale registration creating share overhang",
+"Recent listing with SPAC-like post-merger selling dynamics; 424B3 in September",
+"Single buyer, no cluster, no prior buy history",
+"Close of $3.06 is already ~17% above the purchase price, reducing entry edge",
+"Extreme volatility (~155% annualized) and a weak small-cap tape"
 ],
-"catalyseur": "none known; the S-1 going effective could add selling pressure",
+"catalyseur": "none known; possible S-1 effectiveness and resale unlock pressure within the horizon",
 "model": "claude-opus-5-5",
 "prompt_version": "v1.3-2026-12-01",
 "tokens": {
 "in": 3796,
-"out": 889
+"out": 817
 },
 "readings": [
-38
+40
 ],
-"score_raw": 38,
+"score_raw": 40,
 "gate": [
 "under $50k bought in 30 days",
 "token buy",
 "high dilution risk"
 ]
 },
-"scored_at": "2026-12-02T10:55:56+00:00",
+"scored_at": "2026-12-02T11:25:37+00:00",
 "ai_history": [
 {
 "score": 40,
@@ -9833,40 +9839,39 @@
 },
 "baseline": 66.7,
 "ai": {
-"score": 49,
+"score": 46,
 "type_achat": "routine",
 "risque_dilution": "faible",
-"these": "KYN is a leveraged midstream closed-end fund, so its price mainly tracks NAV and the energy infrastructure sector, not information insiders can uniquely exploit. This $32.5K buy adds about 17% to the holding and is part of a three-insider cluster worth about $1.07M. However, insider buying at Kayne Anderson CEFs is frequent and has historically lagged IWM (35% beat rate, and 0 of 4 for this insider). The stock trades at about 0.88x book after a 9% drop in 20 days, which offers some discount-reversion upside, but there is no clear stock-specific edge.",
+"these": "KYN is a closed-end midstream fund whose Kayne Anderson insiders buy shares often (34 past buys). Those buys have tended to lag IWM: 35% beat it, and this insider's 4 prior buys all lost. This $32.5k purchase is small, though it adds 17% to his holding. A 3-insider cluster worth about $1.07M and a ~12% discount to NAV after a 9% one-month drop give some mean-reversion support. The fund's price mostly tracks midstream sector moves, so insiders have little information edge.",
 "signaux_positifs": [
-"Cluster of 3 insiders buying within 30 days, about $1.07M in total",
-"Purchase raises this insider's stake by about 17%",
-"Trades at about 12% below book value per share (P/B 0.88), near the lower part of its 52-week range",
-"Fell 9% in 20 days vs IWM down 4%, a stock-specific drop",
-"New $250M credit facility refinances debt; no equity registration filings"
+"Three insiders bought within 30 days, about $1.07M combined",
+"Stock trades at ~0.88x book/NAV after a 9% 20-day drop, worse than IWM's -4%",
+"Adds 16.7% to this insider's holding",
+"No dilutive share registrations; new $250M credit facility refinances existing debt"
 ],
 "signaux_negatifs": [
-"Closed-end fund: price is driven by NAV and the midstream sector, so insider information content is limited",
-"Frequent past insider buys returned -3.4% vs IWM on average over 63 days, with only 35% beating",
-"This insider's 4 prior buys all lagged IWM (avg -8.9%)",
-"Small dollar amount for this filer",
-"Leveraged midstream exposure; possible year-end tax-loss selling pressure on CEFs"
+"Closed-end fund: price driven by midstream/energy sector and NAV, little insider information edge",
+"Routine buying pattern: 34 past company buys averaging -3.4% vs IWM over 63 days",
+"This insider's 4 prior buys all underperformed IWM (avg -8.9%)",
+"Small dollar amount ($32.5k)",
+"Leveraged fund (MRP preferreds, credit facility) amplifies sector downside"
 ],
-"catalyseur": "none known",
+"catalyseur": "none known (monthly NAV and distribution announcements in early December)",
 "model": "claude-opus-5-5",
 "prompt_version": "v1.3-2026-12-01",
 "tokens": {
 "in": 4218,
-"out": 786
+"out": 713
 },
 "readings": [
-49
+46
 ],
-"score_raw": 49,
+"score_raw": 46,
 "gate": [
 "routine buy"
 ]
 },
-"scored_at": "2026-12-02T10:56:06+00:00",
+"scored_at": "2026-12-02T11:25:44+00:00",
 "outcome": {
 "entry_date": "2026-11-24",
 "entry_open": 12.94,
@@ -10035,38 +10040,38 @@
 },
 "baseline": 66.7,
 "ai": {
-"score": 46,
+"score": 47,
 "type_achat": "symbolique",
 "risque_dilution": "faible",
-"these": "David Wilson bought 15 shares for about $1,000, which looks like a token or DRIP-style buy. The 21.7% increase only reflects a tiny base of 84 shares. Company insiders buy very often (90 past buys, only 49% beat IWM), so the 30-day cluster of about $150k is routine for this bank rather than a strong signal. The stock is only slightly down while IWM fell more, so this is not an insider buying into a stock-specific drop.",
+"these": "David Wilson bought 15 shares for about $1,000, likely a dividend-reinvestment-style or token purchase. It carries essentially no information despite the 21.7% holding increase on a tiny base. The 30-day cluster of 3 insiders totals only about $150k, and this company has a long history of frequent insider buys with no average edge (49% beat IWM). The stock is a low-beta bank that has held up better than a falling IWM, so there is no stock-specific dislocation to exploit.",
 "signaux_positifs": [
-"Three insiders bought within 30 days (about $150k total)",
-"This insider's two past buys both beat IWM",
-"Low beta and P/E around 13.4 with strong revenue and profit growth",
-"Has held up better than IWM over 20 and 60 days"
+"Three insiders bought within 30 days (~$150k total)",
+"This insider's two past buys beat IWM by ~6% over 63 days",
+"Reasonable valuation: P/E ~13, P/B ~1.2, revenue growth 35%",
+"Low beta and relative strength versus a weak IWM (-9.9% over 60d)"
 ],
 "signaux_negatifs": [
-"Tiny $1,029 purchase, symbolic size",
-"Frequent routine insider buying at this company with no historical edge (49% beat IWM)",
-"Recent 424B5 in September, tied to a subordinated debt raise per news, so equity dilution is limited",
-"No stock-specific selloff for insiders to buy into"
+"Token size: $1,029, 15 shares",
+"Frequent routine insider buying at the company (90 past buys) with no edge on average",
+"No stock-specific drop for insiders to buy into",
+"Recent 424B5 (Sept 2026) tied to a sub debt raise; not equity dilution, but noted"
 ],
-"catalyseur": "none known; next earnings 2027-01-20, outside the 21-day horizon",
+"catalyseur": "none known; next earnings 2027-01-20, outside the 21-day window",
 "model": "claude-opus-5-5",
 "prompt_version": "v1.3-2026-12-01",
 "tokens": {
 "in": 3389,
-"out": 437
+"out": 466
 },
 "readings": [
-46
+47
 ],
-"score_raw": 46,
+"score_raw": 47,
 "gate": [
 "token buy"
 ]
 },
-"scored_at": "2026-12-02T10:56:11+00:00",
+"scored_at": "2026-12-02T11:25:50+00:00",
 "outcome": {
 "entry_date": "2026-11-24",
 "entry_open": 68.75,
@@ -10301,41 +10306,41 @@
 "net5": 0.43045
 },
 "ai": {
-"score": 36,
-"type_achat": "opportuniste",
+"score": 37,
+"type_achat": "symbolique",
 "risque_dilution": "eleve",
-"these": "Three insiders bought about $140K combined after a 52% one-month collapse. The collapse was triggered by a WSJ report that creditor groups hired restructuring advisors. The amounts are small next to a roughly $356M equity value sitting under heavy leverage (debt/equity about 2.8), and every past insider buy here has lagged IWM. Restructuring talk makes a debt-for-equity swap or heavy dilution a real risk, which outweighs the cluster signal despite the potential for a sharp relief bounce.",
+"these": "Three insiders bought about $140K combined after a 52% fall in 20 days. That fall has a clear fundamental explanation: a WSJ report that two creditor groups hired restructuring advisors, on top of a guide-down for Q4. With debt-to-equity near 2.8x against a ~$356M equity value, a debt-for-equity swap or court process could heavily dilute or wipe out shareholders. The buys are token next to that risk, and every past insider buy here lagged IWM. The upside is lottery-like and the downside is severe, so the setup is slightly negative rather than an edge.",
 "signaux_positifs": [
 "Cluster of 3 insiders buying within 30 days",
-"Bought into a stock-specific crash of about 52% in 20 days and 84% off the 52-week high",
-"This purchase lifts the insider's holding by about 11.7%",
-"Deep value metrics: P/B about 0.56, P/S about 0.12; revenue grew in Q3",
-"Company issued an update responding to the creditor report, possibly a sign management sees a non-wipeout path"
+"Purchase raised this insider's holding by ~12%",
+"Stock -84% from 52w high, P/B ~0.56, P/S ~0.12",
+"Revenue still growing ~12% TTM; current ratio 2.5",
+"Stock already rebounded from $1.48 buy price to $1.64"
 ],
 "signaux_negatifs": [
-"WSJ report of creditor groups engaging restructuring advisors raises equity wipeout or massive dilution risk",
-"Highly levered balance sheet with negative net margin (-15.9%)",
-"Small dollar amounts ($48.5K here, $140K across the cluster)",
-"All 9 prior insider buys underperformed IWM over 63 days (avg -15%)",
-"Q4 guidance points to sequential decline on weaker demand and higher costs",
-"Extreme volatility (114% annualized); S-3ASR shelf already on file"
+"Creditor groups engaged restructuring advisors (WSJ, Nov 17): high risk of debt-for-equity dilution or equity impairment",
+"Small dollar amounts ($48.5K; $140K cluster) relative to the distress",
+"Company insider buys have 0% hit rate vs IWM (avg -15% over 63d); this insider's prior buy also lost",
+"Q4 guided down on weaker demand and higher input costs; analysts cutting targets",
+"Extreme volatility (114% annualized); active S-3ASR shelf on file"
 ],
-"catalyseur": "Outcome of creditor negotiations and any restructuring announcement; next earnings 2027-02-16, outside the 21-day window",
+"catalyseur": "Possible restructuring or creditor negotiation announcements (direction uncertain); no earnings until 2027-02-16",
 "model": "claude-opus-5-5",
 "prompt_version": "v1.3-2026-12-01",
 "tokens": {
 "in": 4390,
-"out": 807
+"out": 898
 },
 "readings": [
-36
+37
 ],
-"score_raw": 36,
+"score_raw": 37,
 "gate": [
+"token buy",
 "high dilution risk"
 ]
 },
-"scored_at": "2026-12-02T10:56:21+00:00",
+"scored_at": "2026-12-02T11:26:00+00:00",
 "ai_history": [
 {
 "score": 44,
@@ -10568,26 +10573,26 @@
 "score": 47,
 "type_achat": "routine",
 "risque_dilution": "moyen",
-"these": "This is a small $20k add (+3.7% of holdings) by a repeat buyer at UMH, where insiders buy routinely: 68 past buys with negative average excess return and only 37% beating IWM. The 4-insider cluster totals only $105k, which is token for a $1.25B REIT. The stock's drop roughly tracks a weak IWM, and the lowered net income guidance explains part of it. Activist pressure from Erez (5.5%) adds some optionality, but nothing points to a catalyst within 21 days.",
+"these": "This is a small ($20k, +3.7% holding) buy by a director-type insider who buys UMH routinely; his 12 prior buys averaged -2% vs IWM, and the company's 68 past insider buys beat IWM only 37% of the time. A four-insider cluster after earnings is mildly supportive, but UMH insiders buy constantly and the total is only $105k for a $1.25B REIT. The stock's 60-day drop roughly tracks IWM's -10%, so there is little stock-specific dislocation. Activist pressure from Erez (5.5%) is a possible upside wildcard, but nothing points to a near-term catalyst.",
 "signaux_positifs": [
-"4 insiders buying within 30 days",
-"Stock near its 52-week low, -12.6% over 60 days",
-"Activist Erez Asset Management (5.5%) pushing for change",
-"Q3 operating metrics solid: record home sales, 10% same-property NOI growth"
+"4 insiders bought within 30 days",
+"Bought in the open window after Q3 report showing 10% same-property NOI growth and record home sales",
+"Near 52-week low; activist Erez (5.5%) pushing for change",
+"Possible REIT tailwind from lower yields"
 ],
 "signaux_negatifs": [
-"Tiny purchase size relative to market cap",
-"Habitual insider buying with a poor track record (company 37% hit rate, this insider 33%)",
-"Active S-3ASR shelf and 424B5 takedowns in May, so ongoing ATM/preferred issuance is likely",
-"Lowered 2026 net income guidance and refinancing rate headwinds",
-"Decline largely mirrors IWM weakness"
+"Tiny purchase size ($20k) relative to market cap",
+"Habitual insider buying with poor historical track record (37% beat rate company-wide, 33% for this insider)",
+"Stock decline largely mirrors the falling IWM",
+"Active S-3ASR shelf and 424B5 issuance in May 2026; UMH regularly issues equity via ATM",
+"Lowered 2026 net income guidance; higher refinancing rates"
 ],
-"catalyseur": "none known; possible escalation of the Erez activist campaign",
+"catalyseur": "none known",
 "model": "claude-opus-5-5",
 "prompt_version": "v1.3-2026-12-01",
 "tokens": {
 "in": 4646,
-"out": 486
+"out": 517
 },
 "readings": [
 47
@@ -10597,7 +10602,7 @@
 "routine buy"
 ]
 },
-"scored_at": "2026-12-02T10:56:27+00:00",
+"scored_at": "2026-12-02T11:26:06+00:00",
 "ai_history": [
 {
 "score": 53,
@@ -10821,39 +10826,40 @@
 },
 "baseline": 77.8,
 "ai": {
-"score": 61,
+"score": 60,
 "type_achat": "opportuniste",
 "risque_dilution": "moyen",
-"these": "The CEO made his first recorded open-market buy, about $200K, after the stock fell roughly 30% in 60 days versus about 10% for IWM. Seven insiders bought within 30 days, a broad cluster that suggests management sees the post-Q3 selloff as overdone, especially since the low end of guidance was raised and buybacks are being funded by asset sales. Dollar amounts are modest, though: $636K across all insiders, and the CEO added only 1.1% to his stake. A November 424B5, high leverage and doubts about dividend sustainability temper the signal.",
+"these": "The CEO, by the Benzinga headline, bought $200K after a roughly 30% two-month slide that far outpaced IWM's 10% drop. Six other insiders bought within 30 days, a genuine cluster after Q3 results and a lifted low end of guidance. However, each purchase is small relative to holdings (CEO +1.1%), and the company's past insider buys have a mixed record. A 424B5 filed two days after earnings and questions over dividend coverage temper the signal.",
 "signaux_positifs": [
-"Cluster of 7 distinct insiders buying within 30 days",
-"CEO buying with own money, his first open-market buy on record",
-"Stock-specific drop: -29.7% over 60 days vs IWM -9.9%, near 52-week low",
-"Q3 raised the low end of AFFO guidance; management says buybacks are funded by asset sales, not equity",
-"Trades below book value per share (~6.91) and the Cantor price target of $9"
+"Cluster of 7 insiders buying within 30 days, about $636K in total",
+"CEO open-market buy, his first in the 4-year history",
+"Stock-specific drop: -29.7% over 60d vs IWM -9.9%, near the 52-week low",
+"Q3 lifted the low end of AFFO guidance; management says buybacks are funded by asset sales, not equity",
+"Trades near book value (P/B 1.23); oversold RSI noted in the news; Cantor Overweight with a $9 target"
 ],
 "signaux_negatifs": [
-"CEO purchase is only 1.1% of his holdings; cluster total of $636K is small for a $1.4B cap",
-"424B5 filed 2026-11-06, so the type of issuance is unknown (possibly ATM or preferred)",
-"Debt/equity ~1.78, revenue down 21.8% TTM, ongoing net losses",
-"~12.6% yield and a Strong Sell note on SA raise questions about dividend coverage",
-"Past company insider buys averaged -4% vs IWM over 63 days"
+"Purchases are small relative to holdings (CEO +1.12%)",
+"424B5 filed 2026-11-06 signals possible ATM or other issuance",
+"12.6% yield vs a ~10c quarterly AFFO view raises dividend-cut risk; SeekingAlpha Strong Sell",
+"Leverage is high (debt/equity 1.78) with a continuing net loss and revenue down 21.8% YoY",
+"Past company insider buys averaged -4% vs IWM over 63 days",
+"December tax-loss selling could weigh on a stock down about 20% YTD"
 ],
-"catalyseur": "none known; next earnings likely late Feb 2027, outside the 21-day window",
+"catalyseur": "none known within 21 days (next earnings likely Feb 2027); possible dividend declaration and asset-sale announcements",
 "model": "claude-opus-5-5",
 "prompt_version": "v1.3-2026-12-01",
 "tokens": {
 "in": 13272,
-"out": 2595
+"out": 2539
 },
 "readings": [
 60,
-61,
-61
+60,
+62
 ],
-"score_raw": 61
+"score_raw": 60
 },
-"scored_at": "2026-12-02T10:56:56+00:00",
+"scored_at": "2026-12-02T11:26:33+00:00",
 "outcome": {
 "entry_date": "2026-11-24",
 "entry_open": 6.24,
@@ -17432,39 +17438,38 @@
 },
 "baseline": 22.2,
 "ai": {
-"score": 60,
+"score": 58,
 "type_achat": "opportuniste",
 "risque_dilution": "faible",
-"these": "Chairman/CEO Sardar Biglari has bought about $24.8M of Class B stock in 30 days, including a $13M purchase on Nov 19, into a pullback of roughly 22% from the 52-week high. The buying follows a profitable Q3 and reported Steak 'n Shake same-store sales up over 19%. Each tranche adds less than 2% to his large controlling stake, and his buying may partly reflect control consolidation rather than a near-term view. With no dilution filings, a moderate positive edge seems reasonable.",
+"these": "Chairman/CEO Sardar Biglari added about $4.3M of Class B shares, bringing his 30-day buying to roughly $24.8M after a $12.8M buy on Nov 19. That is sizable personal capital put in during a pullback: the stock is about 22% below its 52-week high, while Steak 'n Shake reports same-store sales up more than 19%. However, each buy adds under 2% to a dominant controlling stake, so it reads partly as ongoing control consolidation rather than a sharp informational signal. There is no dilution filing, and the next earnings report falls outside the 21-day horizon.",
 "signaux_positifs": [
-"CEO/chairman buying with personal money, about $24.8M over 30 days across repeated tranches",
-"Buying into a stock-specific pullback: -5% over 20 days vs IWM -2%, and 22% below the 52-week high",
-"Recent fundamental momentum: Q3 swung to profit and same-store sales are reportedly up 19%+",
-"No S-1/S-3/424B or late-filing notices; current ratio 3.4 and large cash per share",
-"No 30-day cluster history: insider_history shows no past open-market buys in 4 years, so the buying is not routine"
+"CEO/chairman buying with large absolute dollars, about $24.8M in 30 days",
+"Repeated buys over consecutive weeks into a pullback (20d -5% vs IWM -2%)",
+"Strong operating momentum: Steak 'n Shake same-store sales +19%, Q3 swung to a profit",
+"No S-1/S-3/424B or dilution filings; current ratio 3.4 and large cash per share"
 ],
 "signaux_negatifs": [
-"Small relative increase (0.8%) for a controlling holder; the buying may serve control consolidation rather than signal undervaluation",
-"Single insider only, no cluster",
-"High volatility (57% annualised), and the stock already rebounded 4.7% in the last 5 days",
-"TTM net margin is still negative; known governance and controller concerns",
-"No catalyst within 21 days (next report in 88 days)"
+"Purchase adds only 0.8% to his holding; he is the controlling owner and habitually accumulates",
+"Single insider, no cluster",
+"Very high volatility (57% annualised), so the outcome is noisy",
+"No catalyst within 21 days; next report about 88 days out",
+"Negative TTM net margin despite the recent profitable quarter"
 ],
 "catalyseur": "none known",
 "model": "claude-opus-5-5",
 "prompt_version": "v1.3-2026-12-01",
 "tokens": {
 "in": 9513,
-"out": 2478
+"out": 2339
 },
 "readings": [
-59,
-60,
-60
+57,
+58,
+61
 ],
-"score_raw": 60
+"score_raw": 58
 },
-"scored_at": "2026-12-02T10:49:04+00:00",
+"scored_at": "2026-12-02T11:18:49+00:00",
 "outcome": {}
 },
 {
@@ -17697,42 +17702,42 @@
 "baseline": 44.4,
 "ai": {
 "score": 56,
-"type_achat": "routine",
-"risque_dilution": "moyen",
-"these": "Ladwa bought about $21k of stock, only 0.34% added to a 2M-share holding. It is part of a small two-insider cluster worth $120k in total. Insider buys at NRGV have an excellent track record: 29 past buys beat IWM 86% of the time with about 62% average excess over 63 days. But the size is token, the stock already rose 19% in 5 days after the project-financing news, and the balance sheet is weak (current ratio below 1, tiny book value, repeated S-3 shelves). That leaves only a mild edge.",
+"type_achat": "symbolique",
+"risque_dilution": "eleve",
+"these": "Akshay Ladwa bought about $21k of stock, a 0.34% increase to a holding of over 2M shares. That is a token amount, though it sits in a small cluster with CEO Robert Piconi (about $120k combined). The company's past insider buys have a strong record, with 86% beating IWM by an average of +62% over 63 days. However, the stock had already bounced 19% in five days on the $78M project financing news. The balance sheet is thin (current ratio below 1, near-zero book value, repeated S-3 shelf filings), so equity issuance remains a live risk. A modest positive tilt is justified, but not an alert.",
 "signaux_positifs": [
-"Second insider (Piconi) buying within 30 days",
-"Strong company insider track record, 86% beat IWM",
-"This insider's prior buy beat IWM by about 69%",
-"$78M non-recourse project financing closed and record $2.3B backlog",
-"Analyst target raises (Cantor $12, Citi $5); stock about 49% below 52-week high"
+"Cluster of 2 insiders within 30 days, likely including the CEO (Piconi)",
+"Company insider buys historically beat IWM strongly (86% hit rate, +62% average excess over 63 days)",
+"This insider's prior buy beat IWM by +69%",
+"Bought after Q3 revenue miss with backlog of $2.3B, reaffirmed guidance and analyst target raises",
+"$78M non-recourse project financing reduces near-term corporate funding need"
 ],
 "signaux_negatifs": [
-"Tiny purchase relative to existing holding",
-"Stock already up 19% in 5 days, so part of the move is captured",
-"Multiple S-3/424B3 filings in the past year and a recent S-3 shelf (July 2026)",
-"Current ratio below 1, high leverage, negative margins",
-"Very high volatility (98% annualised); clean-energy policy headline risk",
-"Q3 revenue down 61% and missed estimates"
+"Tiny purchase relative to holdings (0.34% increase, $21k)",
+"Stock already up 19% in 5 days before the filing; part of the move is priced in",
+"Multiple S-3/424B3 filings in the past year; weak balance sheet (current ratio 0.97, debt/equity 35)",
+"Very high volatility (98% annualized) and clean-energy policy headline risk",
+"A Form 144 was filed within the last 90 days"
 ],
-"catalyseur": "Q4 revenue ramp and further project financing/backlog announcements; next earnings likely outside the 21-day window",
+"catalyseur": "Q4 revenue ramp and project milestones; no scheduled report within 21 days",
 "model": "claude-opus-5-5",
 "prompt_version": "v1.3-2026-12-01",
 "tokens": {
 "in": 14553,
-"out": 2397
+"out": 2537
 },
 "readings": [
 56,
 56,
-57
+58
 ],
 "score_raw": 56,
 "gate": [
-"routine buy"
+"token buy",
+"high dilution risk"
 ]
 },
-"scored_at": "2026-12-02T10:52:25+00:00",
+"scored_at": "2026-12-02T11:22:07+00:00",
 "outcome": {}
 },
 {
@@ -17913,40 +17918,39 @@
 },
 "baseline": 100.0,
 "ai": {
-"score": 55,
+"score": 56,
 "type_achat": "opportuniste",
 "risque_dilution": "moyen",
-"these": "A first-time holder (likely a newer director or officer) bought $128k after a 19% 20-day drop that far exceeds IWM's 2% decline. A second insider also bought, making a modest $363k cluster. The drop followed a Q3 beat with a hedge-driven GAAP loss and narrowed guidance, so the selloff looks partly sentiment-driven at about 1.1x book. Offsetting this, the Up-C reorganization involving pre-IPO sponsors (Pearl, NGP) plus an existing S-3 raise sponsor-selldown overhang risk, and past insider buys here have been roughly coin-flip.",
+"these": "Cobb opened a new $128k position after a 19% fall in 20 days, with IWM down only about 2%. A second insider (Gray) also bought within 30 days. The drop followed a Q3 beat with cautious guidance and a hedge-driven GAAP loss, so it looks more like a sentiment reset than fundamental damage, and the stock trades near book (P/B ~1.1, P/E ~15). The edge is modest: the dollar amounts are small, the company's past insider buys have roughly matched IWM, and the Up-C reorganization involving pre-IPO sponsors plus an existing S-3 shelf raise secondary-sale overhang risk.",
 "signaux_positifs": [
-"Two insiders buying within 30 days, about $363k combined",
-"Bought into a stock-specific 19% 20-day drop and sits 39% below its 52-week high",
-"Q3 had record production and an estimates beat, with leverage at 1.1x",
-"Cheap valuation: P/B about 1.1, P/E about 15",
-"Brand-new position, so the buy is a meaningful personal commitment rather than a top-up"
+"Cluster of 2 insiders buying within 30 days (~$363k total)",
+"New position: first-ever buy by this insider",
+"Stock-specific drop of 19% in 20 days versus IWM -2%, about 39% below its 52-week high",
+"Q3 beat with record production and leverage at 1.1x; valuation near book",
+"Bought in the open window after earnings"
 ],
 "signaux_negatifs": [
-"Up-C reorganization with pre-IPO sponsors could enable secondary sales or a supply overhang",
-"S-3 shelf filed in April 2026",
-"Narrowed guidance points to a slower Q4",
-"Company's past insider buys averaged only +1.4% vs IWM, with 50% hit rate",
-"Moderate dollar size, and the insider's role is unknown",
-"Current ratio of 0.70 and exposure to gas prices"
+"Small dollar size relative to a ~$750M market cap",
+"Up-C reorganization with pre-IPO owners (Pearl, NGP) may lead to sponsor sell-downs",
+"S-3 shelf filed in April 2026 allows future issuance",
+"Company insider buys have historically been a coin flip vs IWM (avg +1.4%, 50% beat rate)",
+"Narrowed guidance points to a slower Q4; current ratio of 0.7"
 ],
-"catalyseur": "Completion of the Up-C reorganization (timing unknown); no earnings report expected within 21 days",
+"catalyseur": "Completion of the Up-C reorganization; no earnings report expected within the 21-day horizon",
 "model": "claude-opus-5-5",
 "prompt_version": "v1.3-2026-12-01",
 "tokens": {
 "in": 12324,
-"out": 2578
+"out": 2686
 },
 "readings": [
 55,
-55,
-56
+56,
+57
 ],
-"score_raw": 55
+"score_raw": 56
 },
-"scored_at": "2026-12-02T10:51:00+00:00",
+"scored_at": "2026-12-02T11:20:47+00:00",
 "outcome": {}
 },
 {
@@ -18070,40 +18074,41 @@
 },
 "baseline": 0.0,
 "ai": {
-"score": 45,
+"score": 47,
 "type_achat": "routine",
 "risque_dilution": "faible",
-"these": "A director-type insider made a small $33k buy that adds only 2.4% to his holding, with no cluster. The stock has roughly tracked IWM's decline, so this is not a stock-specific dislocation, and the Q3 asset-quality concerns are a known overhang. Both the company's and this insider's past buys have tended to underperform IWM, so the signal is weak.",
+"these": "A director-type insider (Konrad Wayson, likely a long-time board member) adds $33k, only 2.4% to his existing stake. That is a small, routine-looking top-up. The stock's 60-day decline roughly matches IWM, so this is not buying into a stock-specific drop. Company insiders buy often and their past buys have lagged IWM on average, as have this insider's. No catalyst falls within the 21-day window, so there is little edge.",
 "signaux_positifs": [
-"Open-market buy with own money",
-"Valuation undemanding: ~10.6x P/E, 1.2x book",
-"No recent Form 144 sales; the only dilution filing is a stale 424B3 from January"
+"Valuation is undemanding: P/E about 10.6, P/B about 1.2",
+"Stock is 11% below its 52-week high",
+"No Form 144 sales; the only registration is an old 424B3",
+"Dividend continues"
 ],
 "signaux_negatifs": [
-"Small purchase, +2.4% of holding",
+"Small purchase relative to the holding (+2.4%)",
 "Single insider, no cluster",
-"Company insider buys historically lagged IWM (-6.6% avg, 30% beat rate)",
-"This insider's past buys averaged -2.7% vs IWM",
-"Asset quality concerns flagged after Q3",
-"Stock decline mirrors the market rather than a stock-specific drop"
+"Company-wide insider buys averaged -6.6% vs IWM, with only 30% beating it",
+"This insider's past buys averaged -2.7%, with 33% beating IWM",
+"Q3 asset quality concerns flagged",
+"Stock decline tracks the market"
 ],
-"catalyseur": "none known; Q4 earnings on 2027-01-26 fall outside the 21-day horizon",
+"catalyseur": "none known; next earnings 2027-01-26, outside the horizon",
 "model": "claude-opus-5-5",
 "prompt_version": "v1.3-2026-12-01",
 "tokens": {
 "in": 2726,
-"out": 398
+"out": 429
 },
 "readings": [
-45
+47
 ],
-"score_raw": 45,
+"score_raw": 47,
 "gate": [
 "under $50k bought in 30 days",
 "routine buy"
 ]
 },
-"scored_at": "2026-12-02T10:52:59+00:00",
+"scored_at": "2026-12-02T11:22:40+00:00",
 "outcome": {}
 },
 {
@@ -18322,40 +18327,40 @@
 },
 "baseline": 22.2,
 "ai": {
-"score": 56,
+"score": 55,
 "type_achat": "opportuniste",
 "risque_dilution": "faible",
-"these": "Arthur Penn, the founder and chairman named in the earnings-call participants, bought about $207k on the open market. That lifts his direct stake by 9.3%, and it is his first recorded open-market buy in four years. He bought the week after a Q4 miss and a ~1% NAV decline, with the stock at about 0.68x book. That is a credible own-money signal, but the BDC trades with credit sentiment. Past insider buys at this company lost to IWM 9 times out of 10, and the stock has already bounced 8.5% in five days, so the edge looks modest.",
+"these": "Arthur Penn, the founder and chairman who also runs the external manager, made his first open-market buy in four years. He bought about $207k right after a weak Q4 print, with the stock at roughly 0.68x NAV and near its 52-week low. Trading this far below NAV makes equity dilution unlikely for a BDC. However, past insider buys at PFLT lagged IWM 90% of the time, NII only just covers a ~15% yield, and the stock has already bounced 8.5% in five days. That leaves a mild edge at best.",
 "signaux_positifs": [
-"Founder/chairman buying with own money; first open-market buy by this insider in 4 years",
-"Meaningful size relative to holding (+9.3%)",
-"Deep discount to NAV (P/B ~0.68), down 24% from 52-week high",
-"Bought in open window right after earnings, with core NII covering the dividend",
-"UBS kept its Buy rating with an $8 target, well above the $6.47 purchase price"
+"Founder/chairman buying with his own money; first buy by this insider in 4 years",
+"9.3% increase in his direct holding",
+"Deep discount: P/B about 0.68, stock down 23.6% from 52-week high and down 17.5% over 1 year",
+"Bought right after the earnings call, which said NII covered the dividend",
+"UBS kept its Buy rating with an $8 target, well above the price"
 ],
 "signaux_negatifs": [
-"Company's past insider buys averaged -8% vs IWM over 63 days; only 10% beat",
-"Q4 EPS and revenue missed estimates, NAV down ~1%, EPS down ~11% year over year",
-"~15% yield implies market doubts on dividend sustainability; sector-wide credit worries",
-"Stock already up 8.5% in 5 days before the filing",
-"Single insider, no cluster; IWM falling",
-"Periodic 424B2 filings (likely notes/ATM-type issuance), though equity issuance below NAV is unlikely"
+"Prior company insider buys averaged -8.1% vs IWM over 63 days, with only 10% beating it",
+"Q4 missed estimates and NAV fell about 1%; NII fell from $0.28 to $0.25",
+"Thin dividend coverage at a ~15% yield; cut risk in a falling-rate environment",
+"5-day bounce of 8.5% already captured part of the rebound",
+"Purchase is small next to an externally managed fund where the insider earns fees",
+"Several 424B2 filings in the past year (likely debt or notes)"
 ],
-"catalyseur": "none known; next earnings 2027-02-08, outside the 21-day horizon; monthly distribution announcements",
+"catalyseur": "none known; monthly distribution declarations, next earnings 2027-02-08 (outside the 21-day horizon)",
 "model": "claude-opus-5-5",
 "prompt_version": "v1.3-2026-12-01",
 "tokens": {
 "in": 14208,
-"out": 2615
+"out": 2607
 },
 "readings": [
 55,
-56,
+55,
 57
 ],
-"score_raw": 56
+"score_raw": 55
 },
-"scored_at": "2026-12-02T10:52:54+00:00",
+"scored_at": "2026-12-02T11:22:35+00:00",
 "outcome": {}
 },
 {
@@ -18532,39 +18537,39 @@
 },
 "baseline": 88.9,
 "ai": {
-"score": 56,
+"score": 57,
 "type_achat": "opportuniste",
 "risque_dilution": "moyen",
-"these": "A first-time buyer, likely a director, raised a small holding by about 760% with roughly $139k, alongside a smaller buy by CEO Richard Foust within 30 days. That is a modest two-insider cluster, and past company buys have beaten IWM on average. The purchases came after the stock had already fully recovered from its post-Q3 selloff and rallied 37% in 20 days to near its 52-week high, so insiders are chasing strength rather than buying a dislocation. A cash-burning commercial-stage medtech with 75% volatility after a sharp run carries real mean-reversion risk, so the edge is only slight.",
+"these": "Ellison, likely a director, makes his first open-market buy of about $139k, raising his stake roughly 8.6x. CEO Richard Foust also bought within 30 days, so this is a small two-insider cluster. Past company buys have beaten IWM on average (+7% over 63 days, 2 of 3 measured). The purchase came after a 37% 20-day rally to near the 52-week high rather than into a dip, so much of the post-earnings rebound is already priced in. This is a cash-burning, high-volatility device maker, so the edge is modest.",
 "signaux_positifs": [
-"Two insiders buying within 30 days, including the CEO",
-"Large relative increase in holding (~763%) for this insider",
-"Past company insider buys beat IWM on average (+7.2% over 63 days, 2 of 3 beat)",
-"Strong fundamentals: Q3 revenue +73% and full-year guidance raised",
-"No dilution filings in the past 365 days and no Form 144 sales"
+"Large relative increase in holding (+763%), first buy by this insider",
+"Cluster: CEO Foust also bought in the past 30 days",
+"Q3 revenue up 73% and FY guidance raised above consensus",
+"Past insider buys at the company beat IWM on average",
+"Strong stock-specific momentum while IWM is falling"
 ],
 "signaux_negatifs": [
-"Bought after a +22% move in 5 days and +37% in 20 days, about 1% below the 52-week high",
-"Dollar amounts are modest ($183k total across both insiders)",
-"Widening losses and heavy cash burn; runway unknown, so a future raise is possible after the rally",
-"Very high volatility (75% annualized, beta 1.7) in a weak small-cap market",
-"Market worried about implied Q4 growth slowdown (stock fell 18.7% after hours on results)"
+"Bought after a 22% 5-day and 37% 20-day run, near the 52-week high",
+"Absolute size is modest ($139k; cluster total about $183k)",
+"Widening net losses from heavy commercial spend imply future financing needs",
+"High volatility (75% annualized) and beta of 1.7",
+"Insider role and 10b5-1 status unknown"
 ],
-"catalyseur": "none known within 21 days; next earnings likely early 2027",
+"catalyseur": "none known; next earnings likely outside the 21-day window",
 "model": "claude-opus-5-5",
 "prompt_version": "v1.3-2026-12-01",
 "tokens": {
 "in": 12651,
-"out": 2518
+"out": 2514
 },
 "readings": [
-55,
 56,
+57,
 57
 ],
-"score_raw": 56
+"score_raw": 57
 },
-"scored_at": "2026-12-02T10:51:57+00:00",
+"scored_at": "2026-12-02T11:21:39+00:00",
 "outcome": {}
 },
 {
@@ -18789,38 +18794,38 @@
 "score": 62,
 "type_achat": "opportuniste",
 "risque_dilution": "moyen",
-"these": "This director's buy is part of a broad cluster: 8 insiders, including CEO Weil ($200K), bought about $700K in the 30 days after a 28% 60-day drop, far worse than IWM's -7%. Q3 was not a disaster: guidance was raised at the low end, office exposure is falling, and buybacks are funded by asset sales. That makes the selloff look partly overdone. Two things cap the score: a 424B5 filed on Nov 6 shortly after earnings, and the high leverage of a REIT with a 12.6% yield.",
+"these": "This is a broad cluster: 8 insiders, including the CEO with about $200K, bought roughly $700K of stock within 30 days. The buying followed a 28% drop over 60 days, against a 7% fall in IWM. Monahan, likely a director, is making his first purchase, which lifts his stake about 15%. Management says sales of non-core assets, not new stock, are funding buybacks, but a 424B5 filed on Nov 6 still leaves some issuance risk. The history of company insider buys is mixed and the stock already bounced 7.7% in the last 5 days, so the edge is moderate rather than strong.",
 "signaux_positifs": [
-"Cluster of 8 distinct insiders within 30 days, about $701K in total",
-"CEO bought $200K on Nov 20 after the pullback",
-"Director raised his holding by 15.5% with this buy",
-"Stock fell 27.6% over 60 days vs IWM -7.1%, a stock-specific drop",
-"Low end of AFFO guidance raised, and management says no equity issuance and buybacks funded by sales",
-"Trades near book value (P/B 1.23) and 31% below its 52-week high"
+"8 distinct insiders bought in 30 days, about $700K in total",
+"CEO bought $200K with his own money after the pullback",
+"First-ever buy by this insider, a 15.5% increase in his holding",
+"Stock-specific drop of 28% over 60 days vs IWM -7%, about 31% below its 52-week high",
+"Low-end guidance raised, office exposure cut, buybacks funded by asset sales",
+"Cantor keeps Overweight with a $9 target"
 ],
 "signaux_negatifs": [
-"424B5 filed 2026-11-06, a possible ATM or preferred program, so some dilution risk",
-"Debt/equity of 1.78, net loss, revenue down 22% TTM",
-"Stock already up 7.7% over the last 5 days, so part of the rebound may be priced in",
-"Past company buys averaged -4% vs IWM over 63 days",
-"Bearish sell-side and SA commentary on whether the dividend is covered by AFFO",
-"Individual purchase size is modest ($65K)"
+"424B5 filed 2026-11-06 signals possible ATM or preferred issuance",
+"Small dollar amount for this insider ($65K)",
+"Past company insider buys averaged -4% excess return over 63 days",
+"High leverage (D/E 1.78), net losses, revenue down 22% TTM",
+"Bearish analyst coverage: one SeekingAlpha Strong Sell and doubts about dividend sustainability",
+"Stock already up 7.7% in the 5 days before the filing"
 ],
-"catalyseur": "none known; next earnings 2027-02-23 is outside the 21-day horizon",
+"catalyseur": "none known; the next earnings report (2027-02-23) falls outside the 21-day window",
 "model": "claude-opus-5-5",
 "prompt_version": "v1.3-2026-12-01",
 "tokens": {
 "in": 13317,
-"out": 2461
+"out": 2403
 },
 "readings": [
 62,
 62,
-62
+63
 ],
 "score_raw": 62
 },
-"scored_at": "2026-12-02T10:50:04+00:00",
+"scored_at": "2026-12-02T11:19:50+00:00",
 "outcome": {}
 },
 {
@@ -19008,40 +19013,39 @@
 },
 "baseline": 44.4,
 "ai": {
-"score": 60,
+"score": 59,
 "type_achat": "opportuniste",
 "risque_dilution": "faible",
-"these": "A long-tenured insider (Burke, likely a director) made his first open-market buy in at least 4 years: $319k, lifting his stake by 34%. The stock is about 60% below its 52-week high even though Q3 showed 12.6% revenue growth, raised guidance and analysts keep Buy ratings. There is no dilution filing, so the buy looks opportunistic into a sector-wide derating. A single non-executive buyer, a moderate dollar amount and the recent 11% 5-day bounce limit the edge.",
+"these": "Burke, likely a long-time outside director, made his first open-market buy in at least 4 years: $319k, raising his stake by 34%. The stock sits about 60% below its 52-week high even though Q3 was strong (revenue +12.6%, adjusted EBITDA +31%, full-year guidance raised). The drawdown looks driven by sector valuation and cost concerns rather than a fundamental break. With no dilution filings and the next report 84 days away, the signal is moderately positive, but it is a single non-executive buyer and the stock has already bounced 11% in 5 days.",
 "signaux_positifs": [
 "First open-market buy by this insider in 4+ years",
-"34% increase in holding, meaningful size",
-"Stock ~60% off 52w high despite strong Q3 beat and raised revenue outlook",
-"No S-1/S-3/424B or Form 144 activity",
-"Outperforming IWM over 20d while the market fell",
-"Multiple analyst Buy ratings with targets well above price"
+"Meaningful size: +34% of holding, ~$319k",
+"Stock ~60% below 52-week high despite revenue growth and raised guidance",
+"No S-1/S-3/424B or Form 144 activity; low dilution risk",
+"Analysts still at Buy with targets well above the price ($29-$50)"
 ],
 "signaux_negatifs": [
-"Single insider, no cluster; likely a director, not CEO/CFO",
-"Stock already up 11% in 5 days, so part of the rebound is priced in",
-"Analysts cutting targets over lead-cost and new-campus expense pressure",
-"High volatility (67% annualized)",
-"Low current ratio (0.59)"
+"Single insider, likely a director rather than CEO/CFO; no cluster",
+"Stock already up ~11% in 5 days and ~8% in 20 days, so part of the rebound is priced in",
+"Repeated price-target cuts and flagged lead-cost pressure and new-campus losses",
+"Low current ratio (0.59) and thin cash per share",
+"High volatility (67% annualized); IWM weak"
 ],
 "catalyseur": "none known; next earnings ~2027-02-22, outside the 21-day window",
 "model": "claude-opus-5-5",
 "prompt_version": "v1.3-2026-12-01",
 "tokens": {
 "in": 12546,
-"out": 2171
+"out": 2242
 },
 "readings": [
+58,
 59,
-60,
 60
 ],
-"score_raw": 60
+"score_raw": 59
 },
-"scored_at": "2026-12-02T10:51:25+00:00",
+"scored_at": "2026-12-02T11:21:12+00:00",
 "outcome": {}
 },
 {
@@ -19226,40 +19230,40 @@
 },
 "baseline": 100.0,
 "ai": {
-"score": 56,
+"score": 57,
 "type_achat": "opportuniste",
 "risque_dilution": "moyen",
-"these": "A director bought $235k on the open market, raising his stake by 53%, near the 52-week low. The stock had fallen about 19% in 20 days against roughly -2% for IWM, after a Q3 beat with cautious Q4 guidance. A second insider also bought, and the valuation is undemanding (about 1.1x book, P/E near 15). The edge is limited by frequent, middling past insider buying at the company, this insider's slightly losing record, and a possible supply overhang from the Up-C reorganization involving PE sponsors.",
+"these": "A second insider (Gray) added about 53% to his stake for $235k after the stock fell 19% in 20 days and sits near its 52-week low. Another insider also bought in the past 30 days. Fundamentals look intact: record Q3 production, 1.1x leverage and a P/E near 15. The drop seems driven by cautious Q4 guidance and the Up-C reorganization involving pre-IPO sponsors (Pearl, NGP), which may add tradable float and sponsor selling overhang. Insider track records are mixed, so the edge is modest.",
 "signaux_positifs": [
-"Purchase raises the insider's holding by about 53%, a meaningful size",
-"Cluster: 2 insiders bought within 30 days, about $363k in total",
-"Bought into a stock-specific 19% drop near the 52-week low while IWM was roughly flat",
-"Q3 had record production and beat estimates; leverage is low at 1.1x",
-"Cheap valuation: P/B about 1.1, P/E about 15"
+"Cluster of 2 insiders buying within 30 days (~$363k total)",
+"Purchase raises the insider's holding by ~53%",
+"Bought after a stock-specific drop of -19% in 20 days versus IWM -2%, near the 52-week low",
+"Q3 beat with record production and EBITDAX; low leverage, P/B ~1.1",
+"Low beta (0.37) cushions moves in the broader market"
 ],
 "signaux_negatifs": [
-"This insider's 3 past buys averaged -3.2% versus IWM over 63 days",
-"Company insiders buy frequently (15 past buys) with only coin-flip results, so the signal looks routine",
-"Up-C reorganization with pre-IPO owners (Pearl, NGP) may add float or enable sponsor selling",
-"An S-3 shelf is on file from April 2026",
-"Narrowed guidance points to a slower Q4; low current ratio of 0.7",
-"Stock already up 8% over 5 days, so part of the rebound may be priced in"
+"Up-C reorganization with pre-IPO sponsors may create float expansion or secondary-sale overhang",
+"S-3 shelf on file since April 2026",
+"Narrowed guidance points to a slower Q4; hedge-driven GAAP loss",
+"This insider's past buys underperformed IWM on average (1 of 3 beat it)",
+"Company-wide insider buys show roughly coin-flip results; modest dollar size",
+"Current ratio 0.70; sensitive to commodity prices"
 ],
-"catalyseur": "none known; completion of the Up-C reorganization and gas price moves are the main near-term drivers, and the next earnings report likely falls beyond the 21-day window",
+"catalyseur": "Completion of the Up-C reorganization; no earnings report expected within 21 days",
 "model": "claude-opus-5-5",
 "prompt_version": "v1.3-2026-12-01",
 "tokens": {
 "in": 12477,
-"out": 2721
+"out": 2801
 },
 "readings": [
 56,
-56,
-58
+57,
+57
 ],
-"score_raw": 56
+"score_raw": 57
 },
-"scored_at": "2026-12-02T10:50:32+00:00",
+"scored_at": "2026-12-02T11:20:19+00:00",
 "outcome": {}
 },
 {
@@ -19375,38 +19379,35 @@
 "baseline": 44.4,
 "ai": {
 "score": 52,
-"type_achat": "symbolique",
+"type_achat": "incertain",
 "risque_dilution": "faible",
-"these": "A first-time insider, probably a new director, bought about $147k to build an initial 1,000-share position in a low-volatility regional bank. A meaningful sum, but this looks like establishing a stake rather than a conviction buy into a stock-specific drop: BFC's 60-day decline (-6.7%) matches IWM (-7.1%). Company insiders have a mildly positive past record, but with no cluster and no catalyst within 21 days, the edge versus IWM is small.",
+"these": "A first-time insider, likely a newly appointed director, built a $147k stake from zero in three trades after the Q3 10-Q. This is a meaningful personal commitment, but it looks like a standard initial position for a new board member rather than an opportunistic buy into a stock-specific drop. BFC's recent decline roughly matches IWM's, and it is a low-beta bank, so a large 21-day excess return is unlikely.",
 "signaux_positifs": [
-"Personal open-market purchase of ~$147k, a material amount for an individual",
-"Company insider buys historically beat IWM 60% of the time (avg +1.5% over 63d)",
-"Another insider buy as recent as 2026-10-29 shows ongoing insider confidence",
-"Reasonable valuation (P/E ~18, P/B ~2.0); low beta and low leverage"
+"Insider spent about $147k of own money, a solid dollar amount for a director",
+"Company insider buys have a modestly positive record (60% beat IWM, +1.5% average 63-day excess)",
+"Profitable bank with low leverage; trading about 9% below its 52-week high",
+"Bought in the open window right after the 10-Q"
 ],
 "signaux_negatifs": [
-"First holding of a likely new director, so it may be a customary initial stake",
-"Single insider, no cluster in the 30-day window",
-"Stock drop simply tracks the falling market, with no stock-specific dislocation",
-"424B3 filed in August 2026 (likely merger-related share issuance)",
-"Low beta bank stock limits upside versus IWM in a 21-day window"
+"Likely a new-director initial stake, so the 999% holding increase is mechanical",
+"Single insider, no cluster",
+"Stock decline tracks the market (-6.7% vs IWM -7.1% over 60 days), so no stock-specific dislocation",
+"Low beta (0.45) limits relative upside if small caps rebound",
+"Role and 10b5-1 status unknown"
 ],
 "catalyseur": "none known; next earnings 2027-01-20, outside the 21-day horizon",
 "model": "claude-opus-5-5",
 "prompt_version": "v1.3-2026-12-01",
 "tokens": {
 "in": 2583,
-"out": 658
+"out": 642
 },
 "readings": [
 52
 ],
-"score_raw": 52,
-"gate": [
-"token buy"
-]
+"score_raw": 52
 },
-"scored_at": "2026-12-02T10:48:36+00:00",
+"scored_at": "2026-12-02T11:18:23+00:00",
 "outcome": {}
 },
 {
@@ -19611,41 +19612,39 @@
 },
 "baseline": 33.3,
 "ai": {
-"score": 63,
+"score": 64,
 "type_achat": "opportuniste",
 "risque_dilution": "faible",
-"these": "The CEO, Amit Mathradas, bought $1.5M of stock on the open market, his first purchase, after the shares fell about 37% in 20 days while IWM lost only 2%. Q3 revenue beat expectations and guidance was in line. The drop seems driven by AI-disruption fears and the Level AI acquisition rather than a break in fundamentals, so the buy reads as an opportunistic vote of confidence. The stake increase is moderate (8.6%), the stock is highly volatile, and heavy Form 144 selling activity tempers conviction.",
+"these": "CEO Amit Mathradas made his first open-market buy, about $1.5M (+8.6% to his holding), after a roughly 37% 20-day collapse that far exceeds IWM's -2%. Q3 beat revenue estimates with in-line guidance, and the company is profitable with about $9/share in cash, so the drop looks driven by sentiment (AI-disruption fears, the Level AI deal) rather than distress. The signal is real but a single buyer, and the AI-substitution narrative could keep pressure on the stock.",
 "signaux_positifs": [
-"CEO open-market buy of about $1.5M with personal money",
-"First-ever purchase by this insider",
-"Stock down ~37% in 20 days against IWM -2%, a stock-specific drop",
-"Q3 revenue beat (+13% YoY), profitable, about $9 cash per share",
-"No dilutive registration other than a routine S-8",
-"No earnings report inside the 21-day horizon"
+"CEO buying with own money, about $1.5M, first-ever open-market purchase",
+"Stock-specific drawdown of about 37% in 20 days vs IWM -2%, with no going-concern or distress signals",
+"Q3 revenue beat, +13% growth, positive GAAP earnings, about $9/share cash, current ratio 4",
+"No dilutive registration beyond a routine S-8",
+"Stock at 22.90, below the CEO's 24.13 cost, so entry is cheaper than his"
 ],
 "signaux_negatifs": [
-"Stake increase is only 8.6% of existing holdings",
 "Single insider, no cluster",
-"14 Form 144 filings in 90 days point to ongoing insider selling",
-"Drop may reflect real AI-disruption and acquisition-integration concerns",
-"Past company buys averaged -3.8% versus IWM",
-"Very high volatility (74% annualized), stock already below the purchase price"
+"14 Form 144 filings in 90 days suggest ongoing insider selling (likely RSU-related)",
+"AI-disruption narrative for contact-center software may persist; 74% volatility",
+"Past company insider buys averaged -3.8% vs IWM over 63 days",
+"Integration risk from the newly closed Level AI acquisition"
 ],
-"catalyseur": "none known; next earnings 2027-02-17, outside the horizon",
+"catalyseur": "none known within 21 days (next earnings 2027-02-17)",
 "model": "claude-opus-5-5",
 "prompt_version": "v1.3-2026-12-01",
 "tokens": {
 "in": 13902,
-"out": 2631
+"out": 2685
 },
 "readings": [
-63,
-63,
+64,
+64,
 64
 ],
-"score_raw": 63
+"score_raw": 64
 },
-"scored_at": "2026-12-02T10:49:37+00:00",
+"scored_at": "2026-12-02T11:19:23+00:00",
 "outcome": {}
 },
 {
@@ -19779,39 +19778,39 @@
 },
 "baseline": 0.0,
 "ai": {
-"score": 47,
+"score": 45,
 "type_achat": "symbolique",
 "risque_dilution": "moyen",
-"these": "A director-type insider bought 110 shares for about $5k, a 0.4% addition to his holding. This is a token purchase with no cluster. The stock's 60-day drop simply tracks IWM, so it is not a stock-specific dislocation. The Lincoln Bancorp merger closing Dec 1 brings stock issuance (424B3 in October) and integration noise, and this insider's past buys underperformed IWM.",
+"these": "A director-level insider (role unknown) bought 110 shares for about $5k, a 0.4% addition to an existing stake. That is a token purchase with little information content. The Lincoln Bancorp merger closes Dec 1 and the 424B3 is merger share issuance, not a cash raise. The stock is cheap (P/E ~10.5, P/B ~1.2) but its recent drift lower roughly matches IWM. This insider's past buys lagged IWM, so there is no edge here.",
 "signaux_positifs": [
 "Cheap valuation: P/E ~10.5, P/B ~1.19",
-"Company-wide insider buys have modestly beaten IWM historically (58% hit rate, +2.2% avg)",
-"Merger approvals received, removing deal uncertainty"
+"Merger approvals received, closing Dec 1, removing deal uncertainty",
+"Company-wide insider buys historically slightly beat IWM (58% hit rate)"
 ],
 "signaux_negatifs": [
-"Tiny $5k purchase, 0.41% increase in holding",
+"Tiny purchase: $5.2k, +0.41% of holdings",
 "Single insider, no cluster",
-"This insider's 2 prior buys both lagged IWM (avg -6.5%)",
-"424B3 merger share registration means new share issuance at deal close",
-"Recent weakness matches the market, not a stock-specific drop"
+"This insider's prior buys underperformed IWM (0 of 2)",
+"424B3 merger share issuance adds dilution and integration risk",
+"Stock decline over 20 and 60 days tracks the market, so it is not a stock-specific dislocation"
 ],
-"catalyseur": "Lincoln Bancorp merger close expected Dec 1, 2026; next earnings Jan 19, 2027 (outside the 21-day window)",
+"catalyseur": "Lincoln Bancorp merger close on 2026-12-01; next earnings 2027-01-19 falls outside the 21-day window",
 "model": "claude-opus-5-5",
 "prompt_version": "v1.3-2026-12-01",
 "tokens": {
 "in": 2792,
-"out": 437
+"out": 465
 },
 "readings": [
-47
+45
 ],
-"score_raw": 47,
+"score_raw": 45,
 "gate": [
 "under $50k bought in 30 days",
 "token buy"
 ]
 },
-"scored_at": "2026-12-02T10:49:09+00:00",
+"scored_at": "2026-12-02T11:18:55+00:00",
 "outcome": {}
 }
 ]
