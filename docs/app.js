@@ -533,6 +533,7 @@ function panel(head, body, overlay) {
   $$("[data-co]", el).forEach((b) => (b.onclick = () => (S.view === "map" ? selectDot(b.dataset.co) : openCompany(b.dataset.co))));
   $$("[data-in]", el).forEach((b) => (b.onclick = () => openInsider(b.dataset.in, S.view === "map")));
   $$("[data-chart]", el).forEach((b) => (b.onclick = () => openChart(b.dataset.chart)));
+  $$("[data-trade]", el).forEach((b) => (b.onclick = () => openTrade(b.dataset.trade)));
 }
 function openCompany(t, inMap) {
   const c = S.co[t]; if (!c) return;
@@ -543,7 +544,7 @@ function openCompany(t, inMap) {
   panel(`<h2><span class="mono">${esc(c.ticker)}</span> · ${esc(cname(c.issuer))}</h2><p>${esc(c.sector)}${h ? " · " + esc(h.city || "") + (h.state ? ", " + esc(h.state) : "") : ""}</p>`, `
     <div class="score">${sc(e)}<div><b>${status}</b><span>${a ? esc(TYPES[a.type_achat] || a.type_achat) + " · dilution risk " + esc(DIL[a.risque_dilution] || a.risque_dilution) : ""}</span></div></div>
     ${(() => { const f0 = firstSeen(c), nd = daysAgo(f0); return `<div class="age2"><div><span>Appeared</span><b>${fdate(f0)}</b></div><div class="${nd <= 2 ? "nw" : ""}"><span>Since</span><b>${nd === 0 ? "Today" : nd === 1 ? "1 day" : nd < 14 ? nd + " days" : Math.round(nd / 7) + " weeks"}</b></div></div>`; })()}
-    <div class="acts2"><button class="btn2 big" data-chart="${esc(t)}"><svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"><path d="M7 4v16M17 6v12M12 9v6"/><rect x="5" y="8" width="4" height="7" rx="1"/><rect x="15" y="9" width="4" height="5" rx="1"/></svg>Open the chart</button>${c.last.url ? `<a class="btn2" href="${esc(c.last.url)}" target="_blank" rel="noopener">Filings on SEC ↗</a>` : ""}</div>
+    <div class="acts2">${v >= 65 ? `<button class="btn2 big trd2" data-trade="${esc(t)}">Trade</button>` : ""}<button class="btn2 big" data-chart="${esc(t)}"><svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"><path d="M7 4v16M17 6v12M12 9v6"/><rect x="5" y="8" width="4" height="7" rx="1"/><rect x="15" y="9" width="4" height="5" rx="1"/></svg>Open the chart</button>${c.last.url ? `<a class="btn2" href="${esc(c.last.url)}" target="_blank" rel="noopener">Filings on SEC ↗</a>` : ""}</div>
     ${a ? `<div class="blk"><h4>Why</h4><p>${esc(a.these)}</p></div>
       ${a.signaux_positifs?.length ? `<div class="blk"><h4>For</h4><ul>${li(a.signaux_positifs)}</ul></div>` : ""}
       ${a.signaux_negatifs?.length ? `<div class="blk"><h4>Against</h4><ul>${li(a.signaux_negatifs)}</ul></div>` : ""}
@@ -642,7 +643,7 @@ function vSignals() {
     const v = r.best.ai.score, g = 65 - v, w = Math.max(0, Math.min(1, (v - 40) / 30)), h = r.best.hq || r.c.last.hq;
     return `<button class="rw ${v >= 65 ? "s" : v >= 55 ? "c" : "w"}" data-co="${esc(r.c.ticker)}">
       <span class="rk">${String(rank).padStart(2, "0")}</span>
-      <span class="id"><span class="l1"><b>${esc(r.c.ticker)}</b>${daysAgo(r.first) <= 2 ? NEWTAG : ""}${bbOf(r.c.ticker) ? BBTAG : ""}<span>${esc(cname(r.c.issuer))}</span></span>
+      <span class="id"><span class="l1"><b>${esc(r.c.ticker)}</b>${v >= 65 ? `<span class="tbn" role="button" tabindex="0" data-trade="${esc(r.c.ticker)}">Trade</span>` : ""}${daysAgo(r.first) <= 2 ? NEWTAG : ""}${bbOf(r.c.ticker) ? BBTAG : ""}<span>${esc(cname(r.c.issuer))}</span></span>
         <span class="l2">${esc(r.c.sector)}${h?.city ? " · " + esc(h.city) + (h.state ? ", " + esc(h.state) : "") : ""} · ${many(r.people, "insider", "insiders")}</span></span>
       <span class="amt">${money(r.value)}<small title="Signal first seen ${fdate(r.first)}">${ago(r.first)}</small></span>
       <span class="gp"><span class="tr"><i style="width:${(w * 100).toFixed(1)}%"></i><em style="left:${((25 / 30) * 100).toFixed(1)}%"></em></span><small>${g <= 0 ? "passes" : g + " to go"}</small></span>
@@ -667,7 +668,8 @@ function vSignals() {
   const sa = $(".showall"); if (sa) sa.onclick = () => { $(".blk2.more").hidden = false; sa.remove(); bind(); };
   function bind() {
     $$("[data-co]").forEach((b) => {
-      b.onclick = () => openCompany(b.dataset.co);
+      b.onclick = (e) => { const tb = e.target.closest("[data-trade]"); if (tb) { e.stopPropagation(); openTrade(tb.dataset.trade); } else openCompany(b.dataset.co); };
+      b.onkeydown = (e) => { const tb = e.target.closest?.("[data-trade]"); if (tb && (e.key === "Enter" || e.key === " ")) { e.preventDefault(); e.stopPropagation(); openTrade(tb.dataset.trade); } };
       b.onpointerenter = () => $$(`[data-co="${CSS.escape(b.dataset.co)}"], .sp[data-t="${CSS.escape(b.dataset.co)}"]`).forEach((x) => x.classList.add("hi"));
       b.onpointerleave = () => $$(".hi").forEach((x) => x.classList.remove("hi"));
     });
@@ -768,6 +770,8 @@ async function vTrades() {
     </div></div>`;
   const store = (fn) => { const a = tLoad(); fn(a); tSave(a); vTrades(); };
   bindImport();
+  if (S.prefill) { const f = $(".af"), q = S.prefill; S.prefill = null; $(".man").open = true;
+    f.t.value = q.t; f.d.value = q.d; if (q.p) f.p.value = q.p; if (q.a) f.a.value = q.a; f.scrollIntoView({ block: "center" }); f.p.focus(); }
   $(".af").onsubmit = (e) => {
     e.preventDefault(); const f = new FormData(e.target), num = (k) => parseFloat(String(f.get(k)).replace(",", "."));
     const t = String(f.get("t")).trim().toUpperCase(), p = num("p"), a = num("a"), d = String(f.get("d"));
@@ -796,6 +800,69 @@ async function vTrades() {
   };
 }
 
+
+/* ---------- Trade starter pack: everything to type into Mexem for a signal that passes. Nothing is sent anywhere. ---------- */
+const SZ = "meridian.size.v1";
+const zTime = (ymd, h, m) => { const u = nyUTC(ymd.replace(/-/g, ""), h, m), d = new Date(`${u.slice(0, 4)}-${u.slice(4, 6)}-${u.slice(6, 8)}T${u.slice(9, 11)}:${u.slice(11, 13)}:00Z`);
+  return d.toLocaleTimeString("fr-CH", { timeZone: "Europe/Zurich", hour: "2-digit", minute: "2-digit" }); };
+// first moment worth buying: 15 minutes after a US open that is still ahead (or under way, if within the first 2 hours)
+function buyWindow() {
+  const now = new Date(), ny = nyToday();
+  const nyH = +now.toLocaleTimeString("en-US", { timeZone: "America/New_York", hourCycle: "h23", hour: "2-digit" });
+  let d = isTD(ny) && nyH < 12 ? ny : nextTD(addD(ny, 1));
+  const zToday = now.toLocaleDateString("en-CA", { timeZone: "Europe/Zurich" });
+  const day = d === zToday ? "Today" : d === addD(zToday, 1) ? "Tomorrow" : new Date(d + "T12:00:00").toLocaleDateString("en-US", { weekday: "long", month: "short", day: "numeric" });
+  return { d, day, from: zTime(d, 9, 45), to: zTime(d, 10, 0), open: zTime(d, 9, 30), close: zTime(d, 16, 0) };
+}
+async function openTrade(t) {
+  const c = S.co[t]; if (!c) return;
+  const e = c.top, a = e.ai, px = await getPx(t), lastRow = px?.[px.length - 1];
+  const last = lastRow ? lastRow[4] : e.avg_price, lastD = lastRow ? lastRow[0] : null;
+  const ins = c.events.filter((x) => x.avg_price && x.filing_date >= addD(nyToday(), -30));
+  const insP = ins.length ? ins.reduce((s_, x) => s_ + x.avg_price * (x.value || 1), 0) / ins.reduce((s_, x) => s_ + (x.value || 1), 0) : e.avg_price;
+  const move = insP && last ? last / insP - 1 : null, age = daysAgo(firstSeen(c));
+  const dp = last < 1 ? 4 : 2, lim = Math.ceil(last * 1.01 * 10 ** dp) / 10 ** dp;
+  let amt = 2000; try { amt = +localStorage.getItem(SZ) || 2000; } catch {}
+  const W = buyWindow(), sell = sellDay(W.d);
+  const checks = [
+    { ok: a?.score >= 65, l: "AI score", v: `${a?.score ?? "–"} / 100`, n: "65 or more" },
+    { ok: age <= 2, l: "Signal age", v: age === 0 ? "Today" : age === 1 ? "1 day" : age + " days", n: "2 days at most" },
+    { ok: move == null || move <= 0.10, l: "Since the insider bought", v: move == null ? "–" : pct(move), n: "not up more than 10%" },
+  ];
+  const go = checks.every((x) => x.ok);
+  panel(`<h2><span class="mono">${esc(t)}</span> · Trade</h2><p>Starter pack for Mexem · ${esc(cname(c.issuer))}</p>`, `
+    <div class="tp-v ${go ? "go" : "wait"}"><b>${go ? "Good to go" : "Better to skip"}</b><span>${go ? "All three entry rules are met." : "One entry rule is not met. The backtest skipped these."}</span></div>
+    <div class="tp-ck">${checks.map((x) => `<div class="${x.ok ? "ok" : "no"}"><i>${x.ok ? "✓" : "!"}</i><span>${x.l}<small>${x.n}</small></span><b>${x.v}</b></div>`).join("")}</div>
+    <div class="blk"><h4>How much</h4>
+      <label class="tp-amt"><span>$</span><input inputmode="decimal" value="${amt}" aria-label="Amount to invest, in dollars"></label>
+      <p class="tp-h">Same amount on every trade: 3 to 5% of your capital, and at least $1,000 so the fees stay small. Keep 5 to 8 trades open at most.</p></div>
+    <div class="blk"><h4>The order in Mexem</h4><div class="tp-o"></div>
+      <p class="tp-h">Limit price: 1% above the last close${lastD ? ` ($${last.toFixed(dp)}, ${fdate(lastD)})` : ""}. In Mexem, set it a cent or two above the ask shown. Never a market order on a small stock.</p></div>
+    <div class="blk"><h4>When</h4><div class="tp-w">
+      <div><span>Buy</span><b>${W.day}, ${W.from} to ${W.to}</b><small>15 to 30 min after the US open (${W.open} Swiss time), once the spread narrows</small></div>
+      <div><span>Sell</span><b>${new Date(sell + "T12:00:00").toLocaleDateString("en-US", { weekday: "short", month: "short", day: "numeric" })}, before ${W.close}</b><small>Day ${HOLD}, whatever the result. No tight stop. Sell earlier only on major bad news.</small></div></div></div>
+    <div class="tp-a"><button class="btn2 big pri" data-a="copy">Copy the order</button><button class="btn2 big" data-a="bought">I bought it</button></div>
+    <p class="tp-h">Meridian never places an order. Check the numbers in Mexem before you confirm. Not financial advice.</p>`, S.view !== "map");
+  const el = $(".panel"), inp = $(".tp-amt input", el), box = $(".tp-o", el);
+  const rows = () => { const A = parseFloat(String(inp.value).replace(",", ".")) || 0, q = Math.floor(A / lim), f = fee(q);
+    return { q, A, list: [["Action", "BUY"], ["Symbol", t], ["Exchange", "SMART (US stock, USD)"], ["Order type", "LMT (limit)"], ["Quantity", q ? String(q) : "–"],
+      ["Limit price", lim.toFixed(dp)], ["Time in force", "DAY"], ["Outside regular hours", "No"]],
+      tot: q ? `${q} shares × $${lim.toFixed(dp)} = $${(q * lim).toLocaleString("en-US", { maximumFractionDigits: 0 })}, plus about $${f.toFixed(2)} in fees` : "Enter an amount above the share price" }; };
+  const draw = () => { const R = rows();
+    box.innerHTML = R.list.map(([k, v]) => `<button class="tp-r" data-cp="${esc(v)}"><span>${k}</span><b>${esc(v)}</b><i>Copy</i></button>`).join("") + `<div class="tp-t">${R.tot}</div>`;
+    $$(".tp-r", box).forEach((b) => (b.onclick = () => copyTxt(b.dataset.cp, b))); };
+  draw();
+  inp.oninput = () => { draw(); try { localStorage.setItem(SZ, String(parseFloat(inp.value.replace(",", ".")) || "")); } catch {} };
+  $('[data-a="copy"]', el).onclick = (ev) => { const R = rows(); copyTxt(R.list.map(([k, v]) => `${k}: ${v}`).join("\n") + `\nBuy: ${W.day}, ${W.from}-${W.to} (Swiss time)\nSell: ${sell}, day ${HOLD}, before ${W.close}`, ev.currentTarget); };
+  $('[data-a="bought"]', el).onclick = () => { const R = rows(); S.prefill = { t, d: W.d <= nyToday() ? W.d : nyToday(), p: "", a: R.q ? (R.q * lim).toFixed(0) : "" };
+    closePanel(); $('#tabs button[data-v="trades"]')?.click(); };
+}
+async function copyTxt(txt, b) {
+  let ok = false; try { await navigator.clipboard.writeText(txt); ok = true; } catch {
+    const ta = Object.assign(document.createElement("textarea"), { value: txt }); document.body.appendChild(ta); ta.select(); try { ok = document.execCommand("copy"); } catch {} ta.remove(); }
+  if (!b) return; b.classList.add("cp"); const i = b.querySelector("i") || b, o = i.textContent; i.textContent = ok ? "Copied" : "Copy failed";
+  setTimeout(() => { b.classList.remove("cp"); i.textContent = o; }, 1400);
+}
 // New York wall time to an iCalendar UTC stamp
 function nyUTC(ymd, h, m) {
   const y = +ymd.slice(0, 4), mo = +ymd.slice(4, 6) - 1, dd = +ymd.slice(6, 8), g = Date.UTC(y, mo, dd, h, m);

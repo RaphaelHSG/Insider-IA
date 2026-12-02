@@ -10,9 +10,9 @@
 <meta name="mobile-web-app-capable" content="yes">
 <meta name="apple-mobile-web-app-status-bar-style" content="black-translucent">
 <meta name="apple-mobile-web-app-title" content="Meridian">
-<link rel="apple-touch-icon" href="apple-touch-icon.png?v=34">
-<link rel="icon" type="image/png" href="icon-192.png?v=34">
-<link rel="manifest" href="manifest.json?v=34">
+<link rel="apple-touch-icon" href="apple-touch-icon.png?v=35">
+<link rel="icon" type="image/png" href="icon-192.png?v=35">
+<link rel="manifest" href="manifest.json?v=35">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Geist:wght@400;500;600&family=Geist+Mono:wght@400;500&display=swap">
@@ -617,6 +617,40 @@ a.btn2{text-decoration:none}
 #dots .dsv{position:absolute;left:0;top:0;overflow:visible}
 .net.anim #links,.net.anim #leads{opacity:0!important;transition:none}
 .net #links{transition:opacity .25s ease}
+
+/* Trade starter pack */
+.tbn{display:inline-flex;align-items:center;height:20px;margin-left:8px;padding:0 9px;border-radius:10px;background:var(--em);color:#04120D;font-family:var(--mono);font-size:10.5px;font-weight:600;letter-spacing:.06em;text-transform:uppercase;cursor:pointer;vertical-align:1px}
+.tbn:active{transform:scale(.96)}
+.rw .l1 .tbn{color:#04120D!important;background:var(--em)!important;font-size:10.5px!important;font-family:var(--mono)!important;font-weight:600!important;letter-spacing:.06em!important;opacity:1!important;margin-left:8px!important;flex:none}
+.btn2.trd2,.btn2.pri{background:var(--em);border-color:var(--em);color:#04120D;font-weight:500}
+.btn2.trd2:hover,.btn2.pri:hover{color:#04120D;filter:none;opacity:.92}
+.tp-v{display:flex;flex-direction:column;gap:3px;margin:2px 0 12px;padding:12px 14px;border-radius:12px;border:1px solid var(--line2)}
+.tp-v b{font-size:16px;font-weight:500}.tp-v span{font-size:12.5px;color:var(--tx2)}
+.tp-v.go{border-color:rgba(0,200,150,.45);background:rgba(0,200,150,.08)}.tp-v.go b{color:var(--em)}
+.tp-v.wait{border-color:rgba(229,121,110,.45);background:rgba(229,121,110,.07)}.tp-v.wait b{color:var(--neg)}
+.tp-ck{display:flex;flex-direction:column;gap:2px;margin-bottom:6px}
+.tp-ck>div{display:flex;align-items:center;gap:10px;padding:7px 2px;border-bottom:1px solid var(--line)}
+.tp-ck i{flex:none;width:20px;height:20px;border-radius:50%;display:flex;align-items:center;justify-content:center;font-style:normal;font-size:11px;background:rgba(0,200,150,.15);color:var(--em)}
+.tp-ck .no i{background:rgba(229,121,110,.15);color:var(--neg)}
+.tp-ck span{flex:1;font-size:13px}.tp-ck small{display:block;font-size:11px;color:var(--mut)}
+.tp-ck b{font-family:var(--mono);font-weight:400;font-size:13px}.tp-ck .no b{color:var(--neg)}
+.tp-amt{display:flex;align-items:center;gap:6px;height:46px;padding:0 14px;border:1px solid var(--line2);border-radius:12px;background:var(--s1)}
+.tp-amt span{font-family:var(--mono);color:var(--mut);font-size:18px}
+.tp-amt input{flex:1;min-width:0;border:0;background:transparent;color:var(--tx);font-family:var(--mono);font-size:20px;outline:none}
+.tp-amt:focus-within{border-color:var(--em)}
+.tp-h{margin:8px 0 0;font-size:12px;line-height:17px;color:var(--mut)}
+.tp-o{border:1px solid var(--line2);border-radius:12px;overflow:hidden}
+.tp-r{display:flex;align-items:center;gap:10px;width:100%;min-height:40px;padding:0 12px;border:0;border-bottom:1px solid var(--line);background:transparent;color:var(--tx);text-align:left;cursor:pointer}
+.tp-r span{flex:1;font-size:12.5px;color:var(--tx2)}.tp-r b{font-family:var(--mono);font-weight:500;font-size:13.5px}
+.tp-r i{width:52px;text-align:right;font-style:normal;font-size:11px;color:var(--mut)}
+.tp-r:active{background:rgba(0,200,150,.08)}.tp-r.cp i{color:var(--em)}
+.tp-t{padding:10px 12px;font-family:var(--mono);font-size:12px;color:var(--em);background:rgba(0,200,150,.06)}
+.tp-w{display:flex;flex-direction:column;gap:8px}
+.tp-w>div{padding:10px 12px;border:1px solid var(--line2);border-radius:12px}
+.tp-w span{display:block;font-family:var(--mono);font-size:10.5px;letter-spacing:.09em;text-transform:uppercase;color:var(--mut)}
+.tp-w b{display:block;margin:3px 0 2px;font-weight:500;font-size:14.5px}.tp-w small{font-size:11.5px;color:var(--tx2);line-height:16px}
+.tp-a{display:flex;gap:8px;margin:16px 0 4px}.tp-a .btn2{flex:1;justify-content:center;height:42px}
+.tp-a .btn2.cp{opacity:.85}
 </style>
 </head>
 <body>
@@ -637,6 +671,6 @@ a.btn2{text-decoration:none}
   <main id="view"></main>
   </div>
 </div>
-<script src="app.js?v=34"></script>
+<script src="app.js?v=35"></script>
 </body>
 </html>
