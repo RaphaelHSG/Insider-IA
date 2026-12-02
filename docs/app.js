@@ -774,9 +774,10 @@ async function vResearch() {
     chart = `<svg class="rch" viewBox="0 0 ${W} ${H}" role="img" aria-label="Each method against the Russell 2000 over time">
       ${grid.map((v) => `<line x1="${L}" x2="${W - Rr}" y1="${py(v).toFixed(1)}" y2="${py(v).toFixed(1)}" class="${v === 0 ? "z" : "g"}"/><text x="${L - 10}" y="${(py(v) + 4).toFixed(1)}" text-anchor="end">${v === 0 ? "$0" : usd0(v)}</text>`).join("")}
       ${yrs.map((y) => `<text x="${px(y + "-01-01").toFixed(1)}" y="${H - 6}" text-anchor="middle">${y}</text>`).join("")}
+      <line x1="${L}" x2="${W - Rr}" y1="${py(0).toFixed(1)}" y2="${py(0).toFixed(1)}" class="r2k"/><text class="r2kt" x="${W - Rr - 4}" y="${(py(0) - 8).toFixed(1)}" text-anchor="end">RUSSELL 2000</text>
       ${lx != null && lx < W - Rr - 4 ? `<rect x="${lx.toFixed(1)}" y="${T}" width="${(W - Rr - lx).toFixed(1)}" height="${H - T - B}" class="lv"/><text class="lvt" x="${(lx + 6).toFixed(1)}" y="${T + 14}">LIVE</text>` : ""}
       ${lines.map((g) => `<path d="${path(g.curve)}" stroke="${g.m.c}" class="ln${g.m.k === "ai3" ? " main" : ""}"/><circle cx="${px(g.curve[g.curve.length - 1][0]).toFixed(1)}" cy="${py(g.curve[g.curve.length - 1][1]).toFixed(1)}" r="4" fill="${g.m.c}"/>`).join("")}</svg>
-      <div class="rlg2">${G.map((g) => `<span class="${g.curve.length > 1 ? "" : "off"}"><i style="background:${g.m.c}"></i>${g.m.n}${g.curve.length > 1 ? ` <b class="mono ${cls(g.curve[g.curve.length - 1][1])}">${usd0(g.curve[g.curve.length - 1][1])}</b>` : ""}</span>`).join("")}</div>`;
+      <div class="rlg2"><span class="r2"><i></i>Russell 2000</span>${G.map((g) => `<span class="${g.curve.length > 1 ? "" : "off"}"><i style="background:${g.m.c}"></i>${g.m.n}${g.curve.length > 1 ? ` <b class="mono ${cls(g.curve[g.curve.length - 1][1])}">${usd0(g.curve[g.curve.length - 1][1])}</b>` : ""}</span>`).join("")}</div>`;
   }
 
   // ---- calibration: mean result by score band, per method
