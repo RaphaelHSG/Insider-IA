@@ -202,6 +202,10 @@ def main():
         write_prices(sorted({e["ticker"] for e in uni} | {"IWM"}), log)  # IWM: benchmark for the Trades tab
     except Exception as e:
         run["errors"].append(f"prices: {e}"[:200])
+    try:
+        write_buybacks(uni, log)
+    except Exception as e:
+        run["errors"].append(f"buybacks: {e}"[:200])
     run["seconds"] = round(time.time() - t0)
     state["runs"] = (state.get("runs", []) + [run])[-60:]
     st["last_run"] = run
@@ -250,6 +254,44 @@ def write_prices(tickers, log=print):
         n += 1
     if n:
         log(f"prices: {n} chart files written")
+
+
+def write_buybacks(uni, log=print):
+    """docs/data/buybacks.json: latest repurchase programme announced in the past year, per company shown in the app.
+    Display only (the AI gets its own point-in-time copy in ctx). Each company is re-checked once per UTC day."""
+    f = os.path.join(SITE, "buybacks.json")
+    try:
+        old = json.load(open(f))
+    except Exception:
+        old = {}
+    today = datetime.now(timezone.utc).date().isoformat()
+    since = (datetime.now(timezone.utc).date() - timedelta(days=45)).isoformat()
+    mcap = {}
+    for e in uni:
+        if e["filing_date"] >= since:
+            mcap.setdefault(e["ticker"], e.get("market_cap"))
+    out, n = {}, 0
+    for t, mc in mcap.items():
+        o = old.get(t)
+        if o and o.get("checked") == today:
+            out[t] = o
+            continue
+        if n >= 120:  # Finnhub budget per run; the rest is picked up by the next runs
+            if o:
+                out[t] = o
+            continue
+        try:
+            b = enrich.buyback(t, today, mc)
+        except Exception:
+            if o:
+                out[t] = o
+            continue
+        n += 1
+        out[t] = {**b, "checked": today}
+    with open(f, "w") as fh:
+        json.dump(out, fh, ensure_ascii=False, separators=(",", ":"))
+    if n:
+        log(f"buybacks: {n} companies checked, {sum(1 for v in out.values() if v.get('found'))} with a programme")
 
 
 if __name__ == "__main__":

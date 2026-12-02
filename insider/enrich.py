@@ -1,6 +1,7 @@
 """Point-in-time context for a purchase event: price behaviour, recent SEC filings, news, key financials.
 Only information dated on/before the filing date is kept (no look-ahead)."""
 import math
+import re
 from datetime import date, timedelta
 
 from .net import finnhub, yahoo_daily
@@ -139,6 +140,44 @@ def market(asof):
     return {"iwm_ret_20d": round(c[-1] / c[-21] - 1, 4), "iwm_ret_60d": round(c[-1] / c[-61] - 1, 4)}
 
 
+_BB_WORD = re.compile(r"\brepurchas\w*|\bbuy-?backs?\b", re.I)
+_BB_EQUITY = re.compile(r"\bshares?\b|\bstock\b|\bbuy-?backs?\b|\bequity\b", re.I)
+_BB_DEBT = re.compile(r"\bnotes?\b|\bdebentures?\b|\bbonds?\b|\bloans?\b|\bwarrants?\b|\bpreferred\b", re.I)
+_BB_AMT = re.compile(r"\$\s?(\d[\d,]*(?:\.\d+)?)\s*(billion|million|bn|mn|b|m)\b", re.I)
+
+
+def _bb_amount(text):
+    best = None
+    for n, u in _BB_AMT.findall(text or ""):
+        v = float(n.replace(",", "")) * (1e9 if u.lower() in ("billion", "bn", "b") else 1e6)
+        best = max(best or 0, v)
+    return best
+
+
+def buyback(t, asof, mcap=None, days=365):
+    """Share repurchase programmes announced in the year to `asof`, read from Finnhub company news headlines.
+    Returns the latest one (date, headline, amount and amount as a share of market cap) or {"found": False}."""
+    rows = finnhub("/company-news", symbol=t, **{"from": add_days(asof, -days), "to": asof}) or []
+    hits = []
+    for r in rows:
+        h, s = r.get("headline") or "", r.get("summary") or ""
+        if not _BB_WORD.search(h):
+            continue
+        if not _BB_EQUITY.search(h) or (_BB_DEBT.search(h) and not re.search(r"\bshares?\b|\bstock\b|\bbuy-?back", h, re.I)):
+            continue
+        d = date.fromtimestamp(r.get("datetime", 0)).isoformat()
+        if d > asof or d < add_days(asof, -days):
+            continue
+        hits.append({"date": d, "headline": h[:200], "amount": _bb_amount(h) or _bb_amount(s[:400])})
+    if not hits:
+        return {"found": False, "searched_days": days}
+    hits.sort(key=lambda x: x["date"], reverse=True)
+    top = hits[0]
+    amt = top["amount"] or next((x["amount"] for x in hits if x["amount"] and x["date"] >= add_days(top["date"], -7)), None)
+    return {"found": True, "announced": top["date"], "headline": top["headline"], "amount": amt,
+            "pct_mcap": round(amt / mcap, 4) if amt and mcap else None, "mentions": len(hits)}
+
+
 def extra_context(ev, asof):
     """The v1.3 additions only, for events collected before v1.3 (re-scored once)."""
     ctx = ev.setdefault("ctx", {})
@@ -159,7 +198,7 @@ def context(ev, asof):
     for k, fn in (("price", lambda: price_features(t, asof)), ("filings", lambda: recent_filings(t, asof)),
                   ("news", lambda: news(t, asof)), ("metrics", lambda: metrics(t)),
                   ("insider_history", lambda: insider_history(ev, asof)), ("earnings", lambda: earnings(t, asof)),
-                  ("market", lambda: market(asof))):
+                  ("market", lambda: market(asof)), ("buyback", lambda: buyback(t, asof, ev.get("market_cap")))):
         try:
             ctx[k] = fn()
         except Exception as e:

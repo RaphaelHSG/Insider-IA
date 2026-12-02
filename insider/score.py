@@ -4,7 +4,7 @@
 import json
 import os
 
-PROMPT_VERSION = "v1.3-2026-12-01"  # v1.3: insider track record, earnings timing, market backdrop; median of 3 near the line; hard gate
+PROMPT_VERSION = "v1.3.1-2026-12-02"  # v1.3.1: + buyback context. Starts with v1.3 on purpose: buys already scored are not re-read
 MODEL = os.environ.get("AI_MODEL", "claude-opus-5-5")
 
 
@@ -42,6 +42,11 @@ Extra context you get (use it, it is point-in-time):
 - earnings: days since the last report and to the next one. Buying in the open window right after a report is
   normal; buying shortly before the next report, or right after a bad report that crushed the stock, carries more
   information. A report due within the 21-day horizon is a catalyst and a risk.
+- buyback: a share repurchase programme the company announced in the year before the filing (from news headlines;
+  amount and its share of market cap when stated). Insiders buying while the company itself is buying back stock is
+  a double signal that management sees value; it counts more when the programme is large (several % of market cap)
+  and recent, and when the company has the cash to execute it. An old, small or token authorisation adds little.
+  "found": false only means no headline was seen, not that there is no programme.
 - market: IWM over 20 and 60 days. Do not reward a stock for simply following a falling market; the edge is in
   stock-specific drops that insiders buy into.
 

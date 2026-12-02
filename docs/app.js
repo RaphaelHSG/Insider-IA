@@ -17,13 +17,16 @@ const many = (n, one, more) => `${n} ${n === 1 ? one : more}`;
 const sect = (s) => (!s || s === "Autres" ? "Other" : s);
 const TYPES = { opportuniste: "Opportunistic", routine: "Routine", symbolique: "Token purchase", lie_a_une_emission: "Tied to an offering", fonds_10pct: "10% holder or fund", incertain: "Unclear" };
 const DIL = { faible: "low", moyen: "medium", eleve: "high", inconnu: "unknown" };
+// a share repurchase programme announced in the past year (pipeline: data/buybacks.json)
+const bbOf = (t) => (S.bb?.[t]?.found ? S.bb[t] : null);
+const BBTAG = '<em class="bbg" title="Share buyback announced in the past year">Buyback</em>';
 const sc = (e) => `<div class="sc ${tier(e)}">${e && e.ai ? e.ai.score : "–"}</div>`;
 const X = '<svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"><path d="M18 6 6 18M6 6l12 12"/></svg>';
 
 async function load() {
   const get = (u) => fetch(u, { cache: "no-store" }).then((r) => (r.ok ? r.json() : null)).catch(() => null);
-  const [e, s, m] = await Promise.all([get("data/events.json"), get("data/stats.json"), get("data/markets.json")]);
-  S.ev = Array.isArray(e) ? e : []; S.st = s; S.mk = m;
+  const [e, s, m, bb] = await Promise.all([get("data/events.json"), get("data/stats.json"), get("data/markets.json"), get("data/buybacks.json")]);
+  S.ev = Array.isArray(e) ? e : []; S.st = s; S.mk = m; S.bb = bb || {};
   const C = {};
   for (const x of S.ev) {
     x.owners = x.owners || [];
@@ -142,7 +145,7 @@ function vMap() {
     $("#leads").innerHTML = pts.map(() => `<g class="ld"><line/><circle r="1.4"/></g>`).join("");
     $("#dots").innerHTML = pts.map((p, i) => {
       const t = p.s == null ? "n" : p.s >= 65 ? "s" : p.s >= 55 ? "c" : "w";
-      const lab = p.top ? (() => { const txt = `${p.c.ticker} ${p.s}`, w = txt.length * 6.7 + 14; p.w = w; return `<g class="pill" transform="translate(${f1(p.r + 4)} ${f1(-p.r - 15)})"><rect width="${f1(w)}" height="19" rx="5"/><text x="7" y="13"><tspan class="tk">${esc(p.c.ticker)}</tspan> <tspan class="sv">${p.s}</tspan></text></g>`; })()
+      const lab = p.top ? (() => { const bb = bbOf(p.c.ticker), txt = `${p.c.ticker} ${p.s}`, w = txt.length * 6.7 + 14 + (bb ? 50 : 0); p.w = w; return `<g class="pill${bb ? " hasbb" : ""}" transform="translate(${f1(p.r + 4)} ${f1(-p.r - 15)})"><rect width="${f1(w)}" height="19" rx="5"/><text x="7" y="13"><tspan class="tk">${esc(p.c.ticker)}</tspan> <tspan class="sv">${p.s}</tspan></text>${bb ? `<g transform="translate(${f1(txt.length * 6.7 + 12)} 3.5)"><rect class="bbr" width="46" height="12" rx="3"/><text class="bbt" x="23" y="9" text-anchor="middle">BUYBACK</text></g>` : ""}</g>`; })()
         : `<text class="lb" y="${f1(-p.r - 5)}" text-anchor="middle">${esc(p.c.ticker)}</text>`;
       return `<g class="dot ${t}${p.top ? " top" : " sub"}" data-i="${i}" data-t="${esc(p.c.ticker)}"><circle class="hit" r="${f1(p.r + 8)}"/><circle class="b" r="${f1(p.r)}"/>${lab}</g>`;
     }).join("");
@@ -313,12 +316,13 @@ function openNet(t) {
     a.signaux_negatifs?.length ? ["Against", `<ul>${a.signaux_negatifs.slice(0, 2).map((x) => `<li>${esc(short(x, 90))}</li>`).join("")}</ul>`, "neg"] : null,
     ["Buyers", `<p><b>${money(c.value)}</b> by ${many(people, "insider", "insiders")} · last ${fdate(c.last.filing_date)}</p>`, ""],
     ["Stock", `<p><b class="${cls(e.ret_20d)}">${pct(e.ret_20d)}</b> in the 20 days before · <b>${pct(e.pct_from_52w_high)}</b> from its 52-week high</p>`, ""],
+    bbOf(t) ? ["Buyback", (() => { const b = bbOf(t); return `<p>${b.amount ? `<b>${money(b.amount)}</b>` + (b.pct_mcap != null ? `, <b>${(b.pct_mcap * 100).toFixed(1)}%</b> of the company's value` : "") : "Amount not stated"} · announced ${fdate(b.announced)}</p><p class="bbh">${esc(short(b.headline, 110))}</p>`; })(), "bbk"] : null,
   ].filter(Boolean);
   const el = document.createElement("aside");
   el.className = "cn2";
   el.innerHTML = `<button class="x cx" aria-label="Close">${X}</button>
     <div class="hub2"><div class="node2">${ring}<span class="${v >= 65 ? "s" : ""}">${v ?? "–"}</span></div>
-      <div class="hid"><b>${esc(c.ticker)}</b><h3>${esc(cname(c.issuer))}</h3><p>${esc(c.sector)}${h ? " · " + esc(h.city || "") + (h.state ? ", " + esc(h.state) : "") : ""}</p></div></div>
+      <div class="hid"><b>${esc(c.ticker)}</b>${bbOf(t) ? BBTAG : ""}<h3>${esc(cname(c.issuer))}</h3><p>${esc(c.sector)}${h ? " · " + esc(h.city || "") + (h.state ? ", " + esc(h.state) : "") : ""}</p></div></div>
     <div class="st2${v >= 65 ? " s" : ""}">${status}</div>
     <div class="spine">${pts.map(([l, b, k], i) => `<section class="kp2 ${k}" style="--i:${i}"><h4>${l}</h4>${b}</section>`).join("")}</div>
     <div class="ft2"><div class="acts"><button class="btn2" data-chart="${esc(t)}"><svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"><path d="M7 4v16M17 6v12M12 9v6"/><rect x="5" y="8" width="4" height="7" rx="1"/><rect x="15" y="9" width="4" height="5" rx="1"/></svg>Chart</button>${c.last.url ? `<a class="btn2" href="${esc(c.last.url)}" target="_blank" rel="noopener">SEC ↗</a>` : ""}</div>
@@ -525,7 +529,7 @@ function vSignals() {
     const v = r.best.ai.score, g = 65 - v, w = Math.max(0, Math.min(1, (v - 40) / 30)), h = r.best.hq || r.c.last.hq;
     return `<button class="rw ${v >= 65 ? "s" : v >= 55 ? "c" : "w"}" data-co="${esc(r.c.ticker)}">
       <span class="rk">${String(rank).padStart(2, "0")}</span>
-      <span class="id"><span class="l1"><b>${esc(r.c.ticker)}</b><span>${esc(cname(r.c.issuer))}</span></span>
+      <span class="id"><span class="l1"><b>${esc(r.c.ticker)}</b>${bbOf(r.c.ticker) ? BBTAG : ""}<span>${esc(cname(r.c.issuer))}</span></span>
         <span class="l2">${esc(r.c.sector)}${h?.city ? " · " + esc(h.city) + (h.state ? ", " + esc(h.state) : "") : ""} · ${many(r.people, "insider", "insiders")}</span></span>
       <span class="amt">${money(r.value)}<small>${fdate(r.last)}</small></span>
       <span class="gp"><span class="tr"><i style="width:${(w * 100).toFixed(1)}%"></i><em style="left:${((25 / 30) * 100).toFixed(1)}%"></em></span><small>${g <= 0 ? "passes" : g + " to go"}</small></span>
