@@ -320,16 +320,14 @@ def analyse(rows, keys, hz):
             for lab, lo, hi in BANDS:
                 v = [b for a, b in pairs if lo <= a < hi]
                 M["calib"].append({"band": lab, **({"n": 0} if not v else summarize(v, allv))})
-        # running mean result of the signals (fixed threshold, then top 10%), one point per signal, downsampled
-        for kind in ("fixed", "top10"):
-            acc, nn, pts = 0.0, 0, []
+        # cumulative result of the signals in date order (sum of each trade's net return), one point per trade, downsampled
+        for kind in THRS:
+            acc, pts = 0.0, []
             for r in rows:
                 if r["sig"].get(k, {}).get(kind) and r.get(hz) is not None:
                     acc += r[hz]
-                    nn += 1
-                    if nn >= 20:  # running mean of the signals so far, shown from the 20th result on
-                        pts.append([r["d"], round(acc / nn, 5)])
-            step = max(1, len(pts) // 120)
+                    pts.append([r["d"], round(acc, 5)])
+            step = max(1, len(pts) // 150)
             M.setdefault("curve", {})[kind] = pts[::step] + ([pts[-1]] if pts and (len(pts) - 1) % step else [])
         res["methods"][k] = M
     acc, nn, pts = 0.0, 0, []
