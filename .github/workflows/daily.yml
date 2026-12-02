@@ -111,6 +111,6 @@ jobs:
           left=$(( $(date -d "$start" +%s) + 1200 - $(date +%s) ))
           [ "$left" -gt 0 ] && sleep "$left"
           # only another queued collect counts (a queued push/deploy run must not break the chain)
-          q=$(gh api "repos/$R/actions/workflows/daily.yml/runs?status=queued&event=workflow_dispatch" --jq .total_count)
+          q=$(gh api "repos/$R/actions/workflows/daily.yml/runs?status=queued&per_page=50" --jq '[.workflow_runs[] | select(.event=="workflow_dispatch" and .id != '"$RUN"')] | length')
           if [ "$q" -gt 0 ]; then echo "a run is already queued"; exit 0; fi
           gh api -X POST "repos/$R/actions/workflows/daily.yml/dispatches" -f ref=main -f 'inputs[days]=2'
