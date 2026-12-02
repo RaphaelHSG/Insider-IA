@@ -686,6 +686,36 @@ const RM = [
   { k: "ai3", n: "Agent 2", d: "Claude, 3 readings: the live alerts", c: "#00C896" },
   { k: "both", n: "Agent 3", d: "Agent 2 and the simple rule agree", c: "#B79CF0" },
 ];
+// what each method is, in plain words (shown in the centred card when a method name is tapped)
+const RINFO = {
+  rule: { t: "No AI", h: "A fixed checklist, scored in a second.", p: ["Points for a few classic signs: several insiders buying within 30 days, an insider raising their stake by 10% or more, a purchase of $100k or more, and a stock down 10% over the past month.", "It was set in advance from an older backtest and never changes."], f: ["4 inputs", "No AI", "Tested on past buys"] },
+  model: { t: "Statistics, no AI", h: "A formula fitted on thousands of past buys.", p: ["It weighs seven numbers (size of the purchase, stake increase, cluster, recent fall, distance from the yearly high, trading volume) according to what worked before.", "Each period is scored only with what was known before it, so the past results are not flattered."], f: ["7 inputs", "Refitted every quarter", "Tested on past buys"] },
+  ai1: { t: "Claude, one reading", h: "The AI reads the filing once.", p: ["Claude reads the purchase with the company's news, filings, numbers and the insider's track record, then gives a score from 0 to 100.", "Only its first reading counts here, to see whether one quick opinion is enough."], f: ["1 reading", "Same information as Agent 2", "Live buys only"] },
+  ai3: { t: "Claude, 3 readings", h: "The AI reads it three times and keeps the middle score.", p: ["Same reading as Agent 1, done three times when the first score is promising. The median of the three removes one-off swings.", "This is the method that sends your alerts at 65 and above."], f: ["3 readings", "Sends the alerts", "Live buys only"] },
+  both: { t: "AI and rule together", h: "A signal only when Agent 2 and the simple rule agree.", p: ["It keeps only the buys that both the AI and the checklist like, so fewer signals but, in theory, stronger ones.", "It shows whether the AI adds something on top of the classic signs."], f: ["Agent 2 + Simple rule", "Fewest signals", "Live buys only"] },
+};
+function methodCard(k) {
+  const m = RM.find((x) => x.k === k), I = RINFO[k]; if (!m || !I) return;
+  closeMethodCard(true);
+  const w = document.createElement("div"); w.className = "mc-w";
+  w.innerHTML = `<div class="mc-s"></div><div class="mc" role="dialog" aria-modal="true" aria-label="${esc(m.n)}" style="--c:${m.c}">
+    <button class="mc-x" aria-label="Close">${X}</button>
+    <div class="mc-h"><i></i><div><h3>${esc(m.n)}</h3><span>${esc(I.t)}</span></div></div>
+    <p class="mc-l">${esc(I.h)}</p>${I.p.map((x) => `<p>${esc(x)}</p>`).join("")}
+    <div class="mc-f">${I.f.map((x) => `<span>${esc(x)}</span>`).join("")}</div></div>`;
+  document.body.appendChild(w);
+  requestAnimationFrame(() => w.classList.add("in"));
+  const close = () => closeMethodCard();
+  $(".mc-s", w).onclick = close; $(".mc-x", w).onclick = close;
+  S.mcKey = (e) => { if (e.key === "Escape") close(); }; document.addEventListener("keydown", S.mcKey);
+  $(".mc-x", w).focus({ preventScroll: true });
+}
+function closeMethodCard(now) {
+  const w = $(".mc-w"); if (!w) return;
+  document.removeEventListener("keydown", S.mcKey);
+  if (now) { w.remove(); return; }
+  w.classList.remove("in"); w.classList.add("out"); setTimeout(() => w.remove(), 200);
+}
 const RTHR = { fixed: "Score 65+", top10: "Top 10%", learned: "Learned cut-off" };
 const RS_K = "meridian.research.v1";
 async function vResearch() {
@@ -748,7 +778,7 @@ async function vResearch() {
   const glance = `<div class="gl">
     <div class="glr glh"><span></span><span>Average per trade vs Russell 2000</span><span>Trades</span><span>Wins</span><span></span></div>
     ${G.map((g) => { const [vl, vc2] = verdict(g.c), on = g.c.n > 0;
-      return `<div class="glr${on ? "" : " off"}"><span class="gln"><i style="background:${g.m.c}"></i><span>${g.m.n}<small>${g.past ? "past buys" : "live"}</small></span></span>
+      return `<div class="glr${on ? "" : " off"}"><button class="gln" data-mi="${g.m.k}" aria-label="What is ${g.m.n}?"><i style="background:${g.m.c}"></i><span>${g.m.n}<small>${g.past ? "past buys" : "live"}</small></span><em aria-hidden="true">i</em></button>
         <span class="glb"><span class="ax"></span>${ref.mean != null ? `<span class="rf" style="left:${bx(ref.mean).toFixed(1)}%"></span>` : ""}
           ${on ? `<span class="bar ${g.c.mean < 0 ? "neg" : ""}" style="${g.c.mean < 0 ? `right:50%;width:${(50 - bx(g.c.mean)).toFixed(1)}%` : `left:50%;width:${(bx(g.c.mean) - 50).toFixed(1)}%`};background:${g.m.c}"></span>
             <b class="mono ${cls(g.c.mean)}" style="${g.c.mean < 0 ? `right:${(50 - bx(g.c.mean) + 1.5).toFixed(1)}%` : `left:${(bx(g.c.mean) + 1.5).toFixed(1)}%`}">${pp(g.c.mean)}</b>`
@@ -822,6 +852,7 @@ async function vResearch() {
       </details>
       <p class="note">Updated ${new Date(R.updated).toLocaleString("en-US", { month: "short", day: "numeric", hour: "numeric", minute: "2-digit" })}. Research only, not financial advice.</p>
     </div></div>`;
+  $$("[data-mi]").forEach((b) => (b.onclick = () => methodCard(b.dataset.mi)));
   { const dx = $(".rdx"); if (dx) { if (S.rsOpen) dx.open = true; dx.ontoggle = () => (S.rsOpen = dx.open); } }
   $$(".rctl [data-g]").forEach((b) => (b.onclick = () => { st[b.dataset.g] = b.dataset.v; try { localStorage.setItem(RS_K, JSON.stringify(st)); } catch {} const y = $(".page")?.scrollTop; vResearch().then(() => { const pg = $(".page"); if (pg && y != null) pg.scrollTop = y; }); }));
   const sa = $(".rsa"); if (sa) sa.onclick = () => { S.rsAll = true; const y = $(".page").scrollTop; vResearch().then(() => ($(".page").scrollTop = y)); };

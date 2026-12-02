@@ -10,9 +10,9 @@
 <meta name="mobile-web-app-capable" content="yes">
 <meta name="apple-mobile-web-app-status-bar-style" content="black-translucent">
 <meta name="apple-mobile-web-app-title" content="Meridian">
-<link rel="apple-touch-icon" href="apple-touch-icon.png?v=41">
-<link rel="icon" type="image/png" href="icon-192.png?v=41">
-<link rel="manifest" href="manifest.json?v=41">
+<link rel="apple-touch-icon" href="apple-touch-icon.png?v=42">
+<link rel="icon" type="image/png" href="icon-192.png?v=42">
+<link rel="manifest" href="manifest.json?v=42">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Geist:wght@400;500;600&family=Geist+Mono:wght@400;500&display=swap">
@@ -789,6 +789,30 @@ a.btn2{text-decoration:none}
 .rch .r2k{stroke:#ECF1EF;stroke-width:1.6;stroke-dasharray:7 5;opacity:.85}
 .rch .r2kt{fill:#ECF1EF;font-size:11px;letter-spacing:.08em}
 .rlg2 .r2 i{width:16px;height:0;border-radius:0;border-top:2px dashed #ECF1EF;background:none;vertical-align:3px}
+
+/* Research: method names are buttons, explained in a centred card */
+button.gln{appearance:none;border:0;background:transparent;color:inherit;padding:6px 8px;margin:-6px -8px;border-radius:10px;text-align:left;font:inherit;cursor:pointer;transition:background .15s}
+button.gln:hover,button.gln:focus-visible{background:rgba(236,241,239,.05)}
+button.gln:active{transform:scale(.98)}
+.gln em{flex:none;display:inline-flex;align-items:center;justify-content:center;width:17px;height:17px;margin-left:2px;border:1px solid var(--line2);border-radius:50%;font-style:normal;font-family:var(--mono);font-size:10px;color:var(--mut)}
+button.gln:hover em{border-color:var(--tx2);color:var(--tx2)}
+.mc-w{position:fixed;inset:0;z-index:100;display:flex;align-items:center;justify-content:center;padding:20px}
+.mc-s{position:absolute;inset:0;background:rgba(5,8,9,.62);opacity:0;transition:opacity .2s ease}
+.mc{position:relative;width:min(440px,100%);max-height:calc(100% - 40px);overflow-y:auto;padding:24px 24px 20px;border:1px solid var(--line2);border-radius:18px;background:#121819;box-shadow:0 30px 80px rgba(0,0,0,.55),inset 0 1px 0 rgba(236,241,239,.04);
+  opacity:0;transform:translate3d(0,10px,0) scale(.97);transition:opacity .2s ease,transform .26s cubic-bezier(.2,.8,.2,1);will-change:transform}
+.mc::before{content:"";position:absolute;left:0;right:0;top:0;height:3px;border-radius:18px 18px 0 0;background:var(--c);opacity:.9}
+.mc-w.in .mc-s{opacity:1}.mc-w.in .mc{opacity:1;transform:none}
+.mc-w.out .mc-s{opacity:0}.mc-w.out .mc{opacity:0;transform:translate3d(0,6px,0) scale(.98);transition-duration:.16s}
+.mc-x{position:absolute;top:14px;right:14px;width:32px;height:32px;border:1px solid var(--line);border-radius:50%;background:transparent;display:flex;align-items:center;justify-content:center;color:var(--tx2)}
+.mc-h{display:flex;align-items:center;gap:12px;padding-right:40px}
+.mc-h i{flex:none;width:14px;height:14px;border-radius:50%;background:var(--c);box-shadow:0 0 0 4px color-mix(in srgb,var(--c) 18%,transparent)}
+.mc-h h3{margin:0;font-size:20px;font-weight:500;letter-spacing:-.01em}
+.mc-h span{display:block;margin-top:2px;font-family:var(--mono);font-size:10.5px;letter-spacing:.08em;text-transform:uppercase;color:var(--mut)}
+.mc p{margin:12px 0 0;font-size:14px;line-height:21px;color:var(--tx2)}
+.mc .mc-l{margin-top:16px;font-size:16px;line-height:22px;color:var(--tx)}
+.mc-f{display:flex;flex-wrap:wrap;gap:6px;margin-top:18px}
+.mc-f span{display:inline-flex;align-items:center;height:26px;padding:0 10px;border:1px solid var(--line2);border-radius:13px;font-size:12px;color:var(--tx2)}
+@media (prefers-reduced-motion:reduce){.mc,.mc-s{transition:none}}
 </style>
 </head>
 <body>
@@ -809,6 +833,6 @@ a.btn2{text-decoration:none}
   <main id="view"></main>
   </div>
 </div>
-<script src="app.js?v=41"></script>
+<script src="app.js?v=42"></script>
 </body>
 </html>
