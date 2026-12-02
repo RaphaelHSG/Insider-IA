@@ -20,6 +20,14 @@ permissions:
   contents: write
   pages: write
   id-token: write
+  actions: write
+
+# GitHub's cron is unreliable on this repo (no scheduled run fired on 2026-12-01), so every collect run queues the
+# next one itself (job "next" below). One collect at a time; a newer pending run replaces an older pending one, so
+# extra chains collapse into one.
+concurrency:
+  group: ${{ github.event_name == 'push' && format('push-{0}', github.run_id) || 'collect-chain' }}
+  cancel-in-progress: false
 
 
 jobs:
@@ -86,3 +94,21 @@ jobs:
       - id: deploy
         if: steps.deploy1.outcome == 'failure' && steps.deploy2.outcome == 'failure'
         uses: actions/deploy-pages@v4
+
+  next:
+    needs: [collect]
+    if: ${{ !cancelled() && github.event_name != 'push' }}
+    runs-on: ubuntu-latest
+    timeout-minutes: 30
+    steps:
+      - name: Queue the next collect run about 20 minutes after this one started
+        env:
+          GH_TOKEN: ${{ github.token }}
+          R: ${{ github.repository }}
+          START: ${{ github.run_started_at }}
+        run: |
+          left=$(( $(date -d "$START" +%s) + 1200 - $(date +%s) ))
+          [ "$left" -gt 0 ] && sleep "$left"
+          q=$(gh api "repos/$R/actions/workflows/daily.yml/runs?status=queued" --jq .total_count)
+          if [ "$q" -gt 0 ]; then echo "a run is already queued"; exit 0; fi
+          gh api -X POST "repos/$R/actions/workflows/daily.yml/dispatches" -f ref=main -f 'inputs[days]=2'
