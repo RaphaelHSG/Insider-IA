@@ -10,9 +10,9 @@
 <meta name="mobile-web-app-capable" content="yes">
 <meta name="apple-mobile-web-app-status-bar-style" content="black-translucent">
 <meta name="apple-mobile-web-app-title" content="Meridian">
-<link rel="apple-touch-icon" href="apple-touch-icon.png?v=28">
-<link rel="icon" type="image/png" href="icon-192.png?v=28">
-<link rel="manifest" href="manifest.json?v=28">
+<link rel="apple-touch-icon" href="apple-touch-icon.png?v=30">
+<link rel="icon" type="image/png" href="icon-192.png?v=30">
+<link rel="manifest" href="manifest.json?v=30">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Geist:wght@400;500;600&family=Geist+Mono:wght@400;500&display=swap">
@@ -527,6 +527,72 @@ a.btn2{text-decoration:none}
 .nwg{display:inline-block;flex:none;font-style:normal;font-family:var(--mono);font-size:10px;letter-spacing:.06em;text-transform:uppercase;line-height:1;padding:3px 6px;border-radius:4px;color:#04140F;background:var(--em);vertical-align:2px}
 .hid .nwg{margin-left:8px}
 .kp2.nwk h4{color:var(--em)}
+
+/* Performance: nothing inside the map animates or re-blurs while it moves */
+.lsh{fill:#000}
+.halo{mix-blend-mode:normal!important}
+.halo circle{animation:none!important}
+.lk.ins{filter:none!important}
+.net.moving .layer *{animation-play-state:paused!important}
+.net.moving #links,.net.moving .halo{transition:none}
+.cn2,.chart{-webkit-backdrop-filter:none!important;backdrop-filter:none!important;background:rgba(13,18,19,.98)!important}
+.layer{contain:strict}
+.kp2{animation:none!important;opacity:1!important;transform:none!important}
+.cn2 .spine{animation:vin .35s cubic-bezier(.2,.8,.2,1) .12s both}
+.cn2{box-shadow:0 16px 40px rgba(0,0,0,.4)!important;will-change:transform}
+
+/* Trades v2 */
+.trd .tc{display:grid;grid-template-columns:72px minmax(0,1fr) auto;grid-template-areas:"g id rs" "g ac ac";column-gap:20px;row-gap:12px;align-items:center;padding:20px;margin-top:12px;border:1px solid var(--line);border-radius:16px;background:var(--s1)}
+.trd .tc.due{border-color:rgba(0,200,150,.55);background:linear-gradient(180deg,rgba(0,200,150,.09),rgba(0,200,150,.02)),var(--s1)}
+.trd .tc.done{background:transparent}
+.tg{grid-area:g;position:relative;width:72px;height:72px}
+.tg svg{width:72px;height:72px}
+.tg .g0{fill:none;stroke:rgba(174,187,183,.13);stroke-width:5}
+.tg .g1{fill:none;stroke:var(--em);stroke-width:5;stroke-linecap:round;transition:stroke-dasharray .6s cubic-bezier(.2,.8,.2,1)}
+.tc.done .tg .g1{stroke:var(--tx2)}
+.tgm{position:absolute;inset:0;display:flex;flex-direction:column;align-items:center;justify-content:center;line-height:1}
+.tgm b{font-family:var(--mono);font-weight:500;font-size:22px}
+.tgm b.sell{font-size:14px;letter-spacing:.06em;color:var(--em)}
+.tgm small{margin-top:3px;font-size:10px;color:var(--mut)}
+.tid{grid-area:id}
+.t1{display:flex;align-items:baseline;gap:10px;min-width:0}
+.t1 b{font-size:18px;font-weight:500}
+.t1 span{color:var(--tx2);font-size:13.5px;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.t1 em{font-style:normal;font-family:var(--mono);font-size:11px;padding:2px 6px;border:1px solid var(--line2);border-radius:5px;color:var(--tx2);flex:none}
+.t1 em.s{color:#FF3B30;border-color:rgba(255,59,48,.45)}
+.t2{margin-top:4px;font-size:13px;color:var(--tx2);font-family:var(--mono)}
+.t3{margin-top:3px;font-size:13px;color:var(--mut)}
+.tc.due .t3{color:var(--em);font-weight:500}
+.trs{grid-area:rs;text-align:right;display:flex;flex-direction:column;align-items:flex-end}
+.trs b{font-family:var(--mono);font-weight:400;font-size:26px;line-height:1.1}
+.trs span{font-family:var(--mono);font-size:13px;color:var(--tx2)}
+.trs span.mut{font-family:inherit;font-size:12px}
+.trs small{margin-top:4px;font-size:11.5px;color:var(--mut)}
+.trs small i{font-style:normal}
+.tac{grid-area:ac;display:flex;gap:8px;align-items:center;position:relative}
+.tac button{height:36px;padding:0 14px;border:1px solid var(--line2);border-radius:9px;background:transparent;color:var(--tx2);font-size:13px;display:inline-flex;align-items:center;gap:7px}
+.tac .pri{background:var(--em);border-color:var(--em);color:#04140F;font-weight:600;padding:0 22px;height:40px}
+.tac .mo{margin-left:auto;letter-spacing:.1em;padding:0 12px}
+.mm{position:absolute;right:0;top:42px;z-index:5;display:flex;flex-direction:column;min-width:150px;padding:6px;border:1px solid var(--line2);border-radius:11px;background:#151C1D;box-shadow:0 12px 30px rgba(0,0,0,.45)}
+.mm button{border:0;height:36px;justify-content:flex-start;color:var(--tx)}
+.mm .del{color:#FF5A4F}
+.mm .del[data-sure]{background:rgba(255,59,48,.12)}
+.trd .sf{grid-column:1/-1}
+.how{list-style:none;margin:26px 0 0;padding:0;display:grid;grid-template-columns:repeat(3,1fr);gap:12px}
+.how li{display:flex;gap:14px;padding:18px;border:1px solid var(--line);border-radius:14px;background:var(--s1)}
+.how li>b{flex:none;width:30px;height:30px;border-radius:50%;display:grid;place-items:center;font-family:var(--mono);font-weight:500;color:var(--em);border:1px solid rgba(0,200,150,.4)}
+.how h4{margin:3px 0 4px;font-size:15px;font-weight:500}
+.how p{margin:0;font-size:13px;color:var(--tx2);line-height:1.45}
+.bk{align-items:center}
+.bk>span{font-size:12px;color:var(--mut);margin-right:4px}
+.drop{margin-top:20px}
+@media (max-width:700px){.trd .tc{grid-template-columns:60px minmax(0,1fr);grid-template-areas:"g id" "rs rs" "ac ac"}.tg,.tg svg{width:60px;height:60px}.trs{align-items:flex-start;text-align:left}.how{grid-template-columns:1fr}}
+/* Card: when the signal appeared */
+.age2{display:grid;grid-template-columns:1fr 1fr;gap:10px;margin:14px 0 4px}
+.age2>div{padding:10px 12px;border:1px solid var(--line2);border-radius:10px;background:rgba(236,241,239,.02)}
+.age2 span{display:block;font-size:10.5px;letter-spacing:.06em;text-transform:uppercase;color:var(--mut)}
+.age2 b{display:block;margin-top:3px;font-family:var(--mono);font-weight:500;font-size:16px}
+.age2 .nw{border-color:rgba(0,200,150,.5)}.age2 .nw b{color:var(--em)}
 </style>
 </head>
 <body>
@@ -547,6 +613,6 @@ a.btn2{text-decoration:none}
   <main id="view"></main>
   </div>
 </div>
-<script src="app.js?v=28"></script>
+<script src="app.js?v=30"></script>
 </body>
 </html>

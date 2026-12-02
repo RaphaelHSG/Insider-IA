@@ -148,14 +148,14 @@ function vMap() {
         <linearGradient id="lgr" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#1C2627"/><stop offset=".55" stop-color="#151D1E"/><stop offset="1" stop-color="#0F1516"/></linearGradient>
         <radialGradient id="hgr"><stop offset="0" stop-color="#00C896" stop-opacity=".34"/><stop offset=".4" stop-color="#00C896" stop-opacity=".12"/><stop offset="1" stop-color="#00C896" stop-opacity="0"/></radialGradient>
         <radialGradient id="hrd"><stop offset="0" stop-color="#FF3B30" stop-opacity=".45"/><stop offset=".4" stop-color="#FF3B30" stop-opacity=".14"/><stop offset="1" stop-color="#FF3B30" stop-opacity="0"/></radialGradient>
-        <clipPath id="lclip"><path d="${d}"/></clipPath>
-        <filter id="lsh" x="-8%" y="-8%" width="116%" height="130%"><feGaussianBlur in="SourceAlpha" stdDeviation="9"/><feOffset dy="14"/><feComponentTransfer><feFuncA type="linear" slope=".85"/></feComponentTransfer></filter>
+        <path id="lp" d="${d}"/>
+        <clipPath id="lclip"><use href="#lp"/></clipPath>
       </defs>
-      <path class="lshadow" d="${d}" filter="url(#lsh)"/>
-      <path class="slab" d="${d}" transform="translate(0 4)"/><path class="slab s2" d="${d}" transform="translate(0 2)"/>
-      <path class="land" d="${d}"/>
+      <use href="#lp" class="lsh" transform="translate(0 16)" opacity=".16"/><use href="#lp" class="lsh" transform="translate(0 10)" opacity=".28"/><use href="#lp" class="lsh" transform="translate(0 6)" opacity=".4"/>
+      <use href="#lp" class="slab" transform="translate(0 4)"/><use href="#lp" class="slab s2" transform="translate(0 2)"/>
+      <use href="#lp" class="land"/>
       <g class="halo" clip-path="url(#lclip)">${glow.map((g) => `<circle cx="${f1(g.x)}" cy="${f1(g.y)}" r="${f1(24 + 46 * Math.sqrt(g.v / gmax))}" fill="url(#${g.s >= 65 ? "hrd" : "hgr"})"/>`).join("")}</g>
-      <path class="rim" d="${d}" transform="translate(0 -.6)"/>`;
+      <use href="#lp" class="rim" transform="translate(0 -.6)"/>`;
     const pts = placed.map((c) => { const [x, y] = proj(c.last.hq.lon, c.last.hq.lat); return { c, x, y }; });
     pts.forEach((p) => { p.top = top.has(p.c.ticker); p.s = p.c.best?.ai.score ?? null; });
     const vmax = Math.max(1, ...pts.filter((p) => p.top).map((p) => p.c.value));
@@ -213,7 +213,7 @@ function mapInteract() {
       if (moved) { ln.setAttribute("x1", f1(p.ax)); ln.setAttribute("y1", f1(p.ay)); ln.setAttribute("x2", f1(p.qx)); ln.setAttribute("y2", f1(p.qy)); cc.setAttribute("cx", f1(p.ax)); cc.setAttribute("cy", f1(p.ay)); }
     });
     drawLinks();
-    Object.assign(R, T); layer.style.transform = ""; net.classList.toggle("zin", T.k > S.kfit * 1.6);
+    Object.assign(R, T); layer.style.transform = ""; net.classList.remove("moving"); net.classList.toggle("zin", T.k > S.kfit * 1.6);
   };
   // screen-space declutter: dots that would overlap are pushed apart (top 10 barely move, the others give way)
   // and the small ones are kept out of the top-10 labels; a thin leader line points back to the real location
@@ -259,7 +259,7 @@ function mapInteract() {
       p.el?.setAttribute("transform", `translate(${f1(dx)} ${f1(dy)})`);
     });
   };
-  const live = () => { const s = T.k / R.k; layer.style.transform = `translate3d(${(T.x - R.x * s).toFixed(2)}px,${(T.y - R.y * s).toFixed(2)}px,0) scale(${s.toFixed(5)})`; };
+  const live = () => { if (!net.classList.contains("moving")) net.classList.add("moving"); const s = T.k / R.k; layer.style.transform = `translate3d(${(T.x - R.x * s).toFixed(2)}px,${(T.y - R.y * s).toFixed(2)}px,0) scale(${s.toFixed(5)})`; };
   const frame = () => { raf = 0; clampPan(); live(); clearTimeout(settle); if (!busy) settle = setTimeout(commit, 160); };
   const update = () => { if (!raf) raf = requestAnimationFrame(frame); };
   S.apply = () => { clampPan(); commit(); };
@@ -363,7 +363,6 @@ function openNet(t) {
   const people = new Set(c.events.flatMap((x) => x.owners.map((o) => o.name))).size;
   const f0 = firstSeen(c), nd = daysAgo(f0);
   const pts = [
-    ["Signal", `<p>First seen <b>${fdate(f0)}</b>, ${ago(f0)}${c.last.filing_date !== f0 ? ` · latest buy filed ${fdate(c.last.filing_date)}` : ""}</p>`, nd <= 2 ? "nwk" : ""],
     ["In short", `<p>${esc(short(a.these || "The AI has not read this buy yet.", 170))}</p>`, ""],
     a.signaux_positifs?.length ? ["For", `<ul>${a.signaux_positifs.slice(0, 2).map((x) => `<li>${esc(short(x, 90))}</li>`).join("")}</ul>`, "pos"] : null,
     a.signaux_negatifs?.length ? ["Against", `<ul>${a.signaux_negatifs.slice(0, 2).map((x) => `<li>${esc(short(x, 90))}</li>`).join("")}</ul>`, "neg"] : null,
@@ -377,6 +376,7 @@ function openNet(t) {
     <div class="hub2"><div class="node2">${ring}<span class="${v >= 65 ? "s" : ""}">${v ?? "–"}</span></div>
       <div class="hid"><b>${esc(c.ticker)}</b>${daysAgo(firstSeen(c)) <= 2 ? NEWTAG : ""}${bbOf(t) ? BBTAG : ""}<h3>${esc(cname(c.issuer))}</h3><p>${esc(c.sector)}${h ? " · " + esc(h.city || "") + (h.state ? ", " + esc(h.state) : "") : ""}</p></div></div>
     <div class="st2${v >= 65 ? " s" : ""}">${status}</div>
+    <div class="age2"><div><span>Appeared</span><b>${fdate(f0)}</b></div><div class="${nd <= 2 ? "nw" : ""}"><span>Since</span><b>${nd === 0 ? "Today" : nd === 1 ? "1 day" : nd < 14 ? nd + " days" : Math.round(nd / 7) + " weeks"}</b></div></div>
     <div class="spine">${pts.map(([l, b, k], i) => `<section class="kp2 ${k}" style="--i:${i}"><h4>${l}</h4>${b}</section>`).join("")}</div>
     <div class="ft2"><div class="acts"><button class="btn2" data-chart="${esc(t)}"><svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"><path d="M7 4v16M17 6v12M12 9v6"/><rect x="5" y="8" width="4" height="7" rx="1"/><rect x="15" y="9" width="4" height="5" rx="1"/></svg>Chart</button>${c.last.url ? `<a class="btn2" href="${esc(c.last.url)}" target="_blank" rel="noopener">SEC ↗</a>` : ""}</div>
       ${idx >= 0 ? `<div class="nav"><button data-step="-1" aria-label="Previous">‹</button><span>${idx + 1} / ${list.length}</span><button data-step="1" aria-label="Next">›</button></div>` : ""}</div>`;
@@ -664,18 +664,21 @@ async function vTrades() {
   const usd = (v) => v == null ? "–" : (v < 0 ? "−$" : "$") + Math.abs(v).toLocaleString("en-US", { maximumFractionDigits: 0 });
   const co = (t) => S.co?.[t];
   const card = ({ t, m, i }) => {
-    const c = co(t.t), w = (m.day / HOLD) * 100, sc_ = c?.top?.ai?.score;
+    const c = co(t.t), sc_ = c?.top?.ai?.score, left = Math.max(0, HOLD - m.day), fr = m.state === "done" ? 1 : m.day / HOLD;
+    const RR = 26, CC = 2 * Math.PI * RR;
+    const ring = `<svg viewBox="0 0 64 64"><circle cx="32" cy="32" r="${RR}" class="g0"/><circle cx="32" cy="32" r="${RR}" class="g1" stroke-dasharray="${f1(CC * fr)} ${f1(CC)}" transform="rotate(-90 32 32)"/></svg>`;
+    const mid = m.state === "done" ? `<b>✓</b><small>sold</small>` : m.state === "due" ? `<b class="sell">SELL</b><small>${nyToday() === m.due ? "today" : "now"}</small>` : `<b>${left}</b><small>${left === 1 ? "day left" : "days left"}</small>`;
+    const when = m.state === "done" ? `Sold ${fdate(t.sold.date)} at $${(+t.sold.price).toFixed(2)}` : m.state === "due" ? `Sell ${nyToday() === m.due ? "today" : "now"}, before the US close (10 PM Paris)` : `Sell on ${fdate(m.due)}, at the close`;
     return `<div class="tc ${m.state}" data-i="${i}">
-      <div class="tc1"><b class="mono">${esc(t.t)}</b><span>${esc(c ? cname(c.issuer) : "")}</span>${sc_ != null ? `<em class="${sc_ >= 65 ? "s" : ""}">AI ${sc_}</em>` : ""}
-        <span class="st">${m.state === "due" ? (nyToday() === m.due ? "Sell today" : "Sell now, due " + fdate(m.due)) : m.state === "done" ? "Closed " + fdate(t.sold.date) : `Day ${m.day} of ${HOLD}`}</span></div>
-      <div class="tc2"><div class="bar"><i style="width:${m.state === "done" ? 100 : w.toFixed(1)}%"></i></div>
-        <div class="dates"><span>Bought ${fdate(t.date)} at $${(+t.price).toFixed(2)}</span><span>${m.state === "done" ? "Sold at $" + (+t.sold.price).toFixed(2) : "Sell at the close, " + fdate(m.due)}</span></div></div>
-      <div class="tc3">
-        <div><span>Invested</span><b>${usd(t.amount)}</b></div>
-        <div><span>${m.state === "done" ? "Result, net" : "Now, net"}${m.asof && m.state !== "done" ? " · " + fdate(m.asof) : ""}</span><b class="${cls(m.net)}">${pct(m.net)} <small>${usd(m.pnl)}</small></b></div>
-        <div><span>Russell 2000</span><b class="${cls(m.bench)}">${pct(m.bench)}</b></div>
-        <div><span>vs Russell</span><b class="${cls(m.ex)}">${pct(m.ex)}</b></div></div>
-      <div class="tc4">${m.state !== "done" ? `<button data-a="sell">${m.state === "due" ? "Mark as sold" : "Sold early"}</button><button data-a="cal">Remind me</button>` : `<button data-a="unsell">Reopen</button>`}<button data-a="del" class="del">Delete</button></div>
+      <div class="tg">${ring}<div class="tgm">${mid}</div></div>
+      <div class="tid"><div class="t1"><b class="mono">${esc(t.t)}</b>${sc_ != null ? `<em class="${sc_ >= 65 ? "s" : ""}">AI ${sc_}</em>` : ""}<span>${esc(c ? cname(c.issuer) : "")}</span></div>
+        <div class="t2">Bought ${fdate(t.date)} · $${(+t.price).toFixed(2)} · ${usd(t.amount)}</div>
+        <div class="t3">${when}</div></div>
+      <div class="trs"><b class="${cls(m.net)}">${pct(m.net)}</b><span class="${cls(m.pnl)}">${m.pnl != null ? usd(m.pnl) : "waiting for the first close"}</span>
+        <small>${m.bench != null && m.ex != null ? `Russell 2000 ${pct(m.bench)} · <i class="${cls(m.ex)}">${m.ex >= 0 ? "ahead" : "behind"} ${pct(Math.abs(m.ex)).replace("+", "")}</i>` : "&nbsp;"}</small></div>
+      <div class="tac">${m.state === "due" ? `<button data-a="sell" class="pri">I sold it</button>` : m.state === "open" ? `<button data-a="cal" class="ic" aria-label="Remind me" title="Add the sell day to my calendar"><svg width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round"><rect x="3.5" y="5" width="17" height="15.5" rx="2.5"/><path d="M3.5 10h17M8 3v4M16 3v4"/></svg>Remind me</button>` : ""}
+        <button data-a="more" class="ic mo" aria-label="More">···</button>
+        <div class="mm" hidden>${m.state === "open" ? `<button data-a="sell">Sold early</button>` : ""}${m.state === "done" ? `<button data-a="unsell">Reopen</button>` : ""}<button data-a="del" class="del">Delete</button></div></div>
       <form class="sf" hidden><label>Sell price<input name="p" inputmode="decimal" required value="${m.exitP ?? ""}"></label><label>Date<input name="d" type="date" required value="${m.state === "due" ? m.due : nyToday()}"></label><button>Save</button></form>
     </div>`;
   };
@@ -684,7 +687,7 @@ async function vTrades() {
       <div class="sbr"><div><span>Open</span><b>${live.length}</b></div><div class="${due.length ? "hot" : ""}"><span>To sell today</span><b>${due.length}</b></div>
         <div><span>Result, net</span><b class="${cls(totPnl)}">${all.length ? usd(totPnl) : "–"}</b></div><div><span>vs Russell 2000</span><b class="${cls(totEx)}">${pct(totEx)}</b></div></div></div></div>
     <div class="wrap">
-      <section class="blk2 add"><header><h3>Add a trade</h3><span>What you bought on Mexem. Held ${HOLD} trading days, then sold at the close.</span></header>
+      <section class="blk2 add"><header><h3>Add a trade</h3><span>Bought something on Mexem? Add it here and Meridian tells you when to sell.</span></header>
         <label class="drop"><span class="dic"><svg width="26" height="26" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="4" width="18" height="16" rx="3"/><circle cx="9" cy="10" r="1.8"/><path d="m21 16-5.2-5.2a1.5 1.5 0 0 0-2.1 0L5 19.5"/></svg></span>
           <span class="dtx"><b>Import a Mexem screenshot</b><span>Screenshot the filled order in Mexem, then pick it here. The trade is read on this iPad, nothing is uploaded.</span></span>
           <span class="dgo">Choose photo</span><input type="file" accept="image/*" hidden></label>
@@ -697,10 +700,10 @@ async function vTrades() {
           <button>Add</button></form></details>
         <datalist id="tlist">${Object.values(S.co || {}).sort((a, b) => (b.top?.ai?.score ?? 0) - (a.top?.ai?.score ?? 0)).map((c) => `<option value="${esc(c.ticker)}">${esc(cname(c.issuer))}</option>`).join("")}</datalist>
       </section>
-      <section class="blk2"><header><h3>Open</h3><span>Sell date counts NYSE trading days, the buy day being day 1.</span><span class="ct">${live.length}</span></header>
-        ${live.length ? live.map(card).join("") : `<div class="empty"><i></i>No open trade. Add one above after you buy.</div>`}</section>
+      ${live.length ? `<section class="blk2"><header><h3>Open</h3><span>Each trade is held ${HOLD} trading days, the buy day being day 1.</span><span class="ct">${live.length}</span></header>${live.map(card).join("")}</section>`
+        : !done.length ? `<ol class="how"><li><b>1</b><div><h4>Screenshot</h4><p>In Mexem, open the filled order and take a screenshot.</p></div></li><li><b>2</b><div><h4>Import</h4><p>Tap Choose photo above. Meridian reads the ticker, date, price and amount.</p></div></li><li><b>3</b><div><h4>Sell on day ${HOLD}</h4><p>A countdown shows the days left. On the day, the trade turns green: sell it before the close.</p></div></li></ol>` : ""}
       ${done.length ? `<section class="blk2"><header><h3>Closed</h3><span>Net of Mexem fees, against the Russell 2000 (IWM) over the same days.</span><span class="ct">${done.length}</span></header>${done.map(card).join("")}</section>` : ""}
-      <div class="bk"><button data-a="exp">Export backup</button><label>Import backup<input type="file" accept="application/json,.json" hidden></label></div>
+      <div class="bk"><span>Backup</span><button data-a="exp">Export</button><label>Import<input type="file" accept="application/json,.json" hidden></label></div>
       <p class="note">Trades are saved on this iPad only. Prices are daily closes, refreshed each evening after the US close. "Remind me" adds the sell day to your calendar with an alert at the US open. Not financial advice.</p>
     </div></div>`;
   const store = (fn) => { const a = tLoad(); fn(a); tSave(a); vTrades(); };
@@ -715,7 +718,8 @@ async function vTrades() {
     const i = +el.dataset.i, sf = $(".sf", el);
     $$("[data-a]", el).forEach((b) => (b.onclick = () => {
       const a = b.dataset.a;
-      if (a === "sell") { sf.hidden = !sf.hidden; if (!sf.hidden) $("input", sf).focus(); }
+      if (a === "more") { const mm = $(".mm", el); mm.hidden = !mm.hidden; return; }
+      if (a === "sell") { $(".mm", el).hidden = true; sf.hidden = !sf.hidden; if (!sf.hidden) $("input", sf).focus(); }
       if (a === "unsell") store((x) => delete x[i].sold);
       if (a === "cal") calendar(T[i]);
       if (a === "del") { if (b.dataset.sure) store((x) => x.splice(i, 1)); else { b.dataset.sure = 1; b.textContent = "Tap again to delete"; setTimeout(() => { if (b.isConnected) { delete b.dataset.sure; b.textContent = "Delete"; } }, 3000); } }
