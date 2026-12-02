@@ -10,9 +10,9 @@
 <meta name="mobile-web-app-capable" content="yes">
 <meta name="apple-mobile-web-app-status-bar-style" content="black-translucent">
 <meta name="apple-mobile-web-app-title" content="Meridian">
-<link rel="apple-touch-icon" href="apple-touch-icon.png?v=25">
-<link rel="icon" type="image/png" href="icon-192.png?v=25">
-<link rel="manifest" href="manifest.json?v=25">
+<link rel="apple-touch-icon" href="apple-touch-icon.png?v=26">
+<link rel="icon" type="image/png" href="icon-192.png?v=26">
+<link rel="manifest" href="manifest.json?v=26">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Geist:wght@400;500;600&family=Geist+Mono:wght@400;500&display=swap">
@@ -472,6 +472,33 @@ a.btn2{text-decoration:none}
 .pill .bbt{font-family:var(--mono);font-size:8px;letter-spacing:.06em;fill:var(--em)}
 .kp2.bbk h4{color:var(--em)}
 .kp2 .bbh{margin-top:4px;font-size:12px;color:var(--mut)}
+
+/* Screenshot import */
+.drop{display:flex;align-items:center;gap:18px;margin-top:18px;padding:20px 22px;border:1px dashed rgba(0,200,150,.45);border-radius:14px;background:radial-gradient(120% 140% at 0% 0%,rgba(0,200,150,.10),rgba(0,200,150,.02) 60%);cursor:pointer;transition:border-color .2s,background .2s,transform .2s}
+.drop:hover{border-color:var(--em)}
+.drop:active{transform:scale(.995)}
+.drop .dic{flex:none;width:52px;height:52px;border-radius:12px;display:grid;place-items:center;color:var(--em);background:rgba(0,200,150,.1);border:1px solid rgba(0,200,150,.3)}
+.drop .dtx{display:flex;flex-direction:column;gap:3px}
+.drop .dtx b{font-size:16px;font-weight:500}
+.drop .dtx span{font-size:13px;color:var(--tx2)}
+.drop .dgo{flex:none;margin-left:auto;height:40px;padding:0 18px;border-radius:9px;background:var(--em);color:#04140F;font-weight:600;display:inline-flex;align-items:center}
+.drop.busy{pointer-events:none;opacity:.6}
+.ocr{display:flex;gap:18px;align-items:center;margin-top:14px;padding:14px;border:1px solid var(--line2);border-radius:14px;background:var(--s1);animation:vin .35s cubic-bezier(.2,.8,.2,1) both}
+.ocr img{flex:none;width:84px;height:112px;object-fit:cover;object-position:top;border-radius:8px;border:1px solid var(--line2)}
+.ost{display:flex;flex-direction:column;gap:4px;flex:1}
+.ost b{font-weight:500;font-size:15px;color:var(--em)}
+.ost.warn b{color:#FFB020}
+.ost span{font-size:13px;color:var(--tx2)}
+.obar{height:3px;margin-top:8px;border-radius:2px;background:rgba(174,187,183,.14);overflow:hidden}
+.obar i{display:block;height:100%;width:4%;background:var(--em);transition:width .3s}
+.man{margin-top:14px}
+.man summary{cursor:pointer;list-style:none;font-size:13px;color:var(--tx2);padding:6px 0}
+.man summary::-webkit-details-marker{display:none}
+.man summary::before{content:"+ ";color:var(--mut)}
+.man[open] summary::before{content:"− "}
+.af input.got{border-color:rgba(0,200,150,.6);box-shadow:0 0 0 3px rgba(0,200,150,.08)}
+.af input.miss{border-color:rgba(255,176,32,.6)}
+@media (max-width:700px){.drop{flex-wrap:wrap}.drop .dgo{margin-left:70px}}
 </style>
 </head>
 <body>
@@ -492,6 +519,6 @@ a.btn2{text-decoration:none}
   <main id="view"></main>
   </div>
 </div>
-<script src="app.js?v=25"></script>
+<script src="app.js?v=26"></script>
 </body>
 </html>

@@ -632,11 +632,16 @@ async function vTrades() {
         <div><span>Result, net</span><b class="${cls(totPnl)}">${all.length ? usd(totPnl) : "–"}</b></div><div><span>vs Russell 2000</span><b class="${cls(totEx)}">${pct(totEx)}</b></div></div></div></div>
     <div class="wrap">
       <section class="blk2 add"><header><h3>Add a trade</h3><span>What you bought on Mexem. Held ${HOLD} trading days, then sold at the close.</span></header>
+        <label class="drop"><span class="dic"><svg width="26" height="26" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="4" width="18" height="16" rx="3"/><circle cx="9" cy="10" r="1.8"/><path d="m21 16-5.2-5.2a1.5 1.5 0 0 0-2.1 0L5 19.5"/></svg></span>
+          <span class="dtx"><b>Import a Mexem screenshot</b><span>Screenshot the filled order in Mexem, then pick it here. The trade is read on this iPad, nothing is uploaded.</span></span>
+          <span class="dgo">Choose photo</span><input type="file" accept="image/*" hidden></label>
+        <div class="ocr" hidden></div>
+        <details class="man"><summary>Or enter it by hand</summary>
         <form class="af"><label>Ticker<input name="t" list="tlist" autocomplete="off" autocapitalize="characters" required placeholder="FIVN"></label>
           <label>Buy date<input name="d" type="date" required value="${nyToday()}"></label>
           <label>Price paid<input name="p" inputmode="decimal" required placeholder="12.40"></label>
           <label>Amount, $<input name="a" inputmode="decimal" required placeholder="2000"></label>
-          <button>Add</button></form>
+          <button>Add</button></form></details>
         <datalist id="tlist">${Object.values(S.co || {}).sort((a, b) => (b.top?.ai?.score ?? 0) - (a.top?.ai?.score ?? 0)).map((c) => `<option value="${esc(c.ticker)}">${esc(cname(c.issuer))}</option>`).join("")}</datalist>
       </section>
       <section class="blk2"><header><h3>Open</h3><span>Sell date counts NYSE trading days, the buy day being day 1.</span><span class="ct">${live.length}</span></header>
@@ -646,6 +651,7 @@ async function vTrades() {
       <p class="note">Trades are saved on this iPad only. Prices are daily closes, refreshed each evening after the US close. "Remind me" adds the sell day to your calendar with an alert at the US open. Not financial advice.</p>
     </div></div>`;
   const store = (fn) => { const a = tLoad(); fn(a); tSave(a); vTrades(); };
+  bindImport();
   $(".af").onsubmit = (e) => {
     e.preventDefault(); const f = new FormData(e.target), num = (k) => parseFloat(String(f.get(k)).replace(",", "."));
     const t = String(f.get("t")).trim().toUpperCase(), p = num("p"), a = num("a"), d = String(f.get("d"));
@@ -691,6 +697,102 @@ async function calendar(tr) {
   const file = new File([ics], `sell-${tr.t}.ics`, { type: "text/calendar" });
   if (navigator.canShare?.({ files: [file] })) { try { await navigator.share({ files: [file] }); return; } catch (e) { if (e.name === "AbortError") return; } }
   location.href = "data:text/calendar;charset=utf-8," + encodeURIComponent(ics);
+}
+
+/* ---------- Screenshot import: read a Mexem fill on the iPad itself (Tesseract, self-hosted, nothing uploaded) ---------- */
+let OCRW = null;
+function loadScript(src) { return new Promise((ok, ko) => { const s = document.createElement("script"); s.src = src; s.onload = ok; s.onerror = ko; document.head.appendChild(s); }); }
+async function ocrWorker(progress) {
+  if (!window.Tesseract) await loadScript("vendor/ocr/tesseract.min.js");
+  if (!OCRW) OCRW = window.Tesseract.createWorker("eng", 1, {
+    workerPath: new URL("vendor/ocr/worker.min.js", location.href).href, corePath: new URL("vendor/ocr/", location.href).href,
+    langPath: new URL("vendor/ocr", location.href).href, gzip: true, workerBlobURL: false,
+    logger: (m) => OCRW_LOG && OCRW_LOG(m),
+  });
+  OCRW_LOG = progress;
+  return OCRW;
+}
+let OCRW_LOG = null;
+// upscale, greyscale, and invert dark-mode screenshots: Tesseract reads dark text on light best
+async function prepImage(file) {
+  const bmp = await createImageBitmap(file);
+  const k = Math.min(2.2, 2600 / Math.max(bmp.width, bmp.height)), w = Math.round(bmp.width * k), h = Math.round(bmp.height * k);
+  const cv = Object.assign(document.createElement("canvas"), { width: w, height: h }), x = cv.getContext("2d", { willReadFrequently: true });
+  x.imageSmoothingQuality = "high"; x.drawImage(bmp, 0, 0, w, h);
+  const im = x.getImageData(0, 0, w, h), d = im.data; let sum = 0;
+  for (let i = 0; i < d.length; i += 4) { const g = 0.299 * d[i] + 0.587 * d[i + 1] + 0.114 * d[i + 2]; d[i] = d[i + 1] = d[i + 2] = g; sum += g; }
+  if (sum / (d.length / 4) < 128) for (let i = 0; i < d.length; i += 4) d[i] = d[i + 1] = d[i + 2] = 255 - d[i];
+  x.putImageData(im, 0, 0);
+  return cv;
+}
+const MON = { jan: 1, feb: 2, fev: 2, "fév": 2, mar: 3, apr: 4, avr: 4, may: 5, mai: 5, jun: 6, juin: 6, jul: 7, juil: 7, aug: 8, aou: 8, "aoû": 8, sep: 9, oct: 10, nov: 11, dec: 12, "déc": 12 };
+// "juin"/"juil" need 4 letters, the rest 3
+const monOf = (s) => { s = String(s).toLowerCase(); return MON[s.slice(0, 4)] || MON[s.slice(0, 3)] || null; };
+const num = (s) => { if (s == null) return null; s = String(s).replace(/[\s$]/g, ""); if (/,\d{1,2}$/.test(s) && !/\.\d/.test(s)) s = s.replace(/\./g, "").replace(",", "."); else s = s.replace(/,/g, ""); const v = parseFloat(s); return isFinite(v) ? v : null; };
+// Pull ticker, date, price, quantity and amount out of the OCR text of a broker screenshot. Unknown fields stay null.
+function parseFill(text, known) {
+  const T = text.replace(/[|]/g, " ").replace(/[’']/g, "'"), up = T.toUpperCase();
+  const STOP = new Set("BUY BOT BOUGHT SELL SLD SOLD USD EUR CHF LMT MKT LIMIT MARKET DAY GTC IOC NYSE NASDAQ ARCA SMART AMEX ISLAND IBKR MEXEM ORDER ORDERS FILLED FILL FILLS TRADE TRADES QTY AVG PRICE TOTAL VALUE AM PM ET EST EDT CET OK THE AND FOR TIF STK OPEN CLOSE CASH NET FEE FEES COMM P&L PNL ID NO YES ALL NEW".split(" "));
+  // ticker: prefer one the app already knows (a scored company), else the first plausible symbol near a buy word
+  let t = null;
+  const toks = [...up.matchAll(/\b[A-Z][A-Z.]{0,5}\b/g)].map((m) => ({ s: m[0].replace(/\.$/, ""), i: m.index })).filter((x) => x.s.length <= 5 && !STOP.has(x.s));
+  t = toks.find((x) => known.has(x.s))?.s || null;
+  if (!t) { const b = up.search(/\b(BOT|BUY|BOUGHT)\b/); const near = toks.filter((x) => x.s.length >= 2).sort((a, c) => Math.abs(a.i - b) - Math.abs(c.i - b)); t = b >= 0 && near[0] ? near[0].s : toks.find((x) => x.s.length >= 2)?.s || null; }
+  const N = "(\\d[\\d,. ]*\\d|\\d)";
+  let q = null, p = null, a = null;
+  let m = T.match(new RegExp(`(?:BOT|BUY|Bought|Buy|Achat|Acheté)\\D{0,14}?${N}\\s*(?:shares?|sh|actions?)?\\s*(?:[A-Z]{1,5}\\s*)?@\\s*\\$?\\s*${N}`, "i")) || T.match(new RegExp(`${N}\\s*@\\s*\\$?\\s*${N}`));
+  if (m) { q = num(m[1]); p = num(m[2]); }
+  const lab = (re) => { const r = T.match(new RegExp(`(?:${re})[^\\d\\n]{0,16}${N}`, "i")); return r ? num(r[1]) : null; };
+  p ??= lab("avg\\.?\\s*(?:fill\\s*)?(?:price|px)|average\\s*price|fill\\s*price|exec(?:ution)?\\s*price|prix\\s*moyen|prix\\s*d'ex[ée]cution|\\bprice\\b|\\bprix\\b");
+  q ??= lab("filled\\s*(?:qty|quantity)?|\\bqty\\b|quantity|quantit[ée]|position|\\bshares\\b|\\bbought\\b|\\bbot\\b");
+  a = lab("amount|montant|trade\\s*value|\\bvalue\\b|valeur|\\btotal\\b|cost\\s*basis|net\\s*amount");
+  if (q != null && q !== Math.round(q)) q = null;
+  if (p != null && (p <= 0 || p > 100000)) p = null;
+  if (q && p && (!a || Math.abs(a - q * p) / (q * p) > 0.05)) a = Math.round(q * p * 100) / 100;
+  if (!p && q && a) p = Math.round((a / q) * 10000) / 10000;
+  // date
+  let d = null;
+  const Y = new Date().getFullYear();
+  const mk = (y, mo, da) => { y = +y < 100 ? 2000 + +y : +y; if (mo < 1 || mo > 12 || da < 1 || da > 31) return null; return `${y}-${String(mo).padStart(2, "0")}-${String(da).padStart(2, "0")}`; };
+  const first = (re, fn) => { for (const x of T.matchAll(re)) { const v = fn(x); if (v) return v; } return null; };
+  d = first(/\b(20\d\d)[-/.](\d{1,2})[-/.](\d{1,2})/g, (x) => mk(x[1], +x[2], +x[3]))
+    || first(/\b(20\d\d)(\d\d)(\d\d)(?!\d)/g, (x) => mk(x[1], +x[2], +x[3]))
+    || first(/\b(jan(?:uary)?|feb(?:ruary)?|mar(?:ch)?|apr(?:il)?|may|june?|july?|aug(?:ust)?|sept?(?:ember)?|oct(?:ober)?|nov(?:ember)?|dec(?:ember)?)\.?\s+(\d{1,2})(?!\d),?\s*(20\d\d)?/gi, (x) => mk(x[3] || Y, monOf(x[1]), +x[2]))
+    || first(/\b(\d{1,2})\s+(janv?|f[ée]vr?|mars|avr|mai|juin|juil|ao[ûu]t|sept?|oct|nov|d[ée]c)[a-zéû]*\.?\s*(20\d\d)?/gi, (x) => mk(x[3] || Y, monOf(x[2]), +x[1]))
+    || first(/\b(\d{1,2})[/.](\d{1,2})[/.](\d{2,4})\b/g, (x) => { const a1 = +x[1], b1 = +x[2]; return x[0].includes(".") || a1 > 12 ? mk(x[3], b1, a1) : mk(x[3], a1, b1); });
+  if (d && d > nyToday()) d = null;
+  if (a != null) a = Math.round(a * 100) / 100;
+  return { t, d, p, q, a };
+}
+
+function bindImport() {
+  const inp = $(".drop input"), box = $(".ocr");
+  if (!inp) return;
+  inp.onchange = async () => {
+    const file = inp.files[0]; inp.value = ""; if (!file) return;
+    const url = URL.createObjectURL(file);
+    box.hidden = false;
+    box.innerHTML = `<img src="${url}" alt=""><div class="ost"><b>Reading your screenshot…</b><span>On this iPad, nothing is uploaded. The first time takes a few seconds.</span><div class="obar"><i></i></div></div>`;
+    $(".drop").classList.add("busy");
+    const bar = $(".obar i", box);
+    try {
+      const w = await ocrWorker((m) => { if (bar && m.status === "recognizing text") bar.style.width = (10 + m.progress * 90).toFixed(0) + "%"; else if (bar && /load|init/.test(m.status)) bar.style.width = "8%"; });
+      const { data } = await w.recognize(await prepImage(file));
+      const r = parseFill(data.text || "", new Set(Object.keys(S.co || {})));
+      const f = $(".af"), set = (k, v) => { const el = f.elements[k]; el.classList.remove("got", "miss"); if (v != null && v !== "") { el.value = v; el.classList.add("got"); } else { el.classList.add("miss"); } };
+      set("t", r.t); set("d", r.d || ""); set("p", r.p); set("a", r.a);
+      if (!r.d) { f.elements.d.value = nyToday(); }
+      $(".man").open = true;
+      const found = ["t", "p", "a"].filter((k) => r[k] != null).length + (r.d ? 1 : 0);
+      $(".ost", box).innerHTML = found >= 3
+        ? `<b>Read. Check it, then add.</b><span>${esc(r.t || "?")}${r.q ? ` · ${r.q} shares` : ""}${r.p ? ` at $${r.p}` : ""}${r.d ? ` · ${fdate(r.d)}` : ""}. Fields in green were read from the image${found < 4 ? ", the ones in orange need you" : ""}.</span>`
+        : `<b>Could not read everything.</b><span>Fill the fields in orange. A screenshot of the filled order, with the symbol, quantity and price visible, reads best.</span>`;
+      $(".ost", box).classList.toggle("warn", found < 3);
+      f.scrollIntoView({ behavior: "smooth", block: "center" });
+    } catch (e) {
+      $(".ost", box).innerHTML = `<b>Could not read the image.</b><span>Enter the trade by hand below.</span>`; $(".ost", box).classList.add("warn"); $(".man").open = true;
+    } finally { $(".drop").classList.remove("busy"); }
+  };
 }
 
 if ("serviceWorker" in navigator) navigator.serviceWorker.register("sw.js").catch(() => {});
