@@ -28,8 +28,10 @@ const NEWTAG = '<em class="nwg">New</em>';
 const sc = (e) => `<div class="sc ${tier(e)}">${e && e.ai ? e.ai.score : "–"}</div>`;
 const X = '<svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"><path d="M18 6 6 18M6 6l12 12"/></svg>';
 
+// data URLs with a per-minute token: GitHub Pages' CDN caches each URL for 10 minutes, a new token skips that
+const fresh = (u) => u + (u.includes("?") ? "&" : "?") + "t=" + Math.floor(Date.now() / 60000);
 async function load() {
-  const get = (u) => fetch(u, { cache: "no-store" }).then((r) => (r.ok ? r.json() : null)).catch(() => null);
+  const get = (u) => fetch(fresh(u), { cache: "no-store" }).then((r) => (r.ok ? r.json() : null)).catch(() => null);
   const [e, s, m, bb] = await Promise.all([get("data/events.json"), get("data/stats.json"), get("data/markets.json"), get("data/buybacks.json")]);
   S.ev = Array.isArray(e) ? e : []; S.st = s; S.mk = m; S.bb = bb || {};
   const C = {};
@@ -462,7 +464,7 @@ async function openChart(t) {
   el._close = close;
   let data = PX[t];
   if (!data) {
-    data = await fetch(`data/px/${encodeURIComponent(t)}.json`, { cache: "no-store" }).then((r) => (r.ok ? r.json() : null)).catch(() => null);
+    data = await fetch(fresh(`data/px/${encodeURIComponent(t)}.json`), { cache: "no-store" }).then((r) => (r.ok ? r.json() : null)).catch(() => null);
     if (data) PX[t] = data;
   }
   if (!el.isConnected) return;
@@ -719,7 +721,7 @@ function closeMethodCard(now) {
 const RTHR = { fixed: "Score 65+", top10: "Top 10%", learned: "Learned cut-off" };
 const RS_K = "meridian.research.v1";
 async function vResearch() {
-  const R = (S.rsData ||= await fetch("data/research.json", { cache: "no-store" }).then((r) => (r.ok ? r.json() : null)).catch(() => null));
+  const R = (S.rsData ||= await fetch(fresh("data/research.json"), { cache: "no-store" }).then((r) => (r.ok ? r.json() : null)).catch(() => null));
   if (S.view !== "research") return;
   let st = { sample: null, thr: "fixed", hz: "net21" };
   try { st = { ...st, ...JSON.parse(localStorage.getItem(RS_K) || "{}") }; } catch {}
@@ -883,7 +885,7 @@ const TK = "meridian.trades.v1";
 const tLoad = () => { try { return JSON.parse(localStorage.getItem(TK)) || []; } catch { return []; } };
 const tSave = (a) => { try { localStorage.setItem(TK, JSON.stringify(a)); } catch {} };
 const TPX = {};
-const getPx = (t) => (TPX[t] ||= fetch(`data/px/${t.replace("/", "-")}.json`, { cache: "no-store" }).then((r) => (r.ok ? r.json() : null)).then((j) => j?.d || null).catch(() => null));
+const getPx = (t) => (TPX[t] ||= fetch(fresh(`data/px/${t.replace("/", "-")}.json`), { cache: "no-store" }).then((r) => (r.ok ? r.json() : null)).then((j) => j?.d || null).catch(() => null));
 const pxOn = (d, day, k) => { if (!d) return null; const r = d.find((x) => x[0] >= day); return r ? r[k] : null; }; // k: 1 open, 4 close
 const pxUpTo = (d, day) => { if (!d) return null; let r = null; for (const x of d) { if (x[0] > day) break; r = x; } return r; };
 
@@ -1183,4 +1185,35 @@ function bindImport() {
 }
 
 if ("serviceWorker" in navigator) navigator.serviceWorker.register("sw.js").catch(() => {});
+
+/* ---------- Staying current without closing the app ----------
+   - New data (stats.updated changed): reloaded and redrawn at once, unless a card, a form or the map is in use; then
+     as soon as it is free again.
+   - New app version (index.html names a newer app.js): the page reloads itself, once per version. */
+const APPV = +((document.querySelector('script[src*="app.js?v="]')?.getAttribute("src") || "").match(/v=(\d+)/)?.[1] || 0);
+let checking = false, pendingData = false;
+const busyUI = () => { const a = document.activeElement; return !!($(".mc-w") || $(".panel") || $(".cn2") || $(".chart") || (a && /INPUT|TEXTAREA|SELECT/.test(a.tagName)) || $("#net.moving")); };
+async function stayCurrent() {
+  if (checking || document.visibilityState !== "visible") return;
+  checking = true;
+  try {
+    const html = await fetch("index.html?vcheck=" + Date.now(), { cache: "no-store" }).then((r) => (r.ok ? r.text() : "")).catch(() => "");
+    const v = +(html.match(/app\.js\?v=(\d+)/)?.[1] || 0);
+    if (v > APPV) {
+      let tried = null; try { tried = sessionStorage.getItem("meridian.reloadedFor"); } catch {}
+      if (tried !== String(v) && !busyUI()) {
+        try { sessionStorage.setItem("meridian.reloadedFor", String(v)); } catch {}
+        try { await (await navigator.serviceWorker?.getRegistration())?.update(); } catch {}
+        location.reload(); return;
+      }
+    }
+    const st = await fetch(fresh("data/stats.json"), { cache: "no-store" }).then((r) => (r.ok ? r.json() : null)).catch(() => null);
+    if (st?.updated && st.updated !== S.st?.updated) pendingData = true;
+    if (pendingData && !busyUI()) { pendingData = false; S.rsData = null; for (const k in TPX) delete TPX[k]; await load(); }
+  } finally { checking = false; }
+}
+document.addEventListener("visibilitychange", () => { if (document.visibilityState === "visible") stayCurrent(); });
+window.addEventListener("focus", stayCurrent);
+setInterval(stayCurrent, 120000);
+setTimeout(stayCurrent, 4000);
 load();

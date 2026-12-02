@@ -2,19 +2,22 @@
 // - App files (versioned with ?v=N, plus fonts, map shapes and the OCR engine): served from the cache at once,
 //   refreshed in the background. A new version gets a new cache name, so updates still arrive.
 // - The page itself and data/*.json: network first, but if the network is slow (over 2.5 s) or down, the cached copy.
-const C = "insider-ia-v42";
-self.addEventListener("install", (e) => { self.skipWaiting(); e.waitUntil(caches.open(C).then((c) => c.addAll(["./", "index.html", "app.js?v=34", "geo/states.json", "manifest.json?v=34"]).catch(() => {}))); });
+const C = "insider-ia-v43";
+self.addEventListener("install", (e) => { self.skipWaiting(); e.waitUntil(caches.open(C).then((c) => c.addAll(["./", "index.html", "app.js?v=43", "geo/states.json", "manifest.json?v=43"]).catch(() => {}))); });
 self.addEventListener("activate", (e) => e.waitUntil(caches.keys().then((ks) => Promise.all(ks.filter((k) => k !== C).map((k) => caches.delete(k)))).then(() => self.clients.claim())));
 const put = (req, r) => { if (r && r.ok) { const copy = r.clone(); caches.open(C).then((c) => c.put(req, copy)); } return r; };
 self.addEventListener("fetch", (e) => {
   const req = e.request, u = new URL(req.url);
   if (req.method !== "GET") return;
-  const fresh = req.mode === "navigate" || (u.origin === location.origin && /\/data\//.test(u.pathname));
+  if (u.searchParams.has("vcheck")) { e.respondWith(fetch(req, { cache: "no-store" }).catch(() => Response.error())); return; }
+  const isData = u.origin === location.origin && /\/data\//.test(u.pathname);
+  const fresh = req.mode === "navigate" || isData;
   if (fresh) {
     e.respondWith(new Promise((done) => {
       let settled = false;
-      const net = fetch(req, { cache: "no-store" }).then((r) => put(req, r));
-      const fallback = () => caches.match(req, { ignoreSearch: req.mode === "navigate" }).then((m) => m || net);
+      const key = isData ? u.origin + u.pathname : req;
+      const net = fetch(req, { cache: "no-store" }).then((r) => put(key, r));
+      const fallback = () => caches.match(key, { ignoreSearch: true }).then((m) => m || net);
       const t = setTimeout(() => fallback().then((m) => { if (!settled && m) { settled = true; done(m); } }), 2500);
       net.then((r) => { if (!settled) { settled = true; clearTimeout(t); done(r); } })
         .catch(() => { clearTimeout(t); fallback().then((m) => { if (!settled) { settled = true; done(m || Response.error()); } }); });
