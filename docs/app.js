@@ -129,19 +129,53 @@ function vMap() {
   S.topList = ranked.map((c) => c.ticker);
   const top = new Set(S.topList.slice(0, nTop)), cos = ranked;
   const placed = cos.filter((c) => c.last.hq), missing = cos.length - placed.length;
-  $("#view").innerHTML = `<div class="net" id="net"><div class="layer" id="layer"><svg id="msvg"><g id="world"></g><g id="leads"></g><g id="dots"></g></svg></div>
+  $("#view").innerHTML = `<div class="net" id="net"><div class="layer" id="layer"><svg id="msvg"><g id="world"></g><g id="links"></g><g id="leads"></g><g id="dots"></g></svg></div>
     <button class="back" id="back" aria-label="Back to the whole map"><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M15 18l-6-6 6-6"/></svg>Back to map</button>
-    <div class="legend"><span><i style="background:#FF3B30;box-shadow:0 0 8px #FF3B30"></i>AI 65+, passes</span><span><i style="background:#ECF1EF"></i>55 to 64, close</span><span><i style="width:6px;height:6px;border:1.2px solid #8A9A96"></i>Next ${cos.length - top.size}</span><span>Size = amount bought</span>${missing ? `<span>${missing} not on the map (no address)</span>` : ""}</div>
+    <div class="legend"><span><i style="background:#FF3B30;box-shadow:0 0 8px #FF3B30"></i>AI 65+, passes</span><span><i style="background:#ECF1EF"></i>55 to 64, close</span><span><i style="width:6px;height:6px;border:1.2px solid #8A9A96"></i>Next ${cos.length - top.size}</span><span><i class="lgi"></i>Same insider</span><span><i class="lgs"></i>Same sector</span><span>Size = amount bought</span>${missing ? `<span>${missing} not on the map (no address)</span>` : ""}</div>
     <div class="zoom"><button id="zi" aria-label="Zoom in">+</button><button id="zo" aria-label="Zoom out">−</button><button id="zf" aria-label="Fit">⤢</button></div></div>`;
   loadStates().then((d) => {
     if (S.view !== "map" || !$("#world")) return;
-    $("#world").innerHTML = `<path class="land" d="${d}"/>`;
+    // relief: a soft cast shadow, a darker slab edge under the land, light falling from the north, a thin lit rim;
+    // halo: every company bought in the last 60 days glows from inside the land, so busy regions light up
+    const glow = all.filter((c) => c.last.hq).map((c) => { const [x, y] = proj(c.last.hq.lon, c.last.hq.lat); return { x, y, v: c.value, s: c.best?.ai.score ?? 0 }; });
+    const gmax = Math.max(1, ...glow.map((g) => g.v));
+    $("#world").innerHTML = `<defs>
+        <linearGradient id="lgr" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#1C2627"/><stop offset=".55" stop-color="#151D1E"/><stop offset="1" stop-color="#0F1516"/></linearGradient>
+        <radialGradient id="hgr"><stop offset="0" stop-color="#00C896" stop-opacity=".34"/><stop offset=".4" stop-color="#00C896" stop-opacity=".12"/><stop offset="1" stop-color="#00C896" stop-opacity="0"/></radialGradient>
+        <radialGradient id="hrd"><stop offset="0" stop-color="#FF3B30" stop-opacity=".45"/><stop offset=".4" stop-color="#FF3B30" stop-opacity=".14"/><stop offset="1" stop-color="#FF3B30" stop-opacity="0"/></radialGradient>
+        <clipPath id="lclip"><path d="${d}"/></clipPath>
+        <filter id="lsh" x="-8%" y="-8%" width="116%" height="130%"><feGaussianBlur in="SourceAlpha" stdDeviation="9"/><feOffset dy="14"/><feComponentTransfer><feFuncA type="linear" slope=".85"/></feComponentTransfer></filter>
+      </defs>
+      <path class="lshadow" d="${d}" filter="url(#lsh)"/>
+      <path class="slab" d="${d}" transform="translate(0 4)"/><path class="slab s2" d="${d}" transform="translate(0 2)"/>
+      <path class="land" d="${d}"/>
+      <g class="halo" clip-path="url(#lclip)">${glow.map((g) => `<circle cx="${f1(g.x)}" cy="${f1(g.y)}" r="${f1(24 + 46 * Math.sqrt(g.v / gmax))}" fill="url(#${g.s >= 65 ? "hrd" : "hgr"})"/>`).join("")}</g>
+      <path class="rim" d="${d}" transform="translate(0 -.6)"/>`;
     const pts = placed.map((c) => { const [x, y] = proj(c.last.hq.lon, c.last.hq.lat); return { c, x, y }; });
     pts.forEach((p) => { p.top = top.has(p.c.ticker); p.s = p.c.best?.ai.score ?? null; });
     const vmax = Math.max(1, ...pts.filter((p) => p.top).map((p) => p.c.value));
     pts.forEach((p) => { p.r = p.top ? 5 + 9 * Math.sqrt(Math.min(1, p.c.value / vmax)) : 4; });
     pts.sort((a, b) => (a.top - b.top) || ((a.s ?? 0) - (b.s ?? 0)));
     S.pts = pts;
+    // links: a shared insider (strong), and within each sector the shortest tree joining its companies (faint)
+    const E = [];
+    for (let i = 0; i < pts.length; i++) for (let j = i + 1; j < pts.length; j++) {
+      const sh = [...pts[i].c.insiders].filter((n) => pts[j].c.insiders.has(n));
+      if (sh.length) E.push({ a: i, b: j, k: "ins" });
+    }
+    const bySec = {};
+    pts.forEach((p, i) => { if (p.c.sector && p.c.sector !== "Other") (bySec[p.c.sector] ||= []).push(i); });
+    Object.values(bySec).forEach((ix) => {
+      if (ix.length < 2) return;
+      const inT = new Set([ix[0]]);
+      while (inT.size < ix.length) {
+        let best = null;
+        inT.forEach((a) => ix.forEach((b) => { if (inT.has(b)) return; const dd = Math.hypot(pts[a].x - pts[b].x, pts[a].y - pts[b].y); if (!best || dd < best[2]) best = [a, b, dd]; }));
+        inT.add(best[1]);
+        if (best[2] < 180 && !E.some((e) => (e.a === best[0] && e.b === best[1]) || (e.a === best[1] && e.b === best[0]))) E.push({ a: best[0], b: best[1], k: "sec" }); // no coast-to-coast spaghetti
+      }
+    });
+    S.edges = E;
     $("#leads").innerHTML = pts.map(() => `<g class="ld"><line/><circle r="1.4"/></g>`).join("");
     $("#dots").innerHTML = pts.map((p, i) => {
       const t = p.s == null ? "n" : p.s >= 65 ? "s" : p.s >= 55 ? "c" : "w";
@@ -173,6 +207,7 @@ function mapInteract() {
       leads[i].style.display = moved ? "" : "none";
       if (moved) { ln.setAttribute("x1", f1(p.ax)); ln.setAttribute("y1", f1(p.ay)); ln.setAttribute("x2", f1(p.qx)); ln.setAttribute("y2", f1(p.qy)); cc.setAttribute("cx", f1(p.ax)); cc.setAttribute("cy", f1(p.ay)); }
     });
+    drawLinks();
     Object.assign(R, T); layer.style.transform = ""; net.classList.toggle("zin", T.k > S.kfit * 1.6);
   };
   // screen-space declutter: dots that would overlap are pushed apart (top 10 barely move, the others give way)
@@ -286,11 +321,22 @@ function mapInteract() {
   net.addEventListener("pointerleave", () => { tip?.remove(); tip = null; });
   window.onresize = () => S.view === "map" && fit();
 }
-function clearSel() { $$("#dots .sel").forEach((x) => x.classList.remove("sel")); $("#net")?.classList.remove("focus"); }
+function clearSel() { $$("#dots .sel").forEach((x) => x.classList.remove("sel")); $("#net")?.classList.remove("focus"); $$("#links .on").forEach((x) => x.classList.remove("on")); }
+// gently curved links between dots, drawn at their decluttered screen positions
+function drawLinks() {
+  const g = $("#links"); if (!g || !S.edges) return;
+  const sel = $("#dots .sel")?.dataset.i;
+  g.innerHTML = S.edges.map((e) => {
+    const a = S.pts[e.a], b = S.pts[e.b], dx = b.qx - a.qx, dy = b.qy - a.qy, L = Math.hypot(dx, dy) || 1, bend = Math.min(60, L * 0.16);
+    const cx = (a.qx + b.qx) / 2 - (dy / L) * bend, cy = (a.qy + b.qy) / 2 + (dx / L) * bend;
+    const on = sel != null && (String(e.a) === sel || String(e.b) === sel);
+    return `<path class="lk ${e.k}${on ? " on" : ""}${a.top && b.top ? " tt" : ""}" d="M${f1(a.qx)} ${f1(a.qy)}Q${f1(cx)} ${f1(cy)} ${f1(b.qx)} ${f1(b.qy)}"/>`;
+  }).join("");
+}
 function selectDot(t) {
   const el = $(`#dots .dot[data-t="${CSS.escape(t)}"]`);
   if (!el) { openNet(t); return; }
-  clearSel(); el.classList.add("sel"); $("#net").classList.add("focus");
+  clearSel(); el.classList.add("sel"); $("#net").classList.add("focus"); drawLinks();
   const p = S.pts[+el.dataset.i], net = $("#net"), W = net.clientWidth, H = net.clientHeight, wide = W - 420 >= 300, T = S.T;
   const k = S.kfit * 2.6;
   const side = W - 412 >= 300 ? 412 : 0, bottom = side ? 0 : H * 0.45;
