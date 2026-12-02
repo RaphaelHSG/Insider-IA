@@ -20,6 +20,11 @@ const DIL = { faible: "low", moyen: "medium", eleve: "high", inconnu: "unknown" 
 // a share repurchase programme announced in the past year (pipeline: data/buybacks.json)
 const bbOf = (t) => (S.bb?.[t]?.found ? S.bb[t] : null);
 const BBTAG = '<em class="bbg" title="Share buyback announced in the past year">Buyback</em>';
+// when the signal appeared: the first filing of the current wave of buys (filings at most 30 days apart)
+const firstSeen = (c) => { const ds = [...new Set(c.events.map((e) => e.filing_date))].sort().reverse(); let f = ds[0]; for (const d of ds.slice(1)) { if ((new Date(f) - new Date(d)) / 864e5 > 30) break; f = d; } return f; };
+const daysAgo = (d) => Math.max(0, Math.round((new Date(new Date().toISOString().slice(0, 10)) - new Date(d)) / 864e5));
+const ago = (d) => { const n = daysAgo(d); return n === 0 ? "today" : n === 1 ? "yesterday" : n < 14 ? `${n} days ago` : `${Math.round(n / 7)} weeks ago`; };
+const NEWTAG = '<em class="nwg">New</em>';
 const sc = (e) => `<div class="sc ${tier(e)}">${e && e.ai ? e.ai.score : "–"}</div>`;
 const X = '<svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"><path d="M18 6 6 18M6 6l12 12"/></svg>';
 
@@ -356,7 +361,9 @@ function openNet(t) {
     <line x1="${f1(48 + Math.cos(tk) * (R - 5))}" y1="${f1(48 + Math.sin(tk) * (R - 5))}" x2="${f1(48 + Math.cos(tk) * (R + 5))}" y2="${f1(48 + Math.sin(tk) * (R + 5))}" class="r65"/></svg>`;
   const short = (s, n = 150) => { s = String(s || "").trim(); const one = s.split(/(?<=[.!?])\s+/)[0] || s; return one.length > n ? one.slice(0, n - 1).replace(/[\s,;:]+\S*$/, "") + "…" : one; };
   const people = new Set(c.events.flatMap((x) => x.owners.map((o) => o.name))).size;
+  const f0 = firstSeen(c), nd = daysAgo(f0);
   const pts = [
+    ["Signal", `<p>First seen <b>${fdate(f0)}</b>, ${ago(f0)}${c.last.filing_date !== f0 ? ` · latest buy filed ${fdate(c.last.filing_date)}` : ""}</p>`, nd <= 2 ? "nwk" : ""],
     ["In short", `<p>${esc(short(a.these || "The AI has not read this buy yet.", 170))}</p>`, ""],
     a.signaux_positifs?.length ? ["For", `<ul>${a.signaux_positifs.slice(0, 2).map((x) => `<li>${esc(short(x, 90))}</li>`).join("")}</ul>`, "pos"] : null,
     a.signaux_negatifs?.length ? ["Against", `<ul>${a.signaux_negatifs.slice(0, 2).map((x) => `<li>${esc(short(x, 90))}</li>`).join("")}</ul>`, "neg"] : null,
@@ -368,7 +375,7 @@ function openNet(t) {
   el.className = "cn2";
   el.innerHTML = `<button class="x cx" aria-label="Close">${X}</button>
     <div class="hub2"><div class="node2">${ring}<span class="${v >= 65 ? "s" : ""}">${v ?? "–"}</span></div>
-      <div class="hid"><b>${esc(c.ticker)}</b>${bbOf(t) ? BBTAG : ""}<h3>${esc(cname(c.issuer))}</h3><p>${esc(c.sector)}${h ? " · " + esc(h.city || "") + (h.state ? ", " + esc(h.state) : "") : ""}</p></div></div>
+      <div class="hid"><b>${esc(c.ticker)}</b>${daysAgo(firstSeen(c)) <= 2 ? NEWTAG : ""}${bbOf(t) ? BBTAG : ""}<h3>${esc(cname(c.issuer))}</h3><p>${esc(c.sector)}${h ? " · " + esc(h.city || "") + (h.state ? ", " + esc(h.state) : "") : ""}</p></div></div>
     <div class="st2${v >= 65 ? " s" : ""}">${status}</div>
     <div class="spine">${pts.map(([l, b, k], i) => `<section class="kp2 ${k}" style="--i:${i}"><h4>${l}</h4>${b}</section>`).join("")}</div>
     <div class="ft2"><div class="acts"><button class="btn2" data-chart="${esc(t)}"><svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"><path d="M7 4v16M17 6v12M12 9v6"/><rect x="5" y="8" width="4" height="7" rx="1"/><rect x="15" y="9" width="4" height="5" rx="1"/></svg>Chart</button>${c.last.url ? `<a class="btn2" href="${esc(c.last.url)}" target="_blank" rel="noopener">SEC ↗</a>` : ""}</div>
@@ -564,7 +571,7 @@ function vSignals() {
     const rec = c.events.filter((e) => e.filing_date >= since), sc_ = rec.filter((e) => e.ai);
     if (!sc_.length) return null;
     const best = sc_.reduce((m, e) => (e.ai.score > m.ai.score ? e : m));
-    return { c, best, value: rec.reduce((t, e) => t + (e.value || 0), 0), last: rec[0].filing_date, n: rec.length, people: new Set(rec.flatMap((e) => e.owners.map((o) => o.name))).size };
+    return { c, best, first: firstSeen(c), value: rec.reduce((t, e) => t + (e.value || 0), 0), last: rec[0].filing_date, n: rec.length, people: new Set(rec.flatMap((e) => e.owners.map((o) => o.name))).size };
   }).filter(Boolean).sort((a, b) => b.best.ai.score - a.best.ai.score || b.value - a.value);
   const pass = rows.filter((r) => r.best.ai.score >= 65), close = rows.filter((r) => r.best.ai.score >= 55 && r.best.ai.score < 65), rest = rows.filter((r) => r.best.ai.score < 55);
   const st = S.st || {}, h21 = st.horizons?.["21"]?.n || 0, lead = rows[0];
@@ -575,9 +582,9 @@ function vSignals() {
     const v = r.best.ai.score, g = 65 - v, w = Math.max(0, Math.min(1, (v - 40) / 30)), h = r.best.hq || r.c.last.hq;
     return `<button class="rw ${v >= 65 ? "s" : v >= 55 ? "c" : "w"}" data-co="${esc(r.c.ticker)}">
       <span class="rk">${String(rank).padStart(2, "0")}</span>
-      <span class="id"><span class="l1"><b>${esc(r.c.ticker)}</b>${bbOf(r.c.ticker) ? BBTAG : ""}<span>${esc(cname(r.c.issuer))}</span></span>
+      <span class="id"><span class="l1"><b>${esc(r.c.ticker)}</b>${daysAgo(r.first) <= 2 ? NEWTAG : ""}${bbOf(r.c.ticker) ? BBTAG : ""}<span>${esc(cname(r.c.issuer))}</span></span>
         <span class="l2">${esc(r.c.sector)}${h?.city ? " · " + esc(h.city) + (h.state ? ", " + esc(h.state) : "") : ""} · ${many(r.people, "insider", "insiders")}</span></span>
-      <span class="amt">${money(r.value)}<small>${fdate(r.last)}</small></span>
+      <span class="amt">${money(r.value)}<small title="Signal first seen ${fdate(r.first)}">${ago(r.first)}</small></span>
       <span class="gp"><span class="tr"><i style="width:${(w * 100).toFixed(1)}%"></i><em style="left:${((25 / 30) * 100).toFixed(1)}%"></em></span><small>${g <= 0 ? "passes" : g + " to go"}</small></span>
       <span class="num">${v}</span></button>`;
   };
