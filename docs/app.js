@@ -50,7 +50,7 @@ async function load() {
   render();
 }
 
-const VIEWS = [["map", "Map"], ["signals", "Signals"], ["trades", "Trades"]];
+const VIEWS = [["map", "Map"], ["signals", "Signals"], ["trades", "Trades"], ["research", "Research"]];
 function render() {
   $("#tabs").innerHTML = VIEWS.map(([k, l]) => `<button data-v="${k}" ${S.view === k ? 'aria-current="page"' : ""}>${l}</button>`).join("");
   $$("#tabs button").forEach((b) => (b.onclick = () => {
@@ -59,7 +59,7 @@ function render() {
     const v = $("#view"); S.view = b.dataset.v; render();
     v.classList.remove("enter"); void v.offsetWidth; v.classList.add("enter");
   }));
-  closePanel(); ({ map: vMap, signals: vSignals, trades: vTrades })[S.view]();
+  closePanel(); ({ map: vMap, signals: vSignals, trades: vTrades, research: vResearch })[S.view]();
 }
 
 function search() {
@@ -675,6 +675,134 @@ function vSignals() {
     });
   }
   bind(); fillTrade($("#view"));
+}
+
+
+/* ---------- Research: five ways to rank the same insider buys, compared under a protocol fixed in advance ---------- */
+const RM = [
+  { k: "rule", n: "Simple rule", d: "No AI: cluster, stake, size, dip", c: "#AEBBB7" },
+  { k: "model", n: "Statistical model", d: "Ridge regression, walk-forward", c: "#7FA7D9" },
+  { k: "ai1", n: "Claude, one reading", d: "First AI reading only", c: "#D8B46A" },
+  { k: "ai3", n: "Claude, 3 readings", d: "Median, the live alert method", c: "#00C896" },
+  { k: "both", n: "AI + rule", d: "Signal only if both agree", c: "#B79CF0" },
+];
+const RTHR = { fixed: "Score 65+", top10: "Top 10%", learned: "Learned cut-off" };
+const RS_K = "meridian.research.v1";
+async function vResearch() {
+  const R = (S.rsData ||= await fetch("data/research.json", { cache: "no-store" }).then((r) => (r.ok ? r.json() : null)).catch(() => null));
+  if (S.view !== "research") return;
+  let st = { sample: "live", thr: "fixed", hz: "net21" };
+  try { st = { ...st, ...JSON.parse(localStorage.getItem(RS_K) || "{}") }; } catch {}
+  if (!R) { $("#view").innerHTML = `<div class="page sig rsr"><div class="wrap"><div class="empty"><i></i>The research data is being prepared. It appears after the next data run, in about 20 minutes.</div></div></div>`; return; }
+  const P = R.protocol, smp = R.samples[st.sample], A = smp?.[st.hz], live = R.samples.live, hist = R.samples.history;
+  const keys = st.sample === "history" ? ["rule", "model"] : RM.map((m) => m.k);
+  const M = RM.filter((m) => keys.includes(m.k));
+  const pp = (v, d = 1) => (v == null ? "–" : pct(v, d));
+  const pv = (p) => (p == null ? "–" : p < 0.001 ? "<0.001" : p.toFixed(3));
+  const liveKnown = live.net21.n_known, histKnown = hist.net21.n_known;
+  const btn = (g, v, l, sub) => `<button data-g="${g}" data-v="${v}" aria-pressed="${st[g] === v}">${l}${sub != null ? `<span>${sub}</span>` : ""}</button>`;
+
+  // ---- verdict, in plain words
+  const cells = M.map((m) => ({ m, c: A.methods[m.k].thr[st.thr] }));
+  const judged = cells.filter((x) => x.c.n >= 30);
+  const winners = judged.filter((x) => x.c.sig).sort((a, b) => b.c.edge - a.c.edge);
+  const aiWin = winners.find((x) => x.m.k.startsWith("ai") || x.m.k === "both");
+  let vh, vt, vc = "";
+  if (st.sample === "live" && st.hz === "net21" && !judged.length) {
+    const need = Math.max(0, 30 - Math.max(0, ...cells.map((x) => x.c.n || 0)));
+    vh = "Too early to judge"; vt = `The protocol judges a method only once it has 30 signals with a known 21-day result. The live test started ${fdate(live.span?.[0])}; the first 21-day results arrive about a month after each buy. ${liveKnown} buys measured so far.`;
+  } else if (!judged.length) { vh = "Not enough signals"; vt = "No method has 30 signals with a known result for this setting yet."; }
+  else if (winners.length) {
+    vc = aiWin ? "go" : "";
+    vh = aiWin && winners[0] === aiWin ? `${aiWin.m.n} stands out` : `${winners[0].m.n} stands out`;
+    vt = `Its signals beat the average insider buy by ${pp(winners[0].c.edge)} over ${st.hz === "net21" ? "21" : "5"} days (p = ${pv(winners[0].c.p_adj)} after correction for ${cells.length * 3} tests).${st.sample === "history" ? " History only covers the methods without AI." : aiWin ? "" : " No AI method beats the average buy significantly here."}`;
+  } else { vh = "No method stands out yet"; vt = `None of the ${judged.length} methods with enough data beats the average insider buy significantly after correction for multiple tests. That is a result too: so far, ranking adds nothing reliable.`; }
+
+  // ---- forest plot: mean net return of each method's signals, with 95% CI, vs all buys
+  const vals = [A.all, ...cells.map((x) => x.c)].flatMap((c) => (c.ci ? c.ci : c.mean != null ? [c.mean] : []));
+  const lo = Math.min(-0.02, ...vals), hi = Math.max(0.02, ...vals), X = (v) => ((v - lo) / (hi - lo)) * 100;
+  const frow = (name, sub, col, c, ref) => `<div class="fr${ref ? " ref" : ""}">
+      <div class="fn"><i style="background:${col}"></i><span>${name}<small>${sub}</small></span></div>
+      <div class="fs mono">${c.signals != null ? c.signals : c.n}<small>${c.signals != null ? `${c.n || 0} measured` : "measured"}</small></div>
+      <div class="fp"><span class="z" style="left:${X(0).toFixed(2)}%"></span>${ref ? "" : `<span class="am" style="left:${X(A.all.mean ?? 0).toFixed(2)}%"></span>`}
+        ${c.ci ? `<span class="ci" style="left:${X(c.ci[0]).toFixed(2)}%;width:${(X(c.ci[1]) - X(c.ci[0])).toFixed(2)}%;background:${col}"></span>` : ""}
+        ${c.mean != null ? `<span class="pt" style="left:${X(c.mean).toFixed(2)}%;background:${col}"></span>` : `<em>${c.signals || ref ? "waiting for results" : c.available === false ? "not available yet" : "no signal"}</em>`}</div>
+      <div class="fm mono ${cls(c.mean)}">${pp(c.mean)}</div>
+      <div class="fh mono">${c.hit != null ? Math.round(c.hit * 100) + "%" : "–"}</div>
+      <div class="fe mono ${ref ? "" : cls(c.edge)}">${ref ? "ref." : pp(c.edge)}</div>
+      <div class="fq mono${c.sig ? " sg" : ""}">${ref ? "" : c.n >= 30 ? pv(c.p_adj) + (c.sig ? " ✓" : "") : c.n ? "n<30" : "–"}</div></div>`;
+  const forest = `<div class="fo"><div class="fr fhd"><div>Method</div><div>Signals</div><div class="fp"><span>Mean return vs Russell 2000, net of costs, 95% CI</span></div><div>Mean</div><div class="fh">Hit</div><div class="fe">Edge</div><div>p (Holm)</div></div>
+    ${frow("All insider buys", "The bar to beat", "#ECF1EF", A.all, true)}${cells.map((x) => frow(x.m.n, x.m.d, x.m.c, x.c)).join("")}
+    <div class="fax"><span style="left:0">${pp(lo, 0)}</span><span style="left:${X(0).toFixed(2)}%">0</span><span style="right:0;left:auto">${pp(hi, 0)}</span></div></div>`;
+
+  // ---- cumulative curves
+  const cv = (pts) => pts || [];
+  const curves = M.map((m) => ({ m, p: cv(A.methods[m.k].curve?.[st.thr === "learned" ? "fixed" : st.thr]) })).filter((x) => x.p.length > 1);
+  const allc = cv(A.curve_all);
+  let chart = `<div class="empty"><i></i>The curves appear once 20 signals have known ${st.hz === "net21" ? "21-day" : "5-day"} results.</div>`;
+  if (curves.length) {
+    const W = 760, H = 260, pad = 46, ds = [...curves.flatMap((x) => x.p.map((q) => q[0]))], d0 = ds.reduce((a, b) => (a < b ? a : b)), d1 = ds.reduce((a, b) => (a > b ? a : b));
+    const t = (d) => new Date(d + "T12:00:00Z").getTime(), T0 = t(d0), T1 = Math.max(t(d1), T0 + 864e5);
+    const ys = curves.flatMap((x) => x.p.map((q) => q[1])).concat(allc.map((q) => q[1])), y0 = Math.min(0, ...ys), y1 = Math.max(0.005, ...ys);
+    const px = (d) => pad + ((t(d) - T0) / (T1 - T0)) * (W - pad - 8), py = (v) => 10 + (1 - (v - y0) / (y1 - y0)) * (H - 36);
+    const path = (pts) => pts.map((q, i) => `${i ? "L" : "M"}${px(q[0]).toFixed(1)} ${py(q[1]).toFixed(1)}`).join("");
+    const ticks = [y0, 0, y1].filter((v, i, a) => a.indexOf(v) === i);
+    chart = `<svg class="rcv" viewBox="0 0 ${W} ${H}" preserveAspectRatio="none" role="img" aria-label="Cumulative excess return">
+      ${ticks.map((v) => `<line x1="${pad}" x2="${W - 8}" y1="${py(v).toFixed(1)}" y2="${py(v).toFixed(1)}" class="${v === 0 ? "z" : "g"}"/><text x="${pad - 6}" y="${(py(v) + 4).toFixed(1)}" text-anchor="end">${(v * 100).toFixed(1)}%</text>`).join("")}
+      <text x="${pad}" y="${H - 6}">${fdate(d0)} ${d0.slice(0, 4)}</text><text x="${W - 8}" y="${H - 6}" text-anchor="end">${fdate(d1)} ${d1.slice(0, 4)}</text>
+      ${allc.length > 1 ? `<path d="${path(allc.filter((q) => q[0] >= d0))}" stroke="#ECF1EF" class="ln al"/>` : ""}${curves.map((x) => `<path d="${path(x.p)}" stroke="${x.m.c}" class="ln"/>`).join("")}</svg>
+      <div class="rlg">${allc.length > 1 ? `<span><i class="al"></i>All insider buys · ${pp(allc[allc.length - 1][1])}</span>` : ""}${curves.map((x) => `<span><i style="background:${x.m.c}"></i>${x.m.n} · ${pp(x.p[x.p.length - 1][1])}</span>`).join("")}</div>`;
+  }
+
+  // ---- calibration: mean result by score band, per method
+  const cal = M.filter((m) => m.k !== "both").map((m) => {
+    const B = A.methods[m.k].calib || [], mx = Math.max(0.02, ...B.map((b) => Math.abs(b.mean || 0))), rho = A.methods[m.k].rho;
+    return `<div class="cb"><h4><i style="background:${m.c}"></i>${m.n}</h4><div class="cbs">${B.map((b) => `<div class="cbb"><div class="cbt">${b.mean != null ? `<span class="${b.mean >= 0 ? "u" : "d"}" style="height:${(Math.abs(b.mean) / mx * 50).toFixed(1)}%;background:${m.c}"></span>` : ""}</div><b class="mono ${cls(b.mean)}">${b.mean != null ? pp(b.mean, 1) : "–"}</b><small>${b.band}<br>n ${b.n || 0}</small></div>`).join("")}</div>
+      <p class="mono">Spearman ρ ${rho ? `${rho.rho.toFixed(2)} [${rho.ci[0].toFixed(2)}, ${rho.ci[1].toFixed(2)}] · n ${rho.n}` : "– (needs 10 results)"}</p></div>`;
+  }).join("");
+
+  // ---- per-buy table (live)
+  const LR = R.live_rows || [];
+  const tbl = `<div class="rtb"><div class="rtr rth"><span>Buy</span>${RM.map((m) => `<span title="${m.n}"><i style="background:${m.c}"></i>${m.k === "rule" ? "Rule" : m.k === "model" ? "Model" : m.k === "ai1" ? "AI ×1" : m.k === "ai3" ? "AI ×3" : "AI+rule"}</span>`).join("")}<span>5 d</span><span>21 d</span></div>
+    ${LR.slice(0, S.rsAll ? LR.length : 25).map((r) => `<div class="rtr"><span><b class="mono">${esc(r.t)}</b><small>${fdate(r.d)}</small></span>${RM.map((m) => { const v = r.sc[m.k]; return `<span class="mono${r.sig[m.k] ? " on" : ""}" ${r.sig[m.k] ? `style="--c:${m.c}"` : ""}>${m.k === "both" ? (r.sig[m.k] ? "yes" : "·") : v == null ? "–" : Math.round(v)}</span>`; }).join("")}<span class="mono ${cls(r.net5)}">${pp(r.net5)}</span><span class="mono ${cls(r.net21)}">${pp(r.net21)}</span></div>`).join("")}
+    ${LR.length > 25 && !S.rsAll ? `<button class="showall rsa">Show all ${LR.length} buys</button>` : ""}</div>`;
+
+  const bf = R.backfill || {};
+  $("#view").innerHTML = `<div class="page sig rsr"><div class="sbar"><div class="sbi">
+      <div class="sbl"><span class="sbt">Does the AI stand out?</span></div>
+      <div class="sbr"><div><span>Historical buys</span><b>${(bf.events || 0).toLocaleString("en-US")}</b></div><div><span>Live buys</span><b>${live.net21.n_all}</b></div>
+        <div class="${liveKnown >= 30 ? "hot" : ""}"><span>Live, 21-day results</span><b>${liveKnown}</b></div><div><span>Protocol</span><b>v${esc(P.version)}</b></div></div></div></div>
+    <div class="wrap">
+      <section class="rhero"><p class="rq">${esc(P.question)}</p>
+        <div class="rvd ${vc}"><b>${vh}</b><span>${vt}</span></div></section>
+      <div class="rctl"><div class="seg">${btn("sample", "live", "Live, out of sample", live.net21.n_all)}${btn("sample", "history", "History, no AI", (bf.events || 0).toLocaleString("en-US"))}</div>
+        <div class="seg">${Object.entries(RTHR).map(([k, l]) => btn("thr", k, l)).join("")}</div>
+        <div class="seg">${btn("hz", "net21", "21 days")}${btn("hz", "net5", "5 days, early read")}</div></div>
+      ${st.sample === "history" ? `<p class="rnote">History rebuilds buys from ${esc(bf.span?.[0] ? fdate(bf.span[0]) + " " + bf.span[0].slice(0, 4) : "2021")} onwards (${many(bf.tickers_done || 0, "company", "companies")} processed so far, a few dozen more every run). The AI is never run on the past: it might already know what happened next.</p>` : ""}
+      <section class="blk2"><header><h3>Ranking</h3><span>${RTHR[st.thr]}. Edge = signals minus all buys. p-values one-sided, Holm-adjusted for multiple tests; ✓ = significant at 5%.</span></header>${forest}</section>
+      <section class="blk2"><header><h3>Result over time</h3><span>Running average of the signals' ${st.hz === "net21" ? "21-day" : "5-day"} return vs the Russell 2000, net of costs, in date order. Dashed: all insider buys${st.thr === "learned" ? " (curves shown at score 65+)" : ""}.</span></header>${chart}</section>
+      <section class="blk2"><header><h3>Calibration</h3><span>Does a higher score mean a better result? Mean return vs the Russell 2000 by score band.</span></header><div class="cal">${cal}</div></section>
+      ${st.sample === "live" ? `<section class="blk2"><header><h3>Every live buy</h3><span>The five scores side by side. Highlighted = a signal at score 65+.</span><span class="ct">${LR.length}</span></header>${tbl}</section>` : ""}
+      <section class="blk2"><header><h3>Method</h3><span>Fixed on ${fdate(P.registered)} ${P.registered.slice(0, 4)}, before any 21-day live result. Fingerprint ${esc(R.protocol_sha)}.</span></header>
+        <div class="rme">
+          <details open><summary>The five methods</summary><ol>${RM.map((m) => `<li style="--c:${m.c}">${esc(P.methods[m.k].replace(/^\d\.\s*/, ""))}</li>`).join("")}</ol></details>
+          <details><summary>Population, entry and exit</summary><p>${esc(P.population)}</p><p>${esc(P.entry_exit)}</p><p><b>Primary endpoint.</b> ${esc(P.primary_endpoint)}</p></details>
+          <details><summary>Thresholds</summary>${Object.entries(P.thresholds).map(([k, v]) => `<p><b>${RTHR[k]}.</b> ${esc(v)}</p>`).join("")}</details>
+          <details><summary>Samples</summary>${Object.entries(P.samples).map(([k, v]) => `<p><b>${k === "live" ? "Live" : "History"}.</b> ${esc(v)}</p>`).join("")}</details>
+          <details><summary>Statistical tests</summary><p>${esc(P.tests)}</p><p>${esc(P.minimum_sample)}</p></details>
+          <details><summary>Limits</summary><ul>${P.limits.map((x) => `<li>${esc(x)}</li>`).join("")}</ul></details>
+          <p class="rfz">${esc(P.frozen)}</p>
+        </div>
+        <div class="rdl"><span>Data</span><a class="btn2" href="data/research_history.csv" download>History, CSV</a><button class="btn2" data-a="lcsv">Live buys, CSV</button><button class="btn2" data-a="pj">Protocol, JSON</button></div></section>
+      <p class="note">Updated ${new Date(R.updated).toLocaleString("en-US", { month: "short", day: "numeric", hour: "numeric", minute: "2-digit" })}. Alerts keep using Claude, 3 readings, at 65+. Research only, not financial advice.</p>
+    </div></div>`;
+  $$(".rctl [data-g]").forEach((b) => (b.onclick = () => { st[b.dataset.g] = b.dataset.v; try { localStorage.setItem(RS_K, JSON.stringify(st)); } catch {} const y = $(".page")?.scrollTop; vResearch().then(() => { const pg = $(".page"); if (pg && y != null) pg.scrollTop = y; }); }));
+  const sa = $(".rsa"); if (sa) sa.onclick = () => { S.rsAll = true; const y = $(".page").scrollTop; vResearch().then(() => ($(".page").scrollTop = y)); };
+  const save = (name, txt, type) => { const f = new File([txt], name, { type }); if (navigator.canShare?.({ files: [f] })) { navigator.share({ files: [f] }).catch(() => {}); return; }
+    const u = URL.createObjectURL(f), l = Object.assign(document.createElement("a"), { href: u, download: name }); l.click(); setTimeout(() => URL.revokeObjectURL(u), 4000); };
+  $('[data-a="lcsv"]').onclick = () => save("meridian-research-live.csv", ["ticker,filing_date," + RM.map((m) => "score_" + m.k).join(",") + "," + RM.map((m) => "signal65_" + m.k).join(",") + ",net5,net21"]
+    .concat(LR.map((r) => [r.t, r.d, ...RM.map((m) => r.sc[m.k] ?? ""), ...RM.map((m) => (r.sig[m.k] ? 1 : 0)), r.net5 ?? "", r.net21 ?? ""].join(","))).join("\n"), "text/csv");
+  $('[data-a="pj"]').onclick = () => save("meridian-research-protocol.json", JSON.stringify(P, null, 1), "application/json");
 }
 
 /* ---------- Trades: Raphael's own buys, held 21 trading days, measured against the Russell 2000 (IWM) ----------

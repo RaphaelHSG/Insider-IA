@@ -8,7 +8,7 @@ import sys
 import time
 from datetime import date, datetime, timedelta, timezone
 
-from insider import collect, enrich, geo, markets, outcomes, score
+from insider import collect, enrich, geo, markets, outcomes, research, score
 
 ROOT = os.path.dirname(os.path.abspath(__file__))
 MASTER = os.path.join(ROOT, "data", "events")
@@ -99,8 +99,10 @@ def main():
 
     # 1. collect purchases filed in the window (re-reads a few days back: Finnhub can lag the SEC)
     since = today - timedelta(days=a.days)
+    run_universe = []
     try:
         uni = collect.universe(log)
+        run_universe = sorted(uni)
         got, hist = collect.purchases(uni, since, log)
         new = [g for g in got if g["accession"] not in seen and g["filing_date"] < today.isoformat()]
         for ev in new:
@@ -180,6 +182,18 @@ def main():
     outcomes.update_outcomes(evs, log)
     save_events(evs)
     st = outcomes.stats(evs)
+
+    # 3b. research tab: rebuild history a few dozen tickers per run (methods 1-2), then compare all five methods
+    try:
+        if run_universe and evs:
+            research.backfill(run_universe, min(e["filing_date"] for e in evs), log, n=int(os.environ.get("RESEARCH_BACKFILL", "60")))
+    except Exception as e:
+        run["errors"].append(f"research backfill: {e}"[:200])
+    try:
+        os.makedirs(SITE, exist_ok=True)
+        research.build(evs, SITE, log)
+    except Exception as e:
+        run["errors"].append(f"research: {e}"[:200])
 
     # 4. site data
     os.makedirs(SITE, exist_ok=True)
