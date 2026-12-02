@@ -199,7 +199,7 @@ def main():
     with open(os.path.join(SITE, "events.json"), "w") as fh:
         json.dump(rows, fh, ensure_ascii=False, separators=(",", ":"), default=str)
     try:
-        write_prices(sorted({e["ticker"] for e in uni}), log)
+        write_prices(sorted({e["ticker"] for e in uni} | {"IWM"}), log)  # IWM: benchmark for the Trades tab
     except Exception as e:
         run["errors"].append(f"prices: {e}"[:200])
     run["seconds"] = round(time.time() - t0)

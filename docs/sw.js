@@ -1,5 +1,5 @@
 // Always go to the network first and bypass the HTTP cache; the cache is only an offline fallback.
-const C = "insider-ia-v23";
+const C = "insider-ia-v24";
 self.addEventListener("install", () => self.skipWaiting());
 self.addEventListener("activate", (e) => e.waitUntil(caches.keys().then((ks) => Promise.all(ks.filter((k) => k !== C).map((k) => caches.delete(k)))).then(() => self.clients.claim())));
 self.addEventListener("fetch", (e) => {

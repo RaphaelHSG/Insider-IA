@@ -1,5 +1,5 @@
 "use strict";
-/* Meridian: two views (Map, Signals) and one detail panel. All data comes from the pipeline in data/. */
+/* Meridian: three views (Map, Signals, Trades) and one detail panel. All data comes from the pipeline in data/. */
 const S = { ev: [], st: null, mk: null, view: "map", nf: "all" };
 const $ = (s, r = document) => r.querySelector(s);
 const $$ = (s, r = document) => [...r.querySelectorAll(s)];
@@ -42,7 +42,7 @@ async function load() {
   render();
 }
 
-const VIEWS = [["map", "Map"], ["signals", "Signals"]];
+const VIEWS = [["map", "Map"], ["signals", "Signals"], ["trades", "Trades"]];
 function render() {
   $("#tabs").innerHTML = VIEWS.map(([k, l]) => `<button data-v="${k}" ${S.view === k ? 'aria-current="page"' : ""}>${l}</button>`).join("");
   $$("#tabs button").forEach((b) => (b.onclick = () => {
@@ -52,7 +52,7 @@ function render() {
     const v = $("#view"); v.classList.add("leave");
     setTimeout(() => { S.view = b.dataset.v; v.classList.remove("leave"); render(); v.classList.remove("enter"); void v.offsetWidth; v.classList.add("enter"); S.switching = false; }, 200);
   }));
-  closePanel(); ({ map: vMap, signals: vSignals })[S.view]();
+  closePanel(); ({ map: vMap, signals: vSignals, trades: vTrades })[S.view]();
 }
 
 function search() {
@@ -556,6 +556,137 @@ function vSignals() {
     });
   }
   bind();
+}
+
+/* ---------- Trades: Raphael's own buys, held 21 trading days, measured against the Russell 2000 (IWM) ----------
+   Stored on this device only (localStorage of the home-screen app). Export/Import keeps a backup. */
+const HOLD = 21;
+// NYSE full-day closures
+const HOLI = new Set(("2026-01-01 2026-01-19 2026-02-16 2026-04-03 2026-05-25 2026-06-19 2026-07-03 2026-09-07 2026-11-26 2026-12-25 " +
+  "2027-01-01 2027-01-18 2027-02-15 2027-03-26 2027-05-31 2027-06-18 2027-07-05 2027-09-06 2027-11-25 2027-12-24 " +
+  "2028-01-17 2028-02-21 2028-04-14 2028-05-29 2028-06-19 2028-07-04 2028-09-04 2028-11-23 2028-12-25").split(" "));
+const iso = (d) => d.toISOString().slice(0, 10);
+const addD = (s, n) => { const d = new Date(s + "T12:00:00Z"); d.setUTCDate(d.getUTCDate() + n); return iso(d); };
+const isTD = (s) => { const w = new Date(s + "T12:00:00Z").getUTCDay(); return w > 0 && w < 6 && !HOLI.has(s); };
+const nextTD = (s) => { while (!isTD(s)) s = addD(s, 1); return s; };
+// the buy day counts as day 1; the sale is at the close of day 21
+const sellDay = (buy) => { let d = nextTD(buy), n = 1; while (n < HOLD) { d = addD(d, 1); if (isTD(d)) n++; } return d; };
+const tdBetween = (a, b) => { let n = 0; for (let d = nextTD(a); d <= b; d = addD(d, 1)) if (isTD(d)) n++; return n; };
+const nyToday = () => new Date().toLocaleDateString("en-CA", { timeZone: "America/New_York" });
+const fee = (sh) => Math.max(1, 0.005 * sh); // Mexem, per side
+const TK = "meridian.trades.v1";
+const tLoad = () => { try { return JSON.parse(localStorage.getItem(TK)) || []; } catch { return []; } };
+const tSave = (a) => { try { localStorage.setItem(TK, JSON.stringify(a)); } catch {} };
+const TPX = {};
+const getPx = (t) => (TPX[t] ||= fetch(`data/px/${t.replace("/", "-")}.json`, { cache: "no-store" }).then((r) => (r.ok ? r.json() : null)).then((j) => j?.d || null).catch(() => null));
+const pxOn = (d, day, k) => { if (!d) return null; const r = d.find((x) => x[0] >= day); return r ? r[k] : null; }; // k: 1 open, 4 close
+const pxUpTo = (d, day) => { if (!d) return null; let r = null; for (const x of d) { if (x[0] > day) break; r = x; } return r; };
+
+async function measure(tr, iwm) {
+  const px = await getPx(tr.t), today = nyToday(), due = sellDay(tr.date);
+  const end = tr.sold ? tr.sold.date : today < due ? today : due;
+  const last = tr.sold ? [tr.sold.date, 0, 0, 0, tr.sold.price] : pxUpTo(px, end);
+  const sh = tr.amount / tr.price, exitP = last && last[0] >= tr.date ? last[4] : null;
+  const gross = exitP != null ? exitP / tr.price - 1 : null;
+  const net = gross != null ? (sh * exitP - tr.amount - fee(sh) * 2) / tr.amount : null;
+  const iO = pxOn(iwm, tr.date, 1), iC = pxUpTo(iwm, last ? last[0] : end);
+  const bench = iO && iC && iC[0] >= tr.date ? iC[4] / iO - 1 : null;
+  return { due, day: Math.min(HOLD, tdBetween(tr.date, today)), sh, exitP, asof: last?.[0], gross, net, bench, ex: net != null && bench != null ? net - bench : null, pnl: net != null ? net * tr.amount : null, state: tr.sold ? "done" : today >= due ? "due" : "open" };
+}
+
+async function vTrades() {
+  const T = tLoad(), iwm = await getPx("IWM");
+  const M = await Promise.all(T.map((t) => measure(t, iwm)));
+  if (S.view !== "trades") return;
+  const R = T.map((t, i) => ({ t, m: M[i], i })).sort((a, b) => ({ due: 0, open: 1, done: 2 }[a.m.state] - { due: 0, open: 1, done: 2 }[b.m.state]) || (a.m.due < b.m.due ? -1 : 1));
+  const done = R.filter((r) => r.m.state === "done"), live = R.filter((r) => r.m.state !== "done"), due = R.filter((r) => r.m.state === "due");
+  const sum = (rs, k) => rs.reduce((s, r) => s + (r.m[k] ?? 0), 0);
+  const cap = (rs) => rs.reduce((s, r) => s + r.t.amount, 0);
+  const wavg = (rs, k) => { const ok = rs.filter((r) => r.m[k] != null), c = cap(ok); return c ? ok.reduce((s, r) => s + r.m[k] * r.t.amount, 0) / c : null; };
+  const all = R.filter((r) => r.m.net != null), totEx = wavg(all, "ex"), totPnl = sum(all, "pnl");
+  const usd = (v) => v == null ? "–" : (v < 0 ? "−$" : "$") + Math.abs(v).toLocaleString("en-US", { maximumFractionDigits: 0 });
+  const co = (t) => S.co?.[t];
+  const card = ({ t, m, i }) => {
+    const c = co(t.t), w = (m.day / HOLD) * 100, sc_ = c?.top?.ai?.score;
+    return `<div class="tc ${m.state}" data-i="${i}">
+      <div class="tc1"><b class="mono">${esc(t.t)}</b><span>${esc(c ? cname(c.issuer) : "")}</span>${sc_ != null ? `<em class="${sc_ >= 65 ? "s" : ""}">AI ${sc_}</em>` : ""}
+        <span class="st">${m.state === "due" ? (nyToday() === m.due ? "Sell today" : "Sell now, due " + fdate(m.due)) : m.state === "done" ? "Closed " + fdate(t.sold.date) : `Day ${m.day} of ${HOLD}`}</span></div>
+      <div class="tc2"><div class="bar"><i style="width:${m.state === "done" ? 100 : w.toFixed(1)}%"></i></div>
+        <div class="dates"><span>Bought ${fdate(t.date)} at $${(+t.price).toFixed(2)}</span><span>${m.state === "done" ? "Sold at $" + (+t.sold.price).toFixed(2) : "Sell at the close, " + fdate(m.due)}</span></div></div>
+      <div class="tc3">
+        <div><span>Invested</span><b>${usd(t.amount)}</b></div>
+        <div><span>${m.state === "done" ? "Result, net" : "Now, net"}${m.asof && m.state !== "done" ? " · " + fdate(m.asof) : ""}</span><b class="${cls(m.net)}">${pct(m.net)} <small>${usd(m.pnl)}</small></b></div>
+        <div><span>Russell 2000</span><b class="${cls(m.bench)}">${pct(m.bench)}</b></div>
+        <div><span>vs Russell</span><b class="${cls(m.ex)}">${pct(m.ex)}</b></div></div>
+      <div class="tc4">${m.state !== "done" ? `<button data-a="sell">${m.state === "due" ? "Mark as sold" : "Sold early"}</button><button data-a="cal">Remind me</button>` : `<button data-a="unsell">Reopen</button>`}<button data-a="del" class="del">Delete</button></div>
+      <form class="sf" hidden><label>Sell price<input name="p" inputmode="decimal" required value="${m.exitP ?? ""}"></label><label>Date<input name="d" type="date" required value="${m.state === "due" ? m.due : nyToday()}"></label><button>Save</button></form>
+    </div>`;
+  };
+  $("#view").innerHTML = `<div class="page sig trd"><div class="sbar"><div class="sbi">
+      <div class="sbl"><span class="sbt">Your trades</span></div>
+      <div class="sbr"><div><span>Open</span><b>${live.length}</b></div><div class="${due.length ? "hot" : ""}"><span>To sell today</span><b>${due.length}</b></div>
+        <div><span>Result, net</span><b class="${cls(totPnl)}">${all.length ? usd(totPnl) : "–"}</b></div><div><span>vs Russell 2000</span><b class="${cls(totEx)}">${pct(totEx)}</b></div></div></div></div>
+    <div class="wrap">
+      <section class="blk2 add"><header><h3>Add a trade</h3><span>What you bought on Mexem. Held ${HOLD} trading days, then sold at the close.</span></header>
+        <form class="af"><label>Ticker<input name="t" list="tlist" autocomplete="off" autocapitalize="characters" required placeholder="FIVN"></label>
+          <label>Buy date<input name="d" type="date" required value="${nyToday()}"></label>
+          <label>Price paid<input name="p" inputmode="decimal" required placeholder="12.40"></label>
+          <label>Amount, $<input name="a" inputmode="decimal" required placeholder="2000"></label>
+          <button>Add</button></form>
+        <datalist id="tlist">${Object.values(S.co || {}).sort((a, b) => (b.top?.ai?.score ?? 0) - (a.top?.ai?.score ?? 0)).map((c) => `<option value="${esc(c.ticker)}">${esc(cname(c.issuer))}</option>`).join("")}</datalist>
+      </section>
+      <section class="blk2"><header><h3>Open</h3><span>Sell date counts NYSE trading days, the buy day being day 1.</span><span class="ct">${live.length}</span></header>
+        ${live.length ? live.map(card).join("") : `<div class="empty"><i></i>No open trade. Add one above after you buy.</div>`}</section>
+      ${done.length ? `<section class="blk2"><header><h3>Closed</h3><span>Net of Mexem fees, against the Russell 2000 (IWM) over the same days.</span><span class="ct">${done.length}</span></header>${done.map(card).join("")}</section>` : ""}
+      <div class="bk"><button data-a="exp">Export backup</button><label>Import backup<input type="file" accept="application/json,.json" hidden></label></div>
+      <p class="note">Trades are saved on this iPad only. Prices are daily closes, refreshed each evening after the US close. "Remind me" adds the sell day to your calendar with an alert at the US open. Not financial advice.</p>
+    </div></div>`;
+  const store = (fn) => { const a = tLoad(); fn(a); tSave(a); vTrades(); };
+  $(".af").onsubmit = (e) => {
+    e.preventDefault(); const f = new FormData(e.target), num = (k) => parseFloat(String(f.get(k)).replace(",", "."));
+    const t = String(f.get("t")).trim().toUpperCase(), p = num("p"), a = num("a"), d = String(f.get("d"));
+    if (!t || !(p > 0) || !(a > 0) || !d) return;
+    store((x) => x.push({ t, date: d, price: p, amount: a, added: new Date().toISOString() }));
+  };
+  $$(".tc").forEach((el) => {
+    const i = +el.dataset.i, sf = $(".sf", el);
+    $$("[data-a]", el).forEach((b) => (b.onclick = () => {
+      const a = b.dataset.a;
+      if (a === "sell") { sf.hidden = !sf.hidden; if (!sf.hidden) $("input", sf).focus(); }
+      if (a === "unsell") store((x) => delete x[i].sold);
+      if (a === "cal") calendar(T[i]);
+      if (a === "del") { if (b.dataset.sure) store((x) => x.splice(i, 1)); else { b.dataset.sure = 1; b.textContent = "Tap again to delete"; setTimeout(() => { if (b.isConnected) { delete b.dataset.sure; b.textContent = "Delete"; } }, 3000); } }
+    }));
+    sf.onsubmit = (e) => { e.preventDefault(); const f = new FormData(sf), p = parseFloat(String(f.get("p")).replace(",", ".")); if (p > 0) store((x) => (x[i].sold = { price: p, date: String(f.get("d")) })); };
+  });
+  $('[data-a="exp"]').onclick = async () => {
+    const file = new File([JSON.stringify(tLoad(), null, 1)], `meridian-trades-${nyToday()}.json`, { type: "application/json" });
+    if (navigator.canShare?.({ files: [file] })) { try { await navigator.share({ files: [file] }); } catch {} return; }
+    const u = URL.createObjectURL(file), l = Object.assign(document.createElement("a"), { href: u, download: file.name }); l.click(); setTimeout(() => URL.revokeObjectURL(u), 4000);
+  };
+  $(".bk input").onchange = async (e) => {
+    try { const a = JSON.parse(await e.target.files[0].text()); if (Array.isArray(a) && a.every((x) => x.t && x.date && x.price > 0 && x.amount > 0)) { tSave(a); vTrades(); } } catch {}
+  };
+}
+
+// New York wall time to an iCalendar UTC stamp
+function nyUTC(ymd, h, m) {
+  const y = +ymd.slice(0, 4), mo = +ymd.slice(4, 6) - 1, dd = +ymd.slice(6, 8), g = Date.UTC(y, mo, dd, h, m);
+  const p = Object.fromEntries(new Intl.DateTimeFormat("en-US", { timeZone: "America/New_York", hourCycle: "h23", year: "numeric", month: "2-digit", day: "2-digit", hour: "2-digit", minute: "2-digit" }).formatToParts(new Date(g)).map((x) => [x.type, x.value]));
+  const off = Date.UTC(+p.year, +p.month - 1, +p.day, +p.hour, +p.minute) - g;
+  return new Date(g - off).toISOString().replace(/[-:]/g, "").slice(0, 15) + "Z";
+}
+// calendar event on the sell day: alert at the US open (15:30 Paris time), sell before the close (22:00 Paris)
+async function calendar(tr) {
+  const d = sellDay(tr.date).replace(/-/g, ""), uid = `${tr.t}-${tr.date}@meridian`;
+  const ics = ["BEGIN:VCALENDAR", "VERSION:2.0", "PRODID:-//Meridian//Trades//EN", "BEGIN:VEVENT", `UID:${uid}`,
+    `DTSTAMP:${new Date().toISOString().replace(/[-:]/g, "").slice(0, 15)}Z`,
+    `DTSTART:${nyUTC(d, 9, 30)}`, `DTEND:${nyUTC(d, 16, 0)}`,
+    `SUMMARY:Sell ${tr.t} today (Meridian, day ${HOLD})`, `DESCRIPTION:Sell ${tr.t} before the US close (4 PM New York). Bought ${tr.date} at $${tr.price}.`,
+    "BEGIN:VALARM", "ACTION:DISPLAY", `DESCRIPTION:Sell ${tr.t} today`, "TRIGGER:PT0M", "END:VALARM", "END:VEVENT", "END:VCALENDAR"].join("\r\n");
+  const file = new File([ics], `sell-${tr.t}.ics`, { type: "text/calendar" });
+  if (navigator.canShare?.({ files: [file] })) { try { await navigator.share({ files: [file] }); return; } catch (e) { if (e.name === "AbortError") return; } }
+  location.href = "data:text/calendar;charset=utf-8," + encodeURIComponent(ics);
 }
 
 if ("serviceWorker" in navigator) navigator.serviceWorker.register("sw.js").catch(() => {});

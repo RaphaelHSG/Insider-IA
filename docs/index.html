@@ -10,9 +10,9 @@
 <meta name="mobile-web-app-capable" content="yes">
 <meta name="apple-mobile-web-app-status-bar-style" content="black-translucent">
 <meta name="apple-mobile-web-app-title" content="Meridian">
-<link rel="apple-touch-icon" href="apple-touch-icon.png?v=23">
-<link rel="icon" type="image/png" href="icon-192.png?v=23">
-<link rel="manifest" href="manifest.json?v=23">
+<link rel="apple-touch-icon" href="apple-touch-icon.png?v=24">
+<link rel="icon" type="image/png" href="icon-192.png?v=24">
+<link rel="manifest" href="manifest.json?v=24">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Geist:wght@400;500;600&family=Geist+Mono:wght@400;500&display=swap">
@@ -428,6 +428,41 @@ a.btn2{text-decoration:none}
 @media (max-width:720px){.chd{flex-wrap:wrap;gap:10px 16px}.chtf{margin-left:0}.chart{inset:6px}}
 .acts2{display:flex;gap:8px;margin:-4px 0 22px}.btn2.big{border-color:var(--em);color:var(--em)}
 @media (max-width:900px){.cap{left:16px;top:16px;right:16px}.nfil{top:auto;bottom:58px;left:16px;right:auto}.legend{left:16px;right:70px}}
+
+/* Trades */
+.trd .wrap{max-width:1040px}
+.blk2.add{margin-top:28px}
+.af{display:grid;grid-template-columns:1.1fr 1.2fr 1fr 1fr auto;gap:12px;align-items:end;padding:16px 0 4px}
+.af label,.sf label{display:flex;flex-direction:column;gap:6px;font-size:11px;letter-spacing:.04em;color:var(--mut)}
+.af input,.sf input{height:42px;padding:0 12px;border:1px solid var(--line2);border-radius:9px;background:var(--s1);font-family:var(--mono);font-size:15px;color:var(--tx);-webkit-appearance:none;appearance:none}
+.af input::placeholder{color:#4C5856}
+.af button,.sf button{height:42px;padding:0 22px;border:0;border-radius:9px;background:var(--em);color:#04140F;font-weight:600}
+.tc{padding:18px 4px 16px;border-bottom:1px solid var(--line)}
+.tc1{display:flex;align-items:baseline;gap:12px}
+.tc1 b{font-size:17px;font-weight:500}
+.tc1>span{color:var(--tx2);font-size:13.5px;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.tc1 em{font-style:normal;font-family:var(--mono);font-size:11.5px;padding:2px 7px;border:1px solid var(--line2);border-radius:5px;color:var(--tx2)}
+.tc1 em.s{color:#FF3B30;border-color:rgba(255,59,48,.45)}
+.tc1 .st{margin-left:auto;font-family:var(--mono);font-size:12px;color:var(--tx2);overflow:visible}
+.tc.due .tc1 .st{color:#04140F;background:var(--em);padding:3px 9px;border-radius:6px;font-weight:500}
+.tc2{margin-top:12px}
+.tc2 .bar{height:4px;border-radius:2px;background:rgba(174,187,183,.12);overflow:hidden}
+.tc2 .bar i{display:block;height:100%;background:var(--em);border-radius:2px;transition:width .6s cubic-bezier(.2,.8,.2,1)}
+.tc.done .tc2 .bar i{background:var(--tx2)}
+.tc2 .dates{display:flex;justify-content:space-between;margin-top:7px;font-size:12px;color:var(--mut)}
+.tc3{display:grid;grid-template-columns:repeat(4,1fr);margin-top:14px}
+.tc3>div{padding:0 14px;border-left:1px solid var(--line)}.tc3>div:first-child{padding-left:0;border-left:0}
+.tc3 span{display:block;font-size:10.5px;letter-spacing:.04em;color:var(--mut);margin-bottom:3px}
+.tc3 b{font-family:var(--mono);font-weight:400;font-size:15px}
+.tc3 small{font-size:12px;color:var(--mut);margin-left:4px}
+.tc4{display:flex;gap:8px;margin-top:14px}
+.tc4 button,.bk button,.bk label{height:34px;padding:0 14px;border:1px solid var(--line2);border-radius:8px;background:transparent;color:var(--tx2);font-size:13px;display:inline-flex;align-items:center;cursor:pointer}
+.tc.due .tc4 button[data-a=sell]{background:var(--em);border-color:var(--em);color:#04140F;font-weight:500}
+.tc4 .del{margin-left:auto;border-color:transparent;color:var(--mut)}
+.tc4 .del[data-sure]{color:#FF3B30;border-color:rgba(255,59,48,.4)}
+.sf{display:flex;gap:12px;align-items:end;margin-top:12px}
+.bk{display:flex;gap:8px;margin-top:28px}
+@media (max-width:700px){.af{grid-template-columns:1fr 1fr}.af button{grid-column:span 2}.tc3{grid-template-columns:1fr 1fr;row-gap:12px}.tc3>div:nth-child(3){padding-left:0;border-left:0}}
 </style>
 </head>
 <body>
@@ -448,6 +483,6 @@ a.btn2{text-decoration:none}
   <main id="view"></main>
   </div>
 </div>
-<script src="app.js?v=23"></script>
+<script src="app.js?v=24"></script>
 </body>
 </html>
