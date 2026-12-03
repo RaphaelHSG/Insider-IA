@@ -860,14 +860,21 @@ async function vResearch() {
   };
   const ring = (n) => { const r = 17, C = 2 * Math.PI * r, f = Math.min(1, n / 30);
     return `<svg class="rg" viewBox="0 0 44 44" aria-hidden="true"><circle cx="22" cy="22" r="${r}" class="rg0"/>${f ? "" : "<!--"}<circle cx="22" cy="22" r="${r}" class="rg1" stroke-dasharray="${(C * f).toFixed(1)} ${C.toFixed(1)}" transform="rotate(-90 22 22)"/>${f ? "" : "-->"}</svg>`; };
-  const tiles = G.map((g) => { const on = g.c.n > 0, done = g.c.n >= 30, due = firstDue(g.m.k), sel = pick === g;
-    const badge = !done ? "" : g.c.sig ? `<span class="bdg go">✓ Beats average</span>` : g.c.edge < 0 ? `<span class="bdg bad">Below average</span>` : `<span class="bdg">Not proven</span>`;
-    return `<div class="lb${on ? "" : " off"}${sel ? " sel" : ""}" data-sel="${g.m.k}" role="button" tabindex="0" aria-pressed="${sel}" style="--c:${g.m.c}">
-      <div class="lb1"><i></i><span>${g.m.n}</span><button class="rti" data-mi="${g.m.k}" aria-label="What is ${g.m.n}?">i</button></div>
-      ${done || on ? `<div class="lb2 mono ${cls(g.c.mean)}">${pp(g.c.mean)}</div><div class="lb3">per trade</div>${spark(g)}
-        <div class="lb4"><span class="mono">${g.c.n.toLocaleString("en-US")} trades · ${Math.round((g.c.hit || 0) * 100)}% won</span>${badge}</div>`
-      : `<div class="lbw">${ring(g.c.n || 0)}<div><b class="mono">${g.c.n || 0}<small>/30</small></b>${due ? `<span>${fdate(due)}</span>` : ""}</div></div>`}
-    </div>`; }).join("");
+  // methods as ranked rows: judged ones (30 trades or more) first, best result on top
+  const ord = G.slice().sort((a, b) => ((b.c.n || 0) >= 30) - ((a.c.n || 0) >= 30) || (b.c.n ? b.c.mean : -9) - (a.c.n ? a.c.mean : -9) || (b.c.n || 0) - (a.c.n || 0));
+  const jd = ord.filter((g) => g.c.n >= 30), wt = ord.filter((g) => !(g.c.n >= 30));
+  let mrk = 0;
+  const mrow = (g) => { mrk++; const n = g.c.n || 0, on = n > 0, done = n >= 30, due = firstDue(g.m.k), sel = pick === g;
+    const badge = !done ? "" : g.c.sig ? `<em class="bdg go">Beats average</em>` : g.c.edge < 0 ? `<em class="bdg bad">Below average</em>` : `<em class="bdg">Not proven</em>`;
+    return `<div class="rw mw${sel ? " sel" : ""}${on ? "" : " off"}" data-sel="${g.m.k}" role="button" tabindex="0" aria-pressed="${sel}" style="--c:${g.m.c}">
+      <span class="rk">${String(mrk).padStart(2, "0")}</span>
+      <span class="id"><span class="l1"><i class="md"></i><b>${g.m.n}</b><button class="mi" data-mi="${g.m.k}" aria-label="What is ${g.m.n}?">i</button>${badge}</span>
+        <span class="l2">${esc(g.m.d)} · ${g.past ? "past buys" : "live"}</span></span>
+      <span class="amt">${n.toLocaleString("en-US")}<small>${on ? `${Math.round((g.c.hit || 0) * 100)}% won` : "trades"}</small></span>
+      <span class="gp"><span class="tr"><i style="width:${(Math.min(1, n / 30) * 100).toFixed(1)}%"></i></span><small>${done ? "Enough to judge" : `${n} of 30${due ? " · first " + fdate(due) : ""}`}</small></span>
+      <span class="num ${on ? cls(g.c.mean) : ""}">${on ? pp(g.c.mean) : "–"}</span></div>`; };
+  const tiles = `<div class="rows"><div class="mhd"><span></span><span>Method</span><span>Trades</span><span>Results, out of 30</span><span>Per trade</span></div>
+    ${jd.map(mrow).join("")}${jd.length && wt.length ? `<div class="thr"><span>Under 30 trades · not judged yet</span></div>` : ""}${wt.map(mrow).join("")}</div>`;
 
   // ---- the chart: picked method against the same $1,000 put in the Russell 2000 on the same days
   let chart = "", kpis = "";
@@ -893,6 +900,7 @@ async function vResearch() {
       ${pick.bench ? `<path d="${area(bm)}" fill="url(#bg2)"/>` : ""}<path d="${area(cv)}" fill="url(#ag)"/>
       ${pick.bench ? `<path d="${line(bm)}" class="l2 rk"/>` : ""}<path d="${line(cv)}" stroke="${pick.m.c}" class="l2 mn"/>
       ${pick.bench ? `<circle cx="${px(b[0]).toFixed(1)}" cy="${py(b[1]).toFixed(1)}" r="4" class="rkd"/>` : ""}<circle cx="${px(a[0]).toFixed(1)}" cy="${py(a[1]).toFixed(1)}" r="5" fill="${pick.m.c}" class="dt"/>
+      ${(() => { const up = !pick.bench || a[1] >= b[1]; return `<text class="el" style="fill:${pick.m.c}" x="${(px(a[0]) - 10).toFixed(1)}" y="${(py(a[1]) + (up ? -12 : 22)).toFixed(1)}" text-anchor="end">${usdK(a[1])}</text>${pick.bench ? `<text class="el k" x="${(px(b[0]) - 10).toFixed(1)}" y="${(py(b[1]) + (up ? 22 : -12)).toFixed(1)}" text-anchor="end">${usdK(b[1])}</text>` : ""}`; })()}
       <g class="xh" style="display:none"><line y1="${T}" y2="${H - B}" class="xl"/>${pick.bench ? `<circle r="4" class="xb"/>` : ""}<circle r="5" fill="${pick.m.c}" class="xa"/></g>
       <rect x="${L}" y="${T}" width="${W - L - Rr}" height="${H - T - B}" fill="transparent" class="hit"/></svg><div class="tip" hidden></div></div>`;
     const per = (v) => (g0) => (g0.c.n ? v / g0.c.n : null);
@@ -928,12 +936,11 @@ async function vResearch() {
       <div class="sbr"><div><span>Past buys</span><b>${(bf.events || 0).toLocaleString("en-US")}</b></div><div><span>Live buys</span><b>${live.net21.n_all}</b></div>
         <div class="${liveKnown >= 30 ? "hot" : ""}"><span>Live results</span><b>${liveKnown}</b></div></div></div></div>
     <div class="wrap">
-      <section class="hv ${vC}"><h2>${vH}</h2>${vS ? `<p>${vS}</p>` : ""}</section>
-      <div class="lbs">${tiles}</div>
-      <section class="pc" style="--c:${pick.m.c}">
-        <div class="pch"><div><h3>${pick.m.n} <span>vs the Russell 2000</span></h3></div>
-          <div class="pcl"><span><i class="k1"></i>${pick.m.n}</span><span><i class="k2"></i>Russell 2000</span></div></div>
+      <section class="rsh ${vC}"><span class="ey">${vE}</span><h2>${vH}</h2>${vS ? `<p>${vS}</p>` : ""}</section>
+      <section class="stg" style="--c:${pick.m.c}">
+        <div class="sgh"><div class="sgt"><span><i class="k1"></i><b>${pick.m.n}</b></span><span class="vs">vs</span><span><i class="k2"></i>Russell 2000</span></div><span class="sgs">$1,000 per trade, after costs</span></div>
         ${chart}${kpis}</section>
+      <section class="blk2 mz"><header><h3>Five methods</h3><span>Tap one to put it on the chart.</span><span class="ct">${G.length}</span></header>${tiles}</section>
       <details class="rdx"><summary><span>Details</span></summary>
         <div class="rctl"><div class="seg">${btn("sample", "live", "Live")}${btn("sample", "history", "Past buys")}</div><div class="seg">${Object.entries(RTHR).map(([k, l]) => btn("thr", k, l)).join("")}</div><div class="seg">${btn("hz", "net21", "21 days")}${btn("hz", "net5", "5 days")}</div></div>
         <p class="rvd2 ${vc}"><b>${vh}</b> <span>${vt}</span></p>
@@ -1027,6 +1034,52 @@ async function measure(tr, iwm) {
   return { due, day: Math.min(HOLD, tdBetween(tr.date, today)), sh, exitP, asof: last?.[0], gross, net, bench, ex: net != null && bench != null ? net - bench : null, pnl: net != null ? net * tr.amount : null, state: tr.sold ? "done" : today >= due ? "due" : "open" };
 }
 
+function tDial(rs, pnl, ex) {
+  const cx = 320, cy = 300, Rz = 160, SC = 3.1, LIM = 26, RO = 248, A0 = -Math.PI / 2 + 0.27, SPAN = 2 * Math.PI - 0.54;
+  const ang = (d) => A0 + ((Math.max(1, Math.min(HOLD, d)) - 1) / (HOLD - 1)) * SPAN;
+  const rad = (v) => Rz + Math.max(-LIM, Math.min(LIM, (v || 0) * 100)) * SC;
+  const P = (a, r) => [cx + Math.cos(a) * r, cy + Math.sin(a) * r];
+  const arc = (r, a0, a1) => { const [x0, y0] = P(a0, r), [x1, y1] = P(a1, r); return `M${f1(x0)} ${f1(y0)}A${r} ${r} 0 ${a1 - a0 > Math.PI ? 1 : 0} 1 ${f1(x1)} ${f1(y1)}`; };
+  const EM = "#00C896", NG = "#E5796E";
+  let g = `<defs><radialGradient id="tglow"><stop offset="0" stop-color="${EM}" stop-opacity=".26"/><stop offset="1" stop-color="${EM}" stop-opacity="0"/></radialGradient></defs>
+    <circle cx="${cx}" cy="${cy}" r="${RO}" class="disc"/><circle cx="${cx}" cy="${cy}" r="170" fill="url(#tglow)"/>`;
+  for (let d = 1; d <= HOLD; d++) { const a = ang(d), [x0, y0] = P(a, 80), [x1, y1] = P(a, RO), [x2, y2] = P(a, RO + (d === 1 || d % 5 === 0 || d === HOLD ? 9 : 5));
+    g += `<line class="sp" x1="${f1(x0)}" y1="${f1(y0)}" x2="${f1(x1)}" y2="${f1(y1)}"/><line class="dk${d % 5 === 0 || d === 1 || d === HOLD ? " m" : ""}${d === HOLD ? " e" : ""}" x1="${f1(x1)}" y1="${f1(y1)}" x2="${f1(x2)}" y2="${f1(y2)}"/>`; }
+  [-20, -10, 0, 10, 20].forEach((v) => { const r = rad(v / 100);
+    g += `<path class="rg${v === 0 ? " z" : ""}" d="${arc(r, A0, A0 + SPAN)}"/><text class="rl" x="${cx}" y="${f1(cy - r + 3.5)}" text-anchor="middle">${v > 0 ? "+" : v < 0 ? "−" : ""}${Math.abs(v)}%</text>`; });
+  g += `<path class="ro" d="${arc(RO, A0, A0 + SPAN)}"/>`;
+  [[1, "BUY"], [5, "5"], [10, "10"], [15, "15"], [HOLD, "SELL"]].forEach(([d, l]) => { const [x, y] = P(ang(d), RO + 22), c = Math.cos(ang(d));
+    g += `<text class="dl${d === HOLD ? " e" : ""}" x="${f1(x)}" y="${f1(y + 3.5)}" text-anchor="${d === 1 ? "start" : d === HOLD ? "end" : c > 0.3 ? "start" : c < -0.3 ? "end" : "middle"}">${l}</text>`; });
+  // trades
+  const vmax = Math.max(1, ...rs.map((r) => r.t.amount));
+  const ns = rs.map((r) => { const d = r.m.state === "due" ? HOLD : Math.max(1, r.m.day), a = ang(d), rr = rad(r.m.net), [x, y] = P(a, rr);
+    return { r, a, rr, x, y, s: 4.5 + 4.5 * Math.sqrt(r.t.amount / vmax), col: r.m.net == null ? "#AEBBB7" : r.m.net >= 0 ? EM : NG, d }; });
+  ns.forEach((n) => { if (n.d > 1) g += `<path class="trl" stroke="${n.col}" d="${arc(n.rr, A0, n.a)}"/>`; });
+  const boxes = [[cx - 80, cy - 80, cx + 80, cy + 80]].concat(ns.map((n) => [n.x - n.s - 2, n.y - n.s - 2, n.x + n.s + 2, n.y + n.s + 2]));
+  const ov = (a, b) => a[0] < b[2] && a[2] > b[0] && a[1] < b[3] && a[3] > b[1];
+  ns.slice().sort((a, b) => Math.abs(b.r.m.net || 0) - Math.abs(a.r.m.net || 0)).forEach((n) => {
+    const tk = n.r.t.t, pv = n.r.m.net == null ? "" : pct(n.r.m.net), w = (tk.length + pv.length + 1) * 7.1, h = 14, own = [n.x - n.s - 2, n.y - n.s - 2, n.x + n.s + 2, n.y + n.s + 2];
+    let pick = null;
+    for (let k = 0; k < 8 && !pick; k++) for (const sd of [1, -1]) {
+      const [px, py] = P(n.a, n.rr + sd * (n.s + 7 + k * 12)), ca = Math.cos(n.a) * sd, sa = Math.sin(n.a) * sd;
+      const x0 = ca > 0.3 ? px : ca < -0.3 ? px - w : px - w / 2, y0 = sa > 0.3 ? py : sa < -0.3 ? py - h : py - h / 2, b = [x0, y0, x0 + w, y0 + h];
+      if (b[0] > 0 && b[2] < 640 && b[1] > 0 && b[3] < 600 && !boxes.some((q) => q !== own && ov(b, q))) { pick = b; break; }
+    }
+    if (!pick) pick = [n.x + n.s + 6, n.y - 7, n.x + n.s + 6 + w, n.y + 7];
+    boxes.push(pick); n.lb = pick;
+  });
+  ns.forEach((n) => { const due = n.r.m.state === "due";
+    g += `<g class="tn${due ? " due" : ""}">${due ? `<circle class="hl" cx="${f1(n.x)}" cy="${f1(n.y)}" r="${f1(n.s + 6)}"/>` : ""}<circle cx="${f1(n.x)}" cy="${f1(n.y)}" r="${f1(n.s)}" fill="${n.col}" class="dt"/>
+      <text x="${f1(n.lb[0])}" y="${f1(n.lb[1] + 11)}"><tspan class="tk">${esc(n.r.t.t)}</tspan>${n.r.m.net != null ? `<tspan dx="6" class="${n.r.m.net >= 0 ? "u" : "d"}">${pct(n.r.m.net)}</tspan>` : ""}</text></g>`; });
+  // core
+  const has = pnl != null;
+  g += `<circle cx="${cx}" cy="${cy}" r="72" class="core"/>
+    <text class="c1 ${has ? cls(pnl) : ""}" x="${cx}" y="${cy + (has ? 4 : 8)}" text-anchor="middle">${has ? (pnl > 0 ? "+" : "") + (pnl < 0 ? "−$" : "$") + Math.abs(Math.round(pnl)).toLocaleString("en-US") : rs.length}</text>
+    <text class="c2" x="${cx}" y="${cy + (has ? 22 : 26)}" text-anchor="middle">${has ? "OPEN, NET" : rs.length === 1 ? "OPEN TRADE" : "OPEN TRADES"}</text>
+    ${has && ex != null ? `<text class="c3" x="${cx}" y="${cy - 24}" text-anchor="middle">${ex >= 0 ? "▲" : "▼"} ${pct(Math.abs(ex)).replace("+", "")} vs R2K</text>` : ""}`;
+  return `<svg class="tdl" viewBox="0 0 640 600" role="img" aria-label="Open trades on a ${HOLD}-day dial">${g}</svg>`;
+}
+
 async function vTrades() {
   const T = tLoad(), iwm = await getPx("IWM");
   const M = await Promise.all(T.map((t) => measure(t, iwm)));
@@ -1039,33 +1092,40 @@ async function vTrades() {
   const all = R.filter((r) => r.m.net != null), totEx = wavg(all, "ex"), totPnl = sum(all, "pnl");
   const usd = (v) => v == null ? "–" : (v < 0 ? "−$" : "$") + Math.abs(v).toLocaleString("en-US", { maximumFractionDigits: 0 });
   const co = (t) => S.co?.[t];
-  const card = ({ t, m, i }) => {
-    const c = co(t.t), sc_ = c?.top?.ai?.score, left = Math.max(0, HOLD - m.day), fr = m.state === "done" ? 1 : m.day / HOLD;
-    const RR = 26, CC = 2 * Math.PI * RR;
-    const ring = `<svg viewBox="0 0 64 64"><circle cx="32" cy="32" r="${RR}" class="g0"/><circle cx="32" cy="32" r="${RR}" class="g1" stroke-dasharray="${f1(CC * fr)} ${f1(CC)}" transform="rotate(-90 32 32)"/></svg>`;
-    const mid = m.state === "done" ? `<b>✓</b><small>sold</small>` : m.state === "due" ? `<b class="sell">SELL</b><small>${nyToday() === m.due ? "today" : "now"}</small>` : `<b>${left}</b><small>${left === 1 ? "day left" : "days left"}</small>`;
-    const when = m.state === "done" ? `Sold ${fdate(t.sold.date)} at $${(+t.sold.price).toFixed(2)}` : m.state === "due" ? `Sell ${nyToday() === m.due ? "today" : "now"}, before the US close (10 PM Paris)` : `Sell on ${fdate(m.due)}, at the close`;
-    return `<div class="tc ${m.state}" data-i="${i}">
-      <div class="tg">${ring}<div class="tgm">${mid}</div></div>
-      <div class="tid"><div class="t1"><b class="mono">${esc(t.t)}</b>${sc_ != null ? `<em class="${sc_ >= 65 ? "s" : ""}">AI ${sc_}</em>` : ""}<span>${esc(c ? cname(c.issuer) : "")}</span></div>
-        <div class="t2">Bought ${fdate(t.date)} · $${(+t.price).toFixed(2)} · ${usd(t.amount)}</div>
-        <div class="t3">${when}</div></div>
-      <div class="trs"><b class="${cls(m.net)}">${pct(m.net)}</b><span class="${cls(m.pnl)}">${m.pnl != null ? usd(m.pnl) : "waiting for the first close"}</span>
-        <small>${m.bench != null && m.ex != null ? `Russell 2000 ${pct(m.bench)} · <i class="${cls(m.ex)}">${m.ex >= 0 ? "ahead" : "behind"} ${pct(Math.abs(m.ex)).replace("+", "")}</i>` : "&nbsp;"}</small></div>
-      <div class="tac">${m.state === "due" ? `<button data-a="sell" class="pri">I sold it</button>` : m.state === "open" ? `<button data-a="cal" class="ic" aria-label="Remind me" title="Add the sell day to my calendar"><svg width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round"><rect x="3.5" y="5" width="17" height="15.5" rx="2.5"/><path d="M3.5 10h17M8 3v4M16 3v4"/></svg>Remind me</button>` : ""}
+  const sgn = (v) => (v == null ? "–" : (v > 0 ? "+" : "") + usd(v));
+  let rk = 0;
+  const row = ({ t, m, i }) => {
+    rk++;
+    const c = co(t.t), sc_ = c?.top?.ai?.score, left = Math.max(0, HOLD - m.day), fr = m.state === "done" ? 1 : Math.min(1, m.day / HOLD);
+    const today = nyToday() === m.due;
+    const when = m.state === "done" ? `sold ${fdate(t.sold.date)} at $${(+t.sold.price).toFixed(2)}` : m.state === "due" ? `sell ${today ? "today" : "now"}, before the US close` : `sell ${fdate(m.due)}`;
+    const cal = `<svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round"><rect x="3.5" y="5" width="17" height="15.5" rx="2.5"/><path d="M3.5 10h17M8 3v4M16 3v4"/></svg>`;
+    return `<div class="rw tx ${m.state}" data-i="${i}">
+      <span class="rk">${String(rk).padStart(2, "0")}</span>
+      <span class="id"><span class="l1"><b>${esc(t.t)}</b>${sc_ != null ? `<em class="aib${sc_ >= 65 ? " s" : ""}">AI ${sc_}</em>` : ""}<span>${esc(c ? cname(c.issuer) : "")}</span></span>
+        <span class="l2">Bought ${fdate(t.date)} at $${(+t.price).toFixed(2)} · ${usd(t.amount)} · <i class="wh">${when}</i></span></span>
+      <span class="amt"><b class="${cls(m.pnl)}">${m.pnl != null ? sgn(m.pnl) : "–"}</b><small>${m.bench != null ? `Russell ${pct(m.bench)}` : "waiting"}</small></span>
+      <span class="gp"><span class="tr"><i style="width:${(fr * 100).toFixed(1)}%"></i></span><small>${m.state === "done" ? "Closed" : m.state === "due" ? "Day 21 · sell" : `Day ${Math.max(1, m.day)} of ${HOLD} · ${left} left`}</small></span>
+      <span class="num ${cls(m.net)}">${pct(m.net)}</span>
+      <span class="tac">${m.state === "due" ? `<button data-a="sell" class="pri">Sold</button>` : m.state === "open" ? `<button data-a="cal" class="ic" aria-label="Remind me" title="Add the sell day to my calendar">${cal}</button>` : ""}
         <button data-a="more" class="ic mo" aria-label="More">···</button>
-        <div class="mm" hidden>${m.state === "open" ? `<button data-a="sell">Sold early</button>` : ""}${m.state === "done" ? `<button data-a="unsell">Reopen</button>` : ""}<button data-a="del" class="del">Delete</button></div></div>
+        <div class="mm" hidden>${m.state === "open" ? `<button data-a="cal">Remind me</button><button data-a="sell">Sold early</button>` : ""}${m.state === "done" ? `<button data-a="unsell">Reopen</button>` : ""}<button data-a="del" class="del">Delete</button></div></span>
       <form class="sf" hidden><label>Sell price<input name="p" inputmode="decimal" required value="${m.exitP ?? ""}"></label><label>Date<input name="d" type="date" required value="${m.state === "due" ? m.due : nyToday()}"></label><button>Save</button></form>
     </div>`;
   };
+  const openPnl = live.some((r) => r.m.pnl != null) ? sum(live, "pnl") : null, openEx = wavg(live, "ex");
+  const sect = (h, sub, rs, k = "") => `<section class="blk2 ${k}"><header><h3>${h}</h3><span>${sub}</span><span class="ct">${rs.length}</span></header><div class="rows">${rs.map(row).join("")}</div></section>`;
+  const open_ = live.filter((r) => r.m.state === "open");
   $("#view").innerHTML = `<div class="page sig trd"><div class="sbar"><div class="sbi">
       <div class="sbl"><span class="sbt">Your trades</span></div>
       <div class="sbr"><div><span>Open</span><b>${live.length}</b></div><div class="${due.length ? "hot" : ""}"><span>To sell today</span><b>${due.length}</b></div>
         <div><span>Result, net</span><b class="${cls(totPnl)}">${all.length ? usd(totPnl) : "–"}</b></div><div><span>vs Russell 2000</span><b class="${cls(totEx)}">${pct(totEx)}</b></div></div></div></div>
     <div class="wrap">
-      <section class="blk2 add"><header><h3>Add a trade</h3><span>Bought something on Mexem? Add it here and Meridian tells you when to sell.</span></header>
-        <label class="drop"><span class="dic"><svg width="26" height="26" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="4" width="18" height="16" rx="3"/><circle cx="9" cy="10" r="1.8"/><path d="m21 16-5.2-5.2a1.5 1.5 0 0 0-2.1 0L5 19.5"/></svg></span>
-          <span class="dtx"><b>Import a Mexem screenshot</b><span>Screenshot the filled order in Mexem, then pick it here. The trade is read on this iPad, nothing is uploaded.</span></span>
+      <section class="hero tdh">${tDial(live, openPnl, openEx)}
+        <div class="rleg"><span><i class="u"></i>Up</span><span><i class="d"></i>Down</span><span><i class="k"></i>Clockwise from the buy day to day ${HOLD}: sell at the top</span></div></section>
+      <section class="tadd">
+        <label class="drop"><span class="dic"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="4" width="18" height="16" rx="3"/><circle cx="9" cy="10" r="1.8"/><path d="m21 16-5.2-5.2a1.5 1.5 0 0 0-2.1 0L5 19.5"/></svg></span>
+          <span class="dtx"><b>Add a trade</b><span>Pick a screenshot of the filled Mexem order. Read on this iPad, nothing is uploaded.</span></span>
           <span class="dgo">Choose photo</span><input type="file" accept="image/*" hidden></label>
         <div class="ocr" hidden></div>
         <details class="man"><summary>Or enter it by hand</summary>
@@ -1076,11 +1136,12 @@ async function vTrades() {
           <button>Add</button></form></details>
         <datalist id="tlist">${Object.values(S.co || {}).sort((a, b) => (b.top?.ai?.score ?? 0) - (a.top?.ai?.score ?? 0)).map((c) => `<option value="${esc(c.ticker)}">${esc(cname(c.issuer))}</option>`).join("")}</datalist>
       </section>
-      ${live.length ? `<section class="blk2"><header><h3>Open</h3><span>Each trade is held ${HOLD} trading days, the buy day being day 1.</span><span class="ct">${live.length}</span></header>${live.map(card).join("")}</section>`
-        : !done.length ? `<ol class="how"><li><b>1</b><div><h4>Screenshot</h4><p>In Mexem, open the filled order and take a screenshot.</p></div></li><li><b>2</b><div><h4>Import</h4><p>Tap Choose photo above. Meridian reads the ticker, date, price and amount.</p></div></li><li><b>3</b><div><h4>Sell on day ${HOLD}</h4><p>A countdown shows the days left. On the day, the trade turns green: sell it before the close.</p></div></li></ol>` : ""}
-      ${done.length ? `<section class="blk2"><header><h3>Closed</h3><span>Net of Mexem fees, against the Russell 2000 (IWM) over the same days.</span><span class="ct">${done.length}</span></header>${done.map(card).join("")}</section>` : ""}
+      ${due.length ? sect("Sell today", "Day 21 reached. Sell before the US close, 10 PM Zurich.", due, "pz tz") : ""}
+      ${open_.length ? sect("Open", `Held ${HOLD} trading days, the buy day being day 1.`, open_) : ""}
+      ${!live.length && !done.length ? `<div class="empty"><i></i>No trade yet. Add your first Mexem buy above and Meridian counts down to the sell day.</div>` : ""}
+      ${done.length ? `<div class="thr"><span>Closed · net of fees</span></div>${sect("Closed", "Against the Russell 2000 (IWM) over the same days.", done, "dz")}` : ""}
       <div class="bk"><span>Backup</span><button data-a="exp">Export</button><label>Import<input type="file" accept="application/json,.json" hidden></label></div>
-      <p class="note">Trades are saved on this iPad only. Prices are daily closes, refreshed each evening after the US close. "Remind me" adds the sell day to your calendar with an alert at the US open. Not financial advice.</p>
+      <p class="note">Saved on this iPad only. Prices are daily closes, refreshed after the US close. Not financial advice.</p>
     </div></div>`;
   const store = (fn) => { const a = tLoad(); fn(a); tSave(a); vTrades(); };
   bindImport();
@@ -1092,8 +1153,9 @@ async function vTrades() {
     if (!t || !(p > 0) || !(a > 0) || !d) return;
     store((x) => x.push({ t, date: d, price: p, amount: a, added: new Date().toISOString() }));
   };
-  $$(".tc").forEach((el) => {
+  $$(".tx").forEach((el) => {
     const i = +el.dataset.i, sf = $(".sf", el);
+    el.onclick = (e) => { if (e.target.closest("button,form,.mm,a,input,label")) return; if (S.co?.[T[i].t]) openCompany(T[i].t); };
     $$("[data-a]", el).forEach((b) => (b.onclick = () => {
       const a = b.dataset.a;
       if (a === "more") { const mm = $(".mm", el); mm.hidden = !mm.hidden; return; }
