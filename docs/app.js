@@ -614,7 +614,7 @@ function radar(rows) {
   const nd = nodes.sort((a, b) => top.has(a.r.c.ticker) - top.has(b.r.c.ticker)).map((n, i) => {
     const v = n.r.best.ai.score, t = v >= 65 ? "s" : v >= 55 ? "c" : "w", lab = top.has(n.r.c.ticker), right = Math.cos(n.a) >= -0.15;
     return `<g class="rn ${t}${lab ? " top" : ""}" data-co="${esc(n.r.c.ticker)}" transform="translate(${f1(n.x)} ${f1(n.y)})" style="--d:${(i * 18) % 900}ms">
-      <circle class="h" r="${f1(n.s + 9)}"/>${t === "s" ? `<circle class="ha" r="${f1(n.s + 4.5)}"/>` : ""}<circle class="o" r="${f1(n.s)}"/>${t === "s" ? `<circle class="co" r="${f1(Math.max(2.4, n.s * 0.42))}"/>` : ""}${lab && lbl.get(n).ld ? `<line class="ll" x1="${f1(lbl.get(n).ld[0])}" y1="${f1(lbl.get(n).ld[1])}" x2="${f1(lbl.get(n).ld[2])}" y2="${f1(lbl.get(n).ld[3])}"/>` : ""}${lab ? `<text x="${f1(lbl.get(n).x)}" y="${f1(lbl.get(n).y)}" text-anchor="${lbl.get(n).anchor}"><tspan class="tk">${esc(n.r.c.ticker)}</tspan> <tspan class="sv">${v}</tspan></text>` : ""}</g>`;
+      <circle class="h" r="${f1(n.s + 9)}"/>${t === "s" ? `<circle class="ha" r="${f1(n.s + 4.5)}"/>` : ""}<circle class="o" r="${f1(n.s)}"/>${t === "s" ? `<circle class="co" r="${f1(Math.max(2.4, n.s * 0.42))}"/>` : ""}${lab && lbl.get(n).ld ? `<line class="ll" x1="${f1(lbl.get(n).ld[0])}" y1="${f1(lbl.get(n).ld[1])}" x2="${f1(lbl.get(n).ld[2])}" y2="${f1(lbl.get(n).ld[3])}"/>` : ""}${lab && lbl.get(n).al ? `<rect class="lp" x="${f1(lbl.get(n).box[0])}" y="${f1(lbl.get(n).box[1])}" width="${f1(lbl.get(n).box[2])}" height="${f1(lbl.get(n).box[3])}" rx="6"/>` : ""}${lab ? `<text x="${f1(lbl.get(n).x)}" y="${f1(lbl.get(n).y)}" text-anchor="${lbl.get(n).anchor}"><tspan class="tk">${esc(n.r.c.ticker)}</tspan> <tspan class="sv">${v}</tspan></text>` : ""}</g>`;
   }).join("");
   return `<svg class="radar" viewBox="-40 -10 ${W + 80} ${H + 20}" role="img" aria-label="Signals radar">
     <defs><radialGradient id="core"><stop offset="0" stop-color="${EM}" stop-opacity=".32"/><stop offset="1" stop-color="${EM}" stop-opacity="0"/></radialGradient></defs>
@@ -630,7 +630,9 @@ function radarLabels(ns, all, cx, cy, R0, obst = []) {
   const ov = (a, b) => a[0] < b[2] && a[2] > b[0] && a[1] < b[3] && a[3] > b[1];
   const inCore = (b) => { const px = Math.max(b[0], Math.min(cx, b[2])), py = Math.max(b[1], Math.min(cy, b[3])); return Math.hypot(px - cx, py - cy) < R0 + 4; };
   ns.sort((a, b) => b.r.best.ai.score - a.r.best.ai.score).forEach((n) => {
-    const w = (n.r.c.ticker.length + 3) * 6.9 + 2, h = 14;
+    const al = n.r.best.ai.score >= 65, w = (n.r.c.ticker.length + 3) * 6.9 + 2 + (al ? 14 : 0), h = al ? 22 : 14;
+    // an alert sits inside the core: its label starts right at the core's edge, on the dot's side
+    const base = al ? Math.max(n.s + 5, R0 + 5 - Math.hypot(n.x - cx, n.y - cy)) : n.s + 5;
     const dots = all.filter((m) => m !== n).map((m) => [m.x - m.s - 2, m.y - m.s - 2, m.x + m.s + 2, m.y + m.s + 2]);
     const own = [n.x - n.s - 2, n.y - n.s - 2, n.x + n.s + 2, n.y + n.s + 2];
     const bad = (b) => b[0] < -36 || b[2] > 636 || b[1] < -6 || b[3] > 606 || inCore(b) || ov(b, own) || boxes.some((q) => ov(b, q)) || dots.some((q) => ov(b, q));
@@ -639,7 +641,7 @@ function radarLabels(ns, all, cx, cy, R0, obst = []) {
     let pick = null;
     for (const dist of [0, 8, 16, 26, 38, 52, 68, 86, 106, 130, 160]) {
       for (const da of dirs) {
-        const a = n.a + da, ca = Math.cos(a), sa = Math.sin(a), r = n.s + 5 + dist, px = n.x + ca * r, py = n.y + sa * r;
+        const a = n.a + da, ca = Math.cos(a), sa = Math.sin(a), r = base + dist, px = n.x + ca * r, py = n.y + sa * r;
         const x0 = ca > 0.35 ? px : ca < -0.35 ? px - w : px - w / 2, y0 = sa > 0.35 ? py : sa < -0.35 ? py - h : py - h / 2;
         const b = [x0, y0, x0 + w, y0 + h];
         if (!bad(b)) { pick = { b, dist }; break; }
@@ -649,11 +651,11 @@ function radarLabels(ns, all, cx, cy, R0, obst = []) {
     if (!pick) { const x0 = n.x + n.s + 5; pick = { b: [x0, n.y - 7, x0 + w, n.y + 7], dist: 0 }; }
     const b = pick.b; boxes.push(b);
     let ld = null;
-    if (pick.dist > 0) { // leader from the dot's edge to the nearest point of the label
+    if (pick.dist > 0 || al) { // leader from the dot's edge to the nearest point of the label
       const qx = Math.max(b[0], Math.min(n.x, b[2])), qy = Math.max(b[1], Math.min(n.y, b[3])), d = Math.hypot(qx - n.x, qy - n.y) || 1;
       ld = [((qx - n.x) / d) * (n.s + 2), ((qy - n.y) / d) * (n.s + 2), qx - n.x, qy - n.y];
     }
-    out.set(n, { x: b[0] - n.x + 1, y: b[1] - n.y + 11, anchor: "start", ld });
+    out.set(n, { x: b[0] - n.x + (al ? 8 : 1), y: b[1] - n.y + (al ? 15 : 11), anchor: "start", ld, al, box: [b[0] - n.x, b[1] - n.y, w, h] });
   });
   return out;
 }
