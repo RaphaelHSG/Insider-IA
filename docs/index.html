@@ -10,9 +10,9 @@
 <meta name="mobile-web-app-capable" content="yes">
 <meta name="apple-mobile-web-app-status-bar-style" content="black-translucent">
 <meta name="apple-mobile-web-app-title" content="Meridian">
-<link rel="apple-touch-icon" href="apple-touch-icon.png?v=45">
-<link rel="icon" type="image/png" href="icon-192.png?v=45">
-<link rel="manifest" href="manifest.json?v=45">
+<link rel="apple-touch-icon" href="apple-touch-icon.png?v=46">
+<link rel="icon" type="image/png" href="icon-192.png?v=46">
+<link rel="manifest" href="manifest.json?v=46">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Geist:wght@400;500;600&family=Geist+Mono:wght@400;500&display=swap">
@@ -826,6 +826,36 @@ button.gln:hover em{border-color:var(--tx2);color:var(--tx2)}
 .glb .rfl i{display:inline-block;width:0;height:11px;border-left:1px dashed rgba(236,241,239,.5);margin-right:6px;vertical-align:-1px}
 .rch .ln.bm{stroke-width:1.6;stroke-dasharray:6 5;opacity:.55}
 @media (max-width:1000px){.glr{grid-template-columns:minmax(132px,160px) minmax(90px,1fr) 58px 46px 104px;gap:10px}.glr>span:nth-child(4){display:block}.glr>span:nth-child(5){display:none}.gln>span{font-size:13.5px}.glv{font-size:14.5px}.glh>span:nth-child(2){font-size:9px}}
+
+/* Research v46: verdict, 5 tiles, one chart */
+.rv{margin:6px 0 18px;padding:18px 20px;border:1px solid var(--line);border-radius:16px;background:rgba(18,24,25,.6)}
+.rv h2{margin:0;font-size:24px;line-height:30px;font-weight:500;letter-spacing:-.01em}
+.rv p{margin:6px 0 0;font-size:14px;line-height:20px;color:var(--tx2)}
+.rv.go{border-color:rgba(0,200,150,.45);background:rgba(0,200,150,.06)}.rv.go h2{color:var(--em)}
+.rts{display:grid;grid-template-columns:repeat(5,minmax(0,1fr));gap:10px}
+.rt{position:relative;display:flex;flex-direction:column;gap:2px;min-height:150px;padding:14px 14px 12px;border:1px solid var(--line);border-radius:14px;background:rgba(18,24,25,.5);cursor:pointer;transition:border-color .15s,background .15s;-webkit-tap-highlight-color:transparent}
+.rt:active{transform:scale(.985)}
+.rt.sel{border-color:var(--c);background:color-mix(in srgb,var(--c) 7%,rgba(18,24,25,.5))}
+.rt1{display:flex;align-items:center;gap:8px;min-width:0}
+.rt1 i{flex:none;width:10px;height:10px;border-radius:50%;background:var(--c)}
+.rt1 b{font-weight:500;font-size:14px;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.rti{flex:none;margin-left:auto;width:24px;height:24px;border:1px solid var(--line2);border-radius:50%;background:transparent;color:var(--mut);font-family:var(--mono);font-size:11px;display:flex;align-items:center;justify-content:center}
+.rt2{margin-top:12px;display:flex;align-items:center;justify-content:space-between;gap:6px;flex-wrap:wrap}.rt2>span{font-size:30px;line-height:34px;font-weight:500;letter-spacing:-.02em}.rt2 .vd{height:22px;padding:0 8px;font-size:11px}
+.rt.off .rt2>span{color:var(--mut)}
+.rt3{font-size:12px;color:var(--mut)}
+.rt4{margin-top:auto;padding-top:10px;display:flex;align-items:center;justify-content:space-between;gap:8px;font-size:11.5px;color:var(--tx2)}
+.rt4 .vd{height:22px;padding:0 8px;font-size:11px}
+.rtp{flex:1;height:4px;border-radius:2px;background:var(--line)}.rtp span{display:block;height:100%;border-radius:2px;background:var(--c)}
+.rtop2{margin-top:26px}
+.rch-h{display:flex;align-items:baseline;justify-content:space-between;gap:12px;flex-wrap:wrap;margin-bottom:6px}
+.rch-h .rh3{display:flex;align-items:center;gap:9px;margin:0;font-size:18px;font-weight:500}
+.rch-h .rh3 i{width:11px;height:11px;border-radius:50%}.rch-h .rh3 span{color:var(--tx2);font-weight:400}
+.rch-h>span{font-size:11px;color:var(--mut)}
+.rch .ln.rk{stroke:#ECF1EF;stroke-width:1.8;stroke-dasharray:7 5;opacity:.7}.rch .rkd{fill:#ECF1EF;opacity:.8}
+.rch .el{font-family:var(--mono);font-size:15px;font-weight:600}.rch .rkt{fill:#ECF1EF}
+.rch .els{fill:var(--mut);font-size:11px}
+@media (max-width:1000px){.rts{grid-template-columns:repeat(3,minmax(0,1fr))}.rt{min-height:140px}.rt2>span{font-size:26px}}
+@media (max-width:600px){.rts{grid-template-columns:repeat(2,minmax(0,1fr))}}
 </style>
 </head>
 <body>
@@ -846,6 +876,6 @@ button.gln:hover em{border-color:var(--tx2);color:var(--tx2)}
   <main id="view"></main>
   </div>
 </div>
-<script src="app.js?v=45"></script>
+<script src="app.js?v=46"></script>
 </body>
 </html>

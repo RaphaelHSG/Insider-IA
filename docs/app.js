@@ -55,6 +55,7 @@ async function load() {
   $("#upd").textContent = upd ? "Updated " + upd.toLocaleTimeString("en-US", { hour: "numeric", minute: "2-digit" }) : "";
   search();
   render();
+  preload();
 }
 
 const VIEWS = [["map", "Map"], ["signals", "Signals"], ["trades", "Trades"], ["research", "Research"]];
@@ -725,8 +726,14 @@ function closeMethodCard(now) {
 }
 const RTHR = { fixed: "Score 65+", top10: "Top 10%", learned: "Learned cut-off" };
 const RS_K = "meridian.research.v1";
+const rsGet = () => (S.rsData ||= fetch(fresh("data/research.json"), { cache: "no-store" }).then((r) => (r.ok ? r.json() : null)).catch(() => null));
+// once the map is up, fetch what Research and Trades need, so the first tap on those tabs is instant
+function preload() {
+  const go = () => { rsGet(); getPx("IWM"); tLoad().forEach((t) => getPx(t.t)); };
+  "requestIdleCallback" in window ? requestIdleCallback(go, { timeout: 2500 }) : setTimeout(go, 1200);
+}
 async function vResearch() {
-  const R = (S.rsData ||= await fetch(fresh("data/research.json"), { cache: "no-store" }).then((r) => (r.ok ? r.json() : null)).catch(() => null));
+  const R = await rsGet();
   if (S.view !== "research") return;
   let st = { sample: null, thr: "fixed", hz: "net21" };
   try { st = { ...st, ...JSON.parse(localStorage.getItem(RS_K) || "{}") }; } catch {}
@@ -784,40 +791,53 @@ async function vResearch() {
   const gLo = Math.min(0, ...gv), gHi = Math.max(0.01, ...gv), gPad = (gHi - gLo) * 0.06, gA = gLo < 0 ? gLo - gPad : 0, gB = gHi + gPad;
   const bx = (v) => ((v - gA) / (gB - gA)) * 100, z0 = bx(0);
   const verdict = (c) => !c.n || c.n < 30 ? ["Waiting", "wait"] : c.sig ? ["Beats average", "go"] : c.edge < 0 ? ["Below average", "bad"] : ["Not proven", "mid"];
-  const glance = `<div class="gl">
-    <div class="glr glh"><span></span><span>Average per trade vs Russell 2000</span><span></span><span>Trades</span><span>Wins</span><span></span></div>
-    ${G.map((g) => { const [vl, vc2] = verdict(g.c), on = g.c.n > 0, m = g.c.mean, a = Math.min(bx(m ?? 0), z0), w = Math.abs(bx(m ?? 0) - z0);
-      return `<div class="glr${on ? "" : " off"}"><button class="gln" data-mi="${g.m.k}" aria-label="What is ${g.m.n}?"><i style="background:${g.m.c}"></i><span>${g.m.n}<small>${g.past ? "past buys" : "live"}</small></span><em aria-hidden="true">i</em></button>
-        <span class="glb"><span class="ax" style="left:${z0.toFixed(1)}%"></span>${ref.mean != null ? `<span class="rf" style="left:${bx(ref.mean).toFixed(1)}%"></span>` : ""}
-          ${on ? `<span class="bar${m < 0 ? " neg" : ""}" style="left:${a.toFixed(1)}%;width:${Math.max(w, 0.6).toFixed(1)}%;background:${g.m.c}"></span>`
-            : `<span class="wt" style="left:calc(${Math.max(z0, ref.mean != null ? bx(ref.mean) : 0).toFixed(1)}% + 8px)">${g.c.signals ? `${g.c.signals} pending` : "No trade yet"}</span>`}</span>
-        <span class="glv mono ${on ? cls(m) : "mut"}">${on ? pp(m) : "–"}</span>
-        <span class="mono">${g.c.n || 0}</span><span class="mono">${g.c.hit != null ? Math.round(g.c.hit * 100) + "%" : "–"}</span><span><em class="vd ${vc2}">${vl}</em></span></div>`; }).join("")}
-    ${ref.mean != null ? `<div class="glr glf"><span></span><span class="glb"><span class="rfl" style="left:${Math.min(bx(ref.mean), 70).toFixed(1)}%"><i></i>Every insider buy ${pp(ref.mean)}</span></span><span></span><span></span><span></span><span></span></div>` : ""}</div>`;
+  // pending signals: when the first 21-day result of each method arrives
+  const firstDue = (k) => { const ds = (R.live_rows || []).filter((r) => r.sig[k] && r.net21 == null).map((r) => r.d).sort(); return ds.length ? sellDay(nextTD(addD(ds[0], 1))) : null; };
+  const aiK = ["ai1", "ai3", "both"], aiDone = G.filter((g) => aiK.includes(g.m.k) && g.c.n >= 30);
+  const aiDue = aiK.map(firstDue).filter(Boolean).sort()[0];
+  const best = G.filter((g) => g.c.n >= 30 && g.c.sig).sort((a, b) => b.c.mean - a.c.mean)[0];
+  const aiBest = aiDone.filter((g) => g.c.sig).sort((a, b) => b.c.mean - a.c.mean)[0];
+  let vH, vS, vC = "";
+  if (aiBest) { vH = `Yes. ${aiBest.m.n} beats the market.`; vS = `${pp(aiBest.c.mean)} per trade vs the Russell 2000, over ${aiBest.c.n} trades.`; vC = "go"; }
+  else if (aiDone.length) { vH = "Not yet. No agent beats the market for now."; vS = best ? `${best.m.n} does best: ${pp(best.c.mean)} per trade.` : ""; vC = "mid"; }
+  else { vH = "Too early. The agents need 30 results each."; vS = aiDue ? `First result ${fdate(aiDue)}. Meanwhile, the methods without AI show what is possible.` : "The first results arrive 21 trading days after each signal."; vC = "wait"; }
+  // ---- one chart: the picked method against the same money in the Russell 2000, same days
+  const pick = G.find((g) => g.m.k === S.rsSel) || G.filter((g) => g.curve.length > 1).sort((a, b) => b.curve[b.curve.length - 1][1] - a.curve[a.curve.length - 1][1])[0] || G[2];
+  S.rsSel = pick.m.k;
+  const tiles = G.map((g) => { const [vl, vc2] = verdict(g.c), on = g.c.n > 0, due = firstDue(g.m.k), sel = S.rsSel === g.m.k;
+    return `<div class="rt${on ? "" : " off"}${sel ? " sel" : ""}" data-sel="${g.m.k}" role="button" tabindex="0" style="--c:${g.m.c}">
+      <div class="rt1"><i></i><b>${g.m.n}</b><button class="rti" data-mi="${g.m.k}" aria-label="What is ${g.m.n}?">i</button></div>
+      <div class="rt2"><span class="mono ${on ? cls(g.c.mean) : ""}">${on ? pp(g.c.mean) : "–"}</span>${g.c.n >= 30 ? `<em class="vd ${vc2}">${vl}</em>` : ""}</div>
+      <div class="rt3">${on ? "per trade vs Russell 2000" : g.c.signals ? `${g.c.signals} trade${g.c.signals > 1 ? "s" : ""} running` : "No signal yet"}</div>
+      ${g.c.n >= 30 ? `<div class="rt4"><span class="mono">${g.c.n.toLocaleString("en-US")} trades · ${Math.round(g.c.hit * 100)}% won</span></div>`
+        : `<div class="rt4"><span class="rtp"><span style="width:${Math.min(100, ((g.c.n || 0) / 30) * 100).toFixed(0)}%"></span></span><span class="mono">${g.c.n || 0}/30${due && !on ? ` · ${fdate(due)}` : ""}</span></div>`}
+    </div>`; }).join("");
 
-  // ---- over time: dollars ahead of the Russell 2000 with $1,000 per trade
   let chart = "";
-  const lines = G.filter((g) => g.curve.length > 1);
-  if (lines.length) {
-    const W = 1000, H = 330, L = 76, Rr = 12, T = 14, B = 28, ds = lines.flatMap((g) => g.curve.map((q) => q[0])).concat(live.span ? [live.span[1]] : []);
-    const d0 = ds.reduce((a, b) => (a < b ? a : b)), d1 = ds.reduce((a, b) => (a > b ? a : b));
-    const t = (d) => new Date(d + "T12:00:00Z").getTime(), T0 = t(d0), T1 = Math.max(t(d1), T0 + 864e5);
-    const ys = lines.flatMap((g) => g.curve.concat(g.bench || []).map((q) => q[1])), lo0 = Math.min(0, ...ys), hi0 = Math.max(0, ...ys);
-    const span = Math.max(hi0 - lo0, 100), stepv = [50, 100, 250, 500, 1000, 2500, 5000, 10000, 25000, 50000, 100000].find((v) => span / v <= 5) || 250000;
+  if (pick.curve.length > 1) {
+    const cv = pick.curve, bm = pick.bench || cv.map((q) => [q[0], 0]);
+    const W = 1000, H = 300, L = 76, Rr = 150, T = 16, B = 28;
+    const t = (d) => new Date(d + "T12:00:00Z").getTime(), T0 = t(cv[0][0]), T1 = Math.max(t(cv[cv.length - 1][0]), T0 + 864e5);
+    const ys = cv.concat(bm).map((q) => q[1]), lo0 = Math.min(0, ...ys), hi0 = Math.max(0, ...ys);
+    const span = Math.max(hi0 - lo0, 100), stepv = [50, 100, 250, 500, 1000, 2500, 5000, 10000, 25000, 50000, 100000].find((v) => span / v <= 4) || 250000;
     const y0 = Math.floor(lo0 / stepv) * stepv, y1 = Math.ceil(hi0 / stepv) * stepv || stepv;
     const px = (d) => L + ((t(d) - T0) / (T1 - T0)) * (W - L - Rr), py = (v) => T + (1 - (v - y0) / (y1 - y0)) * (H - T - B);
     const path = (pts) => `M${px(pts[0][0]).toFixed(1)} ${py(0).toFixed(1)}` + pts.map((q) => `L${px(q[0]).toFixed(1)} ${py(q[1]).toFixed(1)}`).join("");
     const grid = []; for (let v = y0; v <= y1 + 1e-9; v += stepv) grid.push(v);
-    const yrs = []; for (let y = +d0.slice(0, 4) + 1; y <= +d1.slice(0, 4); y++) yrs.push(y);
-    const lx = live.span ? px(live.span[0]) : null;
-    chart = `<svg class="rch" viewBox="0 0 ${W} ${H}" role="img" aria-label="Each method against the Russell 2000 over time">
+    const yrs = []; for (let y = +cv[0][0].slice(0, 4) + 1; y <= +cv[cv.length - 1][0].slice(0, 4); y++) yrs.push(y);
+    const a = cv[cv.length - 1], b = bm[bm.length - 1];
+    let ya = py(a[1]), yb = py(b[1]); if (Math.abs(ya - yb) < 34) { const m = (ya + yb) / 2, s2 = ya <= yb ? -1 : 1; ya = m + s2 * 17; yb = m - s2 * 17; }
+    const xe = px(a[0]);
+    chart = `<svg class="rch" viewBox="0 0 ${W} ${H}" role="img" aria-label="${pick.m.n} against the Russell 2000">
       ${grid.map((v) => `<line x1="${L}" x2="${W - Rr}" y1="${py(v).toFixed(1)}" y2="${py(v).toFixed(1)}" class="${v === 0 ? "z" : "g"}"/><text x="${L - 10}" y="${(py(v) + 4).toFixed(1)}" text-anchor="end">${v === 0 ? "$0" : usd0(v)}</text>`).join("")}
       ${yrs.map((y) => `<text x="${px(y + "-01-01").toFixed(1)}" y="${H - 6}" text-anchor="middle">${y}</text>`).join("")}
-      ${lines.some((g) => g.bench) ? "" : `<line x1="${L}" x2="${W - Rr}" y1="${py(0).toFixed(1)}" y2="${py(0).toFixed(1)}" class="r2k"/>`}
-      ${lx != null && lx < W - Rr - 4 ? `<rect x="${lx.toFixed(1)}" y="${T}" width="${(W - Rr - lx).toFixed(1)}" height="${H - T - B}" class="lv"/><text class="lvt" x="${Math.min(lx + 6, W - Rr - 40).toFixed(1)}" y="${T + 14}">LIVE</text>` : ""}
-      ${lines.filter((g) => g.bench).map((g) => `<path d="${path(g.bench)}" stroke="${g.m.c}" class="ln bm"/>`).join("")}
-      ${lines.map((g) => `<path d="${path(g.curve)}" stroke="${g.m.c}" class="ln${g.m.k === "ai3" ? " main" : ""}"/><circle cx="${px(g.curve[g.curve.length - 1][0]).toFixed(1)}" cy="${py(g.curve[g.curve.length - 1][1]).toFixed(1)}" r="4" fill="${g.m.c}"/>`).join("")}</svg>
-      <div class="rlg2"><span class="r2"><i></i>${lines.some((g) => g.bench) ? "Same $1,000 in the Russell 2000, same days" : "Russell 2000"}</span>${G.map((g) => `<span class="${g.curve.length > 1 ? "" : "off"}"><i style="background:${g.m.c}"></i>${g.m.n}${g.curve.length > 1 ? ` <b class="mono ${cls(g.curve[g.curve.length - 1][1])}">${usd0(g.curve[g.curve.length - 1][1])}</b>` : ""}</span>`).join("")}</div>`;
+      ${pick.bench ? `<path d="${path(bm)}" class="ln rk"/><circle cx="${px(b[0]).toFixed(1)}" cy="${py(b[1]).toFixed(1)}" r="3.5" class="rkd"/>` : ""}
+      <path d="${path(cv)}" stroke="${pick.m.c}" class="ln main"/><circle cx="${xe.toFixed(1)}" cy="${py(a[1]).toFixed(1)}" r="5" fill="${pick.m.c}"/>
+      <text class="el" x="${(xe + 12).toFixed(1)}" y="${(ya - 2).toFixed(1)}" fill="${pick.m.c}">${usd0(a[1])}</text><text class="els" x="${(xe + 12).toFixed(1)}" y="${(ya + 13).toFixed(1)}">${esc(pick.m.n)}</text>
+      ${pick.bench ? `<text class="el rkt" x="${(xe + 12).toFixed(1)}" y="${(yb - 2).toFixed(1)}">${usd0(b[1])}</text><text class="els" x="${(xe + 12).toFixed(1)}" y="${(yb + 13).toFixed(1)}">Russell 2000</text>` : ""}</svg>`;
+  } else {
+    const due = firstDue(pick.m.k);
+    chart = `<div class="rch-empty"><b>${pick.m.n}: no result yet</b><span>${pick.c.signals ? `${pick.c.signals} trade${pick.c.signals > 1 ? "s" : ""} running.${due ? ` The first one ends ${fdate(due)}.` : ""}` : "No signal yet."} The line appears with the first result.</span></div>`;
   }
 
   // ---- calibration: mean result by score band, per method
@@ -839,8 +859,9 @@ async function vResearch() {
       <div class="sbr"><div><span>Past buys</span><b>${(bf.events || 0).toLocaleString("en-US")}</b></div><div><span>Live buys</span><b>${live.net21.n_all}</b></div>
         <div class="${liveKnown >= 30 ? "hot" : ""}"><span>Live results</span><b>${liveKnown}</b></div></div></div></div>
     <div class="wrap">
-      <section class="rtop"><h2 class="rh2">5 methods vs the Russell 2000</h2><p class="rsub2 mono">Score 65+ · held 21 days · after costs</p>${glance}</section>
-      ${chart ? `<section class="rtop2"><h3 class="rh3">$1,000 on every trade</h3>${chart}</section>` : ""}
+      <section class="rv ${vC}"><h2>${vH}</h2>${vS ? `<p>${vS}</p>` : ""}</section>
+      <div class="rts">${tiles}</div>
+      <section class="rtop2"><div class="rch-h"><h3 class="rh3"><i style="background:${pick.m.c}"></i>${pick.m.n} <span>vs the Russell 2000</span></h3><span class="mono">$1,000 per trade · 21 days · after costs</span></div>${chart}</section>
       <details class="rdx"><summary><span>Details</span></summary>
         <div class="rctl"><div class="seg">${btn("sample", "live", "Live")}${btn("sample", "history", "Past buys")}</div><div class="seg">${Object.entries(RTHR).map(([k, l]) => btn("thr", k, l)).join("")}</div><div class="seg">${btn("hz", "net21", "21 days")}${btn("hz", "net5", "5 days")}</div></div>
         <p class="rvd2 ${vc}"><b>${vh}</b> <span>${vt}</span></p>
@@ -862,7 +883,9 @@ async function vResearch() {
       </details>
       <p class="note">Updated ${new Date(R.updated).toLocaleString("en-US", { month: "short", day: "numeric", hour: "numeric", minute: "2-digit" })}. Research only, not financial advice.</p>
     </div></div>`;
-  $$("[data-mi]").forEach((b) => (b.onclick = () => methodCard(b.dataset.mi)));
+  $$("[data-mi]").forEach((b) => (b.onclick = (e) => { e.stopPropagation(); methodCard(b.dataset.mi); }));
+  $$("[data-sel]").forEach((el) => { const go = () => { if (S.rsSel === el.dataset.sel) return; S.rsSel = el.dataset.sel; const y = $(".page")?.scrollTop; vResearch().then(() => { const pg = $(".page"); if (pg && y != null) pg.scrollTop = y; }); };
+    el.onclick = go; el.onkeydown = (e) => { if (e.key === "Enter" || e.key === " ") { e.preventDefault(); go(); } }; });
   { const dx = $(".rdx"); if (dx) { if (S.rsOpen) dx.open = true; dx.ontoggle = () => (S.rsOpen = dx.open); } }
   $$(".rctl [data-g]").forEach((b) => (b.onclick = () => { st[b.dataset.g] = b.dataset.v; try { localStorage.setItem(RS_K, JSON.stringify(st)); } catch {} const y = $(".page")?.scrollTop; vResearch().then(() => { const pg = $(".page"); if (pg && y != null) pg.scrollTop = y; }); }));
   const sa = $(".rsa"); if (sa) sa.onclick = () => { S.rsAll = true; const y = $(".page").scrollTop; vResearch().then(() => ($(".page").scrollTop = y)); };
