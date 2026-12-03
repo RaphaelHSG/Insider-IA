@@ -801,9 +801,9 @@ async function vResearch() {
   const aiBest = aiDone.filter((g) => g.c.sig).sort((a, b) => b.c.mean - a.c.mean)[0];
   const aiN = Math.max(0, ...G.filter((g) => aiK.includes(g.m.k)).map((g) => g.c.n || 0));
   let vH, vS, vC = "", vE;
-  if (aiBest) { vE = "Verdict"; vH = `Yes. ${aiBest.m.n} beats the market.`; vS = `${pp(aiBest.c.mean)} per trade against the Russell 2000, over ${aiBest.c.n} trades.`; vC = "go"; }
-  else if (aiDone.length) { vE = "Verdict"; vH = "Not yet. No agent beats the market."; vS = best ? `Best so far: ${best.m.n}, ${pp(best.c.mean)} per trade.` : ""; vC = "mid"; }
-  else { vE = "Live test in progress"; vH = "Too early to judge the AI."; vS = `Each agent needs 30 finished trades. ${aiDue ? `The first one closes on ${fdate(aiDue)}.` : "The first ones close 21 trading days after a signal."}`; vC = "wait"; }
+  if (aiBest) { vE = "Verdict"; vH = `Yes. ${aiBest.m.n} beats the market.`; vS = ""; vC = "go"; }
+  else if (aiDone.length) { vE = "Verdict"; vH = "Not yet. No agent beats the market."; vS = ""; vC = "mid"; }
+  else { vE = "Live test in progress"; vH = "Too early to judge the AI."; vS = aiDue ? `First result ${fdate(aiDue)}.` : ""; vC = "wait"; }
 
   // ---- picked method (tap a column to change it)
   const pick = G.find((g) => g.m.k === S.rsSel) || G.filter((g) => g.curve.length > 1).sort((a, b) => b.curve[b.curve.length - 1][1] - a.curve[a.curve.length - 1][1])[0] || G[3];
@@ -823,11 +823,9 @@ async function vResearch() {
     const badge = !done ? "" : g.c.sig ? `<span class="bdg go">✓ Beats average</span>` : g.c.edge < 0 ? `<span class="bdg bad">Below average</span>` : `<span class="bdg">Not proven</span>`;
     return `<div class="lb${on ? "" : " off"}${sel ? " sel" : ""}" data-sel="${g.m.k}" role="button" tabindex="0" aria-pressed="${sel}" style="--c:${g.m.c}">
       <div class="lb1"><i></i><span>${g.m.n}</span><button class="rti" data-mi="${g.m.k}" aria-label="What is ${g.m.n}?">i</button></div>
-      <div class="lb0">${g.past ? "Past buys, no AI" : "Live, AI"}</div>
-      ${done || on ? `<div class="lb2 mono ${cls(g.c.mean)}">${pp(g.c.mean)}</div><div class="lb3">per trade vs Russell 2000</div>${spark(g)}
+      ${done || on ? `<div class="lb2 mono ${cls(g.c.mean)}">${pp(g.c.mean)}</div><div class="lb3">per trade</div>${spark(g)}
         <div class="lb4"><span class="mono">${g.c.n.toLocaleString("en-US")} trades · ${Math.round((g.c.hit || 0) * 100)}% won</span>${badge}</div>`
-      : `<div class="lbw">${ring(g.c.n || 0)}<div><b class="mono">${g.c.n || 0}<small>/30</small></b><span>${g.c.signals ? `${g.c.signals} trade${g.c.signals > 1 ? "s" : ""} open` : "No signal yet"}</span></div></div>
-        <div class="lb4"><span>${due ? `First result ${fdate(due)}` : "Waiting for a signal"}</span></div>`}
+      : `<div class="lbw">${ring(g.c.n || 0)}<div><b class="mono">${g.c.n || 0}<small>/30</small></b>${due ? `<span>${fdate(due)}</span>` : ""}</div></div>`}
     </div>`; }).join("");
 
   // ---- the chart: picked method against the same $1,000 put in the Russell 2000 on the same days
@@ -859,15 +857,15 @@ async function vResearch() {
     const per = (v) => (g0) => (g0.c.n ? v / g0.c.n : null);
     const pa = per(a[1])(pick), pb = pick.bench ? per(b[1])(pick) : null;
     kpis = `<div class="kp">
-      <div><span>Profit</span><b class="mono ${cls(a[1])}">${usd0(a[1])}</b><small>${pick.c.n.toLocaleString("en-US")} trades of $1,000</small></div>
-      <div><span>Russell 2000, same days</span><b class="mono">${pick.bench ? usd0(b[1]) : "–"}</b><small>the same money in the index</small></div>
-      <div><span>Per trade</span><b class="mono">${pa != null ? usd0(pa) : "–"}<em> vs ${pb != null ? usd0(pb) : "–"}</em></b><small>method vs index, on $1,000</small></div>
-      <div><span>Trades won</span><b class="mono">${pick.c.hit != null ? Math.round(pick.c.hit * 100) + "%" : "–"}</b><small>beat the index over 21 days</small></div></div>`;
+      <div><span>Profit</span><b class="mono ${cls(a[1])}">${usd0(a[1])}</b></div>
+      <div><span>Russell 2000</span><b class="mono">${pick.bench ? usd0(b[1]) : "–"}</b></div>
+      <div><span>Per trade</span><b class="mono">${pa != null ? usd0(pa) : "–"}<em> vs ${pb != null ? usd0(pb) : "–"}</em></b></div>
+      <div><span>Won</span><b class="mono">${pick.c.hit != null ? Math.round(pick.c.hit * 100) + "%" : "–"}</b></div></div>`;
     S.rsChart = { cv, bm, px, py, W, H, L, Rr, T, B, hasB: !!pick.bench, c: pick.m.c, n: pick.m.n };
   } else {
     const due = firstDue(pick.m.k);
     S.rsChart = null;
-    chart = `<div class="cw ce"><div>${ring(pick.c.n || 0)}<b>${pick.m.n} has no finished trade yet</b><span>${pick.c.signals ? `${pick.c.signals} trade${pick.c.signals > 1 ? "s" : ""} open.${due ? ` The first one closes on ${fdate(due)}, and its line starts here.` : ""}` : "No signal yet. Its line starts with the first finished trade."}</span></div></div>`;
+    chart = `<div class="cw ce"><div>${ring(pick.c.n || 0)}<b>No result yet</b>${due ? `<span>First result ${fdate(due)}</span>` : ""}</div></div>`;
   }
 
   // ---- calibration: mean result by score band, per method
@@ -889,11 +887,11 @@ async function vResearch() {
       <div class="sbr"><div><span>Past buys</span><b>${(bf.events || 0).toLocaleString("en-US")}</b></div><div><span>Live buys</span><b>${live.net21.n_all}</b></div>
         <div class="${liveKnown >= 30 ? "hot" : ""}"><span>Live results</span><b>${liveKnown}</b></div></div></div></div>
     <div class="wrap">
-      <section class="hv ${vC}"><span class="ey mono">${vE}</span><h2>${vH}</h2>${vS ? `<p>${vS}</p>` : ""}</section>
+      <section class="hv ${vC}"><h2>${vH}</h2>${vS ? `<p>${vS}</p>` : ""}</section>
       <div class="lbs">${tiles}</div>
       <section class="pc" style="--c:${pick.m.c}">
-        <div class="pch"><div><span class="ey mono">$1,000 on every trade · held 21 days · after costs</span><h3>${pick.m.n} <span>vs the Russell 2000</span></h3></div>
-          <div class="pcl"><span><i class="k1"></i>${pick.m.n}</span><span><i class="k2"></i>Russell 2000, same days</span></div></div>
+        <div class="pch"><div><h3>${pick.m.n} <span>vs the Russell 2000</span></h3></div>
+          <div class="pcl"><span><i class="k1"></i>${pick.m.n}</span><span><i class="k2"></i>Russell 2000</span></div></div>
         ${chart}${kpis}</section>
       <details class="rdx"><summary><span>Details</span></summary>
         <div class="rctl"><div class="seg">${btn("sample", "live", "Live")}${btn("sample", "history", "Past buys")}</div><div class="seg">${Object.entries(RTHR).map(([k, l]) => btn("thr", k, l)).join("")}</div><div class="seg">${btn("hz", "net21", "21 days")}${btn("hz", "net5", "5 days")}</div></div>
