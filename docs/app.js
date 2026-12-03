@@ -21,8 +21,13 @@ const DIL = { faible: "low", moyen: "medium", eleve: "high", inconnu: "unknown" 
 const bbOf = (t) => (S.bb?.[t]?.found ? S.bb[t] : null);
 const BBTAG = '<em class="bbg" title="Share buyback announced in the past year">Buyback</em>';
 // when the signal appeared: the first filing of the current wave of buys (filings at most 30 days apart)
-const firstSeen = (c) => { const ds = [...new Set(c.events.map((e) => e.filing_date))].sort().reverse(); let f = ds[0]; for (const d of ds.slice(1)) { if ((new Date(f) - new Date(d)) / 864e5 > 30) break; f = d; } return f; };
-const daysAgo = (d) => Math.max(0, Math.round((new Date(new Date().toISOString().slice(0, 10)) - new Date(d)) / 864e5));
+const localDay = (t) => new Date(t).toLocaleDateString("en-CA");
+const seenDay = (e) => (e.collected_at || e.scored_at ? localDay(e.collected_at || e.scored_at) : e.filing_date);
+// the current wave of buys (gaps of 30 days or less between filings)
+const wave = (c) => { const ds = [...new Set(c.events.map((e) => e.filing_date))].sort().reverse(); let f = ds[0]; for (const d of ds.slice(1)) { if ((new Date(f) - new Date(d)) / 864e5 > 30) break; f = d; } return c.events.filter((e) => e.filing_date >= f); };
+const firstFiled = (c) => wave(c).map((e) => e.filing_date).sort()[0];
+const firstSeen = (c) => { const w = wave(c), d = w.map(seenDay).sort()[0]; return d < firstFiled(c) ? firstFiled(c) : d; };
+const daysAgo = (d) => Math.max(0, Math.round((new Date(localDay(Date.now())) - new Date(d)) / 864e5));
 const ago = (d) => { const n = daysAgo(d); return n === 0 ? "today" : n === 1 ? "yesterday" : n < 14 ? `${n} days ago` : `${Math.round(n / 7)} weeks ago`; };
 const NEWTAG = '<em class="nwg">New</em>';
 const sc = (e) => `<div class="sc ${tier(e)}">${e && e.ai ? e.ai.score : "–"}</div>`;
@@ -437,7 +442,7 @@ function openNet(t) {
     <div class="hub2"><div class="node2">${ring}<span class="${v >= 65 ? "s" : ""}">${v ?? "–"}</span></div>
       <div class="hid"><b>${esc(c.ticker)}</b>${daysAgo(firstSeen(c)) <= 2 ? NEWTAG : ""}${bbOf(t) ? BBTAG : ""}<h3>${esc(cname(c.issuer))}</h3><p>${esc(c.sector)}${h ? " · " + esc(h.city || "") + (h.state ? ", " + esc(h.state) : "") : ""}</p></div></div>
     <div class="st2${v >= 65 ? " s" : ""}">${status}</div>
-    <div class="age2"><div><span>Appeared</span><b>${fdate(f0)}</b></div><div class="${nd <= 2 ? "nw" : ""}"><span>Since</span><b>${nd === 0 ? "Today" : nd === 1 ? "1 day" : nd < 14 ? nd + " days" : Math.round(nd / 7) + " weeks"}</b></div></div>
+    <div class="age2"><div><span>Appeared</span><b>${fdate(f0)}</b>${firstFiled(c) !== f0 ? `<small>Filed ${fdate(firstFiled(c))}</small>` : ""}</div><div class="${nd <= 2 ? "nw" : ""}"><span>Since</span><b>${nd === 0 ? "Today" : nd === 1 ? "1 day" : nd < 14 ? nd + " days" : Math.round(nd / 7) + " weeks"}</b></div></div>
     <div class="spine">${pts.map(([l, b, k], i) => `<section class="kp2 ${k}" style="--i:${i}"><h4>${l}</h4>${b}</section>`).join("")}</div>
     <div class="ft2"><div class="acts"><button class="btn2" data-chart="${esc(t)}"><svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"><path d="M7 4v16M17 6v12M12 9v6"/><rect x="5" y="8" width="4" height="7" rx="1"/><rect x="15" y="9" width="4" height="5" rx="1"/></svg>Chart</button>${c.last.url ? `<a class="btn2" href="${esc(c.last.url)}" target="_blank" rel="noopener">SEC ↗</a>` : ""}</div>
       ${idx >= 0 ? `<div class="nav"><button data-step="-1" aria-label="Previous">‹</button><span>${idx + 1} / ${list.length}</span><button data-step="1" aria-label="Next">›</button></div>` : ""}</div>`;
@@ -545,7 +550,7 @@ function openCompany(t, inMap) {
   const status = a?.gate?.length ? `AI ${a.score_raw}, held back: ${a.gate.join(", ")}` : v == null ? "Not scored yet" : v >= 65 ? "Passes the criteria" : v >= 55 ? `Close: ${65 - v} point${65 - v > 1 ? "s" : ""} short of 65` : "Below the criteria";
   panel(`<h2><span class="mono">${esc(c.ticker)}</span> · ${esc(cname(c.issuer))}</h2><p>${esc(c.sector)}${h ? " · " + esc(h.city || "") + (h.state ? ", " + esc(h.state) : "") : ""}</p>`, `
     <div class="score">${sc(e)}<div><b>${status}</b><span>${a ? esc(TYPES[a.type_achat] || a.type_achat) + " · dilution risk " + esc(DIL[a.risque_dilution] || a.risque_dilution) : ""}</span></div></div>
-    ${(() => { const f0 = firstSeen(c), nd = daysAgo(f0); return `<div class="age2"><div><span>Appeared</span><b>${fdate(f0)}</b></div><div class="${nd <= 2 ? "nw" : ""}"><span>Since</span><b>${nd === 0 ? "Today" : nd === 1 ? "1 day" : nd < 14 ? nd + " days" : Math.round(nd / 7) + " weeks"}</b></div></div>`; })()}
+    ${(() => { const f0 = firstSeen(c), nd = daysAgo(f0); return `<div class="age2"><div><span>Appeared</span><b>${fdate(f0)}</b>${firstFiled(c) !== f0 ? `<small>Filed ${fdate(firstFiled(c))}</small>` : ""}</div><div class="${nd <= 2 ? "nw" : ""}"><span>Since</span><b>${nd === 0 ? "Today" : nd === 1 ? "1 day" : nd < 14 ? nd + " days" : Math.round(nd / 7) + " weeks"}</b></div></div>`; })()}
     <div class="acts2">${v >= 65 ? `<span class="tslot big" data-ts="${esc(t)}"></span>` : ""}<button class="btn2 big" data-chart="${esc(t)}"><svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"><path d="M7 4v16M17 6v12M12 9v6"/><rect x="5" y="8" width="4" height="7" rx="1"/><rect x="15" y="9" width="4" height="5" rx="1"/></svg>Open the chart</button>${c.last.url ? `<a class="btn2" href="${esc(c.last.url)}" target="_blank" rel="noopener">Filings on SEC ↗</a>` : ""}</div>
     ${a ? `<div class="blk"><h4>Why</h4><p>${esc(a.these)}</p></div>
       ${a.signaux_positifs?.length ? `<div class="blk"><h4>For</h4><ul>${li(a.signaux_positifs)}</ul></div>` : ""}
@@ -1007,10 +1012,10 @@ async function entry(t) {
   const last = lastRow ? lastRow[4] : e.avg_price, lastD = lastRow ? lastRow[0] : null;
   const ins = c.events.filter((x) => x.avg_price && x.filing_date >= addD(nyToday(), -30));
   const insP = ins.length ? ins.reduce((s_, x) => s_ + x.avg_price * (x.value || 1), 0) / ins.reduce((s_, x) => s_ + (x.value || 1), 0) : e.avg_price;
-  const move = insP && last ? last / insP - 1 : null, age = daysAgo(firstSeen(c));
+  const move = insP && last ? last / insP - 1 : null, age = daysAgo(firstFiled(c));
   const checks = [
     { ok: a?.score >= 65, l: "AI score", v: `${a?.score ?? "–"} / 100`, n: "65 or more", why: "Below 65" },
-    { ok: age <= 2, l: "Signal age", v: age === 0 ? "Today" : age === 1 ? "1 day" : age + " days", n: "2 days at most", why: `Signal ${age} days old` },
+    { ok: age <= 2, l: "Filed with the SEC", v: age === 0 ? "Today" : age === 1 ? "1 day ago" : age + " days ago", n: "2 days at most", why: `Filed ${age} days ago` },
     { ok: move == null || move <= 0.10, l: "Since the insider bought", v: move == null ? "–" : pct(move), n: "not up more than 10%", why: `Up ${pct(move, 0).replace("+", "")} since the insider` },
   ];
   return { c, e, a, last, lastD, move, age, checks, go: checks.every((x) => x.ok) };
@@ -1030,7 +1035,7 @@ async function openTrade(t) {
   const last = lastRow ? lastRow[4] : e.avg_price, lastD = lastRow ? lastRow[0] : null;
   const ins = c.events.filter((x) => x.avg_price && x.filing_date >= addD(nyToday(), -30));
   const insP = ins.length ? ins.reduce((s_, x) => s_ + x.avg_price * (x.value || 1), 0) / ins.reduce((s_, x) => s_ + (x.value || 1), 0) : e.avg_price;
-  const move = insP && last ? last / insP - 1 : null, age = daysAgo(firstSeen(c));
+  const move = insP && last ? last / insP - 1 : null, age = daysAgo(firstFiled(c));
   const dp = last < 1 ? 4 : 2, lim = Math.ceil(last * 1.01 * 10 ** dp) / 10 ** dp;
   let amt = 2000; try { amt = +localStorage.getItem(SZ) || 2000; } catch {}
   const W = buyWindow(), sell = sellDay(W.d);

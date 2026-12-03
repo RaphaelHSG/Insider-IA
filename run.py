@@ -54,7 +54,7 @@ def add_cluster_fields(ev, hist):
     ev["value_30d_all_insiders"] = round(sum(h["value"] for h in same))
 
 
-def notify(topic, ev):
+def notify(topic, ev, reminder=False):
     import requests
     a = ev["ai"]
     who = ev["owners"][0]["name"] if ev["owners"] else ""
@@ -62,15 +62,16 @@ def notify(topic, ev):
             + (f" · {ev['n_insiders_30d']} insiders in 30 days" if ev.get("n_insiders_30d", 1) >= 2 else "")
             + f"\n{a['these'][:300]}")
     r = requests.post(f"https://ntfy.sh/{topic}", data=body.encode("utf-8"), timeout=20, headers={
-        "Title": f"{ev['ticker']} · AI {a['score']} · strong signal".encode("utf-8"),
-        "Tags": "chart_with_upwards_trend", "Priority": "high" if a["score"] >= 75 else "default",
+        "Title": (f"Reminder: {ev['ticker']} · AI {a['score']} · signal from last night" if reminder
+                  else f"{ev['ticker']} · AI {a['score']} · strong signal").encode("utf-8"),
+        "Tags": "rotating_light,chart_with_upwards_trend", "Priority": "urgent" if a["score"] >= 75 else "high",
         "Click": "https://raphaelhsg.github.io/Insider-IA/"})
     r.raise_for_status()
 
 
 def lite(e):
     keys = ("accession", "ticker", "issuer", "filing_date", "trade_last", "value", "avg_price", "pct_own_increase",
-            "market_cap", "n_insiders_30d", "insiders_30d", "plan_10b5_1", "url", "baseline", "outcome", "scored_at",
+            "market_cap", "n_insiders_30d", "insiders_30d", "plan_10b5_1", "url", "baseline", "outcome", "scored_at", "collected_at",
             "sector", "sector_broad")
     x = {k: e.get(k) for k in keys}
     x["owners"] = [{"name": o["name"], "title": o.get("title") or ""} for o in e["owners"]]
@@ -105,8 +106,10 @@ def main():
         run_universe = sorted(uni)
         got, hist = collect.purchases(uni, since, log)
         new = [g for g in got if g["accession"] not in seen and g["filing_date"] < today.isoformat()]
+        now_iso = datetime.now(timezone.utc).isoformat(timespec="seconds")
         for ev in new:
             seen.add(ev["accession"])
+            ev["collected_at"] = now_iso
             ev["in_universe"] = True
             add_cluster_fields(ev, hist)
             ev["ctx"] = enrich.context(ev, ev["filing_date"])
@@ -174,9 +177,28 @@ def main():
                 try:
                     notify(topic, ev)
                     ev["notified"] = True
+                    ev["notified_at"] = datetime.now(timezone.utc).isoformat(timespec="seconds")
                     run["notified"] = run.get("notified", 0) + 1
                 except Exception as e:
                     run["errors"].append(f"notification {ev['ticker']}: {e}"[:200])
+
+        # alerts sent at night (22:00-07:00 Swiss time) are sent again once, between 07:00 and 11:00
+        from zoneinfo import ZoneInfo
+        zh = datetime.now(ZoneInfo("Europe/Zurich"))
+        if 7 <= zh.hour < 11:
+            for ev in evs:
+                if ev.get("notified") and not ev.get("notified_at") and ev.get("scored_at"):
+                    ev["notified_at"] = ev["scored_at"]  # alerts sent before notified_at existed
+                na = ev.get("notified_at")
+                if not na or ev.get("reminded") or ev["filing_date"] < recent:
+                    continue
+                at = datetime.fromisoformat(na).astimezone(ZoneInfo("Europe/Zurich"))
+                if (zh - at).total_seconds() < 12 * 3600 and (at.hour >= 22 or at.hour < 7):
+                    try:
+                        notify(topic, ev, reminder=True)
+                        ev["reminded"] = True
+                    except Exception as e:
+                        run["errors"].append(f"reminder {ev['ticker']}: {e}"[:200])
 
     # 3. outcomes + stats
     outcomes.update_outcomes(evs, log)
