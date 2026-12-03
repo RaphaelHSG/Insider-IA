@@ -575,7 +575,7 @@ function openInsider(n, inMap) {
 // Radar: the 65 threshold is the core; every scored company of the last 30 days orbits it at a distance equal to its gap to 65.
 function radar(rows) {
   const W = 600, H = 600, cx = 300, cy = 300, R0 = 56, R1 = 250, LO = 40;
-  const rad = (s) => (s >= 65 ? R0 * 0.55 : R0 + Math.pow((65 - Math.max(LO, s)) / (65 - LO), 0.72) * (R1 - R0));
+  const rad = (s) => (s >= 65 ? R0 * 0.74 : R0 + Math.pow((65 - Math.max(LO, s)) / (65 - LO), 0.72) * (R1 - R0));
   const by = {};
   rows.forEach((r) => (by[r.c.sector] ||= []).push(r));
   const secs = Object.entries(by).sort((a, b) => b[1].length - a[1].length);
@@ -589,7 +589,8 @@ function radar(rows) {
     rs.sort((a, b) => b.best.ai.score - a.best.ai.score).forEach((r, i) => {
       const a = a0 + span * ((i + 0.5) / rs.length) + (i % 2 ? 0.02 : -0.02);
       const d = rad(r.best.ai.score) + (i % 3) * 4;
-      nodes.push({ r, a, x: cx + Math.cos(a) * d, y: cy + Math.sin(a) * d, s: 3 + 8 * Math.sqrt(r.value / vmax) });
+      const sz = 3 + 8 * Math.sqrt(r.value / vmax);
+      nodes.push({ r, a, x: cx + Math.cos(a) * d, y: cy + Math.sin(a) * d, s: r.best.ai.score >= 65 ? Math.min(sz, 8) : sz });
     });
     arcs.push({ name, a: a0, b: a0 + span });
     a0 += span + gap;
@@ -605,11 +606,15 @@ function radar(rows) {
     return `<path class="sa" d="${arcP(R1 + 6, s.a + 0.01, s.b - 0.01)}"/>${s.b - s.a > 0.3 ? `<text class="sl" x="${f1(lx)}" y="${f1(ly + 4)}" text-anchor="${c > 0.3 ? "start" : c < -0.3 ? "end" : "middle"}">${esc(s.name)}</text>` : ""}`; }).join("");
   const spokes = nodes.map((n) => `<line class="sp${top.has(n.r.c.ticker) ? " t" : ""}" data-t="${esc(n.r.c.ticker)}" x1="${f1(cx + Math.cos(n.a) * R0)}" y1="${f1(cy + Math.sin(n.a) * R0)}" x2="${f1(n.x)}" y2="${f1(n.y)}"/>`).join("");
   const lk = links.map(([p, q]) => `<path class="lk" d="M${f1(p.x)} ${f1(p.y)}Q${f1((p.x + q.x) / 2 * 0.5 + cx * 0.5)} ${f1((p.y + q.y) / 2 * 0.5 + cy * 0.5)} ${f1(q.x)} ${f1(q.y)}"/>`).join("");
-  const lbl = radarLabels(nodes.filter((n) => top.has(n.r.c.ticker)), nodes, cx, cy, R0);
+  const obst = [[cx - 26, cy - 16, cx + 26, cy + 8], [cx - 40, cy + 13, cx + 40, cy + 28]];
+  [60, 55, 50, 45].forEach((v) => obst.push([cx - 10, cy - rad(v) - 6, cx + 10, cy - rad(v) + 6]));
+  arcs.forEach((a) => { if (a.b - a.a <= 0.3) return; const m = (a.a + a.b) / 2, lx = cx + Math.cos(m) * (R1 + 18), ly = cy + Math.sin(m) * (R1 + 18), c = Math.cos(m), w = a.name.length * 6.4;
+    const x0 = c > 0.3 ? lx : c < -0.3 ? lx - w : lx - w / 2; obst.push([x0 - 2, ly - 8, x0 + w + 2, ly + 7]); });
+  const lbl = radarLabels(nodes.filter((n) => top.has(n.r.c.ticker)), nodes, cx, cy, R0, obst);
   const nd = nodes.sort((a, b) => top.has(a.r.c.ticker) - top.has(b.r.c.ticker)).map((n, i) => {
     const v = n.r.best.ai.score, t = v >= 65 ? "s" : v >= 55 ? "c" : "w", lab = top.has(n.r.c.ticker), right = Math.cos(n.a) >= -0.15;
     return `<g class="rn ${t}${lab ? " top" : ""}" data-co="${esc(n.r.c.ticker)}" transform="translate(${f1(n.x)} ${f1(n.y)})" style="--d:${(i * 18) % 900}ms">
-      <circle class="h" r="${f1(n.s + 9)}"/>${t === "s" ? `<circle class="ha" r="${f1(n.s + 4.5)}"/>` : ""}<circle class="o" r="${f1(n.s)}"/>${t === "s" ? `<circle class="co" r="${f1(Math.max(2.4, n.s * 0.42))}"/>` : ""}${lab ? `<text x="${f1(lbl.get(n).x)}" y="${f1(lbl.get(n).y)}" text-anchor="${lbl.get(n).anchor}"><tspan class="tk">${esc(n.r.c.ticker)}</tspan> <tspan class="sv">${v}</tspan></text>` : ""}</g>`;
+      <circle class="h" r="${f1(n.s + 9)}"/>${t === "s" ? `<circle class="ha" r="${f1(n.s + 4.5)}"/>` : ""}<circle class="o" r="${f1(n.s)}"/>${t === "s" ? `<circle class="co" r="${f1(Math.max(2.4, n.s * 0.42))}"/>` : ""}${lab && lbl.get(n).ld ? `<line class="ll" x1="${f1(lbl.get(n).ld[0])}" y1="${f1(lbl.get(n).ld[1])}" x2="${f1(lbl.get(n).ld[2])}" y2="${f1(lbl.get(n).ld[3])}"/>` : ""}${lab ? `<text x="${f1(lbl.get(n).x)}" y="${f1(lbl.get(n).y)}" text-anchor="${lbl.get(n).anchor}"><tspan class="tk">${esc(n.r.c.ticker)}</tspan> <tspan class="sv">${v}</tspan></text>` : ""}</g>`;
   }).join("");
   return `<svg class="radar" viewBox="-40 -10 ${W + 80} ${H + 20}" role="img" aria-label="Signals radar">
     <defs><radialGradient id="core"><stop offset="0" stop-color="${EM}" stop-opacity=".32"/><stop offset="1" stop-color="${EM}" stop-opacity="0"/></radialGradient></defs>
@@ -620,18 +625,35 @@ function radar(rows) {
     <text class="c1" x="${cx}" y="${cy + 6}" text-anchor="middle">65</text><text class="c2" x="${cx}" y="${cy + 24}" text-anchor="middle">THRESHOLD</text>
     <g class="nds">${nd}</g></svg>`;
 }
-function radarLabels(ns, all, cx, cy, R0) {
-  const out = new Map(), boxes = [[cx - R0 - 4, cy - R0 - 4, cx + R0 + 4, cy + R0 + 4]];
-  const dots = all.map((m) => [m.x - m.s - 1, m.y - m.s - 1, m.x + m.s + 1, m.y + m.s + 1]);
+function radarLabels(ns, all, cx, cy, R0, obst = []) {
+  const out = new Map(), boxes = obst.slice();
+  const ov = (a, b) => a[0] < b[2] && a[2] > b[0] && a[1] < b[3] && a[3] > b[1];
+  const inCore = (b) => { const px = Math.max(b[0], Math.min(cx, b[2])), py = Math.max(b[1], Math.min(cy, b[3])); return Math.hypot(px - cx, py - cy) < R0 + 4; };
   ns.sort((a, b) => b.r.best.ai.score - a.r.best.ai.score).forEach((n) => {
-    const w = (n.r.c.ticker.length + 3) * 6.7, h = 13, out_ = Math.cos(n.a) >= 0 ? 1 : -1;
-    const c = [];
-    [out_, -out_].forEach((side) => [0, -12, 12, -22, 22].forEach((dy) => c.push({ side, dy })));
-    const box = (o) => { const x0 = n.x + (o.side > 0 ? n.s + 5 : -n.s - 5 - w); return [x0, n.y + o.dy - 9, x0 + w, n.y + o.dy - 9 + h]; };
-    const hit = (b) => boxes.concat(dots).some((q) => b[0] < q[2] && b[2] > q[0] && b[1] < q[3] && b[3] > q[1]);
-    const o = c.find((o) => !hit(box(o))) || c[0];
-    boxes.push(box(o));
-    out.set(n, { x: o.side > 0 ? n.s + 5 : -n.s - 5, y: o.dy + 4, anchor: o.side > 0 ? "start" : "end" });
+    const w = (n.r.c.ticker.length + 3) * 6.9 + 2, h = 14;
+    const dots = all.filter((m) => m !== n).map((m) => [m.x - m.s - 2, m.y - m.s - 2, m.x + m.s + 2, m.y + m.s + 2]);
+    const own = [n.x - n.s - 2, n.y - n.s - 2, n.x + n.s + 2, n.y + n.s + 2];
+    const bad = (b) => b[0] < -36 || b[2] > 636 || b[1] < -6 || b[3] > 606 || inCore(b) || ov(b, own) || boxes.some((q) => ov(b, q)) || dots.some((q) => ov(b, q));
+    // directions: outward first, then turning both ways
+    const dirs = [0]; for (let k = 1; k <= 8; k++) dirs.push(k * Math.PI / 8, -k * Math.PI / 8);
+    let pick = null;
+    for (const dist of [0, 8, 16, 26, 38, 52, 68, 86, 106, 130, 160]) {
+      for (const da of dirs) {
+        const a = n.a + da, ca = Math.cos(a), sa = Math.sin(a), r = n.s + 5 + dist, px = n.x + ca * r, py = n.y + sa * r;
+        const x0 = ca > 0.35 ? px : ca < -0.35 ? px - w : px - w / 2, y0 = sa > 0.35 ? py : sa < -0.35 ? py - h : py - h / 2;
+        const b = [x0, y0, x0 + w, y0 + h];
+        if (!bad(b)) { pick = { b, dist }; break; }
+      }
+      if (pick) break;
+    }
+    if (!pick) { const x0 = n.x + n.s + 5; pick = { b: [x0, n.y - 7, x0 + w, n.y + 7], dist: 0 }; }
+    const b = pick.b; boxes.push(b);
+    let ld = null;
+    if (pick.dist > 0) { // leader from the dot's edge to the nearest point of the label
+      const qx = Math.max(b[0], Math.min(n.x, b[2])), qy = Math.max(b[1], Math.min(n.y, b[3])), d = Math.hypot(qx - n.x, qy - n.y) || 1;
+      ld = [((qx - n.x) / d) * (n.s + 2), ((qy - n.y) / d) * (n.s + 2), qx - n.x, qy - n.y];
+    }
+    out.set(n, { x: b[0] - n.x + 1, y: b[1] - n.y + 11, anchor: "start", ld });
   });
   return out;
 }
