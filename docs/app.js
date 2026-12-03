@@ -536,7 +536,7 @@ function panel(head, body, overlay) {
   closePanel();
   const host = $("#view");
   if (overlay) { const s = document.createElement("div"); s.className = "scrim"; s.onclick = closePanel; host.appendChild(s); }
-  const el = document.createElement("aside"); el.className = "panel";
+  const el = document.createElement("aside"); el.className = "panel" + (S.panelAl ? " al" : ""); S.panelAl = false;
   el.innerHTML = `<div class="ph"><div>${head}</div><button class="x" aria-label="Close">${X}</button></div><div class="pb">${body}</div>`;
   host.appendChild(el);
   $(".x", el).onclick = () => { closePanel(); clearSel(); };
@@ -551,6 +551,7 @@ function openCompany(t, inMap) {
   const li = (xs) => (xs || []).map((x) => `<li>${esc(x)}</li>`).join("");
   const v = a?.score;
   const status = a?.gate?.length ? `AI ${a.score_raw}, held back: ${a.gate.join(", ")}` : v == null ? "Not scored yet" : v >= 65 ? "Passes the criteria" : v >= 55 ? `Close: ${65 - v} point${65 - v > 1 ? "s" : ""} short of 65` : "Below the criteria";
+  S.panelAl = v >= 65;
   panel(`<h2><span class="mono">${esc(c.ticker)}</span> · ${esc(cname(c.issuer))}</h2><p>${esc(c.sector)}${h ? " · " + esc(h.city || "") + (h.state ? ", " + esc(h.state) : "") : ""}</p>`, `
     <div class="score">${sc(e)}<div><b>${status}</b><span>${a ? esc(TYPES[a.type_achat] || a.type_achat) + " · dilution risk " + esc(DIL[a.risque_dilution] || a.risque_dilution) : ""}</span></div></div>
     ${(() => { const f0 = firstSeen(c), nd = daysAgo(f0); return `<div class="age2"><div><span>Appeared</span><b>${fdate(f0)}</b>${firstFiled(c) !== f0 ? `<small>Filed ${fdate(firstFiled(c))}</small>` : ""}</div><div class="${nd <= 2 ? "nw" : ""}"><span>Since</span><b>${nd === 0 ? "Today" : nd === 1 ? "1 day" : nd < 14 ? nd + " days" : Math.round(nd / 7) + " weeks"}</b></div></div>`; })()}

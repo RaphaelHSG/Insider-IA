@@ -10,9 +10,9 @@
 <meta name="mobile-web-app-capable" content="yes">
 <meta name="apple-mobile-web-app-status-bar-style" content="black-translucent">
 <meta name="apple-mobile-web-app-title" content="Meridian">
-<link rel="apple-touch-icon" href="apple-touch-icon.png?v=56">
-<link rel="icon" type="image/png" href="icon-192.png?v=56">
-<link rel="manifest" href="manifest.json?v=56">
+<link rel="apple-touch-icon" href="apple-touch-icon.png?v=57">
+<link rel="icon" type="image/png" href="icon-192.png?v=57">
+<link rel="manifest" href="manifest.json?v=57">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Geist:wght@400;500;600&family=Geist+Mono:wght@400;500&display=swap">
@@ -965,6 +965,15 @@ button.gln:hover em{border-color:var(--tx2);color:var(--tx2)}
 .cn2.al .kp2.pos::before{border-color:#FF5A4F;background:#FF5A4F}
 .cn2.al .btn2:hover{border-color:#FF5A4F;color:#FF5A4F}
 .cn2.al .age2 .nw{border-color:rgba(255,59,48,.5)}.cn2.al .age2 .nw b{color:#FF5A4F}
+/* v57: alert sheet in Signals in red, like the map card */
+.panel.al{border-left-color:rgba(255,59,48,.55)}
+.panel.al::before{content:"";position:absolute;left:0;right:0;top:0;height:3px;background:#FF3B30;z-index:2}
+.panel.al .ph h2 .mono{color:#FF5A4F}
+.panel.al .sc.s{background:#FF3B30;border-color:#FF3B30;color:#fff}
+.panel.al .score b{color:#FF5A4F}
+.panel.al .age2 .nw{border-color:rgba(255,59,48,.5)}.panel.al .age2 .nw b{color:#FF5A4F}
+.panel.al .btn2.big{border-color:#FF3B30;color:#FF5A4F}
+.panel.al .blk h4{color:#FF8A80}
 </style>
 </head>
 <body>
@@ -985,6 +994,6 @@ button.gln:hover em{border-color:var(--tx2);color:var(--tx2)}
   <main id="view"></main>
   </div>
 </div>
-<script src="app.js?v=56"></script>
+<script src="app.js?v=57"></script>
 </body>
 </html>
