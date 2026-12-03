@@ -871,9 +871,10 @@ async function vResearch() {
       <span class="id"><span class="l1"><i class="md"></i><b>${g.m.n}</b><button class="mi" data-mi="${g.m.k}" aria-label="What is ${g.m.n}?">i</button>${badge}</span>
         <span class="l2">${esc(g.m.d)} · ${g.past ? "past buys" : "live"}</span></span>
       <span class="amt">${n.toLocaleString("en-US")}<small>${on ? `${Math.round((g.c.hit || 0) * 100)}% won` : "trades"}</small></span>
-      <span class="gp"><span class="tr"><i style="width:${(Math.min(1, n / 30) * 100).toFixed(1)}%"></i></span><small>${done ? "Enough to judge" : `${n} of 30${due ? " · first " + fdate(due) : ""}`}</small></span>
-      <span class="num ${on ? cls(g.c.mean) : ""}">${on ? pp(g.c.mean) : "–"}</span></div>`; };
-  const tiles = `<div class="rows"><div class="mhd"><span></span><span>Method</span><span>Trades</span><span>Results, out of 30</span><span>Per trade</span></div>
+      <span class="gp"><span class="gr">${(() => { const r = 15, C = 2 * Math.PI * r, f = Math.min(1, n / 30); return `<svg viewBox="0 0 40 40" aria-hidden="true"><circle cx="20" cy="20" r="${r}" class="g0"/>${f ? `<circle cx="20" cy="20" r="${r}" class="g1" stroke-dasharray="${(C * f).toFixed(1)} ${C.toFixed(1)}" transform="rotate(-90 20 20)"/>` : ""}</svg><b>${done ? "✓" : n}</b>`; })()}</span>
+        <span class="gt"><b>${done ? "Judged" : `${n} / 30`}</b><small>${done ? "30+ results" : due ? "first " + fdate(due) : "no result yet"}</small></span></span>
+      <span class="num ${on ? cls(g.c.mean) : ""}">${on ? pp(g.c.mean) : "–"}<small>${sel ? "on chart" : on ? "per trade" : "&nbsp;"}</small></span></div>`; };
+  const tiles = `<div class="rows"><div class="mhd"><span></span><span>Method</span><span>Trades</span><span>Results</span><span>Per trade</span></div>
     ${jd.map(mrow).join("")}${jd.length && wt.length ? `<div class="thr"><span>Under 30 trades · not judged yet</span></div>` : ""}${wt.map(mrow).join("")}</div>`;
 
   // ---- the chart: picked method against the same $1,000 put in the Russell 2000 on the same days
@@ -893,7 +894,7 @@ async function vResearch() {
     const a = cv[cv.length - 1], b = bm[bm.length - 1];
     const usdK = (v) => (v < 0 ? "−$" : "$") + (Math.abs(v) >= 1000 ? Math.round(Math.abs(v) / 1000) + "k" : Math.round(Math.abs(v)));
     chart = `<div class="cw"><svg class="rch2" viewBox="0 0 ${W} ${H}" role="img" aria-label="${pick.m.n} against the Russell 2000">
-      <defs><linearGradient id="ag" x1="0" x2="0" y1="0" y2="1"><stop offset="0" stop-color="${pick.m.c}" stop-opacity=".22"/><stop offset="1" stop-color="${pick.m.c}" stop-opacity="0"/></linearGradient>
+      <defs><linearGradient id="ag" x1="0" x2="0" y1="0" y2="1"><stop offset="0" stop-color="#00C896" stop-opacity=".30"/><stop offset="1" stop-color="#00C896" stop-opacity="0"/></linearGradient>
         <linearGradient id="bg2" x1="0" x2="0" y1="0" y2="1"><stop offset="0" stop-color="#ECF1EF" stop-opacity=".07"/><stop offset="1" stop-color="#ECF1EF" stop-opacity="0"/></linearGradient></defs>
       ${grid.map((v) => `<line x1="${L}" x2="${W - Rr + 8}" y1="${py(v).toFixed(1)}" y2="${py(v).toFixed(1)}" class="${v === 0 ? "z" : "g"}"/><text x="${W - 2}" y="${(py(v) + 4).toFixed(1)}" text-anchor="end">${v === 0 ? "$0" : usdK(v)}</text>`).join("")}
       ${yrs.map((y) => `<line x1="${px(y + "-01-01").toFixed(1)}" x2="${px(y + "-01-01").toFixed(1)}" y1="${H - B}" y2="${H - B + 5}" class="g"/><text x="${px(y + "-01-01").toFixed(1)}" y="${H - 8}" text-anchor="middle">${y}</text>`).join("")}
