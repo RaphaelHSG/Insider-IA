@@ -639,7 +639,7 @@ function radar(rows) {
     <g class="lks">${lk}</g><g class="sps">${spokes}</g>
     <circle cx="${cx}" cy="${cy}" r="${R0 * 1.9}" fill="url(#core)"/>
     <circle class="pulse" cx="${cx}" cy="${cy}" r="${R0}"/><circle class="core" cx="${cx}" cy="${cy}" r="${R0}"/>
-    <text class="c1" x="${cx + (pass.length ? 8 : 0)}" y="${cy + 6}" text-anchor="middle">65</text><text class="c2" x="${cx + (pass.length ? 8 : 0)}" y="${cy + 24}" text-anchor="middle">THRESHOLD</text>${more}
+    <text class="c1" x="${cx}" y="${cy + 6}" text-anchor="middle">65</text><text class="c2" x="${cx}" y="${cy + 24}" text-anchor="middle">THRESHOLD</text>${more}
     <g class="nds">${nd}</g></svg>`;
 }
 function radarLabels(ns, all, cx, cy, R0, obst = []) {
@@ -907,8 +907,8 @@ async function vResearch() {
     const per = (v) => (g0) => (g0.c.n ? v / g0.c.n : null);
     const pa = per(a[1])(pick), pb = pick.bench ? per(b[1])(pick) : null;
     kpis = `<div class="kp">
-      <div><span>Profit</span><b class="mono ${cls(a[1])}">${usd0(a[1])}</b></div>
-      <div><span>Russell 2000</span><b class="mono">${pick.bench ? usd0(b[1]) : "–"}</b></div>
+      <div><span>Profit, ${pick.m.n}</span><b class="mono ${cls(a[1])}">${usd0(a[1])}</b></div>
+      <div><span>Same trades in the Russell 2000</span><b class="mono">${pick.bench ? usd0(b[1]) : "–"}</b></div>
       <div><span>Per trade</span><b class="mono">${pa != null ? usd0(pa) : "–"}<em> vs ${pb != null ? usd0(pb) : "–"}</em></b></div>
       <div><span>Won</span><b class="mono">${pick.c.hit != null ? Math.round(pick.c.hit * 100) + "%" : "–"}</b></div></div>`;
     S.rsChart = { cv, bm, px, py, W, H, L, Rr, T, B, hasB: !!pick.bench, c: pick.m.c, n: pick.m.n };
@@ -939,7 +939,7 @@ async function vResearch() {
     <div class="wrap">
       <section class="rsh ${vC}"><span class="ey">${vE}</span><h2>${vH}</h2>${vS ? `<p>${vS}</p>` : ""}</section>
       <section class="stg" style="--c:${pick.m.c}">
-        <div class="sgh"><div class="sgt"><span><i class="k1"></i><b>${pick.m.n}</b></span><span class="vs">vs</span><span><i class="k2"></i>Russell 2000</span></div><span class="sgs">$1,000 per trade, after costs</span></div>
+        <div class="sgh"><div class="sgt"><span><i class="k1"></i><b>${pick.m.n}</b></span><span class="vs">vs</span><span><i class="k2"></i>Same money in the Russell 2000</span></div><span class="sgs">$1,000 per trade, held 21 days, after costs</span></div>
         ${chart}${kpis}</section>
       <section class="blk2 mz"><header><h3>Five methods</h3><span>Tap one to put it on the chart.</span><span class="ct">${G.length}</span></header>${tiles}</section>
       <details class="rdx"><summary><span>Details</span></summary>
@@ -980,7 +980,7 @@ async function vResearch() {
           k.className = cl; bb.textContent = v; sp.textContent = l; d.append(k, bb, sp); return d; };
         const hd = document.createElement("small");
         hd.textContent = new Date(q[0] + "T12:00:00Z").toLocaleDateString("en-US", { month: "short", day: "numeric", year: "numeric" });
-        tip.append(hd, row("k1", usd0(q[1]), C.n)); if (C.hasB) tip.append(row("k2", usd0(b[1]), "Russell 2000"));
+        tip.append(hd, row("k1", usd0(q[1]), C.n)); if (C.hasB) tip.append(row("k2", usd0(b[1]), "Same money in the Russell 2000"));
         tip.hidden = false; const wr = wrap.getBoundingClientRect(), px0 = (X0 / C.W) * r.width + (r.left - wr.left);
         tip.style.transform = `translate3d(${Math.round(px0 > wr.width * 0.6 ? px0 - tip.offsetWidth - 14 : px0 + 14)}px,12px,0)`; };
       const mv = (ev) => { cancelAnimationFrame(raf); raf = requestAnimationFrame(() => show(ev)); };
