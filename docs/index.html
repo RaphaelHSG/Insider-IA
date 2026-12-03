@@ -10,9 +10,9 @@
 <meta name="mobile-web-app-capable" content="yes">
 <meta name="apple-mobile-web-app-status-bar-style" content="black-translucent">
 <meta name="apple-mobile-web-app-title" content="Meridian">
-<link rel="apple-touch-icon" href="apple-touch-icon.png?v=58">
-<link rel="icon" type="image/png" href="icon-192.png?v=58">
-<link rel="manifest" href="manifest.json?v=58">
+<link rel="apple-touch-icon" href="apple-touch-icon.png?v=59">
+<link rel="icon" type="image/png" href="icon-192.png?v=59">
+<link rel="manifest" href="manifest.json?v=59">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Geist:wght@400;500;600&family=Geist+Mono:wght@400;500&display=swap">
@@ -981,6 +981,17 @@ button.gln:hover em{border-color:var(--tx2);color:var(--tx2)}
 .radar .rn.ic .ck{font-family:var(--mono);font-size:11px;font-weight:600;fill:#FF5A4F;stroke:none;letter-spacing:0}
 .radar .rn.ic:hover .o{stroke-width:2.4}
 .radar .cmore{font-family:var(--mono);font-size:11px;fill:#FF8A80}
+/* v59: the alert dot is a white dot in red, everywhere (no halo, no core) */
+.dot.s .ha,.dot.s .co,.rn.s .ha,.rn.s .co{display:none!important}
+.dot.s .b{fill:rgba(255,59,48,.16)!important;stroke:#FF5A4F!important;stroke-width:1.4!important}
+.dot.s.top .b{stroke-width:1.8!important}
+.dot.s.sel .b{fill:rgba(255,59,48,.28)!important;stroke:#FF5A4F!important;stroke-width:2.5!important}
+.rn.s .o,.radar .rn.ic .o{fill:rgba(255,59,48,.16);stroke:#FF5A4F;stroke-width:1.4}
+.rn.s:hover .o,.rn.s.hi .o,.radar .rn.ic:hover .o{stroke:#FF5A4F;stroke-width:2;fill:rgba(255,59,48,.28)}
+.legend i.lga{box-sizing:border-box;width:9px;height:9px;border:0;background:#FF3B30!important;box-shadow:none}
+.rleg i.s{box-sizing:content-box;width:8px;height:8px;border:1.2px solid #FF5A4F;background:rgba(255,59,48,.12);box-shadow:none}
+.radar .rn.ic .ck{font-size:12px;paint-order:stroke;stroke:var(--bg);stroke-width:4px;stroke-linejoin:round}.radar .rn.ic .ck .tk{fill:#FF5A4F;font-weight:600}.radar .rn.ic .ck .sv{fill:#FF8A80;font-weight:400}
+.radar .rn.ic .ll{stroke:rgba(255,90,79,.6);stroke-width:1}
 </style>
 </head>
 <body>
@@ -1001,6 +1012,6 @@ button.gln:hover em{border-color:var(--tx2);color:var(--tx2)}
   <main id="view"></main>
   </div>
 </div>
-<script src="app.js?v=58"></script>
+<script src="app.js?v=59"></script>
 </body>
 </html>
