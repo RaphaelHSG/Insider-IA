@@ -1,0 +1,2347 @@
+[
+{
+"accession": "0210865487b2d6df",
+"ticker": "TROX",
+"issuer": "Tronox Holdings plc Ordinary Shares (UK)",
+"filing_date": "2026-12-01",
+"owners": [
+{
+"name": "Engle Jeffrey A.",
+"title": ""
+}
+],
+"trade_first": "2026-12-01",
+"trade_last": "2026-12-01",
+"n_tx": 1,
+"shares": 8604,
+"value": 19272.96,
+"avg_price": 2.24,
+"owned_after": 187751,
+"pct_own_increase": 4.8,
+"plan_10b5_1": null,
+"market_cap": 369716293,
+"sector": "Major Chemicals",
+"sector_broad": "Basic Materials",
+"url": "https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=TROX&type=4&dateb=&owner=include&count=40",
+"in_universe": true,
+"n_insiders_30d": 5,
+"insiders_30d": [
+"Engle Jeffrey A.",
+"Johnston Peter",
+"Jones Stephen J",
+"Romano John D",
+"Srivisal John"
+],
+"value_30d_all_insiders": 318581,
+"ctx": {
+"price": {
+"last_date": "2026-12-01",
+"last_close": 2.3,
+"ret_5d": 0.4024,
+"ret_20d": -0.3223,
+"ret_60d": -0.5125,
+"ret_250d": -0.3782,
+"vol_60d_ann": 1.22,
+"pct_from_52w_high": -0.7732,
+"avg_dollar_volume_20d": 12941512
+},
+"filings": {
+"eightk_120d": [
+"2026-11-18",
+"2026-11-05",
+"2026-11-04",
+"2026-10-28",
+"2026-08-06"
+],
+"dilution_365d": [
+{
+"date": "2026-05-07",
+"form": "S-8"
+},
+{
+"date": "2026-02-20",
+"form": "S-3ASR"
+}
+],
+"periodic": [
+{
+"date": "2026-11-05",
+"form": "10-Q"
+},
+{
+"date": "2026-08-06",
+"form": "10-Q"
+}
+],
+"form144_90d": 0
+},
+"news": [
+{
+"date": "2026-11-27",
+"source": "Yahoo",
+"headline": "Tronox (TROX) Stock Is Up 12.3% Today Without Company News",
+"summary": "Tronox shares rose 12.3% on Friday, Nov. 27, as the market rallied, with no company-specific news behind the move."
+},
+{
+"date": "2026-11-24",
+"source": "Yahoo",
+"headline": "Tronox (TROX) Stock Is Up 14.9% Today Without Company News",
+"summary": "On Tuesday, Nov. 24, the shares rose 14.9% without company-specific news"
+},
+{
+"date": "2026-11-24",
+"source": "Yahoo",
+"headline": "Tronox Holdings (TROX) Stock Fair Value Moves Lower After Analyst Target Cuts",
+"summary": "The fair value estimate for Tronox Holdings has shifted from US$4.75 to about US$3.91, marking an 18% cut that brings projected upside more in line with recent Street price targets in the US$2.75 to US$4.50 range. This reset mirrors the current analyst split, with some research citing weaker titaniu"
+},
+{
+"date": "2026-11-24",
+"source": "Fintel",
+"headline": "Tronox Holdings Consensus Price Target Cut by 11.28% to $4.23",
+"summary": ""
+},
+{
+"date": "2026-11-23",
+"source": "Benzinga",
+"headline": "Daniel M Coombs Buys $89K Of PureCycle Technologies After Deep Rout",
+"summary": "Daniel M Coombs bought 55,000 shares of PureCycle Technologies, Inc. (NASDAQ:PCT) for $88,550 on Nov. 20, 2026, adding to his direct stake as the stock faced a sharp selloff.Shares had fallen 43.35% in the month leading"
+},
+{
+"date": "2026-11-23",
+"source": "Yahoo",
+"headline": "Tronox Fell 65% While Sales Rose",
+"summary": "Tronox kept reporting fuller order books and slimmer losses, yet the equity slide was brutal. Holding Tronox from the start of the year would have meant a 64.7% loss, including dividends. If you had seen higher TiO2 and zircon volumes, record sustainability milestones, and government backing for a r"
+},
+{
+"date": "2026-11-19",
+"source": "Fintel",
+"headline": "Tronox Holdings plc Issues Company Update in Response to Media Report",
+"summary": ""
+},
+{
+"date": "2026-11-18",
+"source": "Yahoo",
+"headline": "Tronox Issues Company Update",
+"summary": "Tronox Holdings plc (NYSE: TROX) (\"Tronox\" or the \"Company\"), the world's leading integrated manufacturer of titanium dioxide (\"TiO2\") pigment, today issued a Company update in response to a November 17, 2026 article in The Wall Street Journal reporting that two groups of Tronox creditors had engage"
+},
+{
+"date": "2026-11-18",
+"source": "ChartMill",
+"headline": "Top US Stock Gainers and Losers in Today's Session",
+"summary": "Today's US session top movers include SKYAW and AKAN among gainers above 60%, while CHSN and PIIIW are among the sharpest losers."
+},
+{
+"date": "2026-11-17",
+"source": "Benzinga",
+"headline": "Tronox Creditors Engage Restructuring Advisors as Debt, Equity Dro",
+"summary": "-WSJ Report"
+},
+{
+"date": "2026-11-12",
+"source": "Benzinga",
+"headline": "Wall Street's Most Accurate Analysts Give Their Take On 3 Materials Stocks Delivering High-Dividend Yields",
+"summary": "Analyst updates cover high-yield materials stocks International Paper (5.34%), Tronox (7.09%) and Eastman Chemical (5.05%)."
+},
+{
+"date": "2026-11-11",
+"source": "Benzinga",
+"headline": "UBS Maintains Neutral on Tronox Holdings, Lowers Price Target to $2.75",
+"summary": "UBS  analyst Joshua Spector   maintains Tronox Holdings (NYSE:TROX) with a Neutral and lowers the price target from $4.5 to $2.75."
+},
+{
+"date": "2026-11-10",
+"source": "Fintel",
+"headline": "Tronox Holdings Consensus Price Target Lowered by 20.57% to $4.77",
+"summary": ""
+},
+{
+"date": "2026-11-10",
+"source": "Fintel",
+"headline": "JP Morgan Upgrades Tronox Holdings to Neutral from Underweight",
+"summary": ""
+},
+{
+"date": "2026-11-09",
+"source": "SeekingAlpha",
+"headline": "Tronox Holdings plc 2026 Q3 - Results - Earnings Call Presentation",
+"summary": "2026-11-09. The following slide deck was published by Tronox Holdings plc in conjunction with their 2026 Q3 earnings call."
+}
+],
+"metrics": {
+"marketCapitalization": 352.14874,
+"52WeekHigh": 10.59,
+"52WeekLow": 1.22,
+"beta": 1.0641657,
+"currentRatioQuarterly": 2.5239,
+"totalDebt/totalEquityQuarterly": 2.8462,
+"netProfitMarginTTM": -15.86,
+"revenueGrowthTTMYoy": 11.99,
+"netIncomeEmployeeTTM": -0.0886,
+"cashPerSharePerShareQuarterly": 0.8516,
+"bookValuePerShareQuarterly": 7.0443,
+"pbQuarterly": 0.5607,
+"psTTM": 0.1106,
+"epsTTM": -3.1721
+},
+"insider_history": {
+"company_past_buys": 7,
+"company": {
+"n": 9,
+"n_measured": 9,
+"avg_excess_63d": -0.1524,
+"share_beating_iwm": 0.0,
+"last": "2025-08-13"
+},
+"this_insider": {
+"n": 1,
+"n_measured": 1,
+"avg_excess_63d": -0.0765,
+"share_beating_iwm": 0.0,
+"last": "2025-08-01"
+}
+},
+"earnings": {
+"last_report": "2026-11-04",
+"days_since_last_report": 27,
+"next_report": "2027-02-16",
+"days_to_next_report": 77
+},
+"market": {
+"iwm_ret_20d": -0.013,
+"iwm_ret_60d": -0.0668
+},
+"buyback": {
+"found": false,
+"searched_days": 365
+}
+},
+"baseline": 55.6,
+"ai": {
+"score": 36,
+"type_achat": "symbolique",
+"risque_dilution": "eleve",
+"these": "Five insiders bought within 30 days after a 77% drawdown. The total is only about $319K against a $370M market cap, and this purchase is a token $19K. The bigger issue is a WSJ report that creditor groups have hired restructuring advisors, with debt/equity near 2.85x, so a debt-for-equity swap or wipeout of common equity is a real risk. Every past insider buy at Tronox lagged IWM, including this insider's own, and the stock has already bounced 40% in 5 days.",
+"signaux_positifs": [
+"Cluster of 5 insiders buying within 30 days",
+"Deep drawdown: -77% from 52-week high, -51% over 60 days, trading at 0.56x book",
+"Revenue growing about 12% TTM, current ratio 2.5"
+],
+"signaux_negatifs": [
+"WSJ report of creditors engaging restructuring advisors, so equity is at risk in a restructuring",
+"Heavy leverage (debt/equity 2.85x) with negative margins and EPS",
+"Token purchase size ($19K) and small cluster total relative to the distress",
+"All 9 past insider buys underperformed IWM over 63 days (0% hit rate)",
+"Stock up 40% in 5 days on no company news, so the entry is after a squeeze",
+"S-3ASR shelf on file, and analyst price targets being cut"
+],
+"catalyseur": "Possible creditor or restructuring announcement; next earnings 2027-02-16 (outside the 21-day window)",
+"model": "claude-opus-5-5",
+"prompt_version": "v1.3.1-2026-12-02",
+"tokens": {
+"in": 4461,
+"out": 727
+},
+"readings": [
+36
+],
+"score_raw": 36,
+"gate": [
+"token buy",
+"high dilution risk"
+]
+},
+"scored_at": "2026-12-03T00:15:22+00:00",
+"outcome": {}
+},
+{
+"accession": "07ec329be35a2dcc",
+"ticker": "TMS",
+"issuer": "Teamshares Inc. Common Stock",
+"filing_date": "2026-12-01",
+"owners": [
+{
+"name": "Shiiba Kevin Rikio",
+"title": ""
+}
+],
+"trade_first": "2026-11-27",
+"trade_last": "2026-11-30",
+"n_tx": 4,
+"shares": 122000,
+"value": 517085.04,
+"avg_price": 4.2384,
+"owned_after": 898973,
+"pct_own_increase": 15.7,
+"plan_10b5_1": null,
+"market_cap": 329868007,
+"sector": "",
+"sector_broad": "Other",
+"url": "https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=TMS&type=4&dateb=&owner=include&count=40",
+"in_universe": true,
+"n_insiders_30d": 4,
+"insiders_30d": [
+"Brown Michael Ashby Sutherland",
+"Eu Alexander Zai De",
+"Moore Evan Charles",
+"Shiiba Kevin Rikio"
+],
+"value_30d_all_insiders": 1819595,
+"ctx": {
+"price": {
+"last_date": "2026-12-01",
+"last_close": 4.55,
+"ret_5d": 0.0341,
+"ret_20d": -0.0044,
+"ret_60d": -0.2626,
+"ret_250d": -0.5561,
+"vol_60d_ann": 1.064,
+"pct_from_52w_high": -0.636,
+"avg_dollar_volume_20d": 605325
+},
+"filings": {
+"eightk_120d": [
+"2026-11-16",
+"2026-09-23",
+"2026-08-14"
+],
+"dilution_365d": [
+{
+"date": "2026-11-16",
+"form": "424B3"
+},
+{
+"date": "2026-11-16",
+"form": "424B3"
+},
+{
+"date": "2026-09-23",
+"form": "424B3"
+},
+{
+"date": "2026-08-20",
+"form": "S-8"
+},
+{
+"date": "2026-08-17",
+"form": "424B3"
+},
+{
+"date": "2026-08-03",
+"form": "424B3"
+},
+{
+"date": "2026-07-29",
+"form": "S-1"
+}
+],
+"periodic": [
+{
+"date": "2026-11-16",
+"form": "10-Q"
+},
+{
+"date": "2026-08-14",
+"form": "10-Q"
+}
+],
+"form144_90d": 0
+},
+"news": [
+{
+"date": "2026-11-25",
+"source": "Yahoo",
+"headline": "Teamshares Appoints Vin Colman to Board of Directors",
+"summary": "NEW YORK, Nov. 25, 2026 (GLOBE NEWSWIRE) -- Teamshares (Nasdaq:TMS), a tech-enabled acquiror of SMEs, announced the appointment of Mr. Vincent Colman to its Board of Directors, including its Audit Committee, effective today. Mr. Colman brings exceptional financial and accounting proficiency to the B"
+},
+{
+"date": "2026-11-24",
+"source": "Yahoo",
+"headline": "Teamshares Management to Host Investor Meetings at Upcoming Conferences",
+"summary": "NEW YORK, Nov. 24, 2026 (GLOBE NEWSWIRE) -- Teamshares Inc. (the “Company”) (NASDAQ: TMS), a tech-enabled acquiror of SMEs, announced today that members of senior management will host investor meetings at two upcoming investor conferences. Conference: StoneX 15th Annual Discovery One-on-One Investor"
+},
+{
+"date": "2026-11-23",
+"source": "Benzinga",
+"headline": "Shares of financial services companies are trading higher after President Trump's social media post indicated that the U.S. will work closely with Iran, and the countries have already agreed to severa",
+"summary": ""
+},
+{
+"date": "2026-11-17",
+"source": "Yahoo",
+"headline": "What Live Oak Acquisition Corp. V (TMS) Said on Its Q3 Earnings Call",
+"summary": "Teamshares said it expects a surge in acquisitions to drive a sharp increase in earnings by the end of 2026, after completing six deals since the third quarter closed and securing nonbinding agreements for additional businesses. On its third-quarter earnings call, management said revenue rose 24% f"
+},
+{
+"date": "2026-11-16",
+"source": "ChartMill",
+"headline": "Teamshares (NASDAQ:TMS) Q3 Miss Highlights Costly Capital Behind Acquisition Engine",
+"summary": "Teamshares Q3 2026 revenue and EPS miss estimates; shares fall as expensive preferred stock funds acquisitions amid roll-up execution risk."
+},
+{
+"date": "2026-11-16",
+"source": "Yahoo",
+"headline": "Teamshares Reports 3Q 2026 Results; Remains On-Track to Meet 2026 Outlook",
+"summary": "NEW YORK, Nov. 16, 2026 (GLOBE NEWSWIRE) -- Teamshares (Nasdaq:TMS, the “Company”), a tech-enabled acquiror of high-quality SMEs, announced its financial results for 3Q26 and other business updates. Key Highlights 3Q26 key results and year-over-year comparisons: Revenue was $147.9 million, a $28.7 m"
+},
+{
+"date": "2026-11-16",
+"source": "Benzinga",
+"headline": "Teamshares Q3 EPS $(0.14) Misses $(0.03) Estimate, Sales $147.900M Miss $176.923M Estimate",
+"summary": "Teamshares (NASDAQ:TMS) reported quarterly losses of $(0.14) per share which missed the analyst consensus estimate of $(0.03) by 366.67 percent.  The company reported quarterly sales of $147.900 million which missed the"
+},
+{
+"date": "2026-11-16",
+"source": "Benzinga",
+"headline": "Paysafe Launches PaysafeWallet Digital Wallet Across 18 European Markets With IBAN-Enabled Account And Debit Card",
+"summary": ""
+},
+{
+"date": "2026-11-03",
+"source": "Yahoo",
+"headline": "Teamshares Management to Present at Roth Technology Conference",
+"summary": "NEW YORK, Nov. 03, 2026 (GLOBE NEWSWIRE) -- Teamshares Inc. (the “Company”) (NASDAQ: TMS), a tech-enabled acquiror of SMEs, announced today that Michael Brown, Co-Founder and Chief Executive Officer, and Nile Corso, Head of Capital Markets, will attend and present at the Roth Technology Conference o"
+},
+{
+"date": "2026-11-03",
+"source": "Yahoo",
+"headline": "Teamshares Establishes Investor Relations Function, Appoints Mike Levin as Senior Director of IR",
+"summary": "NEW YORK, Nov. 03, 2026 (GLOBE NEWSWIRE) -- Teamshares (Nasdaq:TMS), a tech-enabled acquiror of SMEs, announced today that Mike Levin has joined the Company as Senior Director of Investor Relations. Mike Levin is a CFA charterholder that brings significant experience in public company investor relat"
+}
+],
+"metrics": {
+"marketCapitalization": 329.86798,
+"52WeekHigh": 13.1999,
+"52WeekLow": 3.5501,
+"beta": 1.9659505,
+"currentRatioQuarterly": 0.6509,
+"totalDebt/totalEquityQuarterly": 0,
+"cashPerSharePerShareQuarterly": 0.0391,
+"epsTTM": -0.3670999999999999
+},
+"insider_history": {
+"company_past_buys": 0
+},
+"earnings": {
+"last_report": "2026-11-16",
+"days_since_last_report": 15
+},
+"market": {
+"iwm_ret_20d": -0.013,
+"iwm_ret_60d": -0.0668
+},
+"buyback": {
+"found": false,
+"searched_days": 365
+}
+},
+"baseline": 88.9,
+"ai": {
+"score": 60,
+"type_achat": "opportuniste",
+"risque_dilution": "eleve",
+"these": "Four insiders, apparently including CEO/co-founder Michael Brown, bought about $1.8M in the open market within 30 days. Shiiba alone added $517k, lifting his stake 15.7%. The buying came after a Q3 miss that pushed the de-SPAC stock to about 64% below its 52-week high. A cluster of open-market buys after a sharp drop is a meaningful signal. It is offset by a heavy resale and registration overhang (S-1 plus repeated 424B3s), acquisitions funded with costly preferred stock, a weak balance sheet (current ratio 0.65, almost no cash per share) and very high volatility. Modest positive edge only.",
+"signaux_positifs": [
+"Cluster of 4 insiders buying within 30 days, about $1.8M total",
+"CEO appears among the buyers",
+"Shiiba bought $517k, a 15.7% increase in his holding",
+"Bought into a 26% drop over 60 days and 56% over one year, well below IWM's moves",
+"Management guides to an acquisition-driven earnings ramp and is courting investors at conferences",
+"First recorded open-market buys at the company",
+"No Form 144 sales in the last 90 days"
+],
+"signaux_negatifs": [
+"Recent S-1 and multiple 424B3s, likely a de-SPAC resale overhang and ongoing dilution",
+"Q3 revenue and EPS missed estimates by a wide margin",
+"Roll-up funded with expensive preferred stock",
+"Current ratio 0.65 and cash of $0.04 per share point to tight liquidity",
+"Annualised volatility near 106% and thin $0.6M daily dollar volume",
+"No insider track record to judge credibility",
+"Insider roles and 10b5-1 status are not in the data; CEO and director roles are inferred from news headlines"
+],
+"catalyseur": "Investor conference meetings in December and closings of announced acquisitions; no earnings report expected within 21 days",
+"model": "claude-opus-5-5",
+"prompt_version": "v1.3.1-2026-12-02",
+"tokens": {
+"in": 12789,
+"out": 2672
+},
+"readings": [
+60,
+60,
+60
+],
+"score_raw": 60,
+"gate": [
+"high dilution risk"
+]
+},
+"scored_at": "2026-12-03T00:15:13+00:00",
+"outcome": {}
+},
+{
+"accession": "121ff5f4b54c4951",
+"ticker": "NRGV",
+"issuer": "Energy Vault Holdings Inc. Common Stock",
+"filing_date": "2026-12-01",
+"owners": [
+{
+"name": "Dahiya Nitin",
+"title": ""
+}
+],
+"trade_first": "2026-11-30",
+"trade_last": "2026-11-30",
+"n_tx": 1,
+"shares": 6000,
+"value": 19260.0,
+"avg_price": 3.21,
+"owned_after": 406000,
+"pct_own_increase": 1.5,
+"plan_10b5_1": null,
+"market_cap": 714668443,
+"sector": "Industrial Machinery/Components",
+"sector_broad": "Miscellaneous",
+"url": "https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=NRGV&type=4&dateb=&owner=include&count=40",
+"in_universe": true,
+"n_insiders_30d": 3,
+"insiders_30d": [
+"Dahiya Nitin",
+"Ladwa Akshay",
+"Piconi Robert"
+],
+"value_30d_all_insiders": 139814,
+"ctx": {
+"price": {
+"last_date": "2026-12-01",
+"last_close": 3.87,
+"ret_5d": 0.5,
+"ret_20d": 0.3119,
+"ret_60d": 0.0078,
+"ret_250d": 0.1587,
+"vol_60d_ann": 1.034,
+"pct_from_52w_high": -0.4037,
+"avg_dollar_volume_20d": 18421719
+},
+"filings": {
+"eightk_120d": [
+"2026-11-20",
+"2026-11-10",
+"2026-09-22",
+"2026-08-20",
+"2026-08-11"
+],
+"dilution_365d": [
+{
+"date": "2026-07-17",
+"form": "S-3"
+},
+{
+"date": "2026-03-27",
+"form": "S-8"
+},
+{
+"date": "2026-01-16",
+"form": "424B3"
+},
+{
+"date": "2026-01-09",
+"form": "S-3"
+},
+{
+"date": "2025-12-31",
+"form": "S-3"
+},
+{
+"date": "2025-12-16",
+"form": "424B3"
+},
+{
+"date": "2025-12-10",
+"form": "S-3"
+}
+],
+"periodic": [
+{
+"date": "2026-11-16",
+"form": "10-Q"
+},
+{
+"date": "2026-08-11",
+"form": "10-Q"
+}
+],
+"form144_90d": 1
+},
+"news": [
+{
+"date": "2026-11-25",
+"source": "Yahoo",
+"headline": "Bankable Batteries: Energy Vault's $78 Million Deal Signals a Strategic Shift",
+"summary": "Energy Vault secured $78 million in non-recourse financing for its Texas SOSA battery storage facility, as its backlog, revenue guidance, and analyst price targets rise."
+},
+{
+"date": "2026-11-23",
+"source": "Yahoo",
+"headline": "All You Need to Know About Energy Vault (NRGV) Rating Upgrade to Buy",
+"summary": "Energy Vault (NRGV) might move higher on growing optimism about its earnings prospects, which is reflected by its upgrade to a Zacks Rank #2 (Buy)."
+},
+{
+"date": "2026-11-23",
+"source": "Yahoo",
+"headline": "Energy Vault Closes Non-Recourse Project Financing for 150 MW / 300 MWh SOSA Energy Center in Texas",
+"summary": "WESTLAKE VILLAGE, Calif., November 23, 2026--Energy Vault Holdings, Inc. (NYSE: NRGV) (\"Energy Vault\" or the \"Company\"), a global energy infrastructure company supporting grid reliability and next-generation AI and high-performance computing infrastructure, today announced the closing of $78 million"
+},
+{
+"date": "2026-11-23",
+"source": "Benzinga",
+"headline": "Energy Vault Closes $78M In Construction And Bridge Financing For SOSA Energy Center",
+"summary": "$78 million in construction and bridge financing supports the project’s buildoutBridge financing will be repaid with the already committed $80 million preferred equity investment on project completionAdditional draw on"
+},
+{
+"date": "2026-11-20",
+"source": "Yahoo",
+"headline": "Energy Vault Holdings, Inc. Announces New Hire Awards Under NYSE Listing Rule 303A.08",
+"summary": "WESTLAKE VILLAGE, Calif., November 20, 2026--Energy Vault Holdings, Inc. (\"Energy Vault\") (NYSE: NRGV), a global energy storage company today announced that, effective on November 4, 2026, the Compensation Committee of Energy Vault’s Board of Directors granted to 22 new employees restricted stock un"
+},
+{
+"date": "2026-11-20",
+"source": "Benzinga",
+"headline": "Shares of solar, wind and clean energy stocks are trading lower following reports suggesting President Trump may cancel an additional $12 billion of funding for clean energy projects.",
+"summary": ""
+},
+{
+"date": "2026-11-17",
+"source": "Yahoo",
+"headline": "Energy Vault Holdings (NRGV) Stock Sees Fair Value Lift After Analyst Target Revisions",
+"summary": "Energy Vault Holdings sits at the center of a refreshed analyst story, with fair value in one model moving from US$5.96 to US$6.76 and some published price targets reaching as high as US$12. Analysts who are more optimistic link these higher figures to reaffirmed 2026 guidance, new 2027 targets and "
+},
+{
+"date": "2026-11-13",
+"source": "Yahoo",
+"headline": "5 Best Renewable & Clean Energy Stocks To Buy According to Analysts",
+"summary": "Clean energy has returned to investors’ attention as a Democratic Congress raises expectations that federal green subsidies and tax credits will receive stronger protection and that project approvals could move faster. Reuters reported renewed interest in solar manufacturers, residential installers,"
+},
+{
+"date": "2026-11-11",
+"source": "Benzinga",
+"headline": "Citigroup Maintains Buy on Energy Vault Hldgs, Raises Price Target to $5",
+"summary": "Citigroup  analyst Vikram Bagri   maintains Energy Vault Hldgs (NYSE:NRGV) with a Buy and raises the price target from $4.75 to $5."
+},
+{
+"date": "2026-11-11",
+"source": "Yahoo",
+"headline": "Energy Vault Holdings, Inc. Q3 2026 Earnings Call Summary",
+"summary": "Moby summary of Energy Vault Holdings, Inc.'s Q3 2026 earnings call"
+},
+{
+"date": "2026-11-11",
+"source": "Benzinga",
+"headline": "Cantor Fitzgerald Maintains Overweight on Energy Vault Hldgs, Raises Price Target to $12",
+"summary": "Cantor Fitzgerald  analyst Derek Soderberg   maintains Energy Vault Hldgs (NYSE:NRGV) with a Overweight and raises the price target from $7 to $12."
+},
+{
+"date": "2026-11-11",
+"source": "Yahoo",
+"headline": "What Energy Vault (NRGV) Said on Its Q3 Earnings Call",
+"summary": "Energy Vault (NYSE:NRGV) forecast 2027 revenue of $600 million to $700 million and its first full year of positive adjusted EBITDA, as the energy storage company prepares for a fourth-quarter revenue surge following a decline in third-quarter sales. Management narrowed its 2026 revenue outlook to $"
+},
+{
+"date": "2026-11-11",
+"source": "Yahoo",
+"headline": "Energy Vault Holdings Inc (NRGV) (Q3 2026) Earnings Call Highlights: Record $2. ...",
+"summary": "Energy Vault Holdings Inc (NRGV) posted a 147% year-over-year backlog surge to $2.3 billion and introduced 2027 revenue guidance of $600-700 million, even as Q3 revenue fell 61% on shipment timing."
+},
+{
+"date": "2026-11-11",
+"source": "Yahoo",
+"headline": "Energy Vault (NRGV) Q3 2026 Earnings Call Transcript",
+"summary": "Management eyes a first profitable EBITDA year as the AI storage pipeline expands."
+},
+{
+"date": "2026-11-10",
+"source": "ChartMill",
+"headline": "Energy Vault (NYSE:NRGV) Q3 Results Miss Estimates Despite Affirmed Guidance and $2.3 Billion Backlog",
+"summary": "Energy Vault (NRGV) Q3 2026 revenue missed estimates with a wider loss, but it affirmed FY guidance and 2027 targets amid $2.3B backlog growth."
+}
+],
+"metrics": {
+"marketCapitalization": 713.7462,
+"52WeekHigh": 6.645,
+"52WeekLow": 2.375,
+"beta": 1.3857495,
+"currentRatioQuarterly": 0.9688,
+"totalDebt/totalEquityQuarterly": 35.2936,
+"netProfitMarginTTM": -54.02,
+"revenueGrowthTTMYoy": 145.27,
+"netIncomeEmployeeTTM": -0.7822,
+"cashPerSharePerShareQuarterly": 0.986,
+"bookValuePerShareQuarterly": 0.0383,
+"pbQuarterly": 121.8673,
+"psTTM": 3.4711,
+"epsTTM": -0.6338999999999999
+},
+"insider_history": {
+"company_past_buys": 26,
+"company": {
+"n": 29,
+"n_measured": 29,
+"avg_excess_63d": 0.6235,
+"share_beating_iwm": 0.86,
+"last": "2026-08-18"
+},
+"this_insider": {
+"n": 0
+}
+},
+"earnings": {
+"last_report": "2026-11-10",
+"days_since_last_report": 21
+},
+"market": {
+"iwm_ret_20d": -0.013,
+"iwm_ret_60d": -0.0668
+},
+"buyback": {
+"found": false,
+"searched_days": 365
+}
+},
+"baseline": 44.4,
+"ai": {
+"score": 52,
+"type_achat": "symbolique",
+"risque_dilution": "eleve",
+"these": "This is a small $19k buy that raised the insider's stake by only 1.5%. It sits inside a three-insider cluster worth about $140k, and the company's past insider buys have a strong record (86% beat IWM). However, the stock is already up about 50% in 5 days and 31% in 20 days, so tomorrow's entry near $3.87 is about 20% above the insider's $3.21 price and much of the signal is already priced in. A weak balance sheet (book value near zero, current ratio below 1) and repeated S-3 filings make equity issuance into strength a real risk.",
+"signaux_positifs": [
+"Cluster of 3 insiders buying within 30 days",
+"Company insider buys historically beat IWM (avg +62% excess over 63 days, 86% hit rate)",
+"Record $2.3B backlog, 2027 guidance of $600-700M revenue with first positive adjusted EBITDA year",
+"$78M non-recourse project financing closed; analyst target raises (Cantor $12, Citi $5)"
+],
+"signaux_negatifs": [
+"Tiny purchase, only a 1.5% stake increase",
+"Stock ran up about 50% in 5 days after the trade, so entry is well above the insider price",
+"Multiple S-3/424B3 filings in the past year signal ATM or shelf dilution risk",
+"Current ratio 0.97, book value per share about $0.04, debt/equity about 35x, deep losses",
+"Annualised volatility over 100% and clean-energy policy headline risk",
+"One Form 144 filed in the last 90 days"
+],
+"catalyseur": "none known within 21 days (next earnings likely ~Feb/Mar); Q4 revenue surge and project financing news flow possible",
+"model": "claude-opus-5-5",
+"prompt_version": "v1.3.1-2026-12-02",
+"tokens": {
+"in": 4980,
+"out": 888
+},
+"readings": [
+52
+],
+"score_raw": 52,
+"gate": [
+"token buy",
+"high dilution risk"
+]
+},
+"scored_at": "2026-12-03T00:12:57+00:00",
+"outcome": {}
+},
+{
+"accession": "2b6f91b9cbe81f1c",
+"ticker": "SRTA",
+"issuer": "Strata Critical Medical Inc. Class A Common Stock",
+"filing_date": "2026-12-01",
+"owners": [
+{
+"name": "LAUCK ANDREW",
+"title": ""
+}
+],
+"trade_first": "2026-11-30",
+"trade_last": "2026-11-30",
+"n_tx": 1,
+"shares": 5000,
+"value": 23850.0,
+"avg_price": 4.77,
+"owned_after": 177902,
+"pct_own_increase": 2.89,
+"plan_10b5_1": null,
+"market_cap": 466249654,
+"sector": "Medical/Nursing Services",
+"sector_broad": "Health Care",
+"url": "https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=SRTA&type=4&dateb=&owner=include&count=40",
+"in_universe": true,
+"n_insiders_30d": 3,
+"insiders_30d": [
+"Heyburn William A.",
+"LAUCK ANDREW",
+"Tomkiel Melissa M."
+],
+"value_30d_all_insiders": 158545,
+"ctx": {
+"price": {
+"last_date": "2026-12-01",
+"last_close": 5.22,
+"ret_5d": 0.0524,
+"ret_20d": 0.2196,
+"ret_60d": -0.0188,
+"ret_250d": 0.2488,
+"vol_60d_ann": 0.611,
+"pct_from_52w_high": -0.1932,
+"avg_dollar_volume_20d": 6903758
+},
+"filings": {
+"eightk_120d": [
+"2026-11-03",
+"2026-08-04"
+],
+"dilution_365d": [],
+"periodic": [
+{
+"date": "2026-11-03",
+"form": "10-Q"
+},
+{
+"date": "2026-08-04",
+"form": "10-Q"
+}
+],
+"form144_90d": 1
+},
+"news": [
+{
+"date": "2026-11-10",
+"source": "SeekingAlpha",
+"headline": "Strata Critical Medical, Inc. (SRTA) Presents at 2026 UBS Global Healthcare Conference Transcript",
+"summary": "Strata Critical Medical, Inc. (SRTA) 2026 UBS Global Healthcare Conference November 10, 2026 12:30 PM ESTCompany ParticipantsWilliam Heyburn - Co-CEO, CFO..."
+},
+{
+"date": "2026-11-03",
+"source": "Yahoo",
+"headline": "Strata Critical Medical Inc (SRTA) (Q3 2026) Earnings Call Highlights: Revenue Surges 50% as ...",
+"summary": "Strata Critical Medical Inc (SRTA) posted 50.3% revenue growth, record free cash flow of $8.6 million, and announced a $20 million share repurchase while reiterating full-year guidance."
+},
+{
+"date": "2026-11-03",
+"source": "Yahoo",
+"headline": "Strata Critical Medical to Present at the UBS Global Healthcare Conference",
+"summary": "NEW YORK, Nov. 03, 2026 (GLOBE NEWSWIRE) -- Strata Critical Medical, Inc. (Nasdaq: SRTA, “Strata” or the “Company”), today announced that management will present at the UBS Global Healthcare Conference on Tuesday, November 10th, 2026 at 12:30 pm ET. A webcast of the event will be available at the li"
+},
+{
+"date": "2026-11-03",
+"source": "Yahoo",
+"headline": "Strata Critical Medical (SRTA) Q3 2026 Earnings Call Transcript",
+"summary": "Clinical revenue jumped 20.3% sequentially amid acquisitions and market share gains."
+},
+{
+"date": "2026-11-03",
+"source": "Yahoo",
+"headline": "Strata Critical Medical Q3 Earnings Call Highlights",
+"summary": "Strata Critical Medical (NASDAQ:SRTA) reported fiscal third-quarter 2026 revenue growth of 50.3% from a year earlier, alongside higher adjusted EBITDA, improved logistics margins and record free cash flow, as the company expanded its integrated transplant-services platform. Total revenue for the qu"
+},
+{
+"date": "2026-11-03",
+"source": "Yahoo",
+"headline": "Strata Critical Medical Announces Third Quarter 2026 Results",
+"summary": "Revenue increased 50.3% year-over-year to $74.1 million in Q3 2026Clinical revenue increased 20.3% sequentially in Q3 2026 vs Q2 2026Q3 2026 net loss from continuing operations of $(7.6) million or (10.3)% of revenueAdjusted EBITDA(1) of $9.6 million in Q3 2026; Adjusted EBITDA margin of 13.0%Cash f"
+},
+{
+"date": "2026-11-03",
+"source": "SeekingAlpha",
+"headline": "Strata Critical Medical, Inc. (SRTA) Q3 2026 Earnings Call Transcript",
+"summary": "Strata Critical Medical, Inc. (SRTA) Q3 2026 Earnings Call November 3, 2026 8:00 AM ESTCompany ParticipantsMathew Schneider - CFO of Clinical Services &..."
+},
+{
+"date": "2026-11-03",
+"source": "Benzinga",
+"headline": "Strata Critical Medical Q3 2026 Earnings Call Transcript",
+"summary": "Strata Critical Medical (NASDAQ:SRTA) reported third-quarter financial results on Tuesday. The transcript from the company’s third-quarter earnings call has been provided below.This transcript is brought to you by"
+},
+{
+"date": "2026-11-03",
+"source": "Benzinga",
+"headline": "Strata Critical Medical Affirms FY2026 Sales Guidance of $285.000M-$295.000M vs $290.804M Est",
+"summary": "Strata Critical Medical (NASDAQ:SRTA) affirms FY2026 sales outlook from $285.000 million-$295.000 million to $285.000 million-$295.000 million vs $290.804 million estimate."
+},
+{
+"date": "2026-11-03",
+"source": "Benzinga",
+"headline": "Strata Critical Medical Q3 EPS $(0.09) Misses $(0.01) Estimate, Sales $74.081M Beat $72.669M Estimate",
+"summary": "Strata Critical Medical (NASDAQ:SRTA) reported quarterly losses of $(0.09) per share which missed the analyst consensus estimate of $(0.01) by 800 percent. This is a 25 percent increase over losses of $(0.12) per share"
+}
+],
+"metrics": {
+"marketCapitalization": 468.92926,
+"52WeekHigh": 6.5,
+"52WeekLow": 3.95,
+"beta": 2.4775236,
+"currentRatioQuarterly": 2.7736,
+"totalDebt/totalEquityQuarterly": 0,
+"netProfitMarginTTM": -8.84,
+"revenueGrowthTTMYoy": 22.73,
+"netIncomeEmployeeTTM": -0.0413,
+"cashPerSharePerShareQuarterly": 0.4662,
+"bookValuePerShareQuarterly": 3.0943,
+"pbQuarterly": 1.6357,
+"psTTM": 1.6702,
+"epsTTM": -0.28869999999999996
+},
+"insider_history": {
+"company_past_buys": 2,
+"company": {
+"n": 2,
+"n_measured": 2,
+"avg_excess_63d": 0.0299,
+"share_beating_iwm": 1.0,
+"last": "2025-12-10"
+},
+"this_insider": {
+"n": 1,
+"n_measured": 1,
+"avg_excess_63d": 0.0508,
+"share_beating_iwm": 1.0,
+"last": "2025-12-05"
+}
+},
+"earnings": {
+"last_report": "2026-11-03",
+"days_since_last_report": 28,
+"next_report": "2027-03-01",
+"days_to_next_report": 90
+},
+"market": {
+"iwm_ret_20d": -0.013,
+"iwm_ret_60d": -0.0668
+},
+"buyback": {
+"found": false,
+"searched_days": 365
+}
+},
+"baseline": 44.4,
+"ai": {
+"score": 57,
+"type_achat": "opportuniste",
+"risque_dilution": "faible",
+"these": "Lauck's $24k buy is small (+2.9% of his holding), but it is part of a three-insider cluster within 30 days (~$159k total) that includes co-CEO/CFO Heyburn. It follows a Q3 report with 50% revenue growth, record free cash flow and a $20M buyback (~4% of market cap). The stock has already rallied 22% in 20 days while IWM fell, so much of the good news may be priced in. There is no earnings catalyst inside the 21-day window, so the edge is modest.",
+"signaux_positifs": [
+"Cluster of 3 insiders in 30 days, including the co-CEO/CFO",
+"$20M buyback announced Nov 3 (~4% of market cap) alongside insider buying",
+"No dilution filings in the past year; zero debt, current ratio 2.8",
+"Record free cash flow, 50% revenue growth, guidance reiterated",
+"Prior insider buys (including this insider's) beat IWM over 63 days"
+],
+"signaux_negatifs": [
+"Small purchase in dollars and relative to holding",
+"Stock already up 22% in 20 days, not buying into a drop",
+"Form 144 filed in the last 90 days suggests some insider selling",
+"Still loss-making (Q3 EPS miss); high beta 2.5 and 61% volatility",
+"No earnings report within the 21-day horizon"
+],
+"catalyseur": "none known; buyback execution may support the price, next earnings ~2027-03-01",
+"model": "claude-opus-5-5",
+"prompt_version": "v1.3.1-2026-12-02",
+"tokens": {
+"in": 12975,
+"out": 2046
+},
+"readings": [
+56,
+57,
+57
+],
+"score_raw": 57
+},
+"scored_at": "2026-12-03T00:13:29+00:00",
+"outcome": {}
+},
+{
+"accession": "5102bcc325c7b659",
+"ticker": "SRTA",
+"issuer": "Strata Critical Medical Inc. Class A Common Stock",
+"filing_date": "2026-12-01",
+"owners": [
+{
+"name": "Tomkiel Melissa M.",
+"title": ""
+}
+],
+"trade_first": "2026-11-27",
+"trade_last": "2026-11-27",
+"n_tx": 1,
+"shares": 5250,
+"value": 24701.25,
+"avg_price": 4.705,
+"owned_after": 2158928,
+"pct_own_increase": 0.24,
+"plan_10b5_1": null,
+"market_cap": 466249654,
+"sector": "Medical/Nursing Services",
+"sector_broad": "Health Care",
+"url": "https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=SRTA&type=4&dateb=&owner=include&count=40",
+"in_universe": true,
+"n_insiders_30d": 3,
+"insiders_30d": [
+"Heyburn William A.",
+"LAUCK ANDREW",
+"Tomkiel Melissa M."
+],
+"value_30d_all_insiders": 158545,
+"ctx": {
+"price": {
+"last_date": "2026-12-01",
+"last_close": 5.22,
+"ret_5d": 0.0524,
+"ret_20d": 0.2196,
+"ret_60d": -0.0188,
+"ret_250d": 0.2488,
+"vol_60d_ann": 0.611,
+"pct_from_52w_high": -0.1932,
+"avg_dollar_volume_20d": 6903758
+},
+"filings": {
+"eightk_120d": [
+"2026-11-03",
+"2026-08-04"
+],
+"dilution_365d": [],
+"periodic": [
+{
+"date": "2026-11-03",
+"form": "10-Q"
+},
+{
+"date": "2026-08-04",
+"form": "10-Q"
+}
+],
+"form144_90d": 1
+},
+"news": [
+{
+"date": "2026-11-10",
+"source": "SeekingAlpha",
+"headline": "Strata Critical Medical, Inc. (SRTA) Presents at 2026 UBS Global Healthcare Conference Transcript",
+"summary": "Strata Critical Medical, Inc. (SRTA) 2026 UBS Global Healthcare Conference November 10, 2026 12:30 PM ESTCompany ParticipantsWilliam Heyburn - Co-CEO, CFO..."
+},
+{
+"date": "2026-11-03",
+"source": "Yahoo",
+"headline": "Strata Critical Medical Inc (SRTA) (Q3 2026) Earnings Call Highlights: Revenue Surges 50% as ...",
+"summary": "Strata Critical Medical Inc (SRTA) posted 50.3% revenue growth, record free cash flow of $8.6 million, and announced a $20 million share repurchase while reiterating full-year guidance."
+},
+{
+"date": "2026-11-03",
+"source": "Yahoo",
+"headline": "Strata Critical Medical to Present at the UBS Global Healthcare Conference",
+"summary": "NEW YORK, Nov. 03, 2026 (GLOBE NEWSWIRE) -- Strata Critical Medical, Inc. (Nasdaq: SRTA, “Strata” or the “Company”), today announced that management will present at the UBS Global Healthcare Conference on Tuesday, November 10th, 2026 at 12:30 pm ET. A webcast of the event will be available at the li"
+},
+{
+"date": "2026-11-03",
+"source": "Yahoo",
+"headline": "Strata Critical Medical (SRTA) Q3 2026 Earnings Call Transcript",
+"summary": "Clinical revenue jumped 20.3% sequentially amid acquisitions and market share gains."
+},
+{
+"date": "2026-11-03",
+"source": "Yahoo",
+"headline": "Strata Critical Medical Q3 Earnings Call Highlights",
+"summary": "Strata Critical Medical (NASDAQ:SRTA) reported fiscal third-quarter 2026 revenue growth of 50.3% from a year earlier, alongside higher adjusted EBITDA, improved logistics margins and record free cash flow, as the company expanded its integrated transplant-services platform. Total revenue for the qu"
+},
+{
+"date": "2026-11-03",
+"source": "Yahoo",
+"headline": "Strata Critical Medical Announces Third Quarter 2026 Results",
+"summary": "Revenue increased 50.3% year-over-year to $74.1 million in Q3 2026Clinical revenue increased 20.3% sequentially in Q3 2026 vs Q2 2026Q3 2026 net loss from continuing operations of $(7.6) million or (10.3)% of revenueAdjusted EBITDA(1) of $9.6 million in Q3 2026; Adjusted EBITDA margin of 13.0%Cash f"
+},
+{
+"date": "2026-11-03",
+"source": "SeekingAlpha",
+"headline": "Strata Critical Medical, Inc. (SRTA) Q3 2026 Earnings Call Transcript",
+"summary": "Strata Critical Medical, Inc. (SRTA) Q3 2026 Earnings Call November 3, 2026 8:00 AM ESTCompany ParticipantsMathew Schneider - CFO of Clinical Services &..."
+},
+{
+"date": "2026-11-03",
+"source": "Benzinga",
+"headline": "Strata Critical Medical Q3 2026 Earnings Call Transcript",
+"summary": "Strata Critical Medical (NASDAQ:SRTA) reported third-quarter financial results on Tuesday. The transcript from the company’s third-quarter earnings call has been provided below.This transcript is brought to you by"
+},
+{
+"date": "2026-11-03",
+"source": "Benzinga",
+"headline": "Strata Critical Medical Affirms FY2026 Sales Guidance of $285.000M-$295.000M vs $290.804M Est",
+"summary": "Strata Critical Medical (NASDAQ:SRTA) affirms FY2026 sales outlook from $285.000 million-$295.000 million to $285.000 million-$295.000 million vs $290.804 million estimate."
+},
+{
+"date": "2026-11-03",
+"source": "Benzinga",
+"headline": "Strata Critical Medical Q3 EPS $(0.09) Misses $(0.01) Estimate, Sales $74.081M Beat $72.669M Estimate",
+"summary": "Strata Critical Medical (NASDAQ:SRTA) reported quarterly losses of $(0.09) per share which missed the analyst consensus estimate of $(0.01) by 800 percent. This is a 25 percent increase over losses of $(0.12) per share"
+}
+],
+"metrics": {
+"marketCapitalization": 468.92926,
+"52WeekHigh": 6.5,
+"52WeekLow": 3.95,
+"beta": 2.4775236,
+"currentRatioQuarterly": 2.7736,
+"totalDebt/totalEquityQuarterly": 0,
+"netProfitMarginTTM": -8.84,
+"revenueGrowthTTMYoy": 22.73,
+"netIncomeEmployeeTTM": -0.0413,
+"cashPerSharePerShareQuarterly": 0.4662,
+"bookValuePerShareQuarterly": 3.0943,
+"pbQuarterly": 1.6357,
+"psTTM": 1.6702,
+"epsTTM": -0.28869999999999996
+},
+"insider_history": {
+"company_past_buys": 2,
+"company": {
+"n": 2,
+"n_measured": 2,
+"avg_excess_63d": 0.0299,
+"share_beating_iwm": 1.0,
+"last": "2025-12-10"
+},
+"this_insider": {
+"n": 0
+}
+},
+"earnings": {
+"last_report": "2026-11-03",
+"days_since_last_report": 28,
+"next_report": "2027-03-01",
+"days_to_next_report": 90
+},
+"market": {
+"iwm_ret_20d": -0.013,
+"iwm_ret_60d": -0.0668
+},
+"buyback": {
+"found": false,
+"searched_days": 365
+}
+},
+"baseline": 44.4,
+"ai": {
+"score": 56,
+"type_achat": "routine",
+"risque_dilution": "faible",
+"these": "This is a small $25k purchase that adds only 0.24% to a large existing stake, so on its own it carries little signal. It does sit inside a 3-insider cluster that includes the Co-CEO/CFO, Heyburn, worth about $159k in total. The company announced a $20M buyback (about 4% of market cap) alongside strong Q3 revenue growth and record free cash flow, which modestly supports the picture. Against that, the stock has already rallied 22% in 20 days, so insiders are not buying into a dip, and the dollar amounts are small for a $466M company.",
+"signaux_positifs": [
+"Cluster of 3 insiders within 30 days, including the Co-CEO/CFO",
+"$20M buyback announced Nov 3, about 4% of market cap",
+"Q3 revenue up 50% YoY, record FCF of $8.6M, FY guidance reaffirmed",
+"No debt and no dilution filings in the past year",
+"Past company insider buys beat IWM (2/2, +3% avg)"
+],
+"signaux_negatifs": [
+"Tiny purchase relative to holdings (0.24% increase)",
+"Stock already up 22% over 20 days, not a dip buy",
+"Form 144 filed within the last 90 days suggests some insider selling",
+"Still loss-making; Q3 EPS missed consensus",
+"High volatility (beta ~2.5)"
+],
+"catalyseur": "none known; next earnings ~2027-03-01, beyond the 21-day horizon",
+"model": "claude-opus-5-5",
+"prompt_version": "v1.3.1-2026-12-02",
+"tokens": {
+"in": 12828,
+"out": 2180
+},
+"readings": [
+55,
+56,
+57
+],
+"score_raw": 56,
+"gate": [
+"routine buy"
+]
+},
+"scored_at": "2026-12-03T00:13:53+00:00",
+"outcome": {}
+},
+{
+"accession": "5f285ac47a58e3d8",
+"ticker": "PLUG",
+"issuer": "Plug Power Inc. Common Stock",
+"filing_date": "2026-12-01",
+"owners": [
+{
+"name": "Crespo Jose Luis",
+"title": ""
+}
+],
+"trade_first": "2026-11-30",
+"trade_last": "2026-11-30",
+"n_tx": 1,
+"shares": 100000,
+"value": 108500.0,
+"avg_price": 1.085,
+"owned_after": 407332,
+"pct_own_increase": 32.54,
+"plan_10b5_1": null,
+"market_cap": 1608702596,
+"sector": "Industrial Machinery/Components",
+"sector_broad": "Energy",
+"url": "https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=PLUG&type=4&dateb=&owner=include&count=40",
+"in_universe": true,
+"n_insiders_30d": 1,
+"insiders_30d": [
+"Crespo Jose Luis"
+],
+"value_30d_all_insiders": 108500,
+"ctx": {
+"price": {
+"last_date": "2026-12-01",
+"last_close": 1.15,
+"ret_5d": 0.1616,
+"ret_20d": -0.1221,
+"ret_60d": -0.47,
+"ret_250d": -0.455,
+"vol_60d_ann": 0.753,
+"pct_from_52w_high": -0.7222,
+"avg_dollar_volume_20d": 87212976
+},
+"filings": {
+"eightk_120d": [
+"2026-11-19",
+"2026-11-09",
+"2026-10-15",
+"2026-09-23",
+"2026-08-10"
+],
+"dilution_365d": [
+{
+"date": "2026-06-18",
+"form": "S-8"
+},
+{
+"date": "2026-03-06",
+"form": "S-8"
+}
+],
+"periodic": [
+{
+"date": "2026-11-09",
+"form": "10-Q"
+},
+{
+"date": "2026-08-10",
+"form": "10-Q"
+}
+],
+"form144_90d": 7
+},
+"news": [
+{
+"date": "2026-12-01",
+"source": "ChartMill",
+"headline": "Most Active Stocks on December 1, 2026: TPST and FCHL Lead Volume",
+"summary": "On December 1, 2026, Tempest Therapeutics and Fitness Champs led most-active trading, with TPST up 65.3% and FCHL down 26.21% amid heavy volume."
+},
+{
+"date": "2026-12-01",
+"source": "Yahoo",
+"headline": "Eos Energy Enterprises vs. Plug Power: Which Energy Storage Stock Is a Better Buy for 2027?",
+"summary": "Eos's zinc storage and Plug's hydrogen push offer very different bets, and one trades at a lower forward multiple than the other."
+},
+{
+"date": "2026-12-01",
+"source": "Yahoo",
+"headline": "Bloom Energy’s $4.6 Billion Revenue Target Could Change Its Stock Outlook",
+"summary": "Bloom Energy posted a record quarter, then watched its shares lose a third of their value in a month. With cash burning and a rich valuation, one number from management may decide whether the rebound is real."
+},
+{
+"date": "2026-12-01",
+"source": "Yahoo",
+"headline": "Bloom Energy Climbs 7% as Elon Musk’s SpaceX Taps It for 4.3 Gigawatts at Texas AI Campus; FuelCell Energy Rallies 7%, Plug Power Gains 3%",
+"summary": "A rocket maker's permit filing hints at a power appetite big enough to reshape a fuel cell rally. Before investors chase it, they should ask what a filing really proves and what Bloom still hasn't confirmed."
+},
+{
+"date": "2026-11-30",
+"source": "Yahoo",
+"headline": "FuelCell Energy Tumbled 27% in November. Can FCEL Stock Get Back to $20 in 2027?",
+"summary": "FuelCell Energy has a $3.6 billion backlog and a data center pitch that dazzled Wall Street, yet the quarter underneath told a different story. One December date may decide whether the rebound is real or the rally was a mirage."
+},
+{
+"date": "2026-11-27",
+"source": "Yahoo",
+"headline": "Plug Power Surges 8% Amid Turnaround Hope: Was $1 the Permanent Floor for PLUG Stock?",
+"summary": "Plug Power dipped below $1 for a few hours, then snapped back. With cash burn falling and a delisting threshold looming, one fourth-quarter target could decide whether buyers keep defending that line or lose it for good."
+},
+{
+"date": "2026-11-25",
+"source": "Benzinga",
+"headline": "Plug Power (PLUG) Stock Is Trending in After-Hours Trading: Here's Why",
+"summary": "Plug Power shares slip 0.94% in after-hours trading on Wednesday after UBS slashes its price target from $4 to $1."
+},
+{
+"date": "2026-11-25",
+"source": "ChartMill",
+"headline": "Most-Active US Stocks: Today's High-Volume Session",
+"summary": "Today's most-active US stocks include NIVF, NVDA, CHSN, PLUG, NXAT, RAYA, SNDK, INTC, VIVK and BGL, highlighting high volume and sharp price moves."
+},
+{
+"date": "2026-11-25",
+"source": "Yahoo",
+"headline": "Plug Power (PLUG) Stock Is Up 12.2% Today Without Company News",
+"summary": "Plug Power shares rose 12.2% on Wednesday, Nov. 25, without company-specific news, even as the S&P 500 fell."
+},
+{
+"date": "2026-11-25",
+"source": "Benzinga",
+"headline": "12 Industrials Stocks Moving In Wednesday's After-Market Session",
+"summary": "Gainers\n\nSU Group Holdings (NASDAQ:SUGP) shares moved upwards by 36.1% to $1.14 during Wednesday&#39;s after-market session. The market value of their outstanding shares is at $1.8 million. \nBioNexus Gene Lab"
+},
+{
+"date": "2026-11-25",
+"source": "Yahoo",
+"headline": "Bloom Energy Tumbles 11% Despite Morgan Stanley Reiterating $335 Target; FuelCell Energy Drops 7%, Plug Power Falls 6%",
+"summary": "Wall Street’s most bullish calls aren’t slowing the selling in fuel cell stocks as the AI trade cracks again. Bloom Energy (NYSE:BE) stock is sliding $138.96 in morning trading, down 11%. That slip still leaves the stock up 60% year to date (YTD), a reminder of how far Bloom Energy ran before the AI"
+},
+{
+"date": "2026-11-25",
+"source": "Benzinga",
+"headline": "UBS Maintains Neutral on Plug Power, Lowers Price Target to $1.15",
+"summary": "UBS  analyst Manav Gupta   maintains Plug Power (NASDAQ:PLUG) with a Neutral and lowers the price target from $4 to $1.15."
+},
+{
+"date": "2026-11-25",
+"source": "Yahoo",
+"headline": "Does Plug Power (PLUG) Change The Story With Its California Hydrogen Station?",
+"summary": "Plug Power (NasdaqCM: PLUG) electrolyzers are now powering Avina Clean Hydrogen’s new station in California’s Los Angeles–Long Beach port corridor. The Avina facility is supplying hydrogen for heavy-duty vehicle fleets operating in one of North America’s busiest freight hubs. This project reflects P"
+},
+{
+"date": "2026-11-24",
+"source": "ChartMill",
+"headline": "Most Active US Stocks Today: BENF Gains 128%, NVDA and INTC Fall",
+"summary": "Most active US stocks today include BENF, up 128% on 312.12M shares, alongside NVDA, INTC, FCHL, FNGR, RMSG, FGL, PLAG, SNDK and PLUG."
+},
+{
+"date": "2026-11-24",
+"source": "Yahoo",
+"headline": "Bloom Energy Revenue Jumped 138%. Its Next Growth Phase Could Be Even Bigger",
+"summary": "Bloom Energy posted a blowout quarter and still watched its stock crater for weeks, then snapped back in a single session. Our model weighs the bull case, the cash flow warning signs, and where the shares head next."
+}
+],
+"metrics": {
+"marketCapitalization": 1650.6687,
+"52WeekHigh": 4.33,
+"52WeekLow": 0.834,
+"beta": 2.2444303,
+"currentRatioQuarterly": 2.214,
+"totalDebt/totalEquityQuarterly": 0.9924,
+"netProfitMarginTTM": -153.68,
+"revenueGrowthTTMYoy": 13.53,
+"netIncomeEmployeeTTM": -0.4569,
+"cashPerSharePerShareQuarterly": 0.0959,
+"bookValuePerShareQuarterly": 0.5048,
+"pbQuarterly": 3.8399,
+"psTTM": 2.1503,
+"epsTTM": -0.8719
+},
+"insider_history": {
+"company_past_buys": 3,
+"company": {
+"n": 3,
+"n_measured": 3,
+"avg_excess_63d": 0.2717,
+"share_beating_iwm": 0.67,
+"last": "2025-12-17"
+},
+"this_insider": {
+"n": 1,
+"n_measured": 1,
+"avg_excess_63d": 0.0168,
+"share_beating_iwm": 1.0,
+"last": "2025-12-17"
+}
+},
+"earnings": {
+"last_report": "2026-11-09",
+"days_since_last_report": 22,
+"next_report": "2027-03-01",
+"days_to_next_report": 90
+},
+"market": {
+"iwm_ret_20d": -0.013,
+"iwm_ret_60d": -0.0668
+},
+"buyback": {
+"found": false,
+"searched_days": 365
+}
+},
+"baseline": 55.6,
+"ai": {
+"score": 49,
+"type_achat": "opportuniste",
+"risque_dilution": "eleve",
+"these": "The buyer is Jose Luis Crespo, who appears to be Plug's CEO. He bought about $108k near the $1 level, raising his stake by roughly 33%, after a 47% drop over 60 days. That is a meaningful personal signal, but the dollar amount is small next to a $1.6B market cap and the stock's heavy daily volume. Quarterly cash is only about $0.10 per share against deep losses. The stock sits next to the Nasdaq $1 threshold, so an equity raise or reverse split is a live risk. These offsetting factors leave no clear edge versus IWM over 21 days.",
+"signaux_positifs": [
+"Likely CEO buying on the open market with his own money",
+"Stake up ~33%, a meaningful increase for this insider",
+"Bought into a sharp stock-specific fall (-47% in 60d vs IWM -6.7%) near the $1 level",
+"Past company insider buys averaged +27% excess return over 63 days; this insider's prior buy also beat IWM"
+],
+"signaux_negatifs": [
+"$108k is tiny relative to the market cap and $87M daily dollar volume",
+"Very low cash per share (~$0.10) and -154% net margin point to a need for new equity",
+"Long history of dilution; S-8 registrations filed during the year",
+"Seven Form 144 filings in 90 days suggest other insiders are selling",
+"Stock hovering near the Nasdaq $1 minimum bid, so reverse split or delisting notice risk",
+"UBS cut its price target to $1.15; sector sentiment weak and volatility extreme (beta 2.2)"
+],
+"catalyseur": "none known; next earnings ~2027-03-01, outside the 21-day horizon",
+"model": "claude-opus-5-5",
+"prompt_version": "v1.3.1-2026-12-02",
+"tokens": {
+"in": 4939,
+"out": 959
+},
+"readings": [
+49
+],
+"score_raw": 49,
+"gate": [
+"high dilution risk"
+]
+},
+"scored_at": "2026-12-03T00:13:08+00:00",
+"outcome": {}
+},
+{
+"accession": "90ae125136c767f1",
+"ticker": "SRTA",
+"issuer": "Strata Critical Medical Inc. Class A Common Stock",
+"filing_date": "2026-12-01",
+"owners": [
+{
+"name": "Heyburn William A.",
+"title": ""
+}
+],
+"trade_first": "2026-11-27",
+"trade_last": "2026-11-27",
+"n_tx": 1,
+"shares": 20879,
+"value": 99995.79,
+"avg_price": 4.7893,
+"owned_after": 1778729,
+"pct_own_increase": 1.19,
+"plan_10b5_1": null,
+"market_cap": 466249654,
+"sector": "Medical/Nursing Services",
+"sector_broad": "Health Care",
+"url": "https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=SRTA&type=4&dateb=&owner=include&count=40",
+"in_universe": true,
+"n_insiders_30d": 3,
+"insiders_30d": [
+"Heyburn William A.",
+"LAUCK ANDREW",
+"Tomkiel Melissa M."
+],
+"value_30d_all_insiders": 158545,
+"ctx": {
+"price": {
+"last_date": "2026-12-01",
+"last_close": 5.22,
+"ret_5d": 0.0524,
+"ret_20d": 0.2196,
+"ret_60d": -0.0188,
+"ret_250d": 0.2488,
+"vol_60d_ann": 0.611,
+"pct_from_52w_high": -0.1932,
+"avg_dollar_volume_20d": 6903758
+},
+"filings": {
+"eightk_120d": [
+"2026-11-03",
+"2026-08-04"
+],
+"dilution_365d": [],
+"periodic": [
+{
+"date": "2026-11-03",
+"form": "10-Q"
+},
+{
+"date": "2026-08-04",
+"form": "10-Q"
+}
+],
+"form144_90d": 1
+},
+"news": [
+{
+"date": "2026-11-10",
+"source": "SeekingAlpha",
+"headline": "Strata Critical Medical, Inc. (SRTA) Presents at 2026 UBS Global Healthcare Conference Transcript",
+"summary": "Strata Critical Medical, Inc. (SRTA) 2026 UBS Global Healthcare Conference November 10, 2026 12:30 PM ESTCompany ParticipantsWilliam Heyburn - Co-CEO, CFO..."
+},
+{
+"date": "2026-11-03",
+"source": "Yahoo",
+"headline": "Strata Critical Medical Inc (SRTA) (Q3 2026) Earnings Call Highlights: Revenue Surges 50% as ...",
+"summary": "Strata Critical Medical Inc (SRTA) posted 50.3% revenue growth, record free cash flow of $8.6 million, and announced a $20 million share repurchase while reiterating full-year guidance."
+},
+{
+"date": "2026-11-03",
+"source": "Yahoo",
+"headline": "Strata Critical Medical to Present at the UBS Global Healthcare Conference",
+"summary": "NEW YORK, Nov. 03, 2026 (GLOBE NEWSWIRE) -- Strata Critical Medical, Inc. (Nasdaq: SRTA, “Strata” or the “Company”), today announced that management will present at the UBS Global Healthcare Conference on Tuesday, November 10th, 2026 at 12:30 pm ET. A webcast of the event will be available at the li"
+},
+{
+"date": "2026-11-03",
+"source": "Yahoo",
+"headline": "Strata Critical Medical (SRTA) Q3 2026 Earnings Call Transcript",
+"summary": "Clinical revenue jumped 20.3% sequentially amid acquisitions and market share gains."
+},
+{
+"date": "2026-11-03",
+"source": "Yahoo",
+"headline": "Strata Critical Medical Q3 Earnings Call Highlights",
+"summary": "Strata Critical Medical (NASDAQ:SRTA) reported fiscal third-quarter 2026 revenue growth of 50.3% from a year earlier, alongside higher adjusted EBITDA, improved logistics margins and record free cash flow, as the company expanded its integrated transplant-services platform. Total revenue for the qu"
+},
+{
+"date": "2026-11-03",
+"source": "Yahoo",
+"headline": "Strata Critical Medical Announces Third Quarter 2026 Results",
+"summary": "Revenue increased 50.3% year-over-year to $74.1 million in Q3 2026Clinical revenue increased 20.3% sequentially in Q3 2026 vs Q2 2026Q3 2026 net loss from continuing operations of $(7.6) million or (10.3)% of revenueAdjusted EBITDA(1) of $9.6 million in Q3 2026; Adjusted EBITDA margin of 13.0%Cash f"
+},
+{
+"date": "2026-11-03",
+"source": "SeekingAlpha",
+"headline": "Strata Critical Medical, Inc. (SRTA) Q3 2026 Earnings Call Transcript",
+"summary": "Strata Critical Medical, Inc. (SRTA) Q3 2026 Earnings Call November 3, 2026 8:00 AM ESTCompany ParticipantsMathew Schneider - CFO of Clinical Services &..."
+},
+{
+"date": "2026-11-03",
+"source": "Benzinga",
+"headline": "Strata Critical Medical Q3 2026 Earnings Call Transcript",
+"summary": "Strata Critical Medical (NASDAQ:SRTA) reported third-quarter financial results on Tuesday. The transcript from the company’s third-quarter earnings call has been provided below.This transcript is brought to you by"
+},
+{
+"date": "2026-11-03",
+"source": "Benzinga",
+"headline": "Strata Critical Medical Affirms FY2026 Sales Guidance of $285.000M-$295.000M vs $290.804M Est",
+"summary": "Strata Critical Medical (NASDAQ:SRTA) affirms FY2026 sales outlook from $285.000 million-$295.000 million to $285.000 million-$295.000 million vs $290.804 million estimate."
+},
+{
+"date": "2026-11-03",
+"source": "Benzinga",
+"headline": "Strata Critical Medical Q3 EPS $(0.09) Misses $(0.01) Estimate, Sales $74.081M Beat $72.669M Estimate",
+"summary": "Strata Critical Medical (NASDAQ:SRTA) reported quarterly losses of $(0.09) per share which missed the analyst consensus estimate of $(0.01) by 800 percent. This is a 25 percent increase over losses of $(0.12) per share"
+}
+],
+"metrics": {
+"marketCapitalization": 468.92926,
+"52WeekHigh": 6.5,
+"52WeekLow": 3.95,
+"beta": 2.4775236,
+"currentRatioQuarterly": 2.7736,
+"totalDebt/totalEquityQuarterly": 0,
+"netProfitMarginTTM": -8.84,
+"revenueGrowthTTMYoy": 22.73,
+"netIncomeEmployeeTTM": -0.0413,
+"cashPerSharePerShareQuarterly": 0.4662,
+"bookValuePerShareQuarterly": 3.0943,
+"pbQuarterly": 1.6357,
+"psTTM": 1.6702,
+"epsTTM": -0.28869999999999996
+},
+"insider_history": {
+"company_past_buys": 2,
+"company": {
+"n": 2,
+"n_measured": 2,
+"avg_excess_63d": 0.0299,
+"share_beating_iwm": 1.0,
+"last": "2025-12-10"
+},
+"this_insider": {
+"n": 1,
+"n_measured": 1,
+"avg_excess_63d": 0.009,
+"share_beating_iwm": 1.0,
+"last": "2025-12-10"
+}
+},
+"earnings": {
+"last_report": "2026-11-03",
+"days_since_last_report": 28,
+"next_report": "2027-03-01",
+"days_to_next_report": 90
+},
+"market": {
+"iwm_ret_20d": -0.013,
+"iwm_ret_60d": -0.0668
+},
+"buyback": {
+"found": false,
+"searched_days": 365
+}
+},
+"baseline": 44.4,
+"ai": {
+"score": 56,
+"type_achat": "opportuniste",
+"risque_dilution": "faible",
+"these": "The Co-CEO/CFO (per the UBS conference transcript) bought $100k on the open market. Two other insiders also bought within 30 days, and the company announced a $20M buyback (about 4% of market cap) with its strong Q3. The size is small next to his 1.78M-share holding (+1.2%), the cluster totals only $159k, and the stock has already rallied 22% in 20 days while IWM fell. The signal is mildly positive rather than strong.",
+"signaux_positifs": [
+"Buyer is the Co-CEO/CFO, using his own money",
+"Cluster of 3 insiders buying within 30 days",
+"$20M buyback announced Nov 3 (~4% of market cap)",
+"Q3 revenue up 50%, record free cash flow, guidance reiterated",
+"No debt, current ratio 2.8, no dilution filings in the past year",
+"Past insider buys beat IWM (small margin)"
+],
+"signaux_negatifs": [
+"Purchase adds only 1.2% to his existing holding",
+"Cluster total of $159k is modest for a $466M company",
+"Stock already up 22% over 20 days, so this is not buying a dip",
+"Form 144 filed in the last 90 days signals some insider selling",
+"Still loss-making (EPS miss in Q3); high beta 2.5 and 61% volatility"
+],
+"catalyseur": "none known (next earnings ~2027-03-01, outside the 21-day horizon; buyback execution ongoing)",
+"model": "claude-opus-5-5",
+"prompt_version": "v1.3.1-2026-12-02",
+"tokens": {
+"in": 12972,
+"out": 2062
+},
+"readings": [
+56,
+56,
+57
+],
+"score_raw": 56
+},
+"scored_at": "2026-12-03T00:14:15+00:00",
+"outcome": {}
+},
+{
+"accession": "bad4bfa59d389d03",
+"ticker": "TMS",
+"issuer": "Teamshares Inc. Common Stock",
+"filing_date": "2026-12-01",
+"owners": [
+{
+"name": "Moore Evan Charles",
+"title": ""
+}
+],
+"trade_first": "2026-11-30",
+"trade_last": "2026-11-30",
+"n_tx": 1,
+"shares": 28516,
+"value": 122048.48,
+"avg_price": 4.28,
+"owned_after": 178675,
+"pct_own_increase": 18.99,
+"plan_10b5_1": null,
+"market_cap": 329868007,
+"sector": "",
+"sector_broad": "Other",
+"url": "https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=TMS&type=4&dateb=&owner=include&count=40",
+"in_universe": true,
+"n_insiders_30d": 4,
+"insiders_30d": [
+"Brown Michael Ashby Sutherland",
+"Eu Alexander Zai De",
+"Moore Evan Charles",
+"Shiiba Kevin Rikio"
+],
+"value_30d_all_insiders": 1819595,
+"ctx": {
+"price": {
+"last_date": "2026-12-01",
+"last_close": 4.55,
+"ret_5d": 0.0341,
+"ret_20d": -0.0044,
+"ret_60d": -0.2626,
+"ret_250d": -0.5561,
+"vol_60d_ann": 1.064,
+"pct_from_52w_high": -0.636,
+"avg_dollar_volume_20d": 605325
+},
+"filings": {
+"eightk_120d": [
+"2026-11-16",
+"2026-09-23",
+"2026-08-14"
+],
+"dilution_365d": [
+{
+"date": "2026-11-16",
+"form": "424B3"
+},
+{
+"date": "2026-11-16",
+"form": "424B3"
+},
+{
+"date": "2026-09-23",
+"form": "424B3"
+},
+{
+"date": "2026-08-20",
+"form": "S-8"
+},
+{
+"date": "2026-08-17",
+"form": "424B3"
+},
+{
+"date": "2026-08-03",
+"form": "424B3"
+},
+{
+"date": "2026-07-29",
+"form": "S-1"
+}
+],
+"periodic": [
+{
+"date": "2026-11-16",
+"form": "10-Q"
+},
+{
+"date": "2026-08-14",
+"form": "10-Q"
+}
+],
+"form144_90d": 0
+},
+"news": [
+{
+"date": "2026-11-25",
+"source": "Yahoo",
+"headline": "Teamshares Appoints Vin Colman to Board of Directors",
+"summary": "NEW YORK, Nov. 25, 2026 (GLOBE NEWSWIRE) -- Teamshares (Nasdaq:TMS), a tech-enabled acquiror of SMEs, announced the appointment of Mr. Vincent Colman to its Board of Directors, including its Audit Committee, effective today. Mr. Colman brings exceptional financial and accounting proficiency to the B"
+},
+{
+"date": "2026-11-24",
+"source": "Yahoo",
+"headline": "Teamshares Management to Host Investor Meetings at Upcoming Conferences",
+"summary": "NEW YORK, Nov. 24, 2026 (GLOBE NEWSWIRE) -- Teamshares Inc. (the “Company”) (NASDAQ: TMS), a tech-enabled acquiror of SMEs, announced today that members of senior management will host investor meetings at two upcoming investor conferences. Conference: StoneX 15th Annual Discovery One-on-One Investor"
+},
+{
+"date": "2026-11-23",
+"source": "Benzinga",
+"headline": "Shares of financial services companies are trading higher after President Trump's social media post indicated that the U.S. will work closely with Iran, and the countries have already agreed to severa",
+"summary": ""
+},
+{
+"date": "2026-11-17",
+"source": "Yahoo",
+"headline": "What Live Oak Acquisition Corp. V (TMS) Said on Its Q3 Earnings Call",
+"summary": "Teamshares said it expects a surge in acquisitions to drive a sharp increase in earnings by the end of 2026, after completing six deals since the third quarter closed and securing nonbinding agreements for additional businesses. On its third-quarter earnings call, management said revenue rose 24% f"
+},
+{
+"date": "2026-11-16",
+"source": "ChartMill",
+"headline": "Teamshares (NASDAQ:TMS) Q3 Miss Highlights Costly Capital Behind Acquisition Engine",
+"summary": "Teamshares Q3 2026 revenue and EPS miss estimates; shares fall as expensive preferred stock funds acquisitions amid roll-up execution risk."
+},
+{
+"date": "2026-11-16",
+"source": "Yahoo",
+"headline": "Teamshares Reports 3Q 2026 Results; Remains On-Track to Meet 2026 Outlook",
+"summary": "NEW YORK, Nov. 16, 2026 (GLOBE NEWSWIRE) -- Teamshares (Nasdaq:TMS, the “Company”), a tech-enabled acquiror of high-quality SMEs, announced its financial results for 3Q26 and other business updates. Key Highlights 3Q26 key results and year-over-year comparisons: Revenue was $147.9 million, a $28.7 m"
+},
+{
+"date": "2026-11-16",
+"source": "Benzinga",
+"headline": "Teamshares Q3 EPS $(0.14) Misses $(0.03) Estimate, Sales $147.900M Miss $176.923M Estimate",
+"summary": "Teamshares (NASDAQ:TMS) reported quarterly losses of $(0.14) per share which missed the analyst consensus estimate of $(0.03) by 366.67 percent.  The company reported quarterly sales of $147.900 million which missed the"
+},
+{
+"date": "2026-11-16",
+"source": "Benzinga",
+"headline": "Paysafe Launches PaysafeWallet Digital Wallet Across 18 European Markets With IBAN-Enabled Account And Debit Card",
+"summary": ""
+},
+{
+"date": "2026-11-03",
+"source": "Yahoo",
+"headline": "Teamshares Management to Present at Roth Technology Conference",
+"summary": "NEW YORK, Nov. 03, 2026 (GLOBE NEWSWIRE) -- Teamshares Inc. (the “Company”) (NASDAQ: TMS), a tech-enabled acquiror of SMEs, announced today that Michael Brown, Co-Founder and Chief Executive Officer, and Nile Corso, Head of Capital Markets, will attend and present at the Roth Technology Conference o"
+},
+{
+"date": "2026-11-03",
+"source": "Yahoo",
+"headline": "Teamshares Establishes Investor Relations Function, Appoints Mike Levin as Senior Director of IR",
+"summary": "NEW YORK, Nov. 03, 2026 (GLOBE NEWSWIRE) -- Teamshares (Nasdaq:TMS), a tech-enabled acquiror of SMEs, announced today that Mike Levin has joined the Company as Senior Director of Investor Relations. Mike Levin is a CFA charterholder that brings significant experience in public company investor relat"
+}
+],
+"metrics": {
+"marketCapitalization": 329.86798,
+"52WeekHigh": 13.1999,
+"52WeekLow": 3.5501,
+"beta": 1.9659505,
+"currentRatioQuarterly": 0.6509,
+"totalDebt/totalEquityQuarterly": 0,
+"cashPerSharePerShareQuarterly": 0.0391,
+"epsTTM": -0.3670999999999999
+},
+"insider_history": {
+"company_past_buys": 0
+},
+"earnings": {
+"last_report": "2026-11-16",
+"days_since_last_report": 15
+},
+"market": {
+"iwm_ret_20d": -0.013,
+"iwm_ret_60d": -0.0668
+},
+"buyback": {
+"found": false,
+"searched_days": 365
+}
+},
+"baseline": 88.9,
+"ai": {
+"score": 60,
+"type_achat": "opportuniste",
+"risque_dilution": "eleve",
+"these": "Four insiders, including CEO and co-founder Michael Brown, bought about $1.8M of stock in the 30 days after a Q3 miss. The stock is down 56% over the year and 64% from its 52-week high, so this is a genuine cluster buying into a stock-specific drawdown. Against that, this is a recent de-SPAC funding a roll-up with expensive preferred stock. There is a fresh S-1 and a string of 424B3 resale prospectuses, the current ratio is weak (0.65) and volatility is very high. The cluster earns a modest edge, but overhang and funding risk keep the score below alert level.",
+"signaux_positifs": [
+"Cluster of 4 insiders buying within 30 days, about $1.8M combined",
+"CEO and co-founder Michael Brown among the buyers",
+"This buyer added 19% to his holding with about $122k",
+"Buying after a 26% drop over 60 days and 56% over the year, well beyond IWM's decline",
+"Management guides to an acquisition-driven earnings ramp, with six deals closed since quarter end",
+"Bought in the open window after earnings, at depressed levels"
+],
+"signaux_negatifs": [
+"Recent S-1 and several 424B3 filings (Jul–Nov 2026) point to resale or dilution overhang typical after a de-SPAC",
+"Acquisitions funded with costly preferred stock; Q3 revenue and EPS missed consensus",
+"Current ratio of 0.65 and very low cash per share",
+"Annualised volatility above 100% and only about $0.6M average daily dollar volume",
+"No past insider buy record to check credibility; no buyback found"
+],
+"catalyseur": "Investor conference meetings (StoneX and another) in coming weeks; possible announcements of further acquisitions; no earnings report within 21 days",
+"model": "claude-opus-5-5",
+"prompt_version": "v1.3.1-2026-12-02",
+"tokens": {
+"in": 12774,
+"out": 2663
+},
+"readings": [
+59,
+60,
+60
+],
+"score_raw": 60,
+"gate": [
+"high dilution risk"
+]
+},
+"scored_at": "2026-12-03T00:14:45+00:00",
+"outcome": {}
+},
+{
+"accession": "bbc7d721b3fbf6be",
+"ticker": "UVV",
+"issuer": "Universal Corporation Common Stock",
+"filing_date": "2026-12-01",
+"owners": [
+{
+"name": "Wigner Preston Douglas",
+"title": ""
+}
+],
+"trade_first": "2026-11-27",
+"trade_last": "2026-11-27",
+"n_tx": 1,
+"shares": 6114,
+"value": 200861.41,
+"avg_price": 32.8527,
+"owned_after": 129204,
+"pct_own_increase": 4.97,
+"plan_10b5_1": null,
+"market_cap": 833559114,
+"sector": "Farming/Seeds/Milling",
+"sector_broad": "Industrials",
+"url": "https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=UVV&type=4&dateb=&owner=include&count=40",
+"in_universe": true,
+"n_insiders_30d": 1,
+"insiders_30d": [
+"Wigner Preston Douglas"
+],
+"value_30d_all_insiders": 200861,
+"ctx": {
+"price": {
+"last_date": "2026-12-01",
+"last_close": 33.45,
+"ret_5d": 0.0414,
+"ret_20d": -0.1771,
+"ret_60d": -0.2522,
+"ret_250d": -0.3255,
+"vol_60d_ann": 0.289,
+"pct_from_52w_high": -0.4008,
+"avg_dollar_volume_20d": 19484312
+},
+"filings": {
+"eightk_120d": [
+"2026-11-04",
+"2026-11-04",
+"2026-10-13",
+"2026-09-18",
+"2026-08-05",
+"2026-08-04"
+],
+"dilution_365d": [
+{
+"date": "2026-11-24",
+"form": "S-3ASR"
+}
+],
+"periodic": [
+{
+"date": "2026-11-04",
+"form": "10-Q"
+},
+{
+"date": "2026-08-05",
+"form": "10-Q"
+}
+],
+"form144_90d": 0
+},
+"news": [
+{
+"date": "2026-11-24",
+"source": "SeekingAlpha",
+"headline": "Best Dividend Kings: November 2026",
+"summary": "The bull case for Dividend Kings: 26 appear undervalued and could deliver annualized returns above 10%; Gorman-Rupp leads at 19.6%."
+},
+{
+"date": "2026-11-23",
+"source": "Yahoo",
+"headline": "Universal Corporation Appoints John Ament as President of Universal Ingredients",
+"summary": "RICHMOND, Va., November 23, 2026--Universal Corporation (NYSE:UVV) (\"Universal\" or the \"Company\"), a global business-to-business agriproducts company, today announced the appointment of John Ament as President of Universal Ingredients, effective December 7, 2026."
+},
+{
+"date": "2026-11-19",
+"source": "SeekingAlpha",
+"headline": "Universal Corporation: This Dividend King's 9% Yield Is Flashing Warning Signs",
+"summary": "The bear case on Universal Corporation: its 9.1% dividend may be cut, with $80.3 million in fiscal 2026 free cash flow below $81.3 million in dividends."
+},
+{
+"date": "2026-11-13",
+"source": "Yahoo",
+"headline": "Small Caps Are Wobbling. These Dividend Stocks Are Solid Buys.",
+"summary": "Small caps are up double digits this year, but one popular income name just dropped 15% in a month. We tested five dividend favorites for cash flow, debt and payout history, and two well-known yields failed badly."
+},
+{
+"date": "2026-11-10",
+"source": "Yahoo",
+"headline": "4 Dividend Kings Paying the Highest Yields Today",
+"summary": "A Dividend King’s yield usually rises for an uncomfortable reason: the share price falls while the payout keeps growing. When a long run and a high yield show up together, the first job is to check whether earnings and cash flow still cover the dividend. Several former Kings broke their run after de"
+},
+{
+"date": "2026-11-09",
+"source": "Yahoo",
+"headline": "Universal: 3 Key Takeaways for Long-Term Investors",
+"summary": "Working capital may ease as smaller global crops loosen cash tied up in inventory, but whether that clears the debt load is still open."
+},
+{
+"date": "2026-11-09",
+"source": "Yahoo",
+"headline": "Universal Corp (UVV) Q2 2027 Earnings Call Transcript",
+"summary": "Delayed tobacco shipments and Ingredients cost pressure weighed on quarterly profit."
+},
+{
+"date": "2026-11-07",
+"source": "SeekingAlpha",
+"headline": "Universal Corporation 2027 Q2 - Results - Earnings Call Presentation",
+"summary": "2026-11-07. The following slide deck was published by Universal Corporation in conjunction with their 2027 Q2 earnings call."
+},
+{
+"date": "2026-11-07",
+"source": "SeekingAlpha",
+"headline": "Universal Corporation (UVV) Q2 2027 Earnings Call Transcript",
+"summary": "Universal Corporation (UVV) Q2 2027 Earnings Call November 5, 2026 10:00 AM ESTCompany ParticipantsWushuang Ma - VP & TreasurerPreston Wigner -..."
+},
+{
+"date": "2026-11-07",
+"source": "Yahoo",
+"headline": "Universal Q2 Earnings Call Highlights",
+"summary": "Universal (NYSE:UVV) reported lower revenue and profit for the second quarter of fiscal 2027 as tobacco shipments slowed and its Ingredients business faced higher costs and weak demand. Executives said customer commitments remain in line with the company’s full-year sales plan and that shipments and"
+},
+{
+"date": "2026-11-06",
+"source": "SeekingAlpha",
+"headline": "Stock Picks From Seeking Alpha's October 2026 New Analysts",
+"summary": ""
+},
+{
+"date": "2026-11-06",
+"source": "Yahoo",
+"headline": "Universal (UVV) Stock May Be Undervalued On New Buyback Plan",
+"summary": "Universal has seen its share price fall this year, and the drop is prompting a simple question for investors who follow the stock closely. Does the current market value still line up with what the company is generating in sales? The share price is down 22.0% year to date. This puts fresh focus on wh"
+},
+{
+"date": "2026-11-05",
+"source": "Yahoo",
+"headline": "5 Dividend Stocks Paying Up to 8.3% That Wall Street May Be Overlooking",
+"summary": "One stock on this list yields more than double its peers, yet its earnings barely cover a fraction of the payout. Five overlooked dividend payers, each with a long record without a cut, reveal which checks look safest and which hinge on a turnaround."
+},
+{
+"date": "2026-11-05",
+"source": "Yahoo",
+"headline": "Universal Corporation Q2 2027 Earnings Call Summary",
+"summary": "Moby summary of Universal Corporation's Q2 2027 earnings call"
+},
+{
+"date": "2026-11-05",
+"source": "Benzinga",
+"headline": "Universal Q2 2027 Earnings Call Transcript",
+"summary": "Universal (NYSE:UVV) reported second-quarter financial results on Thursday. The transcript from the company’s second-quarter earnings call has been provided below.This transcript is brought to you by Benzinga APIs. For"
+}
+],
+"metrics": {
+"marketCapitalization": 782.7476,
+"52WeekHigh": 59.38,
+"52WeekLow": 31.33,
+"beta": 0.63217074,
+"currentRatioQuarterly": 2.5439,
+"totalDebt/totalEquityQuarterly": 0.861,
+"netProfitMarginTTM": -0.09,
+"revenueGrowthTTMYoy": -8.88,
+"netIncomeEmployeeTTM": -0.0001,
+"cashPerSharePerShareQuarterly": 1.8869,
+"bookValuePerShareQuarterly": 55.7561,
+"pbQuarterly": 0.7489,
+"psTTM": 0.2875,
+"epsTTM": -0.10840000000000005
+},
+"insider_history": {
+"company_past_buys": 0
+},
+"earnings": {
+"last_report": "2026-11-04",
+"days_since_last_report": 27,
+"next_report": "2027-02-08",
+"days_to_next_report": 69
+},
+"market": {
+"iwm_ret_20d": -0.013,
+"iwm_ret_60d": -0.0668
+},
+"buyback": {
+"found": true,
+"announced": "2026-11-06",
+"headline": "Universal (UVV) Stock May Be Undervalued On New Buyback Plan",
+"amount": 100000000.0,
+"pct_mcap": 0.12,
+"mentions": 3
+}
+},
+"baseline": 33.3,
+"ai": {
+"score": 62,
+"type_achat": "opportuniste",
+"risque_dilution": "faible",
+"these": "Preston Wigner, who appears on the Q2 earnings call and is likely the CEO, made what looks like his first open-market buy in at least 4 years: about $200k, adding 5% to his stake. He bought after a stock-specific drop of about 25% over 60 days against IWM's -7%, at 0.75x book. This lines up with a newly announced $100M buyback worth about 12% of market cap. Offsetting this, the stock fell on a weak quarter, net income is negative, and the dividend may not be covered, so there is real risk of a dividend cut. The purchase is also modest relative to his existing holding.",
+"signaux_positifs": [
+"Likely CEO buying with own money; first open-market buy in 4-year history",
+"Large recent buyback ($100M, ~12% of mcap) announced Nov 6",
+"Sharp stock-specific decline (-25% 60d, -40% from 52w high) vs IWM -6.7%",
+"Trades at ~0.75x book, P/S ~0.29",
+"Bought in open window after earnings; no Form 144 selling"
+],
+"signaux_negatifs": [
+"Single insider, no cluster; size only ~5% of holding",
+"Fundamental reason for drop: weak Q2, delayed tobacco shipments, Ingredients cost pressure, TTM net loss",
+"Dividend coverage concerns (FCF below dividends), possible cut",
+"S-3ASR filed Nov 24 (likely routine shelf for a WKSI, but adds some uncertainty)",
+"Debt load and working capital questions"
+],
+"catalyseur": "No earnings within the horizon (next report ~Feb 8, 2027); execution of the $100M buyback and the next dividend declaration are the main near-term events.",
+"model": "claude-opus-5-5",
+"prompt_version": "v1.3.1-2026-12-02",
+"tokens": {
+"in": 13551,
+"out": 2812
+},
+"readings": [
+60,
+62,
+62
+],
+"score_raw": 62
+},
+"scored_at": "2026-12-03T00:16:27+00:00",
+"outcome": {}
+},
+{
+"accession": "d8b2cb4078582623",
+"ticker": "UMAC",
+"issuer": "Unusual Machines Inc. Common Stock",
+"filing_date": "2026-12-01",
+"owners": [
+{
+"name": "Evans Allan Thomas",
+"title": ""
+}
+],
+"trade_first": "2026-11-30",
+"trade_last": "2026-11-30",
+"n_tx": 1,
+"shares": 100000,
+"value": 991590.0,
+"avg_price": 9.9159,
+"owned_after": 265491,
+"pct_own_increase": 60.43,
+"plan_10b5_1": null,
+"market_cap": 571547839,
+"sector": "Radio And Television Broadcasting And Communications Equipment",
+"sector_broad": "Technology",
+"url": "https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=UMAC&type=4&dateb=&owner=include&count=40",
+"in_universe": true,
+"n_insiders_30d": 1,
+"insiders_30d": [
+"Evans Allan Thomas"
+],
+"value_30d_all_insiders": 991590,
+"ctx": {
+"price": {
+"last_date": "2026-12-01",
+"last_close": 10.98,
+"ret_5d": 0.1546,
+"ret_20d": -0.2306,
+"ret_60d": -0.5379,
+"ret_250d": 0.22,
+"vol_60d_ann": 1.038,
+"pct_from_52w_high": -0.6776,
+"avg_dollar_volume_20d": 36309605
+},
+"filings": {
+"eightk_120d": [
+"2026-11-10",
+"2026-11-05",
+"2026-10-23",
+"2026-10-22",
+"2026-10-07",
+"2026-08-12",
+"2026-08-11",
+"2026-08-06"
+],
+"dilution_365d": [
+{
+"date": "2026-11-23",
+"form": "424B3"
+},
+{
+"date": "2026-11-13",
+"form": "S-3"
+},
+{
+"date": "2026-03-20",
+"form": "424B5"
+},
+{
+"date": "2026-03-19",
+"form": "424B5"
+},
+{
+"date": "2026-02-13",
+"form": "S-8"
+}
+],
+"periodic": [
+{
+"date": "2026-11-05",
+"form": "10-Q"
+},
+{
+"date": "2026-08-06",
+"form": "10-Q"
+}
+],
+"form144_90d": 2
+},
+"news": [
+{
+"date": "2026-12-01",
+"source": "Yahoo",
+"headline": "Red Cat Had a Nasty November, but It’s Up 10% Today. Is $2.50 the ‘Permanent Floor’ for RCAT Stock?",
+"summary": "Red Cat shares just clawed back above a level that crumbled for two straight weeks, and a withdrawn revenue target still hangs over the stock. Can buyers turn a broken price into real support before the next contract headline lands?"
+},
+{
+"date": "2026-12-01",
+"source": "Benzinga",
+"headline": "CORRECTION: TE Connectivity Ticker Is 'TEL'",
+"summary": ""
+},
+{
+"date": "2026-12-01",
+"source": "Yahoo",
+"headline": "RedChip's Mission Critical Conference to Showcase Innovation Across Defense, Critical Materials, and Advanced Manufacturing",
+"summary": "ORLANDO, FL / ACCESS Newswire / December 1, 2026 / RedChip Companies, an industry leader in investor relations, media, and research for microcap and small-cap companies, today announced its upcoming virtual investor conference, Mission Critical: Powering America's Defense and Industrial Renaissance,"
+},
+{
+"date": "2026-11-30",
+"source": "Yahoo",
+"headline": "Red Cat Soars 18% as Beaten-Down Drone Stocks Rebound; Unusual Machines Rises 5%, AeroVironment Climbs 4%",
+"summary": "Red Cat is bouncing hard after a brutal month, but a missed revenue forecast, near-zero margins, and a growing share count still hang over the rally. Can drone stocks keep climbing before defense orders actually show up?"
+},
+{
+"date": "2026-11-27",
+"source": "Yahoo",
+"headline": "Ondas Rises 4% as It Tries to Snap a Three-Week Losing Streak; Unusual Machines Gains 2%, Red Cat Ticks Up",
+"summary": "Ondas has a record backlog, a new cost-cutting pitch, and a stock that has been sinking for weeks. Before you call this drone bounce a turnaround, consider what the company's margins and spending say about the harder part ahead."
+},
+{
+"date": "2026-11-24",
+"source": "Yahoo",
+"headline": "Unusual Machines Is Down 47% in a Month. Can UMAC Stock Hit Oppenheimer’s $30 Target by 2030?",
+"summary": "Wall Street just slapped a bullish target on this drone-parts maker, yet the shares kept sliding. With Detroit automakers eyeing its core product and fresh stock hitting the market, can strong sales and a big cash pile still win over skeptics?"
+},
+{
+"date": "2026-11-24",
+"source": "Benzinga",
+"headline": "Trading Halt: Halt status updated at 1:30:00 PM ET: Quotation Resumption: IPO security released for quotation",
+"summary": ""
+},
+{
+"date": "2026-11-24",
+"source": "Yahoo",
+"headline": "Red Cat Sinks 9%, Unusual Machines Slides 7%, Ondas Drops 4%: Is the Pentagon’s Reported Push to Bring In General Motors and Ford a Threat to Drone Stocks?",
+"summary": "Drone stocks are slipping as investors consider a report that the Pentagon wants big automakers helping build its drone fleet. Red Cat Holdings (NASDAQ:RCAT) stock is at $1.73, down 9% in early trading. On a year-to-date (YTD) basis, the small-cap drone maker is down 78%. Unusual Machines (NYSEAMERI"
+},
+{
+"date": "2026-11-24",
+"source": "Yahoo",
+"headline": "Unusual Machines to Host Investor Day on December 3, 2026",
+"summary": "A webcast presentation will be broadcast live beginning at 5:30 p. ETORLANDO, FL / ACCESS Newswire / November 24, 2026 / Unusual Machines (NYSE American:UMAC), a leading provider of NDAA-compliant drone components, today announced that it will host its 2026 Investor Day on Thursday, December 3, 2026"
+},
+{
+"date": "2026-11-24",
+"source": "SeekingAlpha",
+"headline": "Unusual Machines: Drone Sentiment Is Weak, Time To Pick A Winner",
+"summary": "Analyst rates Unusual Machines a Buy: its $25 million Q4 2026 revenue target has order support, but scaling must protect mid-30% margins and limit cash use."
+},
+{
+"date": "2026-11-23",
+"source": "Benzinga",
+"headline": "Shares of electronic equipment, instruments and component companies are trading higher amid overall market strength after Nvidia reinstated Jensen Huang as CEO, boosting confidence in sustained AI inv",
+"summary": ""
+},
+{
+"date": "2026-11-20",
+"source": "Benzinga",
+"headline": "Phaos Technology Shares Halted On Circuit Breaker To The Downside, Stock Now Down -47.57%",
+"summary": ""
+},
+{
+"date": "2026-11-19",
+"source": "Yahoo",
+"headline": "Unusual Machines Rallies 7% on Oppenheimer’s $30 Target; Red Cat Falls 7% in Extended Post-Earnings Rout, Ondas Holds Steady",
+"summary": "While the broader tech market cheers a blockbuster IPO, small drone stocks are trading on their own script. One group of companies is drawing fresh Wall Street love, and another is bleeding after a brutal earnings miss. Which side of the split holds up?"
+},
+{
+"date": "2026-11-19",
+"source": "Benzinga",
+"headline": "PDD Holdings, BellRing Brands, Everpure And Other Big Stocks Moving Higher On Thursday",
+"summary": "U.S. stocks rose, led by Nasdaq gains. PDD jumped 10.7% on an EPS beat, while BRBR, AMBA, RBRK and others rallied."
+},
+{
+"date": "2026-11-18",
+"source": "Yahoo",
+"headline": "5 Best Drone Stocks to Buy According to Wall Street Analysts",
+"summary": "This article looks at the 5 Best Drone Stocks to Buy According to Wall Street Analysts. You can see the expanded list of the 10 Best Drone Stocks to Buy According to Wall Street Analysts here. Modern warfare is rapidly evolving with AI-powered drones becoming a prominent feature of conflicts. This h"
+}
+],
+"metrics": {
+"marketCapitalization": 481.9628,
+"52WeekHigh": 34.9264,
+"52WeekLow": 7.94,
+"beta": 15.678583,
+"currentRatioQuarterly": 34.6372,
+"totalDebt/totalEquityQuarterly": 0,
+"netProfitMarginTTM": -75.91,
+"revenueGrowthTTMYoy": 425.23,
+"netIncomeEmployeeTTM": -0.2348,
+"cashPerSharePerShareQuarterly": 5.209,
+"bookValuePerShareQuarterly": 7.3752,
+"pbQuarterly": 3.3175,
+"psTTM": 11.0492,
+"epsTTM": -0.7393000000000001
+},
+"insider_history": {
+"company_past_buys": 2,
+"company": {
+"n": 4,
+"n_measured": 4,
+"avg_excess_63d": 4.3663,
+"share_beating_iwm": 1.0,
+"last": "2024-10-31"
+},
+"this_insider": {
+"n": 1,
+"n_measured": 1,
+"avg_excess_63d": 5.1568,
+"share_beating_iwm": 1.0,
+"last": "2024-10-31"
+}
+},
+"earnings": {
+"last_report": "2026-11-05",
+"days_since_last_report": 26
+},
+"market": {
+"iwm_ret_20d": -0.013,
+"iwm_ret_60d": -0.0668
+},
+"buyback": {
+"found": false,
+"searched_days": 365
+}
+},
+"baseline": 55.6,
+"ai": {
+"score": 65,
+"type_achat": "opportuniste",
+"risque_dilution": "moyen",
+"these": "Allan Evans, likely the CEO, bought about $1M of stock on the open market. That raised his stake by 60% after the shares fell 54% in 60 days and sit 68% below their 52-week high. Much of the drop is sector-wide drone weakness (the Pentagon/automaker report, Red Cat's miss) rather than UMAC fundamentals. The company has large cash (about $5.2/share against a ~$10 price), no debt, revenue growth above 400% and an investor day two days after the filing. His only earlier buy in 2024 beat IWM by a wide margin, but a fresh S-3/424B3 share overhang and extreme volatility keep this from being a high-conviction call.",
+"signaux_positifs": [
+"Likely CEO buying with his own money, about $1M, a 60% increase in his holding",
+"Bought after a 54% 60-day drop, largely sector-driven and not company-specific bad news",
+"Strong balance sheet: cash about $5.2/share, current ratio about 35, zero debt",
+"Past insider buys (including this insider's 2024 buy) strongly beat IWM",
+"Investor Day on Dec 3 inside the horizon; Oppenheimer $30 target and a $25M Q4 revenue target with order support",
+"Stock already bouncing (+15% over 5 days) as drone names rebound"
+],
+"signaux_negatifs": [
+"S-3 filed Nov 13 and 424B3 on Nov 23: fresh shares hitting the market (likely a resale/shelf overhang)",
+"Two Form 144 filings in the last 90 days show insider selling intent",
+"Drone sector sentiment is poor; Pentagon reportedly bringing in GM/Ford is a competitive threat",
+"Extremely high volatility (about 104% annualised) and still loss-making (net margin -76%)",
+"Single insider, no cluster; role not confirmed in the data"
+],
+"catalyseur": "Investor Day on December 3, 2026; Q4 revenue update versus the $25M target",
+"model": "claude-opus-5-5",
+"prompt_version": "v1.3.1-2026-12-02",
+"tokens": {
+"in": 15087,
+"out": 2993
+},
+"readings": [
+63,
+65,
+66
+],
+"score_raw": 65
+},
+"scored_at": "2026-12-03T00:15:55+00:00",
+"notified": true,
+"outcome": {}
+}
+]

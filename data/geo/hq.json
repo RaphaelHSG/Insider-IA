@@ -351,6 +351,14 @@
 "src": "wikidata",
 "state": null
 },
+"PLUG": {
+"city": "Slingerlands",
+"country": null,
+"lat": 42.629,
+"lon": -73.864,
+"src": "wikidata",
+"state": null
+},
 "RDW": {
 "city": "Q16568",
 "country": null,
@@ -389,6 +397,14 @@
 "src": "wikidata",
 "state": null
 },
+"SRTA": {
+"city": "New York",
+"country": "United States",
+"lat": 40.752,
+"lon": -73.973,
+"state": "NY",
+"zip": "10017"
+},
 "THFF": {
 "city": "Terre Haute",
 "country": null,
@@ -426,6 +442,14 @@
 "lon": -122.402,
 "state": "CA"
 },
+"UMAC": {
+"city": "Orlando",
+"country": "United States",
+"lat": 28.454,
+"lon": -81.472,
+"state": "FL",
+"zip": "32819"
+},
 "UMH": {
 "city": "Freehold Township",
 "country": null,
@@ -441,6 +465,14 @@
 "lon": -92.288,
 "src": "wikidata",
 "state": null
+},
+"UVV": {
+"city": "Richmond",
+"country": "United States",
+"lat": 37.515,
+"lon": -77.565,
+"state": "VA",
+"zip": "23235"
 },
 "WEST": {
 "city": "Little Rock",
