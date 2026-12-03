@@ -10,9 +10,9 @@
 <meta name="mobile-web-app-capable" content="yes">
 <meta name="apple-mobile-web-app-status-bar-style" content="black-translucent">
 <meta name="apple-mobile-web-app-title" content="Meridian">
-<link rel="apple-touch-icon" href="apple-touch-icon.png?v=44">
-<link rel="icon" type="image/png" href="icon-192.png?v=44">
-<link rel="manifest" href="manifest.json?v=44">
+<link rel="apple-touch-icon" href="apple-touch-icon.png?v=45">
+<link rel="icon" type="image/png" href="icon-192.png?v=45">
+<link rel="manifest" href="manifest.json?v=45">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Geist:wght@400;500;600&family=Geist+Mono:wght@400;500&display=swap">
@@ -814,6 +814,18 @@ button.gln:hover em{border-color:var(--tx2);color:var(--tx2)}
 .mc-f span{display:inline-flex;align-items:center;height:26px;padding:0 10px;border:1px solid var(--line2);border-radius:13px;font-size:12px;color:var(--tx2)}
 @media (prefers-reduced-motion:reduce){.mc,.mc-s{transition:none}}
 .age2 small{display:block;margin-top:2px;font-size:11px;color:var(--mut);font-family:var(--mono)}
+
+/* Research glance table v45: value in its own column, bars from a zero axis */
+.glr{grid-template-columns:minmax(170px,210px) minmax(160px,1fr) 70px 58px 50px 128px;gap:14px}
+.glh>span:nth-child(2){text-align:left;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.glb .ax{top:-8px;bottom:-8px}
+.glb .bar{top:6px;height:18px;border-radius:3px}
+.glb .wt{position:absolute;top:0;line-height:30px;font-family:var(--mono);font-size:12px;color:var(--mut);white-space:nowrap}
+.glv{font-size:16px;font-weight:500;text-align:left}.glv.mut{color:var(--mut);font-weight:400}
+.glb .rfl{position:absolute;top:2px;font-family:var(--mono);font-size:11px;color:var(--tx2);white-space:nowrap;transform:translateX(-4px)}
+.glb .rfl i{display:inline-block;width:0;height:11px;border-left:1px dashed rgba(236,241,239,.5);margin-right:6px;vertical-align:-1px}
+.rch .ln.bm{stroke-width:1.6;stroke-dasharray:6 5;opacity:.55}
+@media (max-width:1000px){.glr{grid-template-columns:minmax(132px,160px) minmax(90px,1fr) 58px 46px 104px;gap:10px}.glr>span:nth-child(4){display:block}.glr>span:nth-child(5){display:none}.gln>span{font-size:13.5px}.glv{font-size:14.5px}.glh>span:nth-child(2){font-size:9px}}
 </style>
 </head>
 <body>
@@ -834,6 +846,6 @@ button.gln:hover em{border-color:var(--tx2);color:var(--tx2)}
   <main id="view"></main>
   </div>
 </div>
-<script src="app.js?v=44"></script>
+<script src="app.js?v=45"></script>
 </body>
 </html>

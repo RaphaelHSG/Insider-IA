@@ -321,12 +321,21 @@ def analyse(rows, keys, hz):
                 v = [b for a, b in pairs if lo <= a < hi]
                 M["calib"].append({"band": lab, **({"n": 0} if not v else summarize(v, allv))})
         # cumulative result of the signals in date order (sum of each trade's net return), one point per trade, downsampled
+        # with Russell 2000 data: [date, profit per $1 traded after costs, same $1 in the Russell 2000]; without: [date, excess]
+        bk = "b" + hz[3:]
+        hasb = any(r.get(bk) is not None for r in rows)
         for kind in THRS:
-            acc, pts = 0.0, []
+            acc, bacc, pts = 0.0, 0.0, []
             for r in rows:
-                if r["sig"].get(k, {}).get(kind) and r.get(hz) is not None:
+                if not (r["sig"].get(k, {}).get(kind) and r.get(hz) is not None):
+                    continue
+                if not hasb:
                     acc += r[hz]
                     pts.append([r["d"], round(acc, 5)])
+                elif r.get(bk) is not None:
+                    acc += r[hz] + r[bk]
+                    bacc += r[bk]
+                    pts.append([r["d"], round(acc, 5), round(bacc, 5)])
             step = max(1, len(pts) // 150)
             M.setdefault("curve", {})[kind] = pts[::step] + ([pts[-1]] if pts and (len(pts) - 1) % step else [])
         res["methods"][k] = M
@@ -361,6 +370,21 @@ def live_rows(evs):
         r["sc"] = {"rule": rule_score(r["n_ins"], r["pct"], r["value"], r["r20"]), "ai1": ai1, "ai3": a["score"]}
         out.append(r)
     return out
+
+
+def bench_returns(rows, log=print):
+    """Adds b5/b21: the Russell 2000 (IWM) return over the same trading days as each buy's result. Display only."""
+    px = yahoo_daily("IWM", "5y")
+    if not px:
+        log("research: IWM prices unavailable, chart shows no Russell 2000 line")
+        return
+    ds = [p["date"] for p in px]
+    import bisect
+    for r in rows:
+        i = bisect.bisect_right(ds, r["d"])
+        for h in (5, 21):
+            if r.get(f"net{h}") is not None and i + h - 1 < len(px):
+                r[f"b{h}"] = round(px[i + h - 1]["close"] / px[i]["open"] - 1, 5)
 
 
 def build(evs, site, log=print):
@@ -420,6 +444,7 @@ def build(evs, site, log=print):
            "updated": datetime.now(timezone.utc).isoformat(timespec="seconds"),
            "backfill": {"tickers_done": len(H["done"]), "events": len(hist), "span": [hist[0]["d"], hist[-1]["d"]] if hist else None},
            "model": model_info, "samples": {}}
+    bench_returns(hist + live, log)
     for name, rows, keys in (("history", hist, ["rule", "model"]), ("live", live, METHODS)):
         out["samples"][name] = {hz: analyse(rows, keys, hz) for hz in ("net21", "net5")}
         out["samples"][name]["span"] = [rows[0]["d"], rows[-1]["d"]] if rows else None
