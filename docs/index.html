@@ -10,9 +10,9 @@
 <meta name="mobile-web-app-capable" content="yes">
 <meta name="apple-mobile-web-app-status-bar-style" content="black-translucent">
 <meta name="apple-mobile-web-app-title" content="Meridian">
-<link rel="apple-touch-icon" href="apple-touch-icon.png?v=47">
-<link rel="icon" type="image/png" href="icon-192.png?v=47">
-<link rel="manifest" href="manifest.json?v=47">
+<link rel="apple-touch-icon" href="apple-touch-icon.png?v=50">
+<link rel="icon" type="image/png" href="icon-192.png?v=50">
+<link rel="manifest" href="manifest.json?v=50">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Geist:wght@400;500;600&family=Geist+Mono:wght@400;500&display=swap">
@@ -919,6 +919,21 @@ button.gln:hover em{border-color:var(--tx2);color:var(--tx2)}
   .hv h2{font-size:28px;line-height:34px}.kp{grid-template-columns:repeat(2,minmax(0,1fr))}.kp>div:nth-child(3){border-left:0}.kp>div:nth-child(n+3){border-top:1px solid var(--line)}}
 @media (max-width:600px){.lbs{grid-template-columns:1fr 1fr}.lb,.lb:nth-child(4),.lb:nth-child(5){grid-column:auto}.pc{padding:16px 14px 6px}.kp{margin:14px -14px 0}}
 @media (prefers-reduced-motion:reduce){.lb,.lb::before{transition:none}}
+
+/* v50: alert marker in the family of the other dots */
+.dot.s .b{fill:rgba(255,59,48,.2)!important;stroke:#FF5A4F!important;stroke-width:1.8!important;fill-opacity:1}
+.dot.s .ha{fill:none;stroke:rgba(255,90,79,.38);stroke-width:1}
+.dot.s .co{fill:#FF5A4F;pointer-events:none}
+.dot.s.sel .b{stroke:var(--em)!important}.dot.s.sel .co{fill:var(--em)}.dot.s.sel .ha{stroke:rgba(0,200,150,.4)}
+.legend i.lga{width:9px;height:9px;box-sizing:border-box;border:1.5px solid #FF5A4F;background:radial-gradient(circle,#FF5A4F 0 2px,rgba(255,59,48,.2) 2.5px)!important;box-shadow:0 0 0 2px rgba(11,15,16,1),0 0 0 3px rgba(255,90,79,.38)}
+/* countdown to the next data update */
+.net .legend{right:250px}
+.cdn{position:absolute;right:66px;bottom:20px;display:flex;align-items:center;gap:8px;height:34px;padding:0 12px;border:1px solid var(--line);border-radius:8px;background:rgba(11,15,16,.92);font-size:12px;color:var(--mut);pointer-events:none}
+.cdn i{width:7px;height:7px;border-radius:50%;background:var(--em);box-shadow:0 0 0 3px rgba(0,200,150,.16)}
+.cdn b{min-width:38px;font-weight:500;font-size:13px;color:var(--tx);text-align:right}
+.cdn[data-s="due"] i{background:#D8B46A;box-shadow:0 0 0 3px rgba(216,180,106,.18)}.cdn[data-s="due"] b{color:#D8B46A}
+.cdn[data-s="late"] i{background:var(--neg);box-shadow:0 0 0 3px rgba(229,121,110,.18)}.cdn[data-s="late"] b{color:var(--neg);min-width:0}
+@media (max-width:900px){.net .legend{right:16px;bottom:62px}}
 </style>
 </head>
 <body>
@@ -939,6 +954,6 @@ button.gln:hover em{border-color:var(--tx2);color:var(--tx2)}
   <main id="view"></main>
   </div>
 </div>
-<script src="app.js?v=47"></script>
+<script src="app.js?v=50"></script>
 </body>
 </html>

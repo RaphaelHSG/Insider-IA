@@ -68,6 +68,7 @@ function render() {
     v.classList.remove("enter"); void v.offsetWidth; v.classList.add("enter");
   }));
   closePanel(); ({ map: vMap, signals: vSignals, trades: vTrades, research: vResearch })[S.view]();
+  if (typeof tickCountdown === "function") tickCountdown();
 }
 
 function search() {
@@ -143,7 +144,8 @@ function vMap() {
   const placed = cos.filter((c) => c.last.hq), missing = cos.length - placed.length;
   $("#view").innerHTML = `<div class="net" id="net"><div id="fullw"></div><canvas id="base"></canvas><div class="layer" id="layer"><svg id="msvg"><g id="world"></g><g id="links"></g><g id="leads"></g></svg><div id="dots"></div></div>
     <button class="back" id="back" aria-label="Back to the whole map"><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M15 18l-6-6 6-6"/></svg>Back to map</button>
-    <div class="legend"><span><i style="background:#FF3B30;box-shadow:0 0 8px #FF3B30"></i>AI 65+, passes</span><span><i style="background:#ECF1EF"></i>55 to 64, close</span><span><i style="width:6px;height:6px;border:1.2px solid #8A9A96"></i>Next ${cos.length - top.size}</span><span><i class="lgi"></i>Same insider</span><span><i class="lgs"></i>Same sector</span><span>Size = amount bought</span>${missing ? `<span>${missing} not on the map (no address)</span>` : ""}</div>
+    <div class="legend"><span><i class="lga"></i>AI 65+, passes</span><span><i style="background:#ECF1EF"></i>55 to 64, close</span><span><i style="width:6px;height:6px;border:1.2px solid #8A9A96"></i>Next ${cos.length - top.size}</span><span><i class="lgi"></i>Same insider</span><span><i class="lgs"></i>Same sector</span><span>Size = amount bought</span>${missing ? `<span>${missing} not on the map (no address)</span>` : ""}</div>
+    <div class="cdn" id="cdn" aria-live="off"><i></i><span>Next update</span><b class="mono">–</b></div>
     <div class="zoom"><button id="zi" aria-label="Zoom in">+</button><button id="zo" aria-label="Zoom out">−</button><button id="zf" aria-label="Fit">⤢</button></div></div>`;
   loadStates().then((d) => {
     if (S.view !== "map" || !$("#world")) return;
@@ -182,7 +184,7 @@ function vMap() {
       const t = p.s == null ? "n" : p.s >= 65 ? "s" : p.s >= 55 ? "c" : "w";
       const lab = p.top ? (() => { const bb = bbOf(p.c.ticker), txt = `${p.c.ticker} ${p.s}`, w = txt.length * 6.7 + 14 + (bb ? 50 : 0); p.w = w; return `<g class="pill${bb ? " hasbb" : ""}" transform="translate(${f1(p.r + 4)} ${f1(-p.r - 15)})"><rect width="${f1(w)}" height="19" rx="5"/><text x="7" y="13"><tspan class="tk">${esc(p.c.ticker)}</tspan> <tspan class="sv">${p.s}</tspan></text>${bb ? `<g transform="translate(${f1(txt.length * 6.7 + 12)} 3.5)"><rect class="bbr" width="46" height="12" rx="3"/><text class="bbt" x="23" y="9" text-anchor="middle">BUYBACK</text></g>` : ""}</g>`; })()
         : `<text class="lb" y="${f1(-p.r - 5)}" text-anchor="middle">${esc(p.c.ticker)}</text>`;
-      return `<div class="dot ${t}${p.top ? " top" : " sub"}" data-i="${i}" data-t="${esc(p.c.ticker)}"><svg class="dsv" width="1" height="1"><circle class="hit" r="${f1(p.r + 8)}"/><circle class="b" r="${f1(p.r)}"/>${lab}</svg></div>`;
+      return `<div class="dot ${t}${p.top ? " top" : " sub"}" data-i="${i}" data-t="${esc(p.c.ticker)}"><svg class="dsv" width="1" height="1"><circle class="hit" r="${f1(p.r + 8)}"/>${t === "s" ? `<circle class="ha" r="${f1(p.r + 5)}"/>` : ""}<circle class="b" r="${f1(p.r)}"/>${t === "s" ? `<circle class="co" r="${f1(Math.max(2.6, p.r * 0.42))}"/>` : ""}${lab}</svg></div>`;
     }).join("");
     mapInteract();
     $("#net").classList.add("ready");
@@ -1300,5 +1302,21 @@ async function stayCurrent() {
 document.addEventListener("visibilitychange", () => { if (document.visibilityState === "visible") stayCurrent(); });
 window.addEventListener("focus", stayCurrent);
 setInterval(stayCurrent, 120000);
+/* Countdown to the next data run (a run every ~21 minutes; data shows ~1 minute after the run writes it).
+   At zero it checks for the new data every 30 seconds; 10 minutes past due it says the update is late. */
+const RUN_EVERY = 21 * 60000;
+let cdLastPoll = 0;
+function tickCountdown() {
+  const el = document.getElementById("cdn"); if (!el || !S.st?.updated) return;
+  const now = Date.now(), last = new Date(S.st.updated).getTime(), due = last + RUN_EVERY, left = due - now;
+  let st, txt, lab;
+  if (left > 0) { st = "ok"; lab = "Next update"; const m = Math.floor(left / 60000), sec = Math.floor((left % 60000) / 1000); txt = `${m}:${String(sec).padStart(2, "0")}`; }
+  else if (-left < 10 * 60000) { st = "due"; lab = "Updating"; txt = "now"; }
+  else { st = "late"; lab = "Late, last update"; txt = `${Math.round((now - last) / 60000)} min ago`; }
+  if (el.dataset.s !== st) { el.dataset.s = st; el.querySelector("span").textContent = lab; }
+  const b = el.querySelector("b"); if (b.textContent !== txt) b.textContent = txt;
+  if (left <= 0 && now - cdLastPoll > 30000 && document.visibilityState === "visible") { cdLastPoll = now; stayCurrent(); }
+}
+setInterval(tickCountdown, 1000);
 setTimeout(stayCurrent, 4000);
 load();
