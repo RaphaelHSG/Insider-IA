@@ -254,6 +254,248 @@
 "outcome": {}
 },
 {
+"accession": "06e859bc986e512f",
+"ticker": "CHRN",
+"issuer": "ChronoScale Holdings Corporation Common Stock",
+"filing_date": "2026-12-01",
+"owners": [
+{
+"name": "Cummins Wes",
+"title": ""
+}
+],
+"trade_first": "2026-11-27",
+"trade_last": "2026-11-30",
+"n_tx": 2,
+"shares": 100000,
+"value": 994200.0,
+"avg_price": 9.942,
+"owned_after": 100000,
+"pct_own_increase": 999.0,
+"plan_10b5_1": null,
+"market_cap": 1897775447,
+"sector": "Industrial Machinery/Components",
+"sector_broad": "Industrials",
+"url": "https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=CHRN&type=4&dateb=&owner=include&count=40",
+"in_universe": true,
+"n_insiders_30d": 1,
+"insiders_30d": [
+"Cummins Wes"
+],
+"value_30d_all_insiders": 994200,
+"ctx": {
+"price": {
+"last_date": "2026-12-01",
+"last_close": 11.52,
+"ret_5d": 0.2814,
+"ret_20d": -0.1159,
+"ret_60d": -0.4314,
+"ret_250d": 1.5043,
+"vol_60d_ann": 1.154,
+"pct_from_52w_high": -0.6112,
+"avg_dollar_volume_20d": 2393998
+},
+"filings": {
+"eightk_120d": [
+"2026-11-18",
+"2026-11-18",
+"2026-11-18",
+"2026-11-06",
+"2026-10-15",
+"2026-10-06",
+"2026-10-02",
+"2026-09-16",
+"2026-08-27",
+"2026-08-18"
+],
+"dilution_365d": [
+{
+"date": "2026-10-06",
+"form": "S-3"
+},
+{
+"date": "2026-07-10",
+"form": "S-3/A"
+},
+{
+"date": "2026-07-08",
+"form": "S-8"
+}
+],
+"periodic": [
+{
+"date": "2026-10-14",
+"form": "10-Q"
+},
+{
+"date": "2026-08-19",
+"form": "10-K"
+}
+],
+"form144_90d": 0
+},
+"news": [
+{
+"date": "2026-12-01",
+"source": "Yahoo",
+"headline": "Applied Digital Soars 10% as Lake Street Calls Its ChronoScale Spin-Off a “Rapidly Scaling Neocloud”",
+"summary": "Key TakeawaysApplied Digital jumped 10% after Lake Street put a Buy rating and a $32 target on ChronoScale, its 85. 6%-owned neocloud spin-off."
+},
+{
+"date": "2026-12-01",
+"source": "Yahoo",
+"headline": "Why ChronoScale Stock Skyrocketed Today",
+"summary": "The neocloud operator surged after bullish commentary from a Wall Street analyst."
+},
+{
+"date": "2026-12-01",
+"source": "Yahoo",
+"headline": "Why Applied Digital Stock Skyrocketed Today",
+"summary": "The data center developer surged after bullish commentary regarding a recent spin-off."
+},
+{
+"date": "2026-12-01",
+"source": "Benzinga",
+"headline": "Scoop: Shopify And ParcelPal To Integrate For Cannabis Delivery In Canada",
+"summary": ""
+},
+{
+"date": "2026-12-01",
+"source": "Benzinga",
+"headline": "Lake Street Assumes ChronoScale Holdings at Buy, Announces Price Target of $32",
+"summary": "Lake Street  analyst Jacob Stephen   assumes ChronoScale Holdings (NASDAQ:CHRN) with a Buy rating and announces Price Target of $32."
+},
+{
+"date": "2026-11-23",
+"source": "Benzinga",
+"headline": "Whitefiber shares are trading higher after BTIG initiated coverage on the stock with a Buy rating and a $20 price target.",
+"summary": ""
+},
+{
+"date": "2026-11-23",
+"source": "Yahoo",
+"headline": "Needham keeps Applied Digital at Buy with $70 target after ChronoScale’s $43.7 billion contract",
+"summary": "Analyst John Todaro said ChronoScale's frontier AI lab deal prices Phase 1 at $19.2 million per MW, against a subsidiary market cap of $1.3 billion. ChronoScale also announced up to…"
+},
+{
+"date": "2026-11-20",
+"source": "Yahoo",
+"headline": "Ex-Super Micro executive, married to Jensen Huang’s ex-sales chief, says she took a CEO job at an Nvidia customer days before a $2.5 billion China smuggling scandal broke",
+"summary": "ChronoScale, which is majority owned by Applied Digital, is sending $200 million to Super Micro through a subsidiary to pay for GPUs, a filing this week shows."
+},
+{
+"date": "2026-11-19",
+"source": "Benzinga",
+"headline": "Boxlight shares are trading higher after the company announced it regained Nasdaq compliance.",
+"summary": ""
+},
+{
+"date": "2026-11-18",
+"source": "Yahoo",
+"headline": "STN and ChronoScale Form Partnership to Develop Odessa AI Campus",
+"summary": "Initial phase planned for 2027, with additional expansion planned to support a leading frontier AI labPleasanton, CA, Nov. 18, 2026 (GLOBE NEWSWIRE) -- STN One Incorporated (\"STN\"), a vertically integrated AI infrastructure company, today announced it has entered into definitive agreements to form a"
+},
+{
+"date": "2026-11-18",
+"source": "Benzinga",
+"headline": "STN One Enters Into Definitive Agreements To Form 50/50 Development Partnership With ChronoScale Holdings To Develop STN's AI Data Center Campus In Odessa, Texas",
+"summary": "STN One Incorporated (&#34;STN&#34;), a vertically integrated AI infrastructure company, today announced it has entered into definitive agreements to form a 50/50 development partnership with ChronoScale Holdings"
+},
+{
+"date": "2026-11-18",
+"source": "Yahoo",
+"headline": "ChronoScale Announces New Development Partnership to Accelerate AI Compute Capacity Deployment, Supported by a Significant Capital Raise",
+"summary": "Initial deployment for a leading frontier AI lab The initial deployment carries a total contract value of $7.5 billion over six years Up to $750 million financing with participation by four strategic investors, including among others, Nutanix, Empery Digital Inc., and a storage infrastructure compan"
+},
+{
+"date": "2026-11-18",
+"source": "Benzinga",
+"headline": "ChronoScale Holdings Announces 50/50 Development Partnership With STN To Develop Odessa, Texas Site And $750M Financing Including Strategic Investors",
+"summary": "Initial deployment for a leading frontier AI labThe initial deployment carries a total contract value of $7.5 billion over six yearsUp to $750 million financing with participation by four strategic investors, including"
+},
+{
+"date": "2026-11-17",
+"source": "Yahoo",
+"headline": "Soluna Q3 Earnings Call Highlights",
+"summary": "Soluna (NASDAQ:SLNH) reported a wider third-quarter loss as wind farm repairs and higher expenses offset revenue growth, while management said its priority is converting prospective tenants at two artificial intelligence data center campuses into signed leases. Revenue rose 80% from a year earlier"
+},
+{
+"date": "2026-11-16",
+"source": "Benzinga",
+"headline": "Socket Mobile Announced A New Update To Its React Native CaptureSDK To Supports The React Native Version 0.75.4 And Enables Developers To Customize The SocketCam Viewfinder Within Their Applications",
+"summary": ""
+}
+],
+"metrics": {
+"marketCapitalization": 1640.6714,
+"52WeekHigh": 30,
+"52WeekLow": 7.705,
+"beta": 1.9193347,
+"currentRatioQuarterly": 1.5458,
+"totalDebt/totalEquityQuarterly": 0.6699,
+"netProfitMarginTTM": -135.66,
+"revenueGrowthTTMYoy": -34.08,
+"netIncomeEmployeeTTM": -0.3138,
+"cashPerSharePerShareQuarterly": 1.1207,
+"psTTM": 141.8652,
+"epsTTM": -5.1762
+},
+"insider_history": {
+"company_past_buys": 0
+},
+"earnings": {
+"next_report": "2027-02-22",
+"days_to_next_report": 83
+},
+"market": {
+"iwm_ret_20d": -0.013,
+"iwm_ret_60d": -0.0668
+},
+"buyback": {
+"found": false,
+"searched_days": 365
+}
+},
+"baseline": 55.6,
+"ai": {
+"score": 57,
+"type_achat": "opportuniste",
+"risque_dilution": "eleve",
+"these": "Wes Cummins, likely the Applied Digital CEO and chairman of its 85.6%-owned spin-off, bought about $1M of CHRN with his own money as a new position. He bought after a 43% 60-day slide and right after large frontier-lab contracts were announced. The signal is credible, but entry comes about 16% above his price after a 28% five-day pop driven by a Lake Street note. The $750M financing, a recent S-3 and extreme volatility (115% annualised) cloud the 21-day edge.",
+"signaux_positifs": [
+"Likely top executive (parent CEO) buying ~$1M on the open market",
+"First-ever buy; new position (owned_after = shares)",
+"Bought after a 43% 60-day drop, 61% below the 52-week high",
+"Large announced contracts ($7.5B initial deployment; reported $43.7B deal) and new Buy coverage with a $32 target"
+],
+"signaux_negatifs": [
+"Entry likely well above the insider's $9.94 after a 28% 5-day run-up on analyst hype",
+"Up to $750M financing plus a recent S-3 point to heavy dilution",
+"Low cash per share, deeply negative margins, capital-intensive buildout",
+"Very high volatility (beta ~1.9) and controversy over the $200M Super Micro GPU payment",
+"Single insider, no cluster"
+],
+"catalyseur": "none known within 21 days; next earnings 2027-02-22; possible financing closing or further contract news",
+"model": "claude-opus-5-5",
+"prompt_version": "v1.3.1-2026-12-02",
+"tokens": {
+"in": 13611,
+"out": 2455
+},
+"readings": [
+52,
+57,
+57
+],
+"score_raw": 57,
+"gate": [
+"high dilution risk"
+]
+},
+"scored_at": "2026-12-03T00:40:45+00:00",
+"outcome": {}
+},
+{
 "accession": "07ec329be35a2dcc",
 "ticker": "TMS",
 "issuer": "Teamshares Inc. Common Stock",
@@ -746,6 +988,204 @@
 "outcome": {}
 },
 {
+"accession": "2ae1e73c10ef7c6f",
+"ticker": "CZFS",
+"issuer": "Citizens Financial Services Inc. Common Stock",
+"filing_date": "2026-12-01",
+"owners": [
+{
+"name": "Painter John P II",
+"title": ""
+}
+],
+"trade_first": "2026-12-01",
+"trade_last": "2026-12-01",
+"n_tx": 1,
+"shares": 200,
+"value": 16094.0,
+"avg_price": 80.47,
+"owned_after": 4201,
+"pct_own_increase": 5.0,
+"plan_10b5_1": null,
+"market_cap": 389184417,
+"sector": "Major Banks",
+"sector_broad": "Finance",
+"url": "https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=CZFS&type=4&dateb=&owner=include&count=40",
+"in_universe": true,
+"n_insiders_30d": 1,
+"insiders_30d": [
+"Painter John P II"
+],
+"value_30d_all_insiders": 16094,
+"ctx": {
+"price": {
+"last_date": "2026-12-01",
+"last_close": 80.9,
+"ret_5d": -0.008,
+"ret_20d": -0.0594,
+"ret_60d": -0.0183,
+"ret_250d": 0.538,
+"vol_60d_ann": 0.192,
+"pct_from_52w_high": -0.0733,
+"avg_dollar_volume_20d": 2050577
+},
+"filings": {
+"eightk_120d": [
+"2026-10-30"
+],
+"dilution_365d": [
+{
+"date": "2026-04-27",
+"form": "S-8"
+}
+],
+"periodic": [
+{
+"date": "2026-11-05",
+"form": "10-Q"
+},
+{
+"date": "2026-08-06",
+"form": "10-Q"
+}
+],
+"form144_90d": 0
+},
+"news": [
+{
+"date": "2026-11-24",
+"source": "Yahoo",
+"headline": "Citizens Financial Services (CZFS) Forms 'Hammer Chart Pattern': Time for Bottom Fishing?",
+"summary": "After losing some value lately, a hammer chart pattern has been formed for Citizens Financial Services (CZFS), indicating that the stock has found support. This, combined with an upward trend in earnings estimate revisions, could lead to a trend reversal for the stock in the near term."
+},
+{
+"date": "2026-11-17",
+"source": "SeekingAlpha",
+"headline": "Loan Quality Has Become An Issue For Citizens Financial Services",
+"summary": ""
+},
+{
+"date": "2026-11-10",
+"source": "Yahoo",
+"headline": "ARMOUR Residential REIT, Inc. Announces Participation in Citizens Financial Services Conference and Updated November Book Value Estimate",
+"summary": "VERO BEACH, Florida, Nov. 10, 2026 (GLOBE NEWSWIRE) -- ARMOUR Residential REIT, Inc. (NYSE: ARR and ARR-PRC) (“ARMOUR” or the “Company”) today announced that members of its management team will be meeting with investors at the upcoming Citizens Financial Services Conference on Tuesday, November 17, "
+},
+{
+"date": "2026-11-10",
+"source": "Yahoo",
+"headline": "Atlanticus to Participate in the Citizens Financial Services Conference",
+"summary": "ATLANTA, Nov. 10, 2026 (GLOBE NEWSWIRE) -- Atlanticus Holdings Corporation (NASDAQ: ATLC) (“Atlanticus,” the “Company,” “we,” “our” or “us”), a financial technology company that enables its bank, retail and healthcare partners to offer more inclusive financial services to millions of everyday Americ"
+},
+{
+"date": "2026-11-05",
+"source": "Yahoo",
+"headline": "Citizens Financial Services (CZFS) Upgraded to Buy: Here's What You Should Know",
+"summary": "Citizens Financial Services (CZFS) might move higher on growing optimism about its earnings prospects, which is reflected by its upgrade to a Zacks Rank #2 (Buy)."
+},
+{
+"date": "2026-11-04",
+"source": "Yahoo",
+"headline": "OppFi to Participate in November 2026 Conferences",
+"summary": "OppFi Inc. (NYSE: OPFI) (\"OppFi\" or the \"Company\"), a leading tech-enabled digital finance platform that works with banks to provide financial products and services for everyday Americans, today announced that management will participate in the following conferences in November 2026:"
+},
+{
+"date": "2026-11-04",
+"source": "Yahoo",
+"headline": "Pagaya to Participate in Upcoming Investor Conferences and Events",
+"summary": "NEW YORK, November 04, 2026--Pagaya Technologies Ltd. (NASDAQ: PGY) (\"Pagaya\"), a global technology company delivering AI-driven product solutions for the financial ecosystem, today announced that the Company’s management team will participate in the following investor conferences:"
+},
+{
+"date": "2026-11-01",
+"source": "Yahoo",
+"headline": "Citizens Financial Services (CZFS) Stock Can Q3 Earnings Ease Credit Worries",
+"summary": "Citzens Financial Services stock barely budged after its Q3 2026 earnings release, up only 0.5% to about $85, even though the quarter landed solid numbers. Basic earnings per share came in at roughly $2.48 on revenue of about $31.6 million, strong headline figures for a regional bank of this size. T"
+}
+],
+"metrics": {
+"marketCapitalization": 390.05035,
+"52WeekHigh": 88.88,
+"52WeekLow": 54.21,
+"beta": 0.4643391,
+"totalDebt/totalEquityQuarterly": 1.4589,
+"netProfitMarginTTM": 20.59027,
+"revenueGrowthTTMYoy": 45.73345,
+"netIncomeEmployeeTTM": 0.1152,
+"cashPerSharePerShareQuarterly": 9.20845,
+"bookValuePerShareQuarterly": 73.0222,
+"pbQuarterly": 1.0763,
+"psTTM": 3.09721,
+"peTTM": 9.0779,
+"epsTTM": 8.9488
+},
+"insider_history": {
+"company_past_buys": 28,
+"company": {
+"n": 28,
+"n_measured": 28,
+"avg_excess_63d": 0.0512,
+"share_beating_iwm": 0.61,
+"last": "2026-09-01"
+},
+"this_insider": {
+"n": 7,
+"n_measured": 7,
+"avg_excess_63d": 0.0227,
+"share_beating_iwm": 0.57,
+"last": "2026-08-05"
+}
+},
+"earnings": {
+"next_report": "2027-01-27",
+"days_to_next_report": 57
+},
+"market": {
+"iwm_ret_20d": -0.013,
+"iwm_ret_60d": -0.0668
+},
+"buyback": {
+"found": false,
+"searched_days": 365
+}
+},
+"baseline": 0.0,
+"ai": {
+"score": 51,
+"type_achat": "routine",
+"risque_dilution": "faible",
+"these": "A director-type insider (title unknown) bought a small $16k, adding 5% to his holding. He has bought seven times before with only modest excess returns, and the timing looks periodic, which suggests routine accumulation. The stock is down about 6% over 20 days against IWM's -1.3%, amid loan-quality concerns, but it trades near 1.08x book and 9x earnings. No catalyst falls inside the horizon, so the edge is minimal.",
+"signaux_positifs": [
+"Cheap valuation: P/E about 9, P/B about 1.08",
+"Company insider buys have historically beaten IWM (61%, +5.1% avg over 63d)",
+"Stock-specific pullback of about 6% in 20 days",
+"Recent Zacks upgrade and rising estimate revisions"
+],
+"signaux_negatifs": [
+"Tiny purchase ($16k)",
+"Single insider, no cluster",
+"Repeat buyer with a pattern that looks routine/periodic",
+"Loan-quality concerns flagged in recent commentary",
+"Low liquidity (about $2M a day)"
+],
+"catalyseur": "none known; next earnings 2027-01-27, outside the 21-day horizon",
+"model": "claude-opus-5-5",
+"prompt_version": "v1.3.1-2026-12-02",
+"tokens": {
+"in": 3903,
+"out": 425
+},
+"readings": [
+51
+],
+"score_raw": 51,
+"gate": [
+"under $50k bought in 30 days",
+"routine buy"
+]
+},
+"scored_at": "2026-12-03T00:41:29+00:00",
+"outcome": {}
+},
+{
 "accession": "2b6f91b9cbe81f1c",
 "ticker": "SRTA",
 "issuer": "Strata Critical Medical Inc. Class A Common Stock",
@@ -952,6 +1392,269 @@
 "score_raw": 57
 },
 "scored_at": "2026-12-03T00:13:29+00:00",
+"outcome": {}
+},
+{
+"accession": "4634d5497e7450a0",
+"ticker": "FLNC",
+"issuer": "Fluence Energy Inc. Class A Common Stock",
+"filing_date": "2026-12-01",
+"owners": [
+{
+"name": "BULLS HERMAN E",
+"title": ""
+}
+],
+"trade_first": "2026-11-30",
+"trade_last": "2026-11-30",
+"n_tx": 1,
+"shares": 25000,
+"value": 131750.0,
+"avg_price": 5.27,
+"owned_after": 194550,
+"pct_own_increase": 14.74,
+"plan_10b5_1": null,
+"market_cap": 1078814317,
+"sector": "Industrial Machinery/Components",
+"sector_broad": "Miscellaneous",
+"url": "https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=FLNC&type=4&dateb=&owner=include&count=40",
+"in_universe": true,
+"n_insiders_30d": 1,
+"insiders_30d": [
+"BULLS HERMAN E"
+],
+"value_30d_all_insiders": 131750,
+"ctx": {
+"price": {
+"last_date": "2026-12-01",
+"last_close": 5.84,
+"ret_5d": 0.5368,
+"ret_20d": 0.1209,
+"ret_60d": -0.4357,
+"ret_250d": -0.7074,
+"vol_60d_ann": 1.021,
+"pct_from_52w_high": -0.8188,
+"avg_dollar_volume_20d": 50945315
+},
+"filings": {
+"eightk_120d": [
+"2026-11-23",
+"2026-11-02",
+"2026-10-09",
+"2026-09-16",
+"2026-09-01",
+"2026-08-05"
+],
+"dilution_365d": [
+{
+"date": "2026-11-23",
+"form": "S-8"
+},
+{
+"date": "2026-05-13",
+"form": "424B7"
+},
+{
+"date": "2026-05-12",
+"form": "424B7"
+},
+{
+"date": "2026-05-12",
+"form": "S-3ASR"
+},
+{
+"date": "2026-03-12",
+"form": "S-8"
+}
+],
+"periodic": [
+{
+"date": "2026-11-23",
+"form": "10-K"
+},
+{
+"date": "2026-08-05",
+"form": "10-Q"
+}
+],
+"form144_90d": 0
+},
+"news": [
+{
+"date": "2026-12-01",
+"source": "Yahoo",
+"headline": "10 Best Battery and EV Stocks to Buy in 2027",
+"summary": "On November 25, shares of the world’s largest EV battery maker fell 12.23% in Hong Kong to a record low since their May 2025 listing, the South China Morning Post reported. The same day, the January 2027 lithium carbonate contract on the Guangzhou Futures Exchange fell 8.08%, according to Fastmarket"
+},
+{
+"date": "2026-11-26",
+"source": "Yahoo",
+"headline": "Fluence Energy (FLNC) Stock Fair Value Moves Lower After Analyst Cuts On Execution Risk",
+"summary": "Fluence Energy is back in focus after its fair value estimate shifted from US$8.05 per share to US$7.20 per share, an adjustment of roughly 11% in the updated framework. Analysts link this reset in price targets to manufacturing execution issues, guidance cuts, leadership turnover, and a wider debat"
+},
+{
+"date": "2026-11-26",
+"source": "Yahoo",
+"headline": "Why Fluence Energy (FLNC) Shares Jumped After Its Latest Update",
+"summary": "What the latest earnings mean for Fluence Energy Fluence Energy (FLNC) just posted fourth quarter and full year 2026 results that paired weaker quarterly sales and a return to losses with a record order backlog and a sharp premarket share move. The quarter showed revenue of US$744.09 million compare"
+},
+{
+"date": "2026-11-26",
+"source": "Yahoo",
+"headline": "What Has Changed For Fluence Energy Since Its 79% Fall",
+"summary": "If you had backed Fluence Energy at the very start of 2026 expecting policy tailwinds and AI-driven demand to carry the story, the outcome would have been brutal. Holding Fluence Energy from the start of the year would have meant a 79.5% loss, including dividends. With that result on the table, what"
+},
+{
+"date": "2026-11-26",
+"source": "Yahoo",
+"headline": "Fluence Energy (FLNC) Launched A New Partner Program For Battery Storage Projects",
+"summary": "Fluence Energy (NasdaqGS: FLNC) has formed a new collaboration with Linxon to deliver battery storage projects through an integrated OEM EPC model. The partnership has already secured a large battery energy storage project in Texas, combining Fluence systems with Linxon grid and construction experti"
+},
+{
+"date": "2026-11-25",
+"source": "Yahoo",
+"headline": "Fluence Energy (FLNC) Stock Looks Fully Priced On Cash Flow",
+"summary": "Fluence Energy has seen its share price punished over the past few years, even as the business reports record order intake and a growing backlog. With the stock now around US$4.71, the key issue for you is whether those underlying cash flows can justify where the market has left it. Over the past 5 "
+},
+{
+"date": "2026-11-25",
+"source": "Yahoo",
+"headline": "Fluence Energy (FLNC) Stock Is Up 17.5% Today: Q4 Results, RBC Target Raise",
+"summary": "Fluence Energy shares rose 17.5% on Wednesday, Nov. 25, a day after the company reported fiscal fourth-quarter revenue of $744M, while the S&P 500 fell."
+},
+{
+"date": "2026-11-25",
+"source": "Yahoo",
+"headline": "Fluence Q4 Earnings Call Details Houston Ramp and Record Backlog",
+"summary": "FLNC ramps up Houston production to fulfill a record $8.9 billion backlog while tightening pricing and targeting profitable growth amid margin pressures."
+},
+{
+"date": "2026-11-25",
+"source": "Benzinga",
+"headline": "RBC Capital Maintains Sector Perform on Fluence Energy, Raises Price Target to $6",
+"summary": "RBC Capital  analyst Christopher Dendrinos   maintains Fluence Energy (NASDAQ:FLNC) with a Sector Perform and raises the price target from $4 to $6."
+},
+{
+"date": "2026-11-25",
+"source": "Benzinga",
+"headline": "Morgan Stanley Maintains Equal-Weight on Fluence Energy, Lowers Price Target to $7",
+"summary": "Morgan Stanley  analyst Andrew Percoco   maintains Fluence Energy (NASDAQ:FLNC) with a Equal-Weight and lowers the price target from $9 to $7."
+},
+{
+"date": "2026-11-25",
+"source": "Benzinga",
+"headline": "Goldman Sachs Maintains Neutral on Fluence Energy, Lowers Price Target to $5",
+"summary": "Goldman Sachs  analyst Brian Lee   maintains Fluence Energy (NASDAQ:FLNC) with a Neutral and lowers the price target from $7 to $5."
+},
+{
+"date": "2026-11-25",
+"source": "Benzinga",
+"headline": "Roth Capital Maintains Buy on Fluence Energy, Lowers Price Target to $9",
+"summary": "Roth Capital  analyst Justin Clare   maintains Fluence Energy (NASDAQ:FLNC) with a Buy and lowers the price target from $13 to $9."
+},
+{
+"date": "2026-11-25",
+"source": "Benzinga",
+"headline": "Barclays Maintains Underweight on Fluence Energy, Lowers Price Target to $5",
+"summary": "Barclays  analyst Christine Cho   maintains Fluence Energy (NASDAQ:FLNC) with a Underweight and lowers the price target from $10 to $5."
+},
+{
+"date": "2026-11-25",
+"source": "Benzinga",
+"headline": "Truist Securities Maintains Hold on Fluence Energy, Lowers Price Target to $5",
+"summary": "Truist Securities  analyst Christopher Souther   maintains Fluence Energy (NASDAQ:FLNC) with a Hold and lowers the price target from $8 to $5."
+},
+{
+"date": "2026-11-25",
+"source": "Benzinga",
+"headline": "Canaccord Genuity Maintains Buy on Fluence Energy, Lowers Price Target to $9",
+"summary": "Canaccord Genuity  analyst George Gianarikas   maintains Fluence Energy (NASDAQ:FLNC) with a Buy and lowers the price target from $15 to $9."
+}
+],
+"metrics": {
+"marketCapitalization": 1078.8143,
+"52WeekHigh": 33.51,
+"52WeekLow": 3.41,
+"beta": 2.6431682,
+"currentRatioQuarterly": 1.2783,
+"totalDebt/totalEquityQuarterly": 1.4616,
+"netProfitMarginTTM": -8.81,
+"revenueGrowthTTMYoy": 3.15,
+"netIncomeEmployeeTTM": -0.1231,
+"cashPerSharePerShareQuarterly": 1.9108,
+"bookValuePerShareQuarterly": 1.4548,
+"pbQuarterly": 5.2777,
+"psTTM": 0.4622,
+"epsTTM": -1.484
+},
+"insider_history": {
+"company_past_buys": 10,
+"company": {
+"n": 15,
+"n_measured": 13,
+"avg_excess_63d": -0.0291,
+"share_beating_iwm": 0.31,
+"last": "2026-09-22"
+},
+"this_insider": {
+"n": 5,
+"n_measured": 4,
+"avg_excess_63d": -0.2105,
+"share_beating_iwm": 0.25,
+"last": "2026-09-22"
+}
+},
+"earnings": {
+"last_report": "2026-11-23",
+"days_since_last_report": 8,
+"next_report": "2027-02-02",
+"days_to_next_report": 63
+},
+"market": {
+"iwm_ret_20d": -0.013,
+"iwm_ret_60d": -0.0668
+},
+"buyback": {
+"found": false,
+"searched_days": 365
+}
+},
+"baseline": 44.4,
+"ai": {
+"score": 46,
+"type_achat": "routine",
+"risque_dilution": "moyen",
+"these": "Herman Bulls, likely a director given his repeated purchases, bought $132k at $5.27, raising his stake about 15%. It came in the open window after a Q4 report that lifted the stock. The stock is down 80% from its 52-week high, but on clear fundamental issues: guidance cuts, execution problems, leadership turnover and a return to losses. His four measured past buys lagged IWM by about 21% on average, so his timing record is poor. The stock had already bounced 54% in 5 days before the filing, and with volatility above 100% and beta 2.6 the outcome over 21 days is close to a coin flip.",
+"signaux_positifs": [
+"Stake up ~15%, a meaningful add for this holder",
+"Bought after an ~80% drawdown, near the 52-week low area",
+"Record $8.9B backlog and a new Linxon partnership with a Texas project",
+"Next earnings 63 days away, so no report risk inside the horizon"
+],
+"signaux_negatifs": [
+"This insider's past buys lagged IWM by about 21% on average (only 25% beat it)",
+"Single insider, no cluster",
+"Stock already up 54% in 5 days, so entry comes after a sharp rebound",
+"The drop has a clear fundamental cause: guidance cuts, execution issues, return to losses",
+"Most analysts cut price targets; consensus near the current price",
+"Debt/equity 1.46 and an S-3ASR shelf from May 2026; recent S-8"
+],
+"catalyseur": "none known",
+"model": "claude-opus-5-5",
+"prompt_version": "v1.3.1-2026-12-02",
+"tokens": {
+"in": 5008,
+"out": 514
+},
+"readings": [
+46
+],
+"score_raw": 46,
+"gate": [
+"routine buy"
+]
+},
+"scored_at": "2026-12-03T00:41:35+00:00",
 "outcome": {}
 },
 {
@@ -1413,6 +2116,256 @@
 "outcome": {}
 },
 {
+"accession": "7b84b88594f7e8ed",
+"ticker": "GRNT",
+"issuer": "Granite Ridge Resources Inc. Common Stock",
+"filing_date": "2026-12-01",
+"owners": [
+{
+"name": "MCCARTNEY JOHN",
+"title": ""
+}
+],
+"trade_first": "2026-11-30",
+"trade_last": "2026-11-30",
+"n_tx": 1,
+"shares": 2000,
+"value": 11760.0,
+"avg_price": 5.88,
+"owned_after": 158143,
+"pct_own_increase": 1.28,
+"plan_10b5_1": null,
+"market_cap": 763326371,
+"sector": "Oil & Gas Production",
+"sector_broad": "Energy",
+"url": "https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=GRNT&type=4&dateb=&owner=include&count=40",
+"in_universe": true,
+"n_insiders_30d": 2,
+"insiders_30d": [
+"Kettler Ronald Kyle",
+"MCCARTNEY JOHN"
+],
+"value_30d_all_insiders": 50350,
+"ctx": {
+"price": {
+"last_date": "2026-12-01",
+"last_close": 5.78,
+"ret_5d": 0.0696,
+"ret_20d": 0.1248,
+"ret_60d": 0.1602,
+"ret_250d": 0.2254,
+"vol_60d_ann": 0.579,
+"pct_from_52w_high": -0.0919,
+"avg_dollar_volume_20d": 9276852
+},
+"filings": {
+"eightk_120d": [
+"2026-11-19",
+"2026-11-05",
+"2026-09-09",
+"2026-08-19",
+"2026-08-06",
+"2026-08-06"
+],
+"dilution_365d": [
+{
+"date": "2026-05-29",
+"form": "S-8"
+}
+],
+"periodic": [
+{
+"date": "2026-11-05",
+"form": "10-Q"
+},
+{
+"date": "2026-08-06",
+"form": "10-Q"
+}
+],
+"form144_90d": 0
+},
+"news": [
+{
+"date": "2026-12-01",
+"source": "Yahoo",
+"headline": "Earnings Estimates Rising for Granite Ridge Resources, Inc. (GRNT): Will It Gain?",
+"summary": "Granite Ridge Resources, Inc. (GRNT) shares have started gaining and might continue moving higher in the near term, as indicated by solid earnings estimate revisions."
+},
+{
+"date": "2026-12-01",
+"source": "Yahoo",
+"headline": "Is Granite Ridge Resources, Inc. (GRNT) Stock Outpacing Its Oils-Energy Peers This Year?",
+"summary": "Here is how Granite Ridge Resources, Inc. (GRNT) and Helmerich & Payne (HP) have performed compared to their sector so far this year."
+},
+{
+"date": "2026-11-30",
+"source": "Yahoo",
+"headline": "Wall Street Analysts Believe Granite Ridge Resources, Inc. (GRNT) Could Rally 54.59%: Here's is How to Trade",
+"summary": "The mean of analysts' price targets for Granite Ridge Resources, Inc. (GRNT) points to a 54.6% upside in the stock. While this highly sought-after metric has not proven reasonably effective, strong agreement among analysts in raising earnings estimates does indicate an upside in the stock."
+},
+{
+"date": "2026-11-20",
+"source": "Yahoo",
+"headline": "Is the Options Market Predicting a Spike in Granite Ridge Resources Stock?",
+"summary": "Investors need to pay close attention to GRNT stock based on the movements in the options market lately."
+},
+{
+"date": "2026-11-19",
+"source": "Yahoo",
+"headline": "Granite Ridge Resources, Inc. Announces Planned Grey Rock Share Distribution",
+"summary": "DALLAS, November 19, 2026--Granite Ridge Resources, Inc. (\"Granite Ridge\" or the \"Company\") (NYSE: GRNT) today announced that affiliates of Grey Rock Investment Partners (\"Grey Rock\") intend to distribute 14,000,000 shares of Granite Ridge common stock on or about November 24, 2026, to the limited p"
+},
+{
+"date": "2026-11-19",
+"source": "Benzinga",
+"headline": "Granite Ridge Says Grey Rock Affiliates Plan Distribution Of 14M Shares To Fund Limited Partners",
+"summary": "Granite Ridge Resources, Inc. (&#34;Granite Ridge&#34; or the &#34;Company&#34;) (NYSE:GRNT) today announced that affiliates of Grey Rock Investment Partners (&#34;Grey Rock&#34;) intend to distribute 14,000,000 shares"
+},
+{
+"date": "2026-11-16",
+"source": "Yahoo",
+"headline": "Granite Ridge Resources, Inc. (GRNT) Now Trades Above Golden Cross: Time to Buy?",
+"summary": "Should investors be excited or worried when a stock's 50-day simple moving average crosses above the 200-day simple moving average?"
+},
+{
+"date": "2026-11-12",
+"source": "Yahoo",
+"headline": "Are Oils-Energy Stocks Lagging  Excelerate Energy (EE) This Year?",
+"summary": "Here is how Excelerate Energy (EE) and Granite Ridge Resources, Inc. (GRNT) have performed compared to their sector so far this year."
+},
+{
+"date": "2026-11-12",
+"source": "Yahoo",
+"headline": "Granite Ridge Stock Just Surged 34%. Is It Still as Cheap as Its CEO Claims?",
+"summary": "Granite Ridge's CEO says the stock trades below 2.5x expected 2027 cash flow, but the shares have rallied hard since he said it. Debt, rising costs, and missing guidance complicate the bargain pitch, and the real test comes next quarter."
+},
+{
+"date": "2026-11-11",
+"source": "Yahoo",
+"headline": "Does Granite Ridge Resources, Inc. (GRNT) Have the Potential to Rally 42.29% as Wall Street Analysts Expect?",
+"summary": "The consensus price target hints at a 42.3% upside potential for Granite Ridge Resources, Inc. (GRNT). While empirical research shows that this sought-after metric is hardly effective, an upward trend in earnings estimate revisions could mean that the stock will witness an upside in the near term."
+},
+{
+"date": "2026-11-11",
+"source": "Yahoo",
+"headline": "Granite Ridge Resources, Inc. (GRNT) Upgraded to Buy: What Does It Mean for the Stock?",
+"summary": "Granite Ridge Resources, Inc. (GRNT) has been upgraded to a Zacks Rank #2 (Buy), reflecting growing optimism about the company's earnings prospects. This might drive the stock higher in the near term."
+},
+{
+"date": "2026-11-10",
+"source": "Yahoo",
+"headline": "GRNT Q3 2026 deep dive: production growth and portfolio strategy drive margin expansion",
+"summary": "Oil and gas company Granite Ridge Resources (NYSE:GRNT) reported Q3 2026 results topping the market’s revenue expectations, with sales up 57.3% year on year to $177.2 million. Its non-GAAP profit of $0.17 per share was 38.8% above analysts’ consensus estimates."
+},
+{
+"date": "2026-11-09",
+"source": "Yahoo",
+"headline": "Granite Ridge Resources Inc (GRNT) (Q3 2026) Earnings Call Highlights: Record EBITDAX, Buyback ...",
+"summary": "Granite Ridge Resources Inc (GRNT) posted record adjusted EBITDAX of $107.3 million despite a GAAP net loss, authorized a $35 million buyback, and outlined roughly 10% production growth for 2027."
+},
+{
+"date": "2026-11-07",
+"source": "Yahoo",
+"headline": "What Granite Ridge Resources (GRNT) Said on Its Q3 Earnings Call",
+"summary": "Granite Ridge Resources (NYSE:GRNT) reported higher production and a 35% sequential increase in adjusted EBITDAX in the third quarter of 2026, as oil volumes grew and natural gas price realizations recovered. The company also authorized a share repurchase program and outlined how it plans to use fut"
+},
+{
+"date": "2026-11-06",
+"source": "SeekingAlpha",
+"headline": "Granite Ridge Resources: Expects Free Cash Flow Generation In 2027",
+"summary": "Granite Ridgeâs adjusted EBITDA rose on higher oil output and better gas pricing. Click here to read a bullish outlook on the GRNT stock."
+}
+],
+"metrics": {
+"marketCapitalization": 760.0277,
+"52WeekHigh": 6.535,
+"52WeekLow": 4.18,
+"beta": 0.15331852,
+"currentRatioQuarterly": 0.9023,
+"totalDebt/totalEquityQuarterly": 0.8516,
+"netProfitMarginTTM": -9.31,
+"revenueGrowthTTMYoy": 24.18,
+"netIncomeEmployeeTTM": -8.6915,
+"cashPerSharePerShareQuarterly": 0.3248,
+"bookValuePerShareQuarterly": 4.0875,
+"pbQuarterly": 1.0614,
+"psTTM": 1.3566,
+"epsTTM": -0.39969999999999994
+},
+"insider_history": {
+"company_past_buys": 95,
+"company": {
+"n": 122,
+"n_measured": 120,
+"avg_excess_63d": -0.0263,
+"share_beating_iwm": 0.29,
+"last": "2026-09-14"
+},
+"this_insider": {
+"n": 40,
+"n_measured": 40,
+"avg_excess_63d": -0.0328,
+"share_beating_iwm": 0.28,
+"last": "2026-09-02"
+}
+},
+"earnings": {
+"last_report": "2026-11-05",
+"days_since_last_report": 26
+},
+"market": {
+"iwm_ret_20d": -0.013,
+"iwm_ret_60d": -0.0668
+},
+"buyback": {
+"found": true,
+"announced": "2026-11-09",
+"headline": "Granite Ridge Resources Inc (GRNT) (Q3 2026) Earnings Call Highlights: Record EBITDAX, Buyback ...",
+"amount": 107300000.0,
+"pct_mcap": 0.1406,
+"mentions": 2
+}
+},
+"baseline": 44.4,
+"ai": {
+"score": 44,
+"type_achat": "routine",
+"risque_dilution": "faible",
+"these": "This is a token $11.8k buy that adds 1.3% to the insider's stake. McCartney is a serial buyer with 40 prior purchases, only 28% of which beat IWM over 63 days, so his buys carry little information. The stock has already rallied 12% in 20 days against a falling IWM after a strong Q3, so this is not buying into a dip. The roughly $35M buyback (about 4.6% of market cap; the $107M figure looks like a misparsed EBITDAX number) is supportive, but Grey Rock's 14M-share distribution to its LPs creates a near-term selling overhang.",
+"signaux_positifs": [
+"Company authorized a ~$35M buyback in November 2026 (~4.6% of market cap)",
+"Strong Q3 beat with rising earnings estimates and Zacks upgrade",
+"Two insiders bought within 30 days",
+"Low valuation claims (~2.5x 2027 cash flow per CEO)"
+],
+"signaux_negatifs": [
+"Tiny purchase ($11.8k, +1.28% of holding)",
+"Habitual buyer whose past buys mostly lagged IWM (28% hit rate)",
+"Company-wide insider buys also lagged IWM on average",
+"Grey Rock distributed 14M shares to LPs around Nov 24, a potential selling overhang",
+"Stock already up 12% in 20 days and near its 52-week high",
+"GAAP losses, current ratio below 1, meaningful debt"
+],
+"catalyseur": "none known; next earnings likely outside the 21-day window",
+"model": "claude-opus-5-5",
+"prompt_version": "v1.3.1-2026-12-02",
+"tokens": {
+"in": 5134,
+"out": 687
+},
+"readings": [
+44
+],
+"score_raw": 44,
+"gate": [
+"routine buy"
+]
+},
+"scored_at": "2026-12-03T00:42:01+00:00",
+"outcome": {}
+},
+{
 "accession": "90ae125136c767f1",
 "ticker": "SRTA",
 "issuer": "Strata Critical Medical Inc. Class A Common Stock",
@@ -1620,6 +2573,512 @@
 "score_raw": 56
 },
 "scored_at": "2026-12-03T00:14:15+00:00",
+"outcome": {}
+},
+{
+"accession": "9d9caf42ee8d1eea",
+"ticker": "GAM",
+"issuer": "General American Investors Inc. Common Stock",
+"filing_date": "2026-12-01",
+"owners": [
+{
+"name": "Majmudar Anang K.",
+"title": ""
+}
+],
+"trade_first": "2026-12-01",
+"trade_last": "2026-12-01",
+"n_tx": 1,
+"shares": 79,
+"value": 1727.73,
+"avg_price": 21.87,
+"owned_after": 12079,
+"pct_own_increase": 0.66,
+"plan_10b5_1": null,
+"market_cap": 1343832941,
+"sector": "Investment Managers",
+"sector_broad": "Finance",
+"url": "https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=GAM&type=4&dateb=&owner=include&count=40",
+"in_universe": true,
+"n_insiders_30d": 3,
+"insiders_30d": [
+"DAVIDSON SPENCER",
+"Majmudar Anang K.",
+"Stark Eugene S"
+],
+"value_30d_all_insiders": 331678,
+"ctx": {
+"price": {
+"last_date": "2026-12-01",
+"last_close": 56.02,
+"ret_5d": 0.0217,
+"ret_20d": -0.0096,
+"ret_60d": -0.0493,
+"ret_250d": 0.0777,
+"vol_60d_ann": 0.19,
+"pct_from_52w_high": -0.0698,
+"avg_dollar_volume_20d": 2200313
+},
+"filings": {
+"eightk_120d": [],
+"dilution_365d": [],
+"periodic": [],
+"form144_90d": 0
+},
+"news": [
+{
+"date": "2026-11-24",
+"source": "Yahoo",
+"headline": "General American Investors (GAM) Stock Looks Cheap By Market Standards",
+"summary": "General American Investors Company has delivered a 95.0% share price gain over the past 5 years, yet the stock has pulled back over shorter time frames. That mix of long term strength and recent weakness puts a simple question on the table for investors who follow General American Investors Company:"
+},
+{
+"date": "2026-11-23",
+"source": "SeekingAlpha",
+"headline": "Weekly Closed-End Fund Roundup (November 15, 2026)",
+"summary": "CEFs fell 0.77% on average this week, widening average sector discounts to 9.38% as NAVs stayed flat."
+},
+{
+"date": "2026-11-21",
+"source": "SeekingAlpha",
+"headline": "10 Best CEFs This Month: Average Yield Of 11% (November 2026)",
+"summary": "The article presents a rigorously screened list of 10 top closed-end funds, or CEFs, for income investors, offering an average 11% yield and an 8.7% discount to NAV."
+},
+{
+"date": "2026-11-17",
+"source": "SeekingAlpha",
+"headline": "Weekly Closed-End Fund Roundup (November 8, 2026)",
+"summary": "CEFs were mixed: Commodities rose 5.05% while MLPs fell 12.19%; OXLC cut its monthly distribution to $0.10 and shares fell 23.33%."
+},
+{
+"date": "2026-11-15",
+"source": "Yahoo",
+"headline": "Elite Dividend Stocks To Watch In November 2026",
+"summary": "Rising refinancing costs in this new credit squeeze are punishing weaker borrowers, which puts consistent dividend payers on many watchlists. Investors worried about income shocks often look for companies that have kept payouts growing through thick and thin. That is where a small group of high yiel"
+},
+{
+"date": "2026-11-07",
+"source": "Yahoo",
+"headline": "General American Investors Company (GAM) Stock Could Be Cheap As Earnings Stay In Focus",
+"summary": "General American Investors Company has delivered a near doubling of shareholder returns over the past five years, which naturally puts its current earnings under the microscope. After that kind of long run, the real question is whether the price investors see on the screen today still lines up with "
+},
+{
+"date": "2026-11-04",
+"source": "Yahoo",
+"headline": "General American Investors Company Declares Year-End Dividends and Distributions on Common and Preferred Stock",
+"summary": "NEW YORK, November 04, 2026--Today, the Board of Directors of General American Investors Company, Inc. (NYSE symbol – GAM), a closed-end investment company, declared a combined dividend and distribution of $7.43 per share on its outstanding shares of common stock as follows:"
+},
+{
+"date": "2026-11-02",
+"source": "SeekingAlpha",
+"headline": "A Fistful Of Magnificent CEFs",
+"summary": "Closed-end funds consist of investment companies that manage assets worth around $250 billion. Discover 18 CEFs with triple-digit NAV growth and steady dividends."
+}
+],
+"metrics": {
+"marketCapitalization": 1508.2762,
+"52WeekHigh": 68.5699,
+"52WeekLow": 53.094,
+"beta": -0.09153848
+},
+"insider_history": {
+"company_past_buys": 56,
+"company": {
+"n": 67,
+"n_measured": 61,
+"avg_excess_63d": 0.0087,
+"share_beating_iwm": 0.57,
+"last": "2026-09-24"
+},
+"this_insider": {
+"n": 17,
+"n_measured": 17,
+"avg_excess_63d": 0.0316,
+"share_beating_iwm": 0.71,
+"last": "2026-04-21"
+}
+},
+"earnings": {
+"next_report": "2027-02-08",
+"days_to_next_report": 69
+},
+"market": {
+"iwm_ret_20d": -0.013,
+"iwm_ret_60d": -0.0668
+},
+"buyback": {
+"found": false,
+"searched_days": 365
+}
+},
+"baseline": 44.4,
+"ai": {
+"score": 44,
+"type_achat": "symbolique",
+"risque_dilution": "faible",
+"these": "A token $1.7k buy of 79 shares (0.66% added to the holding) in a closed-end fund. It looks routine or tied to a dividend plan, especially since the $21.87 price is far below the $56 market price. A large $7.43 year-end distribution is pending, and a CEF tracks its NAV with low beta, so the insider signal is weak. The 3-insider cluster and this insider's decent past record do not overcome the token size.",
+"signaux_positifs": [
+"Three insiders bought within 30 days, about $332k in total",
+"This insider's past buys beat IWM 71% of the time over 63 days (avg +3.2%)",
+"Shares trade at a discount to NAV, and sector CEF discounts have widened, which could later narrow"
+],
+"signaux_negatifs": [
+"Tiny purchase ($1.7k) that adds only 0.66% to the holding",
+"Trade price of $21.87 does not match the ~$56 market price, suggesting dividend reinvestment or another non-discretionary mechanism",
+"Closed-end fund: returns track a diversified portfolio's NAV, so a single-stock insider edge is limited",
+"Large $7.43 year-end distribution means the ex-date price drop could distort the price-only comparison",
+"Company-wide insider buys have barely beaten IWM historically (avg +0.9%)"
+],
+"catalyseur": "Ex-date and payment of the $7.43 year-end distribution in December; no other catalyst known",
+"model": "claude-opus-5-5",
+"prompt_version": "v1.3.1-2026-12-02",
+"tokens": {
+"in": 3486,
+"out": 801
+},
+"readings": [
+44
+],
+"score_raw": 44,
+"gate": [
+"token buy"
+]
+},
+"scored_at": "2026-12-03T00:41:44+00:00",
+"outcome": {}
+},
+{
+"accession": "9e0f183803effab7",
+"ticker": "CWBC",
+"issuer": "Community West Bancshares Common Stock",
+"filing_date": "2026-12-01",
+"owners": [
+{
+"name": "BARTLEIN ROBERT",
+"title": ""
+}
+],
+"trade_first": "2026-12-01",
+"trade_last": "2026-12-01",
+"n_tx": 1,
+"shares": 3000,
+"value": 71700.0,
+"avg_price": 23.9,
+"owned_after": 448696,
+"pct_own_increase": 0.67,
+"plan_10b5_1": null,
+"market_cap": 650231416,
+"sector": "Major Banks",
+"sector_broad": "Finance",
+"url": "https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=CWBC&type=4&dateb=&owner=include&count=40",
+"in_universe": true,
+"n_insiders_30d": 5,
+"insiders_30d": [
+"BARTLEIN ROBERT",
+"CAGLE DAWN M",
+"GILL JAGROOP",
+"LIVINGSTON SHANNON R",
+"STOVESAND KIRK"
+],
+"value_30d_all_insiders": 453062,
+"ctx": {
+"price": {
+"last_date": "2026-12-01",
+"last_close": 23.96,
+"ret_5d": -0.02,
+"ret_20d": -0.0868,
+"ret_60d": -0.0954,
+"ret_250d": 0.0637,
+"vol_60d_ann": 0.204,
+"pct_from_52w_high": -0.1369,
+"avg_dollar_volume_20d": 4793962
+},
+"filings": {
+"eightk_120d": [
+"2026-10-22"
+],
+"dilution_365d": [
+{
+"date": "2026-02-24",
+"form": "424B3"
+}
+],
+"periodic": [
+{
+"date": "2026-11-06",
+"form": "10-Q"
+},
+{
+"date": "2026-08-10",
+"form": "10-Q"
+}
+],
+"form144_90d": 1
+},
+"news": [
+{
+"date": "2026-11-20",
+"source": "Yahoo",
+"headline": "Why Deposit Insurance Could Lift These 3 U.S. Community Bank Stocks",
+"summary": "Regulators are turning up the heat on big banks, private equity giants, AI heavy finance and asset managers, while talk of richer deposit insurance puts a fresh spotlight on community institutions. That mix could quietly reshape where everyday money feels safest and where returns might be more or le"
+}
+],
+"metrics": {
+"marketCapitalization": 651.04553,
+"52WeekHigh": 28.17,
+"52WeekLow": 22,
+"beta": 0.94016826,
+"totalDebt/totalEquityQuarterly": 0.1244,
+"netProfitMarginTTM": 21.2064,
+"revenueGrowthTTMYoy": 18.42733,
+"netIncomeEmployeeTTM": 0.1022,
+"cashPerSharePerShareQuarterly": 0.2096,
+"bookValuePerShareQuarterly": 22.1925,
+"pbQuarterly": 1.1732,
+"psTTM": 2.5452,
+"peTTM": 19.4807,
+"epsTTM": 1.581
+},
+"insider_history": {
+"company_past_buys": 46,
+"company": {
+"n": 77,
+"n_measured": 77,
+"avg_excess_63d": 0.0079,
+"share_beating_iwm": 0.53,
+"last": "2026-09-01"
+},
+"this_insider": {
+"n": 8,
+"n_measured": 8,
+"avg_excess_63d": 0.0283,
+"share_beating_iwm": 0.62,
+"last": "2025-04-28"
+}
+},
+"earnings": {
+"next_report": "2027-01-20",
+"days_to_next_report": 50
+},
+"market": {
+"iwm_ret_20d": -0.013,
+"iwm_ret_60d": -0.0668
+},
+"buyback": {
+"found": false,
+"searched_days": 365
+}
+},
+"baseline": 44.4,
+"ai": {
+"score": 55,
+"type_achat": "routine",
+"risque_dilution": "faible",
+"these": "Director-style buy of $72k that lifts this insider's holding by under 1%, part of a 5-insider cluster worth $453k at a bank where insider buying is habitual (77 past buys, only about 53% beat IWM). The stock fell 8.7% over 20 days against IWM's -1.3%, a stock-specific drop with no visible bad news, and it trades near book (P/B 1.17). Frequent routine buying and the tiny size relative to holdings dilute the signal, so only a slight edge.",
+"signaux_positifs": [
+"Cluster of 5 insiders buying within 30 days, $453k total",
+"Stock-specific drop of 8.7% over 20 days vs IWM -1.3%, with no negative filing seen",
+"This insider's past buys averaged +2.8% excess and 62% beat IWM",
+"Valuation near book (P/B 1.17), profitable with revenue growth of 18%"
+],
+"signaux_negatifs": [
+"Purchase is small at 0.67% of holdings, looks routine",
+"Company has a long history of insider buys with roughly coin-flip results",
+"One Form 144 filed in the last 90 days, suggesting some insider selling",
+"No catalyst within 21 days, since the next earnings report is 50 days out",
+"424B3 filed in February 2026, likely a legacy registration but not confirmed"
+],
+"catalyseur": "none known",
+"model": "claude-opus-5-5",
+"prompt_version": "v1.3.1-2026-12-02",
+"tokens": {
+"in": 8565,
+"out": 2062
+},
+"readings": [
+54,
+55,
+56
+],
+"score_raw": 55,
+"gate": [
+"routine buy"
+]
+},
+"scored_at": "2026-12-03T00:41:06+00:00",
+"outcome": {}
+},
+{
+"accession": "af520985c56d0723",
+"ticker": "GAM",
+"issuer": "General American Investors Inc. Common Stock",
+"filing_date": "2026-12-01",
+"owners": [
+{
+"name": "DAVIDSON SPENCER",
+"title": ""
+}
+],
+"trade_first": "2026-12-01",
+"trade_last": "2026-12-01",
+"n_tx": 1,
+"shares": 10000,
+"value": 220000,
+"avg_price": 22.0,
+"owned_after": 199387,
+"pct_own_increase": 5.28,
+"plan_10b5_1": null,
+"market_cap": 1343832941,
+"sector": "Investment Managers",
+"sector_broad": "Finance",
+"url": "https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=GAM&type=4&dateb=&owner=include&count=40",
+"in_universe": true,
+"n_insiders_30d": 3,
+"insiders_30d": [
+"DAVIDSON SPENCER",
+"Majmudar Anang K.",
+"Stark Eugene S"
+],
+"value_30d_all_insiders": 331678,
+"ctx": {
+"price": {
+"last_date": "2026-12-01",
+"last_close": 56.02,
+"ret_5d": 0.0217,
+"ret_20d": -0.0096,
+"ret_60d": -0.0493,
+"ret_250d": 0.0777,
+"vol_60d_ann": 0.19,
+"pct_from_52w_high": -0.0698,
+"avg_dollar_volume_20d": 2200313
+},
+"filings": {
+"eightk_120d": [],
+"dilution_365d": [],
+"periodic": [],
+"form144_90d": 0
+},
+"news": [
+{
+"date": "2026-11-24",
+"source": "Yahoo",
+"headline": "General American Investors (GAM) Stock Looks Cheap By Market Standards",
+"summary": "General American Investors Company has delivered a 95.0% share price gain over the past 5 years, yet the stock has pulled back over shorter time frames. That mix of long term strength and recent weakness puts a simple question on the table for investors who follow General American Investors Company:"
+},
+{
+"date": "2026-11-23",
+"source": "SeekingAlpha",
+"headline": "Weekly Closed-End Fund Roundup (November 15, 2026)",
+"summary": "CEFs fell 0.77% on average this week, widening average sector discounts to 9.38% as NAVs stayed flat."
+},
+{
+"date": "2026-11-21",
+"source": "SeekingAlpha",
+"headline": "10 Best CEFs This Month: Average Yield Of 11% (November 2026)",
+"summary": "The article presents a rigorously screened list of 10 top closed-end funds, or CEFs, for income investors, offering an average 11% yield and an 8.7% discount to NAV."
+},
+{
+"date": "2026-11-17",
+"source": "SeekingAlpha",
+"headline": "Weekly Closed-End Fund Roundup (November 8, 2026)",
+"summary": "CEFs were mixed: Commodities rose 5.05% while MLPs fell 12.19%; OXLC cut its monthly distribution to $0.10 and shares fell 23.33%."
+},
+{
+"date": "2026-11-15",
+"source": "Yahoo",
+"headline": "Elite Dividend Stocks To Watch In November 2026",
+"summary": "Rising refinancing costs in this new credit squeeze are punishing weaker borrowers, which puts consistent dividend payers on many watchlists. Investors worried about income shocks often look for companies that have kept payouts growing through thick and thin. That is where a small group of high yiel"
+},
+{
+"date": "2026-11-07",
+"source": "Yahoo",
+"headline": "General American Investors Company (GAM) Stock Could Be Cheap As Earnings Stay In Focus",
+"summary": "General American Investors Company has delivered a near doubling of shareholder returns over the past five years, which naturally puts its current earnings under the microscope. After that kind of long run, the real question is whether the price investors see on the screen today still lines up with "
+},
+{
+"date": "2026-11-04",
+"source": "Yahoo",
+"headline": "General American Investors Company Declares Year-End Dividends and Distributions on Common and Preferred Stock",
+"summary": "NEW YORK, November 04, 2026--Today, the Board of Directors of General American Investors Company, Inc. (NYSE symbol – GAM), a closed-end investment company, declared a combined dividend and distribution of $7.43 per share on its outstanding shares of common stock as follows:"
+},
+{
+"date": "2026-11-02",
+"source": "SeekingAlpha",
+"headline": "A Fistful Of Magnificent CEFs",
+"summary": "Closed-end funds consist of investment companies that manage assets worth around $250 billion. Discover 18 CEFs with triple-digit NAV growth and steady dividends."
+}
+],
+"metrics": {
+"marketCapitalization": 1508.2762,
+"52WeekHigh": 68.5699,
+"52WeekLow": 53.094,
+"beta": -0.09153848
+},
+"insider_history": {
+"company_past_buys": 56,
+"company": {
+"n": 67,
+"n_measured": 61,
+"avg_excess_63d": 0.0087,
+"share_beating_iwm": 0.57,
+"last": "2026-09-24"
+},
+"this_insider": {
+"n": 13,
+"n_measured": 12,
+"avg_excess_63d": -0.0208,
+"share_beating_iwm": 0.25,
+"last": "2026-09-24"
+}
+},
+"earnings": {
+"next_report": "2027-02-08",
+"days_to_next_report": 69
+},
+"market": {
+"iwm_ret_20d": -0.013,
+"iwm_ret_60d": -0.0668
+},
+"buyback": {
+"found": false,
+"searched_days": 365
+}
+},
+"baseline": 66.7,
+"ai": {
+"score": 40,
+"type_achat": "routine",
+"risque_dilution": "faible",
+"these": "GAM is a closed-end fund, and Spencer Davidson, a long-time insider and likely its chairman/CEO, buys it routinely. His past buys beat IWM only 25% of the time, with an average 63-day excess of -2%. The reported $22 price is far below the $56 market price, which suggests the trade is not a normal open-market purchase, possibly a distribution-related or misreported transaction. A large year-end distribution ($7.43) will likely go ex within the 21-day window, which could depress the price-based return against IWM.",
+"signaux_positifs": [
+"Three insiders bought within 30 days",
+"Shares are trading at a CEF discount after a pullback, about 7% below the 52-week high",
+"No dilution filings",
+"Low beta, so it is defensive if small caps keep falling"
+],
+"signaux_negatifs": [
+"Habitual buyer with a poor track record (25% of past buys beat IWM)",
+"Reported price of $22 does not match the ~$56 market price, so the transaction's nature is unclear",
+"Small purchase: about a 5% increase in holdings, $220k",
+"A $7.43 year-end distribution likely goes ex in December, causing a mechanical price drop",
+"Closed-end fund returns follow NAV and the discount, so insider information adds little edge"
+],
+"catalyseur": "Year-end distribution ex-date likely in December; no other catalyst known",
+"model": "claude-opus-5-5",
+"prompt_version": "v1.3.1-2026-12-02",
+"tokens": {
+"in": 3487,
+"out": 810
+},
+"readings": [
+40
+],
+"score_raw": 40,
+"gate": [
+"routine buy"
+]
+},
+"scored_at": "2026-12-03T00:41:53+00:00",
 "outcome": {}
 },
 {
@@ -2081,6 +3540,164 @@
 "outcome": {}
 },
 {
+"accession": "c79e5c7c901e5c7d",
+"ticker": "CWBC",
+"issuer": "Community West Bancshares Common Stock",
+"filing_date": "2026-12-01",
+"owners": [
+{
+"name": "LIVINGSTON SHANNON R",
+"title": ""
+}
+],
+"trade_first": "2026-11-30",
+"trade_last": "2026-11-30",
+"n_tx": 1,
+"shares": 90,
+"value": 1948.05,
+"avg_price": 21.645,
+"owned_after": 20182,
+"pct_own_increase": 0.45,
+"plan_10b5_1": null,
+"market_cap": 650231416,
+"sector": "Major Banks",
+"sector_broad": "Finance",
+"url": "https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=CWBC&type=4&dateb=&owner=include&count=40",
+"in_universe": true,
+"n_insiders_30d": 5,
+"insiders_30d": [
+"BARTLEIN ROBERT",
+"CAGLE DAWN M",
+"GILL JAGROOP",
+"LIVINGSTON SHANNON R",
+"STOVESAND KIRK"
+],
+"value_30d_all_insiders": 453062,
+"ctx": {
+"price": {
+"last_date": "2026-12-01",
+"last_close": 23.96,
+"ret_5d": -0.02,
+"ret_20d": -0.0868,
+"ret_60d": -0.0954,
+"ret_250d": 0.0637,
+"vol_60d_ann": 0.204,
+"pct_from_52w_high": -0.1369,
+"avg_dollar_volume_20d": 4793962
+},
+"filings": {
+"eightk_120d": [
+"2026-10-22"
+],
+"dilution_365d": [
+{
+"date": "2026-02-24",
+"form": "424B3"
+}
+],
+"periodic": [
+{
+"date": "2026-11-06",
+"form": "10-Q"
+},
+{
+"date": "2026-08-10",
+"form": "10-Q"
+}
+],
+"form144_90d": 1
+},
+"news": [
+{
+"date": "2026-11-20",
+"source": "Yahoo",
+"headline": "Why Deposit Insurance Could Lift These 3 U.S. Community Bank Stocks",
+"summary": "Regulators are turning up the heat on big banks, private equity giants, AI heavy finance and asset managers, while talk of richer deposit insurance puts a fresh spotlight on community institutions. That mix could quietly reshape where everyday money feels safest and where returns might be more or le"
+}
+],
+"metrics": {
+"marketCapitalization": 651.04553,
+"52WeekHigh": 28.17,
+"52WeekLow": 22,
+"beta": 0.94016826,
+"totalDebt/totalEquityQuarterly": 0.1244,
+"netProfitMarginTTM": 21.2064,
+"revenueGrowthTTMYoy": 18.42733,
+"netIncomeEmployeeTTM": 0.1022,
+"cashPerSharePerShareQuarterly": 0.2096,
+"bookValuePerShareQuarterly": 22.1925,
+"pbQuarterly": 1.1732,
+"psTTM": 2.5452,
+"peTTM": 19.4807,
+"epsTTM": 1.581
+},
+"insider_history": {
+"company_past_buys": 46,
+"company": {
+"n": 77,
+"n_measured": 77,
+"avg_excess_63d": 0.0079,
+"share_beating_iwm": 0.53,
+"last": "2026-09-01"
+},
+"this_insider": {
+"n": 4,
+"n_measured": 4,
+"avg_excess_63d": -0.0207,
+"share_beating_iwm": 0.25,
+"last": "2026-09-01"
+}
+},
+"earnings": {
+"next_report": "2027-01-20",
+"days_to_next_report": 50
+},
+"market": {
+"iwm_ret_20d": -0.013,
+"iwm_ret_60d": -0.0668
+},
+"buyback": {
+"found": false,
+"searched_days": 365
+}
+},
+"baseline": 44.4,
+"ai": {
+"score": 48,
+"type_achat": "routine",
+"risque_dilution": "faible",
+"these": "This is a token $1.9k buy of 90 shares (+0.45%) by an insider who buys about once a quarter, with past results lagging IWM (25% beat rate). The company records very frequent insider buying (77 past buys, roughly coin-flip results), so the five-insider, $453k cluster is less telling than it looks. The stock has fallen about 9% over 20 days against IWM's -1.3% and trades near book value (P/B 1.17), which gives a mild value tilt. Overall the signal is weak and close to neutral.",
+"signaux_positifs": [
+"Five insiders bought in the last 30 days, about $453k in total",
+"Stock-specific drop of about 9% over 20 days versus IWM -1.3%, trading near its 52-week low",
+"Valuation is modest: P/B 1.17, P/E 19, low leverage, revenue growth of 18%"
+],
+"signaux_negatifs": [
+"Purchase is tiny ($1.9k, +0.45% of holding) and looks like a routine or plan-style buy",
+"This insider's past buys averaged -2.1% versus IWM, with only a 25% beat rate",
+"Company insider buying is habitual (77 past buys) with no real past edge",
+"A Form 144 was filed in the last 90 days, so some insider selling is present",
+"No buyback programme found in headlines"
+],
+"catalyseur": "none known within 21 days (next earnings 2027-01-20, outside the horizon)",
+"model": "claude-opus-5-5",
+"prompt_version": "v1.3.1-2026-12-02",
+"tokens": {
+"in": 2856,
+"out": 714
+},
+"readings": [
+48
+],
+"score_raw": 48,
+"gate": [
+"routine buy"
+]
+},
+"scored_at": "2026-12-03T00:41:23+00:00",
+"outcome": {}
+},
+{
 "accession": "d8b2cb4078582623",
 "ticker": "UMAC",
 "issuer": "Unusual Machines Inc. Common Stock",
@@ -2342,6 +3959,165 @@
 },
 "scored_at": "2026-12-03T00:15:55+00:00",
 "notified": true,
+"outcome": {}
+},
+{
+"accession": "f110a7f5ecd6323d",
+"ticker": "CWBC",
+"issuer": "Community West Bancshares Common Stock",
+"filing_date": "2026-12-01",
+"owners": [
+{
+"name": "CAGLE DAWN M",
+"title": ""
+}
+],
+"trade_first": "2026-11-30",
+"trade_last": "2026-11-30",
+"n_tx": 1,
+"shares": 160,
+"value": 3463.2,
+"avg_price": 21.645,
+"owned_after": 13792,
+"pct_own_increase": 1.17,
+"plan_10b5_1": null,
+"market_cap": 650231416,
+"sector": "Major Banks",
+"sector_broad": "Finance",
+"url": "https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=CWBC&type=4&dateb=&owner=include&count=40",
+"in_universe": true,
+"n_insiders_30d": 5,
+"insiders_30d": [
+"BARTLEIN ROBERT",
+"CAGLE DAWN M",
+"GILL JAGROOP",
+"LIVINGSTON SHANNON R",
+"STOVESAND KIRK"
+],
+"value_30d_all_insiders": 453062,
+"ctx": {
+"price": {
+"last_date": "2026-12-01",
+"last_close": 23.96,
+"ret_5d": -0.02,
+"ret_20d": -0.0868,
+"ret_60d": -0.0954,
+"ret_250d": 0.0637,
+"vol_60d_ann": 0.204,
+"pct_from_52w_high": -0.1369,
+"avg_dollar_volume_20d": 4793962
+},
+"filings": {
+"eightk_120d": [
+"2026-10-22"
+],
+"dilution_365d": [
+{
+"date": "2026-02-24",
+"form": "424B3"
+}
+],
+"periodic": [
+{
+"date": "2026-11-06",
+"form": "10-Q"
+},
+{
+"date": "2026-08-10",
+"form": "10-Q"
+}
+],
+"form144_90d": 1
+},
+"news": [
+{
+"date": "2026-11-20",
+"source": "Yahoo",
+"headline": "Why Deposit Insurance Could Lift These 3 U.S. Community Bank Stocks",
+"summary": "Regulators are turning up the heat on big banks, private equity giants, AI heavy finance and asset managers, while talk of richer deposit insurance puts a fresh spotlight on community institutions. That mix could quietly reshape where everyday money feels safest and where returns might be more or le"
+}
+],
+"metrics": {
+"marketCapitalization": 651.04553,
+"52WeekHigh": 28.17,
+"52WeekLow": 22,
+"beta": 0.94016826,
+"totalDebt/totalEquityQuarterly": 0.1244,
+"netProfitMarginTTM": 21.2064,
+"revenueGrowthTTMYoy": 18.42733,
+"netIncomeEmployeeTTM": 0.1022,
+"cashPerSharePerShareQuarterly": 0.2096,
+"bookValuePerShareQuarterly": 22.1925,
+"pbQuarterly": 1.1732,
+"psTTM": 2.5452,
+"peTTM": 19.4807,
+"epsTTM": 1.581
+},
+"insider_history": {
+"company_past_buys": 46,
+"company": {
+"n": 77,
+"n_measured": 77,
+"avg_excess_63d": 0.0079,
+"share_beating_iwm": 0.53,
+"last": "2026-09-01"
+},
+"this_insider": {
+"n": 10,
+"n_measured": 10,
+"avg_excess_63d": 0.0076,
+"share_beating_iwm": 0.4,
+"last": "2026-09-01"
+}
+},
+"earnings": {
+"next_report": "2027-01-20",
+"days_to_next_report": 50
+},
+"market": {
+"iwm_ret_20d": -0.013,
+"iwm_ret_60d": -0.0668
+},
+"buyback": {
+"found": false,
+"searched_days": 365
+}
+},
+"baseline": 44.4,
+"ai": {
+"score": 51,
+"type_achat": "routine",
+"risque_dilution": "faible",
+"these": "This is a token $3.5k buy that adds about 1% to Dawn Cagle's holding. She has made 10 earlier buys with a weak record (40% beat IWM), so it looks routine or plan-like. Five insiders bought about $453k combined in 30 days after a stock-specific drop of roughly 9% while IWM fell about 1%, which gives a slight lift. Still, this company's insiders buy very often (77 past buys, average excess near zero), so the cluster carries little information.",
+"signaux_positifs": [
+"5 insiders buying within 30 days, about $453k in total",
+"Stock down 8.7% over 20 days vs IWM down 1.3%, near its 52-week low",
+"Profitable bank at about 1.17x book, with 18% revenue growth and low leverage",
+"No recent dilutive filing beyond a 424B3 in February 2026"
+],
+"signaux_negatifs": [
+"Tiny purchase ($3.5k, +1.17% of holding)",
+"Frequent repeat buyer with a mediocre track record (40% beat IWM)",
+"Company-wide insider buying is habitual, with near-zero average excess return",
+"One Form 144 filed in the last 90 days, suggesting some insider selling",
+"Average purchase price below the stated 52-week low suggests a plan- or DRIP-like purchase"
+],
+"catalyseur": "none known; next earnings on 2027-01-20 falls outside the 21-day horizon",
+"model": "claude-opus-5-5",
+"prompt_version": "v1.3.1-2026-12-02",
+"tokens": {
+"in": 2852,
+"out": 755
+},
+"readings": [
+51
+],
+"score_raw": 51,
+"gate": [
+"routine buy"
+]
+},
+"scored_at": "2026-12-03T00:41:15+00:00",
 "outcome": {}
 }
 ]

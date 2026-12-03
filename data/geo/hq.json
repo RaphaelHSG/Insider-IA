@@ -96,6 +96,14 @@
 "lon": -118.446,
 "state": "CA"
 },
+"CHRN": {
+"city": "Menlo Park",
+"country": "United States",
+"lat": 37.451,
+"lon": -122.182,
+"state": "CA",
+"zip": "94025"
+},
 "CTEV": {
 "city": "McLean",
 "country": null,
@@ -103,6 +111,22 @@
 "lon": -77.175,
 "src": "wikidata",
 "state": null
+},
+"CWBC": {
+"city": "Goleta",
+"country": null,
+"lat": 34.441,
+"lon": -119.814,
+"src": "wikidata",
+"state": null
+},
+"CZFS": {
+"city": "Mansfield",
+"country": "United States",
+"lat": 41.819,
+"lon": -77.063,
+"state": "PA",
+"zip": "16933"
 },
 "DGICA": {
 "city": "Marietta",
@@ -163,6 +187,14 @@
 "src": "wikidata",
 "state": null
 },
+"FLNC": {
+"city": "Arlington",
+"country": "United States",
+"lat": 38.887,
+"lon": -77.095,
+"state": "VA",
+"zip": "22201"
+},
 "FRAF": {
 "city": "Chambersburg",
 "country": "United States",
@@ -191,6 +223,14 @@
 "lon": -80.843,
 "src": "wikidata",
 "state": null
+},
+"GAM": {
+"city": "New York",
+"country": "United States",
+"lat": 40.76,
+"lon": -73.991,
+"state": "NY",
+"zip": "10036"
 },
 "GNL": {
 "city": "New York",
