@@ -2,8 +2,8 @@
 // - App files (versioned with ?v=N, plus fonts, map shapes and the OCR engine): served from the cache at once,
 //   refreshed in the background. A new version gets a new cache name, so updates still arrive.
 // - The page itself and data/*.json: network first, but if the network is slow (over 2.5 s) or down, the cached copy.
-const C = "insider-ia-v57";
-self.addEventListener("install", (e) => { self.skipWaiting(); e.waitUntil(caches.open(C).then((c) => c.addAll(["./", "index.html", "app.js?v=57", "geo/states.json", "manifest.json?v=57"]).catch(() => {}))); });
+const C = "insider-ia-v58";
+self.addEventListener("install", (e) => { self.skipWaiting(); e.waitUntil(caches.open(C).then((c) => c.addAll(["./", "index.html", "app.js?v=58", "geo/states.json", "manifest.json?v=58"]).catch(() => {}))); });
 self.addEventListener("activate", (e) => e.waitUntil(caches.keys().then((ks) => Promise.all(ks.filter((k) => k !== C).map((k) => caches.delete(k)))).then(() => self.clients.claim())));
 const put = (req, r) => { if (r && r.ok) { const copy = r.clone(); caches.open(C).then((c) => c.put(req, copy)); } return r; };
 self.addEventListener("fetch", (e) => {

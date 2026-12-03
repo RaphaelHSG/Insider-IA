@@ -575,7 +575,7 @@ function openInsider(n, inMap) {
 /* ---------- Signals ---------- */
 // Radar: the 65 threshold is the core; every scored company of the last 30 days orbits it at a distance equal to its gap to 65.
 function radar(rows) {
-  const W = 600, H = 600, cx = 300, cy = 300, R0 = 56, R1 = 250, LO = 40;
+  const W = 600, H = 600, cx = 300, cy = 300, R0 = 62, R1 = 250, LO = 40;
   const rad = (s) => (s >= 65 ? R0 * 0.74 : R0 + Math.pow((65 - Math.max(LO, s)) / (65 - LO), 0.72) * (R1 - R0));
   const by = {};
   rows.forEach((r) => (by[r.c.sector] ||= []).push(r));
@@ -596,6 +596,13 @@ function radar(rows) {
     arcs.push({ name, a: a0, b: a0 + span });
     a0 += span + gap;
   });
+  const pass = nodes.filter((n) => n.r.best.ai.score >= 65).sort((a, b) => b.r.best.ai.score - a.r.best.ai.score || (a.r.c.ticker < b.r.c.ticker ? -1 : 1));
+  const shown = pass.slice(0, 2), CW = 6.6, pg = 14, wOf = (n) => 10 + 6 + n.r.c.ticker.length * CW;
+  const ptot = shown.reduce((t, n) => t + wOf(n), 0) + pg * Math.max(0, shown.length - 1) + (pass.length > 2 ? pg + 3 * CW : 0);
+  let px0 = cx - ptot / 2;
+  shown.forEach((n) => { n.s = 5; n.x = px0 + 5; n.y = cy + 34; n.inCore = true; px0 += wOf(n) + pg; });
+  pass.slice(2).forEach((n) => { n.s = 0; n.x = cx; n.y = cy + 34; n.inCore = true; n.hidden = true; });
+  const more = pass.length > 2 ? `<text class="cmore" x="${f1(px0)}" y="${f1(cy + 38)}">+${pass.length - 2}</text>` : "";
   const N = {}; nodes.forEach((n) => (N[n.r.c.ticker] = n));
   // companies sharing an insider are linked through the core, like a routing diagram
   const links = [];
@@ -605,15 +612,17 @@ function radar(rows) {
   const rings = [60, 55, 50, 45].map((s) => `<circle class="rg${s === 55 ? " k" : ""}" cx="${cx}" cy="${cy}" r="${f1(rad(s))}"/><text class="rl" x="${cx}" y="${f1(cy - rad(s) + 3.5)}" text-anchor="middle">${s}</text>`).join("");
   const sects = arcs.map((s) => { const m = (s.a + s.b) / 2, lx = cx + Math.cos(m) * (R1 + 18), ly = cy + Math.sin(m) * (R1 + 18), c = Math.cos(m);
     return `<path class="sa" d="${arcP(R1 + 6, s.a + 0.01, s.b - 0.01)}"/>${s.b - s.a > 0.3 ? `<text class="sl" x="${f1(lx)}" y="${f1(ly + 4)}" text-anchor="${c > 0.3 ? "start" : c < -0.3 ? "end" : "middle"}">${esc(s.name)}</text>` : ""}`; }).join("");
-  const spokes = nodes.map((n) => `<line class="sp${top.has(n.r.c.ticker) ? " t" : ""}" data-t="${esc(n.r.c.ticker)}" x1="${f1(cx + Math.cos(n.a) * R0)}" y1="${f1(cy + Math.sin(n.a) * R0)}" x2="${f1(n.x)}" y2="${f1(n.y)}"/>`).join("");
+  const spokes = nodes.filter((n) => !n.inCore).map((n) => `<line class="sp${top.has(n.r.c.ticker) ? " t" : ""}" data-t="${esc(n.r.c.ticker)}" x1="${f1(cx + Math.cos(n.a) * R0)}" y1="${f1(cy + Math.sin(n.a) * R0)}" x2="${f1(n.x)}" y2="${f1(n.y)}"/>`).join("");
   const lk = links.map(([p, q]) => `<path class="lk" d="M${f1(p.x)} ${f1(p.y)}Q${f1((p.x + q.x) / 2 * 0.5 + cx * 0.5)} ${f1((p.y + q.y) / 2 * 0.5 + cy * 0.5)} ${f1(q.x)} ${f1(q.y)}"/>`).join("");
   const obst = [[cx - 26, cy - 16, cx + 26, cy + 8], [cx - 40, cy + 13, cx + 40, cy + 28]];
   [60, 55, 50, 45].forEach((v) => obst.push([cx - 10, cy - rad(v) - 6, cx + 10, cy - rad(v) + 6]));
   arcs.forEach((a) => { if (a.b - a.a <= 0.3) return; const m = (a.a + a.b) / 2, lx = cx + Math.cos(m) * (R1 + 18), ly = cy + Math.sin(m) * (R1 + 18), c = Math.cos(m), w = a.name.length * 6.4;
     const x0 = c > 0.3 ? lx : c < -0.3 ? lx - w : lx - w / 2; obst.push([x0 - 2, ly - 8, x0 + w + 2, ly + 7]); });
-  const lbl = radarLabels(nodes.filter((n) => top.has(n.r.c.ticker)), nodes, cx, cy, R0, obst);
+  const lbl = radarLabels(nodes.filter((n) => top.has(n.r.c.ticker) && !n.inCore), nodes.filter((n) => !n.inCore), cx, cy, R0, obst);
   const nd = nodes.sort((a, b) => top.has(a.r.c.ticker) - top.has(b.r.c.ticker)).map((n, i) => {
-    const v = n.r.best.ai.score, t = v >= 65 ? "s" : v >= 55 ? "c" : "w", lab = top.has(n.r.c.ticker), right = Math.cos(n.a) >= -0.15;
+    const v = n.r.best.ai.score, t = v >= 65 ? "s" : v >= 55 ? "c" : "w", lab = top.has(n.r.c.ticker) && !n.inCore, right = Math.cos(n.a) >= -0.15;
+    if (n.hidden) return "";
+    if (n.inCore) return `<g class="rn s ic" data-co="${esc(n.r.c.ticker)}" transform="translate(${f1(n.x)} ${f1(n.y)})"><rect class="h" x="-12" y="-12" width="${f1(wOf(n) + 14)}" height="24" rx="6"/><circle class="o" r="5"/><circle class="co" r="2.2"/><text class="ck" x="11" y="4">${esc(n.r.c.ticker)}</text></g>`;
     return `<g class="rn ${t}${lab ? " top" : ""}" data-co="${esc(n.r.c.ticker)}" transform="translate(${f1(n.x)} ${f1(n.y)})" style="--d:${(i * 18) % 900}ms">
       <circle class="h" r="${f1(n.s + 9)}"/>${t === "s" ? `<circle class="ha" r="${f1(n.s + 4.5)}"/>` : ""}<circle class="o" r="${f1(n.s)}"/>${t === "s" ? `<circle class="co" r="${f1(Math.max(2.4, n.s * 0.42))}"/>` : ""}${lab && lbl.get(n).ld ? `<line class="ll" x1="${f1(lbl.get(n).ld[0])}" y1="${f1(lbl.get(n).ld[1])}" x2="${f1(lbl.get(n).ld[2])}" y2="${f1(lbl.get(n).ld[3])}"/>` : ""}${lab && lbl.get(n).al ? `<rect class="lp" x="${f1(lbl.get(n).box[0])}" y="${f1(lbl.get(n).box[1])}" width="${f1(lbl.get(n).box[2])}" height="${f1(lbl.get(n).box[3])}" rx="6"/>` : ""}${lab ? `<text x="${f1(lbl.get(n).al ? lbl.get(n).box[0] + lbl.get(n).box[2] / 2 : lbl.get(n).x)}" y="${f1(lbl.get(n).al ? lbl.get(n).box[1] + lbl.get(n).box[3] / 2 : lbl.get(n).y)}" text-anchor="${lbl.get(n).al ? "middle" : lbl.get(n).anchor}"${lbl.get(n).al ? ' dominant-baseline="central"' : ""}><tspan class="tk">${esc(n.r.c.ticker)}</tspan> <tspan class="sv">${v}</tspan></text>` : ""}</g>`;
   }).join("");
@@ -623,7 +632,7 @@ function radar(rows) {
     <g class="lks">${lk}</g><g class="sps">${spokes}</g>
     <circle cx="${cx}" cy="${cy}" r="${R0 * 1.9}" fill="url(#core)"/>
     <circle class="pulse" cx="${cx}" cy="${cy}" r="${R0}"/><circle class="core" cx="${cx}" cy="${cy}" r="${R0}"/>
-    <text class="c1" x="${cx}" y="${cy + 6}" text-anchor="middle">65</text><text class="c2" x="${cx}" y="${cy + 24}" text-anchor="middle">THRESHOLD</text>
+    <text class="c1" x="${cx}" y="${cy + (pass.length ? -4 : 6)}" text-anchor="middle">65</text><text class="c2" x="${cx}" y="${cy + (pass.length ? 13 : 24)}" text-anchor="middle">THRESHOLD</text>${more}
     <g class="nds">${nd}</g></svg>`;
 }
 function radarLabels(ns, all, cx, cy, R0, obst = []) {
