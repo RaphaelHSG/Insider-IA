@@ -440,7 +440,7 @@ function openNet(t) {
     bbOf(t) ? ["Buyback", (() => { const b = bbOf(t); return `<p>${b.amount ? `<b>${money(b.amount)}</b>` + (b.pct_mcap != null ? `, <b>${(b.pct_mcap * 100).toFixed(1)}%</b> of the company's value` : "") : "Amount not stated"} · announced ${fdate(b.announced)}</p><p class="bbh">${esc(short(b.headline, 110))}</p>`; })(), "bbk"] : null,
   ].filter(Boolean);
   const el = document.createElement("aside");
-  el.className = "cn2";
+  el.className = "cn2" + (v >= 65 ? " al" : "");
   el.innerHTML = `<button class="x cx" aria-label="Close">${X}</button>
     <div class="hub2"><div class="node2">${ring}<span class="${v >= 65 ? "s" : ""}">${v ?? "–"}</span></div>
       <div class="hid"><b>${esc(c.ticker)}</b>${daysAgo(firstSeen(c)) <= 2 ? NEWTAG : ""}${bbOf(t) ? BBTAG : ""}<h3>${esc(cname(c.issuer))}</h3><p>${esc(c.sector)}${h ? " · " + esc(h.city || "") + (h.state ? ", " + esc(h.state) : "") : ""}</p></div></div>
@@ -614,7 +614,7 @@ function radar(rows) {
   const nd = nodes.sort((a, b) => top.has(a.r.c.ticker) - top.has(b.r.c.ticker)).map((n, i) => {
     const v = n.r.best.ai.score, t = v >= 65 ? "s" : v >= 55 ? "c" : "w", lab = top.has(n.r.c.ticker), right = Math.cos(n.a) >= -0.15;
     return `<g class="rn ${t}${lab ? " top" : ""}" data-co="${esc(n.r.c.ticker)}" transform="translate(${f1(n.x)} ${f1(n.y)})" style="--d:${(i * 18) % 900}ms">
-      <circle class="h" r="${f1(n.s + 9)}"/>${t === "s" ? `<circle class="ha" r="${f1(n.s + 4.5)}"/>` : ""}<circle class="o" r="${f1(n.s)}"/>${t === "s" ? `<circle class="co" r="${f1(Math.max(2.4, n.s * 0.42))}"/>` : ""}${lab && lbl.get(n).ld ? `<line class="ll" x1="${f1(lbl.get(n).ld[0])}" y1="${f1(lbl.get(n).ld[1])}" x2="${f1(lbl.get(n).ld[2])}" y2="${f1(lbl.get(n).ld[3])}"/>` : ""}${lab && lbl.get(n).al ? `<rect class="lp" x="${f1(lbl.get(n).box[0])}" y="${f1(lbl.get(n).box[1])}" width="${f1(lbl.get(n).box[2])}" height="${f1(lbl.get(n).box[3])}" rx="6"/>` : ""}${lab ? `<text x="${f1(lbl.get(n).x)}" y="${f1(lbl.get(n).y)}" text-anchor="${lbl.get(n).anchor}"><tspan class="tk">${esc(n.r.c.ticker)}</tspan> <tspan class="sv">${v}</tspan></text>` : ""}</g>`;
+      <circle class="h" r="${f1(n.s + 9)}"/>${t === "s" ? `<circle class="ha" r="${f1(n.s + 4.5)}"/>` : ""}<circle class="o" r="${f1(n.s)}"/>${t === "s" ? `<circle class="co" r="${f1(Math.max(2.4, n.s * 0.42))}"/>` : ""}${lab && lbl.get(n).ld ? `<line class="ll" x1="${f1(lbl.get(n).ld[0])}" y1="${f1(lbl.get(n).ld[1])}" x2="${f1(lbl.get(n).ld[2])}" y2="${f1(lbl.get(n).ld[3])}"/>` : ""}${lab && lbl.get(n).al ? `<rect class="lp" x="${f1(lbl.get(n).box[0])}" y="${f1(lbl.get(n).box[1])}" width="${f1(lbl.get(n).box[2])}" height="${f1(lbl.get(n).box[3])}" rx="6"/>` : ""}${lab ? `<text x="${f1(lbl.get(n).al ? lbl.get(n).box[0] + lbl.get(n).box[2] / 2 : lbl.get(n).x)}" y="${f1(lbl.get(n).al ? lbl.get(n).box[1] + lbl.get(n).box[3] / 2 : lbl.get(n).y)}" text-anchor="${lbl.get(n).al ? "middle" : lbl.get(n).anchor}"${lbl.get(n).al ? ' dominant-baseline="central"' : ""}><tspan class="tk">${esc(n.r.c.ticker)}</tspan> <tspan class="sv">${v}</tspan></text>` : ""}</g>`;
   }).join("");
   return `<svg class="radar" viewBox="-40 -10 ${W + 80} ${H + 20}" role="img" aria-label="Signals radar">
     <defs><radialGradient id="core"><stop offset="0" stop-color="${EM}" stop-opacity=".32"/><stop offset="1" stop-color="${EM}" stop-opacity="0"/></radialGradient></defs>

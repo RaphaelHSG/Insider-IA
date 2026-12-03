@@ -10,9 +10,9 @@
 <meta name="mobile-web-app-capable" content="yes">
 <meta name="apple-mobile-web-app-status-bar-style" content="black-translucent">
 <meta name="apple-mobile-web-app-title" content="Meridian">
-<link rel="apple-touch-icon" href="apple-touch-icon.png?v=55">
-<link rel="icon" type="image/png" href="icon-192.png?v=55">
-<link rel="manifest" href="manifest.json?v=55">
+<link rel="apple-touch-icon" href="apple-touch-icon.png?v=56">
+<link rel="icon" type="image/png" href="icon-192.png?v=56">
+<link rel="manifest" href="manifest.json?v=56">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Geist:wght@400;500;600&family=Geist+Mono:wght@400;500&display=swap">
@@ -954,6 +954,17 @@ button.gln:hover em{border-color:var(--tx2);color:var(--tx2)}
 .radar .rn.s .lp{fill:rgba(60,10,8,.95);stroke:#FF3B30;stroke-width:1.2}
 .radar .rn.s text{font-size:12.5px;font-weight:600;stroke:none}.radar .rn.s .tk{fill:#fff}.radar .rn.s .sv{fill:#FF5A4F}
 .radar .rn.s .ll{stroke:#FF5A4F;stroke-width:1.4;opacity:.9}
+/* v56: alert card on the map in red */
+.cn2.al{border-color:rgba(255,59,48,.55)!important;box-shadow:0 16px 40px rgba(0,0,0,.4),0 0 0 1px rgba(255,59,48,.25)!important}
+.cn2.al::before{content:"";position:absolute;left:0;right:0;top:0;height:3px;border-radius:inherit;border-bottom-left-radius:0;border-bottom-right-radius:0;background:#FF3B30}
+.cn2.al .node2{background:radial-gradient(circle,rgba(255,59,48,.18),rgba(11,15,16,.9) 70%);box-shadow:0 0 0 1px rgba(255,59,48,.35),0 0 40px rgba(255,59,48,.14)}
+.cn2.al .node2>span.s{color:#FF5A4F}
+.cn2.al .r1.s{stroke:#FF5A4F!important}
+.cn2.al .hid b{color:#FF5A4F}
+.cn2.al .st2.s{border-color:#FF3B30;color:#FF5A4F;background:rgba(255,59,48,.08)}
+.cn2.al .kp2.pos::before{border-color:#FF5A4F;background:#FF5A4F}
+.cn2.al .btn2:hover{border-color:#FF5A4F;color:#FF5A4F}
+.cn2.al .age2 .nw{border-color:rgba(255,59,48,.5)}.cn2.al .age2 .nw b{color:#FF5A4F}
 </style>
 </head>
 <body>
@@ -974,6 +985,6 @@ button.gln:hover em{border-color:var(--tx2);color:var(--tx2)}
   <main id="view"></main>
   </div>
 </div>
-<script src="app.js?v=55"></script>
+<script src="app.js?v=56"></script>
 </body>
 </html>
