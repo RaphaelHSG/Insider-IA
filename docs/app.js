@@ -415,7 +415,7 @@ function selectDot(t) {
   const k = S.kfit * 2.6;
   const side = W - 412 >= 300 ? 412 : 0, bottom = side ? 0 : H * 0.45;
   S.anim({ k, x: (W - side) / 2 - p.x * k, y: (H - bottom) / 2 - p.y * k }, 760);
-  openNet(t);
+  openNet(t); $(".cn2")?.classList.add("zin");
 }
 
 /* ---------- Company card: a compact network panel on the right, the company as the hub and its key points wired below ---------- */
@@ -539,6 +539,7 @@ function panel(head, body, overlay) {
   const el = document.createElement("aside"); el.className = "panel" + (S.panelAl ? " al" : ""); S.panelAl = false;
   el.innerHTML = `<div class="ph"><div>${head}</div><button class="x" aria-label="Close">${X}</button></div><div class="pb">${body}</div>`;
   host.appendChild(el);
+  const sc0 = $(".scrim", host); requestAnimationFrame(() => requestAnimationFrame(() => { el.classList.add("on"); sc0?.classList.add("on"); }));
   $(".x", el).onclick = () => { closePanel(); clearSel(); };
   $$("[data-co]", el).forEach((b) => (b.onclick = () => (S.view === "map" ? selectDot(b.dataset.co) : openCompany(b.dataset.co))));
   $$("[data-in]", el).forEach((b) => (b.onclick = () => openInsider(b.dataset.in, S.view === "map")));
