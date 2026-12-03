@@ -10,9 +10,9 @@
 <meta name="mobile-web-app-capable" content="yes">
 <meta name="apple-mobile-web-app-status-bar-style" content="black-translucent">
 <meta name="apple-mobile-web-app-title" content="Meridian">
-<link rel="apple-touch-icon" href="apple-touch-icon.png?v=50">
-<link rel="icon" type="image/png" href="icon-192.png?v=50">
-<link rel="manifest" href="manifest.json?v=50">
+<link rel="apple-touch-icon" href="apple-touch-icon.png?v=51">
+<link rel="icon" type="image/png" href="icon-192.png?v=51">
+<link rel="manifest" href="manifest.json?v=51">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Geist:wght@400;500;600&family=Geist+Mono:wght@400;500&display=swap">
@@ -934,6 +934,14 @@ button.gln:hover em{border-color:var(--tx2);color:var(--tx2)}
 .cdn[data-s="due"] i{background:#D8B46A;box-shadow:0 0 0 3px rgba(216,180,106,.18)}.cdn[data-s="due"] b{color:#D8B46A}
 .cdn[data-s="late"] i{background:var(--neg);box-shadow:0 0 0 3px rgba(229,121,110,.18)}.cdn[data-s="late"] b{color:var(--neg);min-width:0}
 @media (max-width:900px){.net .legend{right:16px;bottom:62px}}
+
+/* v51: the alert marker stays red when selected, and the Signals radar uses the same marker */
+.dot.s.sel .b{stroke:#FF5A4F!important;stroke-width:2.6!important;fill:rgba(255,59,48,.3)!important}.dot.s.sel .co{fill:#FF5A4F}.dot.s.sel .ha{stroke:rgba(255,90,79,.7);stroke-width:1.4}
+.dot.s.sel text,.dot.s.sel .sv{fill:#FF5A4F}.dot.s.sel .pill rect{stroke:#FF3B30}
+.rn.s .o{fill:rgba(255,59,48,.2);stroke:#FF5A4F;stroke-width:1.8}
+.rn.s .ha{fill:none;stroke:rgba(255,90,79,.38);stroke-width:1}.rn.s .co{fill:#FF5A4F;pointer-events:none}
+.rn.s:hover .o,.rn.s.hi .o{stroke:#FF5A4F;stroke-width:2.6;fill:rgba(255,59,48,.3)}.rn.s:hover .ha,.rn.s.hi .ha{stroke:rgba(255,90,79,.7)}
+.rleg i.s{box-sizing:border-box;width:9px;height:9px;border:1.5px solid #FF5A4F;background:radial-gradient(circle,#FF5A4F 0 2px,rgba(255,59,48,.2) 2.5px);box-shadow:0 0 0 2px var(--bg),0 0 0 3px rgba(255,90,79,.38)}
 </style>
 </head>
 <body>
@@ -954,6 +962,6 @@ button.gln:hover em{border-color:var(--tx2);color:var(--tx2)}
   <main id="view"></main>
   </div>
 </div>
-<script src="app.js?v=50"></script>
+<script src="app.js?v=51"></script>
 </body>
 </html>

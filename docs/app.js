@@ -609,7 +609,7 @@ function radar(rows) {
   const nd = nodes.sort((a, b) => top.has(a.r.c.ticker) - top.has(b.r.c.ticker)).map((n, i) => {
     const v = n.r.best.ai.score, t = v >= 65 ? "s" : v >= 55 ? "c" : "w", lab = top.has(n.r.c.ticker), right = Math.cos(n.a) >= -0.15;
     return `<g class="rn ${t}${lab ? " top" : ""}" data-co="${esc(n.r.c.ticker)}" transform="translate(${f1(n.x)} ${f1(n.y)})" style="--d:${(i * 18) % 900}ms">
-      <circle class="h" r="${f1(n.s + 9)}"/><circle class="o" r="${f1(n.s)}"/>${lab ? `<text x="${f1(lbl.get(n).x)}" y="${f1(lbl.get(n).y)}" text-anchor="${lbl.get(n).anchor}"><tspan class="tk">${esc(n.r.c.ticker)}</tspan> <tspan class="sv">${v}</tspan></text>` : ""}</g>`;
+      <circle class="h" r="${f1(n.s + 9)}"/>${t === "s" ? `<circle class="ha" r="${f1(n.s + 4.5)}"/>` : ""}<circle class="o" r="${f1(n.s)}"/>${t === "s" ? `<circle class="co" r="${f1(Math.max(2.4, n.s * 0.42))}"/>` : ""}${lab ? `<text x="${f1(lbl.get(n).x)}" y="${f1(lbl.get(n).y)}" text-anchor="${lbl.get(n).anchor}"><tspan class="tk">${esc(n.r.c.ticker)}</tspan> <tspan class="sv">${v}</tspan></text>` : ""}</g>`;
   }).join("");
   return `<svg class="radar" viewBox="-40 -10 ${W + 80} ${H + 20}" role="img" aria-label="Signals radar">
     <defs><radialGradient id="core"><stop offset="0" stop-color="${EM}" stop-opacity=".32"/><stop offset="1" stop-color="${EM}" stop-opacity="0"/></radialGradient></defs>
