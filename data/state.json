@@ -2,18 +2,6 @@
  "done_dates": [],
  "runs": [
   {
-   "started": "2026-12-01T15:15:07+00:00",
-   "new_events": 0,
-   "new_universe": 0,
-   "ai_scored": 0,
-   "dates": [],
-   "errors": [
-    "2026-11-30: SEC request failed (HTTP 403: '<!DOCTYPE html PUBLIC \"-//W3C//DTD XHTML 1.0 Transitional//EN\" \"http://www.w3.org/TR/xhtml1/DTD/xhtml1-transitional.dtd\">\\n<html xmlns=\"http://www.w3.o'): ht",
-    "Cl\u00e9 ANTHROPIC_API_KEY absente : notation IA en attente"
-   ],
-   "seconds": 37
-  },
-  {
    "started": "2026-12-01T15:20:40+00:00",
    "new_events": 0,
    "new_universe": 0,
@@ -617,6 +605,16 @@
    "errors": [],
    "universe_size": 1125,
    "seconds": 1190
+  },
+  {
+   "started": "2026-12-03T08:46:32+00:00",
+   "new_events": 0,
+   "new_universe": 0,
+   "ai_scored": 0,
+   "dates": [],
+   "errors": [],
+   "universe_size": 1125,
+   "seconds": 1193
   }
  ]
 }

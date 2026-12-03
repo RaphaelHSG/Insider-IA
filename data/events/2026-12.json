@@ -3959,7 +3959,9 @@
 },
 "scored_at": "2026-12-03T00:15:55+00:00",
 "notified": true,
-"outcome": {}
+"outcome": {},
+"notified_at": "2026-12-03T00:15:55+00:00",
+"reminded": true
 },
 {
 "accession": "f110a7f5ecd6323d",
