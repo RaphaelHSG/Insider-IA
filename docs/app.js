@@ -831,17 +831,18 @@ async function vResearch() {
   // ---- the chart: picked method against the same $1,000 put in the Russell 2000 on the same days
   let chart = "", kpis = "";
   if (pick.curve.length > 1) {
-    const cv = pick.curve, bm = pick.bench || cv.map((q) => [q[0], 0]);
+    const cv = pick.curve, bm = pick.bench || cv.map((q) => [q[0], 0]), oth = G.filter((g) => g !== pick && g.curve.length > 1);
     const W = 1000, H = 340, L = 8, Rr = 84, T = 18, B = 30;
-    const t = (d) => new Date(d + "T12:00:00Z").getTime(), T0 = t(cv[0][0]), T1 = Math.max(t(cv[cv.length - 1][0]), T0 + 864e5);
-    const ys = cv.concat(bm).map((q) => q[1]), lo0 = Math.min(0, ...ys), hi0 = Math.max(0, ...ys);
+    const t = (d) => new Date(d + "T12:00:00Z").getTime(), allD = [cv, ...oth.map((g) => g.curve)].flatMap((c) => [c[0][0], c[c.length - 1][0]]).sort();
+    const T0 = t(allD[0]), T1 = Math.max(t(allD[allD.length - 1]), T0 + 864e5);
+    const ys = cv.concat(bm, ...oth.map((g) => g.curve)).map((q) => q[1]), lo0 = Math.min(0, ...ys), hi0 = Math.max(0, ...ys);
     const span = Math.max(hi0 - lo0, 100), stepv = [50, 100, 250, 500, 1000, 2500, 5000, 10000, 25000, 50000, 100000].find((v) => span / v <= 4) || 250000;
     const y0 = Math.floor(lo0 / stepv) * stepv, y1 = Math.ceil(hi0 / stepv) * stepv || stepv;
     const px = (d) => L + ((t(d) - T0) / (T1 - T0)) * (W - L - Rr), py = (v) => T + (1 - (v - y0) / (y1 - y0)) * (H - T - B);
     const line = (pts) => `M${px(pts[0][0]).toFixed(1)} ${py(0).toFixed(1)}` + pts.map((q) => `L${px(q[0]).toFixed(1)} ${py(q[1]).toFixed(1)}`).join("");
     const area = (pts) => line(pts) + `L${px(pts[pts.length - 1][0]).toFixed(1)} ${py(0).toFixed(1)}Z`;
     const grid = []; for (let v = y0; v <= y1 + 1e-9; v += stepv) grid.push(v);
-    const yrs = []; for (let y = +cv[0][0].slice(0, 4) + 1; y <= +cv[cv.length - 1][0].slice(0, 4); y++) yrs.push(y);
+    const yrs = []; for (let y = +allD[0].slice(0, 4) + 1; y <= +allD[allD.length - 1].slice(0, 4); y++) yrs.push(y);
     const a = cv[cv.length - 1], b = bm[bm.length - 1];
     const usdK = (v) => (v < 0 ? "−$" : "$") + (Math.abs(v) >= 1000 ? Math.round(Math.abs(v) / 1000) + "k" : Math.round(Math.abs(v)));
     chart = `<div class="cw"><svg class="rch2" viewBox="0 0 ${W} ${H}" role="img" aria-label="${pick.m.n} against the Russell 2000">
@@ -850,6 +851,7 @@ async function vResearch() {
       ${grid.map((v) => `<line x1="${L}" x2="${W - Rr + 8}" y1="${py(v).toFixed(1)}" y2="${py(v).toFixed(1)}" class="${v === 0 ? "z" : "g"}"/><text x="${W - 2}" y="${(py(v) + 4).toFixed(1)}" text-anchor="end">${v === 0 ? "$0" : usdK(v)}</text>`).join("")}
       ${yrs.map((y) => `<line x1="${px(y + "-01-01").toFixed(1)}" x2="${px(y + "-01-01").toFixed(1)}" y1="${H - B}" y2="${H - B + 5}" class="g"/><text x="${px(y + "-01-01").toFixed(1)}" y="${H - 8}" text-anchor="middle">${y}</text>`).join("")}
       ${pick.bench ? `<path d="${area(bm)}" fill="url(#bg2)"/>` : ""}<path d="${area(cv)}" fill="url(#ag)"/>
+      ${oth.map((g) => `<path d="${line(g.curve)}" stroke="${g.m.c}" class="l2 ot"/><circle cx="${px(g.curve[g.curve.length - 1][0]).toFixed(1)}" cy="${py(g.curve[g.curve.length - 1][1]).toFixed(1)}" r="3.5" fill="${g.m.c}" class="dt ot"/>`).join("")}
       ${pick.bench ? `<path d="${line(bm)}" class="l2 rk"/>` : ""}<path d="${line(cv)}" stroke="${pick.m.c}" class="l2 mn"/>
       ${pick.bench ? `<circle cx="${px(b[0]).toFixed(1)}" cy="${py(b[1]).toFixed(1)}" r="4" class="rkd"/>` : ""}<circle cx="${px(a[0]).toFixed(1)}" cy="${py(a[1]).toFixed(1)}" r="5" fill="${pick.m.c}" class="dt"/>
       <g class="xh" style="display:none"><line y1="${T}" y2="${H - B}" class="xl"/>${pick.bench ? `<circle r="4" class="xb"/>` : ""}<circle r="5" fill="${pick.m.c}" class="xa"/></g>
@@ -861,7 +863,7 @@ async function vResearch() {
       <div><span>Russell 2000, same days</span><b class="mono">${pick.bench ? usd0(b[1]) : "–"}</b><small>the same money in the index</small></div>
       <div><span>Per trade</span><b class="mono">${pa != null ? usd0(pa) : "–"}<em> vs ${pb != null ? usd0(pb) : "–"}</em></b><small>method vs index, on $1,000</small></div>
       <div><span>Trades won</span><b class="mono">${pick.c.hit != null ? Math.round(pick.c.hit * 100) + "%" : "–"}</b><small>beat the index over 21 days</small></div></div>`;
-    S.rsChart = { cv, bm, px, py, W, H, L, Rr, T, B, hasB: !!pick.bench, c: pick.m.c, n: pick.m.n };
+    S.rsChart = { cv, bm, px, py, W, H, L, Rr, T, B, hasB: !!pick.bench, c: pick.m.c, n: pick.m.n, oth: oth.map((g) => ({ cv: g.curve, n: g.m.n, c: g.m.c })) };
   } else {
     const due = firstDue(pick.m.k);
     S.rsChart = null;
@@ -891,7 +893,7 @@ async function vResearch() {
       <div class="lbs">${tiles}</div>
       <section class="pc" style="--c:${pick.m.c}">
         <div class="pch"><div><span class="ey mono">$1,000 on every trade · held 21 days · after costs</span><h3>${pick.m.n} <span>vs the Russell 2000</span></h3></div>
-          <div class="pcl"><span><i class="k1"></i>${pick.m.n}</span><span><i class="k2"></i>Russell 2000, same days</span></div></div>
+          <div class="pcl"><span><i class="k1"></i>${pick.m.n}</span><span><i class="k2"></i>Russell 2000, same days</span>${G.filter((g) => g !== pick && g.curve.length > 1).map((g) => `<span class="pco" data-sel="${g.m.k}" role="button" tabindex="0"><i style="border-color:${g.m.c}"></i>${g.m.n}</span>`).join("")}</div></div>
         ${chart}${kpis}</section>
       <details class="rdx"><summary><span>Details</span></summary>
         <div class="rctl"><div class="seg">${btn("sample", "live", "Live")}${btn("sample", "history", "Past buys")}</div><div class="seg">${Object.entries(RTHR).map(([k, l]) => btn("thr", k, l)).join("")}</div><div class="seg">${btn("hz", "net21", "21 days")}${btn("hz", "net5", "5 days")}</div></div>
@@ -932,6 +934,7 @@ async function vResearch() {
         const hd = document.createElement("small");
         hd.textContent = new Date(q[0] + "T12:00:00Z").toLocaleDateString("en-US", { month: "short", day: "numeric", year: "numeric" });
         tip.append(hd, row("k1", usd0(q[1]), C.n)); if (C.hasB) tip.append(row("k2", usd0(b[1]), "Russell 2000"));
+        for (const o of C.oth) { let v = null; for (const z of o.cv) { if (z[0] > q[0]) break; v = z[1]; } if (v != null) { const r0 = row("ko", usd0(v), o.n); r0.className = "ko"; r0.firstChild.style.borderTopColor = o.c; tip.append(r0); } }
         tip.hidden = false; const wr = wrap.getBoundingClientRect(), px0 = (X0 / C.W) * r.width + (r.left - wr.left);
         tip.style.transform = `translate3d(${Math.round(px0 > wr.width * 0.6 ? px0 - tip.offsetWidth - 14 : px0 + 14)}px,12px,0)`; };
       const mv = (ev) => { cancelAnimationFrame(raf); raf = requestAnimationFrame(() => show(ev)); };
