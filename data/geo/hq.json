@@ -407,6 +407,14 @@
 "src": "wikidata",
 "state": null
 },
+"PUSA": {
+"city": "Rock Hill",
+"country": "United States",
+"lat": 34.885,
+"lon": -81.021,
+"state": "SC",
+"zip": "29730"
+},
 "RDW": {
 "city": "Q16568",
 "country": null,

@@ -4377,6 +4377,222 @@
 "outcome": {}
 },
 {
+"accession": "15b4da047901ea00",
+"ticker": "PUSA",
+"issuer": "Powerus Corporation Common Stock",
+"filing_date": "2026-12-02",
+"owners": [
+{
+"name": "Fox Andrew Scott",
+"title": ""
+}
+],
+"trade_first": "2026-12-02",
+"trade_last": "2026-12-02",
+"n_tx": 1,
+"shares": 3000,
+"value": 4680.0,
+"avg_price": 1.56,
+"owned_after": 17645604,
+"pct_own_increase": 0.02,
+"plan_10b5_1": null,
+"market_cap": 305801239,
+"sector": "Hotels/Resorts",
+"sector_broad": "Consumer Discretionary",
+"url": "https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=PUSA&type=4&dateb=&owner=include&count=40",
+"collected_at": "2026-12-04T02:16:09+00:00",
+"in_universe": true,
+"n_insiders_30d": 2,
+"insiders_30d": [
+"Fox Andrew Scott",
+"Velicovich Brett"
+],
+"value_30d_all_insiders": 18505,
+"ctx": {
+"price": {
+"last_date": "2026-12-02",
+"last_close": 1.69,
+"ret_5d": 0.4083,
+"ret_20d": -0.0059,
+"ret_60d": -0.5395,
+"ret_250d": -0.6551,
+"vol_60d_ann": 1.194,
+"pct_from_52w_high": -0.7359,
+"avg_dollar_volume_20d": 1213554
+},
+"filings": {
+"eightk_120d": [
+"2026-11-16",
+"2026-11-05",
+"2026-10-23",
+"2026-10-16",
+"2026-10-06",
+"2026-10-01",
+"2026-08-17"
+],
+"dilution_365d": [
+{
+"date": "2026-10-06",
+"form": "S-8"
+},
+{
+"date": "2026-09-08",
+"form": "424B3"
+}
+],
+"periodic": [
+{
+"date": "2026-11-16",
+"form": "10-Q"
+},
+{
+"date": "2026-08-13",
+"form": "10-Q"
+}
+],
+"form144_90d": 0
+},
+"news": [
+{
+"date": "2026-12-01",
+"source": "Yahoo",
+"headline": "How a Drone Startup Is Disrupting Legacy Defense Tech",
+"summary": "Andrew Fox, founder and chief executive of defense tech startup Powerus, discusses how his company is challenging legacy defense contractors, how his time in Ukraine with co-founder Brett Velicovich helped form the company and investments made by Donald Trump Jr. and Eric Trump."
+},
+{
+"date": "2026-12-01",
+"source": "Yahoo",
+"headline": "Powerus Completes Delivery of 1,500 US-Manufactured Drones Under $2.51 Million Defence Order",
+"summary": "Powerus Corporation (NASDAQ:PUSA) announced that it has completed the delivery of 1,500 US-manufactured unmanned aircraft systems (UAS) under a purchase order valued at approximately $2. 51 million."
+},
+{
+"date": "2026-12-01",
+"source": "Yahoo",
+"headline": "Powerus Corporation Completes Delivery of 1,500 Drones Under Order Supporting U.S. Special Operations",
+"summary": "ROCK HILL, S.C., December 01, 2026--Powerus Corporation (Nasdaq: PUSA) (\"Powerus\" or the \"Company\"), a U.S. defense technology company focused on autonomous and unmanned systems, today announced the completion and full delivery of 1,500 U.S.-manufactured unmanned aircraft systems (UAS) and associate"
+},
+{
+"date": "2026-11-25",
+"source": "Benzinga",
+"headline": "11 Consumer Discretionary Stocks Moving In Wednesday's Intraday Session",
+"summary": "Gainers\n\nAmbow Education Holding (AMEX:AMBO) stock rose 26.3% to $1.58 during Wednesday&#39;s regular session. The market value of their outstanding shares is at $3.5 million. \nPark Ha Biological Tech (NASDAQ:BYAH)"
+},
+{
+"date": "2026-11-23",
+"source": "Benzinga",
+"headline": "Shares of coffee-related companies are trading higher after Treasury Secretary Bessent said that there will be announcements regarding tariff relief on imported everyday consumer items that include co",
+"summary": ""
+},
+{
+"date": "2026-11-16",
+"source": "Benzinga",
+"headline": "12 Consumer Discretionary Stocks Moving In Monday's Intraday Session",
+"summary": "Gainers\n\nGolden Heaven Group Hldgs (NASDAQ:GDHG) shares increased by 1025.7% to $9.29 during Monday&#39;s regular session. The market value of their outstanding shares is at $49.0 million. \nPowerus (NASDAQ:PUSA) stock"
+},
+{
+"date": "2026-11-16",
+"source": "Benzinga",
+"headline": "Powerus Q3 EPS $(0.01) Beats $(0.05) Estimate, Sales $444.971K Miss $3.047M Estimate",
+"summary": "Powerus (NASDAQ:PUSA) reported quarterly losses of $(0.01) per share which beat the analyst consensus estimate of $(0.05) by 80 percent. This is a 85.71 percent increase over losses of $(0.07) per share from the same"
+},
+{
+"date": "2026-11-12",
+"source": "Yahoo",
+"headline": "Virgin Galactic (SPCE) Reports Q3 Loss, Tops Revenue Estimates",
+"summary": "Virgin Galactic (SPCE) delivered earnings and revenue surprises of +11.36% and +6.75%, respectively, for the quarter ended September 2026. Do the numbers hold clues to what lies ahead for the stock?"
+},
+{
+"date": "2026-11-06",
+"source": "Yahoo",
+"headline": "StandardAero, Inc. (SARO) Tops Q3 Earnings Estimates",
+"summary": "StandardAero, Inc. (SARO) delivered earnings and revenue surprises of +2.63% and -0.45%, respectively, for the quarter ended September 2026. Do the numbers hold clues to what lies ahead for the stock?"
+},
+{
+"date": "2026-11-05",
+"source": "Benzinga",
+"headline": "Powerus Sees $130M Revenue From Booked Orders; Estimates Current Total Unweighted Pipeline Of Revenue Opportunities Of ~$4.5B With Estimated Weighted Pipeline Of $334M",
+"summary": "-SEC Filing"
+},
+{
+"date": "2026-11-04",
+"source": "Yahoo",
+"headline": "Redwire Corporation (RDW) Reports Q3 Loss, Misses Revenue Estimates",
+"summary": "Redwire Corporation (RDW) delivered earnings and revenue surprises of +10.00% and -13.24%, respectively, for the quarter ended September 2026. Do the numbers hold clues to what lies ahead for the stock?"
+}
+],
+"metrics": {
+"marketCapitalization": 288.71738,
+"52WeekHigh": 6.57,
+"52WeekLow": 0.99,
+"beta": 1.7670578,
+"currentRatioQuarterly": 36.0518,
+"totalDebt/totalEquityQuarterly": 0,
+"netProfitMarginTTM": -83.44,
+"revenueGrowthTTMYoy": 13.43,
+"netIncomeEmployeeTTM": -0.0589,
+"cashPerSharePerShareQuarterly": 1.5042,
+"bookValuePerShareQuarterly": 1.6331,
+"pbQuarterly": 2.3104,
+"psTTM": 86.9691,
+"epsTTM": -0.1102
+},
+"insider_history": {
+"company_past_buys": 0
+},
+"earnings": {
+"last_report": "2026-11-16",
+"days_since_last_report": 16
+},
+"market": {
+"iwm_ret_20d": -0.0101,
+"iwm_ret_60d": -0.0576
+},
+"buyback": {
+"found": false,
+"searched_days": 365
+}
+},
+"baseline": 44.4,
+"ai": {
+"score": 42,
+"type_achat": "symbolique",
+"risque_dilution": "moyen",
+"these": "CEO/founder Andrew Fox bought only $4.7k of stock against a 17.6M-share holding, a 0.02% increase that reads as a token gesture. The co-founder also bought, but the combined total is just $18.5k. The stock is down 54% over 60 days, though it has bounced 41% in the last 5 days after the drone delivery news. Cash of about $1.50 per share with no debt limits near-term dilution, but recent S-8 and 424B3 filings and a very high price-to-sales multiple leave the stock volatile and story-driven.",
+"signaux_positifs": [
+"CEO and co-founder both bought within 30 days (small cluster)",
+"First recorded open-market buys at the company",
+"Strong balance sheet: cash ~$1.50/share, no debt, current ratio 36",
+"Stock down 54% over 60 days and 74% from 52-week high",
+"Delivery of 1,500 drones completed; $130M booked-order claim"
+],
+"signaux_negatifs": [
+"Token size: $4.7k purchase, 0.02% increase in holding",
+"Total cluster value only ~$18.5k for a $300M company",
+"Bought after a 41% 5-day spike, not at the low",
+"Q3 revenue $445k vs $3.0M estimate; P/S ~87",
+"Recent 424B3 and S-8 filings signal dilution/registration activity",
+"Annualized volatility of ~119% makes the outcome mostly noise"
+],
+"catalyseur": "none known; possible further defense order announcements",
+"model": "claude-opus-5-5",
+"prompt_version": "v1.3.1-2026-12-02",
+"tokens": {
+"in": 4295,
+"out": 535
+},
+"readings": [
+42
+],
+"score_raw": 42,
+"gate": [
+"under $50k bought in 30 days",
+"token buy"
+]
+},
+"scored_at": "2026-12-04T02:16:30+00:00",
+"outcome": {}
+},
+{
 "accession": "36f94e509354a311",
 "ticker": "CWBC",
 "issuer": "Community West Bancshares Common Stock",
@@ -4767,6 +4983,220 @@
 ]
 },
 "scored_at": "2026-12-04T00:07:47+00:00",
+"outcome": {}
+},
+{
+"accession": "4e0fb2d9fb471df9",
+"ticker": "PUSA",
+"issuer": "Powerus Corporation Common Stock",
+"filing_date": "2026-12-02",
+"owners": [
+{
+"name": "Velicovich Brett",
+"title": ""
+}
+],
+"trade_first": "2026-12-01",
+"trade_last": "2026-12-01",
+"n_tx": 1,
+"shares": 5000,
+"value": 7625.0,
+"avg_price": 1.525,
+"owned_after": 22195328,
+"pct_own_increase": 0.02,
+"plan_10b5_1": null,
+"market_cap": 305801239,
+"sector": "Hotels/Resorts",
+"sector_broad": "Consumer Discretionary",
+"url": "https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=PUSA&type=4&dateb=&owner=include&count=40",
+"collected_at": "2026-12-04T02:16:09+00:00",
+"in_universe": true,
+"n_insiders_30d": 2,
+"insiders_30d": [
+"Fox Andrew Scott",
+"Velicovich Brett"
+],
+"value_30d_all_insiders": 18505,
+"ctx": {
+"price": {
+"last_date": "2026-12-02",
+"last_close": 1.69,
+"ret_5d": 0.4083,
+"ret_20d": -0.0059,
+"ret_60d": -0.5395,
+"ret_250d": -0.6551,
+"vol_60d_ann": 1.194,
+"pct_from_52w_high": -0.7359,
+"avg_dollar_volume_20d": 1213554
+},
+"filings": {
+"eightk_120d": [
+"2026-11-16",
+"2026-11-05",
+"2026-10-23",
+"2026-10-16",
+"2026-10-06",
+"2026-10-01",
+"2026-08-17"
+],
+"dilution_365d": [
+{
+"date": "2026-10-06",
+"form": "S-8"
+},
+{
+"date": "2026-09-08",
+"form": "424B3"
+}
+],
+"periodic": [
+{
+"date": "2026-11-16",
+"form": "10-Q"
+},
+{
+"date": "2026-08-13",
+"form": "10-Q"
+}
+],
+"form144_90d": 0
+},
+"news": [
+{
+"date": "2026-12-01",
+"source": "Yahoo",
+"headline": "How a Drone Startup Is Disrupting Legacy Defense Tech",
+"summary": "Andrew Fox, founder and chief executive of defense tech startup Powerus, discusses how his company is challenging legacy defense contractors, how his time in Ukraine with co-founder Brett Velicovich helped form the company and investments made by Donald Trump Jr. and Eric Trump."
+},
+{
+"date": "2026-12-01",
+"source": "Yahoo",
+"headline": "Powerus Completes Delivery of 1,500 US-Manufactured Drones Under $2.51 Million Defence Order",
+"summary": "Powerus Corporation (NASDAQ:PUSA) announced that it has completed the delivery of 1,500 US-manufactured unmanned aircraft systems (UAS) under a purchase order valued at approximately $2. 51 million."
+},
+{
+"date": "2026-12-01",
+"source": "Yahoo",
+"headline": "Powerus Corporation Completes Delivery of 1,500 Drones Under Order Supporting U.S. Special Operations",
+"summary": "ROCK HILL, S.C., December 01, 2026--Powerus Corporation (Nasdaq: PUSA) (\"Powerus\" or the \"Company\"), a U.S. defense technology company focused on autonomous and unmanned systems, today announced the completion and full delivery of 1,500 U.S.-manufactured unmanned aircraft systems (UAS) and associate"
+},
+{
+"date": "2026-11-25",
+"source": "Benzinga",
+"headline": "11 Consumer Discretionary Stocks Moving In Wednesday's Intraday Session",
+"summary": "Gainers\n\nAmbow Education Holding (AMEX:AMBO) stock rose 26.3% to $1.58 during Wednesday&#39;s regular session. The market value of their outstanding shares is at $3.5 million. \nPark Ha Biological Tech (NASDAQ:BYAH)"
+},
+{
+"date": "2026-11-23",
+"source": "Benzinga",
+"headline": "Shares of coffee-related companies are trading higher after Treasury Secretary Bessent said that there will be announcements regarding tariff relief on imported everyday consumer items that include co",
+"summary": ""
+},
+{
+"date": "2026-11-16",
+"source": "Benzinga",
+"headline": "12 Consumer Discretionary Stocks Moving In Monday's Intraday Session",
+"summary": "Gainers\n\nGolden Heaven Group Hldgs (NASDAQ:GDHG) shares increased by 1025.7% to $9.29 during Monday&#39;s regular session. The market value of their outstanding shares is at $49.0 million. \nPowerus (NASDAQ:PUSA) stock"
+},
+{
+"date": "2026-11-16",
+"source": "Benzinga",
+"headline": "Powerus Q3 EPS $(0.01) Beats $(0.05) Estimate, Sales $444.971K Miss $3.047M Estimate",
+"summary": "Powerus (NASDAQ:PUSA) reported quarterly losses of $(0.01) per share which beat the analyst consensus estimate of $(0.05) by 80 percent. This is a 85.71 percent increase over losses of $(0.07) per share from the same"
+},
+{
+"date": "2026-11-12",
+"source": "Yahoo",
+"headline": "Virgin Galactic (SPCE) Reports Q3 Loss, Tops Revenue Estimates",
+"summary": "Virgin Galactic (SPCE) delivered earnings and revenue surprises of +11.36% and +6.75%, respectively, for the quarter ended September 2026. Do the numbers hold clues to what lies ahead for the stock?"
+},
+{
+"date": "2026-11-06",
+"source": "Yahoo",
+"headline": "StandardAero, Inc. (SARO) Tops Q3 Earnings Estimates",
+"summary": "StandardAero, Inc. (SARO) delivered earnings and revenue surprises of +2.63% and -0.45%, respectively, for the quarter ended September 2026. Do the numbers hold clues to what lies ahead for the stock?"
+},
+{
+"date": "2026-11-05",
+"source": "Benzinga",
+"headline": "Powerus Sees $130M Revenue From Booked Orders; Estimates Current Total Unweighted Pipeline Of Revenue Opportunities Of ~$4.5B With Estimated Weighted Pipeline Of $334M",
+"summary": "-SEC Filing"
+},
+{
+"date": "2026-11-04",
+"source": "Yahoo",
+"headline": "Redwire Corporation (RDW) Reports Q3 Loss, Misses Revenue Estimates",
+"summary": "Redwire Corporation (RDW) delivered earnings and revenue surprises of +10.00% and -13.24%, respectively, for the quarter ended September 2026. Do the numbers hold clues to what lies ahead for the stock?"
+}
+],
+"metrics": {
+"marketCapitalization": 288.71738,
+"52WeekHigh": 6.57,
+"52WeekLow": 0.99,
+"beta": 1.7670578,
+"currentRatioQuarterly": 36.0518,
+"totalDebt/totalEquityQuarterly": 0,
+"netProfitMarginTTM": -83.44,
+"revenueGrowthTTMYoy": 13.43,
+"netIncomeEmployeeTTM": -0.0589,
+"cashPerSharePerShareQuarterly": 1.5042,
+"bookValuePerShareQuarterly": 1.6331,
+"pbQuarterly": 2.3104,
+"psTTM": 86.9691,
+"epsTTM": -0.1102
+},
+"insider_history": {
+"company_past_buys": 0
+},
+"earnings": {
+"last_report": "2026-11-16",
+"days_since_last_report": 16
+},
+"market": {
+"iwm_ret_20d": -0.0101,
+"iwm_ret_60d": -0.0576
+},
+"buyback": {
+"found": false,
+"searched_days": 365
+}
+},
+"baseline": 44.4,
+"ai": {
+"score": 45,
+"type_achat": "symbolique",
+"risque_dilution": "moyen",
+"these": "Co-founder Brett Velicovich bought only $7.6k, a 0.02% addition to a 22M-share stake, alongside a similarly small buy by CEO/co-founder Andrew Fox ($18.5k combined). The cluster looks like a token signalling gesture timed with delivery and PR news, not a conviction bet. The stock has fallen 54% over 60 days but already bounced 41% in 5 days. Strong cash per share (~$1.50 vs $1.69 price) limits the downside, but the high P/S, extreme volatility and recent 424B3/S-8 filings keep the edge minimal.",
+"signaux_positifs": [
+"Two founders/insiders buying within 30 days (CEO Fox plus co-founder)",
+"Cash per share ~$1.50 near the share price, no debt, current ratio 36",
+"Stock down 54% over 60 days and 74% from its 52-week high",
+"Recent operational news: 1,500-drone delivery and claimed $130M booked-order revenue"
+],
+"signaux_negatifs": [
+"Tiny purchase amounts ($7.6k; $18.5k cluster) relative to holdings and a ~$300M market cap",
+"Buy came after a 41% 5-day spike, so the entry is not at the lows",
+"Recent 424B3 resale registration and S-8 point to dilution and selling overhang",
+"Q3 revenue badly missed ($445k vs $3.0M est), P/S ~87, deep losses",
+"Very high volatility (119% annualized), hype-driven narrative"
+],
+"catalyseur": "none known",
+"model": "claude-opus-5-5",
+"prompt_version": "v1.3.1-2026-12-02",
+"tokens": {
+"in": 4293,
+"out": 544
+},
+"readings": [
+45
+],
+"score_raw": 45,
+"gate": [
+"under $50k bought in 30 days",
+"token buy"
+]
+},
+"scored_at": "2026-12-04T02:16:39+00:00",
 "outcome": {}
 },
 {
