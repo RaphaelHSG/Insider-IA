@@ -239,6 +239,14 @@
 "lon": -73.985,
 "state": "NY"
 },
+"GPRE": {
+"city": "Omaha",
+"country": null,
+"lat": 41.259,
+"lon": -95.938,
+"src": "wikidata",
+"state": null
+},
 "GRNT": {
 "city": "Dallas",
 "country": "United States",

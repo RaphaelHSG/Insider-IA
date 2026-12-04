@@ -1,7 +1,7 @@
 {
- "events_total": 108,
- "events_universe": 108,
- "events_ai_scored": 108,
+ "events_total": 110,
+ "events_universe": 110,
+ "events_ai_scored": 110,
  "target_events": 3600,
  "horizons": {
   "5": {
@@ -59,17 +59,17 @@
   }
  },
  "last_run": {
-  "started": "2026-12-03T23:47:22+00:00",
-  "new_events": 3,
-  "new_universe": 3,
-  "ai_scored": 3,
+  "started": "2026-12-04T00:10:39+00:00",
+  "new_events": 2,
+  "new_universe": 2,
+  "ai_scored": 2,
   "dates": [
    "2026-12-02"
   ],
   "errors": [],
   "universe_size": 1126,
-  "seconds": 1344
+  "seconds": 1241
  },
- "updated": "2026-12-04T00:09:46+00:00",
+ "updated": "2026-12-04T00:31:20+00:00",
  "excluded_counts": {}
 }

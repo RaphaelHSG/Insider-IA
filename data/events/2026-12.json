@@ -4377,6 +4377,166 @@
 "outcome": {}
 },
 {
+"accession": "36f94e509354a311",
+"ticker": "CWBC",
+"issuer": "Community West Bancshares Common Stock",
+"filing_date": "2026-12-02",
+"owners": [
+{
+"name": "GILL JAGROOP",
+"title": ""
+}
+],
+"trade_first": "2026-12-02",
+"trade_last": "2026-12-02",
+"n_tx": 1,
+"shares": 6500,
+"value": 155675.0,
+"avg_price": 23.95,
+"owned_after": 606567,
+"pct_own_increase": 1.08,
+"plan_10b5_1": null,
+"market_cap": 648331741,
+"sector": "Major Banks",
+"sector_broad": "Finance",
+"url": "https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=CWBC&type=4&dateb=&owner=include&count=40",
+"collected_at": "2026-12-04T00:30:23+00:00",
+"in_universe": true,
+"n_insiders_30d": 5,
+"insiders_30d": [
+"BARTLEIN ROBERT",
+"CAGLE DAWN M",
+"GILL JAGROOP",
+"LIVINGSTON SHANNON R",
+"STOVESAND KIRK"
+],
+"value_30d_all_insiders": 608737,
+"ctx": {
+"price": {
+"last_date": "2026-12-02",
+"last_close": 23.89,
+"ret_5d": -0.0249,
+"ret_20d": -0.0776,
+"ret_60d": -0.0881,
+"ret_250d": 0.0349,
+"vol_60d_ann": 0.203,
+"pct_from_52w_high": -0.1394,
+"avg_dollar_volume_20d": 4826669
+},
+"filings": {
+"eightk_120d": [
+"2026-10-22"
+],
+"dilution_365d": [
+{
+"date": "2026-02-24",
+"form": "424B3"
+}
+],
+"periodic": [
+{
+"date": "2026-11-06",
+"form": "10-Q"
+},
+{
+"date": "2026-08-10",
+"form": "10-Q"
+}
+],
+"form144_90d": 1
+},
+"news": [
+{
+"date": "2026-11-20",
+"source": "Yahoo",
+"headline": "Why Deposit Insurance Could Lift These 3 U.S. Community Bank Stocks",
+"summary": "Regulators are turning up the heat on big banks, private equity giants, AI heavy finance and asset managers, while talk of richer deposit insurance puts a fresh spotlight on community institutions. That mix could quietly reshape where everyday money feels safest and where returns might be more or le"
+}
+],
+"metrics": {
+"marketCapitalization": 628.7922,
+"52WeekHigh": 28.17,
+"52WeekLow": 22,
+"beta": 0.94021964,
+"totalDebt/totalEquityQuarterly": 0.1244,
+"netProfitMarginTTM": 21.2064,
+"revenueGrowthTTMYoy": 18.42733,
+"netIncomeEmployeeTTM": 0.1022,
+"cashPerSharePerShareQuarterly": 0.2096,
+"bookValuePerShareQuarterly": 22.1925,
+"pbQuarterly": 1.1732,
+"psTTM": 2.5452,
+"peTTM": 18.8148,
+"epsTTM": 1.581
+},
+"insider_history": {
+"company_past_buys": 46,
+"company": {
+"n": 77,
+"n_measured": 77,
+"avg_excess_63d": 0.0079,
+"share_beating_iwm": 0.53,
+"last": "2026-09-01"
+},
+"this_insider": {
+"n": 2,
+"n_measured": 2,
+"avg_excess_63d": 0.1128,
+"share_beating_iwm": 1.0,
+"last": "2026-08-10"
+}
+},
+"earnings": {
+"next_report": "2027-01-20",
+"days_to_next_report": 49
+},
+"market": {
+"iwm_ret_20d": -0.0101,
+"iwm_ret_60d": -0.0576
+},
+"buyback": {
+"found": false,
+"searched_days": 365
+}
+},
+"baseline": 66.7,
+"ai": {
+"score": 57,
+"type_achat": "opportuniste",
+"risque_dilution": "faible",
+"these": "Director-level holder Jagroop Gill added $156k after a 7.8% 20-day drop that was much worse than IWM's 1% fall. Five insiders bought within 30 days, about $609k in total. The bank trades near book (P/B 1.17) with solid profitability and revenue growth. But the purchase is only a 1% addition to a large stake, and the company's insiders buy very frequently with almost no historical edge (77 buys, +0.8% average excess), so the cluster carries less information than usual.",
+"signaux_positifs": [
+"Cluster of 5 insiders buying within 30 days",
+"Bought into a stock-specific 20-day drop of 7.8% vs IWM -1%",
+"This insider's 2 prior buys both beat IWM (avg +11.3% over 63 days)",
+"Valuation near book value (P/B 1.17), 21% net margin, 18% revenue growth",
+"No near-term dilution filing; the only 424B3 dates from February"
+],
+"signaux_negatifs": [
+"Small 1.08% increase relative to existing 606k-share holding",
+"Company insiders buy routinely (77 past buys) with near-zero average excess return",
+"No buyback headline found",
+"Form 144 filed in the last 90 days suggests some insider selling",
+"No identifiable fundamental catalyst within 21 days"
+],
+"catalyseur": "none known (next earnings 2027-01-20, outside 21-day window)",
+"model": "claude-opus-5-5",
+"prompt_version": "v1.3.1-2026-12-02",
+"tokens": {
+"in": 8562,
+"out": 2184
+},
+"readings": [
+56,
+57,
+57
+],
+"score_raw": 57
+},
+"scored_at": "2026-12-04T00:31:00+00:00",
+"outcome": {}
+},
+{
 "accession": "47453480d85613c2",
 "ticker": "SMWB",
 "issuer": "Similarweb Ltd. Ordinary Shares",
@@ -4846,6 +5006,250 @@
 "score_raw": 62
 },
 "scored_at": "2026-12-04T00:08:22+00:00",
+"outcome": {}
+},
+{
+"accession": "8c5d2c336ff8068a",
+"ticker": "GPRE",
+"issuer": "Green Plains Inc. Common Stock",
+"filing_date": "2026-12-02",
+"owners": [
+{
+"name": "Sweeney Patrick Francis",
+"title": ""
+}
+],
+"trade_first": "2026-12-02",
+"trade_last": "2026-12-02",
+"n_tx": 1,
+"shares": 9000,
+"value": 105840.0,
+"avg_price": 11.76,
+"owned_after": 60738,
+"pct_own_increase": 17.4,
+"plan_10b5_1": null,
+"market_cap": 831191374,
+"sector": "Major Chemicals",
+"sector_broad": "Industrials",
+"url": "https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=GPRE&type=4&dateb=&owner=include&count=40",
+"collected_at": "2026-12-04T00:30:23+00:00",
+"in_universe": true,
+"n_insiders_30d": 1,
+"insiders_30d": [
+"Sweeney Patrick Francis"
+],
+"value_30d_all_insiders": 105840,
+"ctx": {
+"price": {
+"last_date": "2026-12-02",
+"last_close": 11.77,
+"ret_5d": 0.0959,
+"ret_20d": -0.1635,
+"ret_60d": -0.2541,
+"ret_250d": 0.1607,
+"vol_60d_ann": 0.416,
+"pct_from_52w_high": -0.3879,
+"avg_dollar_volume_20d": 17853257
+},
+"filings": {
+"eightk_120d": [
+"2026-11-30",
+"2026-11-05",
+"2026-10-30",
+"2026-08-06"
+],
+"dilution_365d": [
+{
+"date": "2026-06-22",
+"form": "S-3ASR"
+}
+],
+"periodic": [
+{
+"date": "2026-11-06",
+"form": "10-Q"
+},
+{
+"date": "2026-08-06",
+"form": "10-Q"
+}
+],
+"form144_90d": 0
+},
+"news": [
+{
+"date": "2026-11-30",
+"source": "Yahoo",
+"headline": "Green Plains Initiates Strategic Review of Fluid Quip Technologies",
+"summary": "OMAHA, Neb., November 30, 2026--Green Plains Inc. (NASDAQ: GPRE) today announced that it has initiated a strategic review of Fluid Quip Technologies (FQT) as part of its ongoing focus on disciplined capital allocation and long-term value for shareholders."
+},
+{
+"date": "2026-11-30",
+"source": "Yahoo",
+"headline": "Is Green Plains (GPRE) Stock Outpacing Its Basic Materials Peers This Year?",
+"summary": "Here is how Green Plains Renewable Energy (GPRE) and Intrepid Potash (IPI) have performed compared to their sector so far this year."
+},
+{
+"date": "2026-11-30",
+"source": "Yahoo",
+"headline": "Zacks.com featured highlights include SK Telecom, HF Sinclair, Par Pacific, Green Plains and PBF Energy",
+"summary": "SKM, DINO, PARR, GPRE and PBF offer potential hidden value through low price-to-sales ratios, backed by improving fundamentals, operational efficiency and growth opportunities."
+},
+{
+"date": "2026-11-27",
+"source": "Yahoo",
+"headline": "Uncover Hidden Value With These 5 Low Price-to-Sales Stocks",
+"summary": "Low P/S ratios, attractive valuation multiples and manageable debt can help uncover hidden value. Explore SKM, DINO, PARR, GPRE and PBF for upside potential."
+},
+{
+"date": "2026-11-26",
+"source": "Yahoo",
+"headline": "POET, Valero, ADM, Raízen and Green Plains Lead the Bioethanol Market as It Grows to USD 192.57 Billion by 2035",
+"summary": "POET Leads With ~8.8% Share; Top Five Producers Hold ~23% of a Market Growing at 11.14% CAGR From USD 75.83 Billion in 2026: Precedence Research Company Share and Competitive IntelligenceOttawa, Nov. 26, 2026 (GLOBE NEWSWIRE) -- Precedence Research estimates that POET , Valero Energy , Archer Daniel"
+},
+{
+"date": "2026-11-24",
+"source": "SeekingAlpha",
+"headline": "Green Plains: Now A Buy Recommendation Following Price Correction And New Growth Plans",
+"summary": "Green Plains is rated a Buy, as 3.6x trailing EBITDA is below its 7â8x fair-value range, with 2026 EBITDA guidance raised to $240 million."
+},
+{
+"date": "2026-11-19",
+"source": "Yahoo",
+"headline": "Down 17.9% in 4 Weeks, Here's Why You Should You Buy the Dip in Green Plains (GPRE)",
+"summary": "Green Plains (GPRE) has become technically an oversold stock now, which implies exhaustion of the heavy selling pressure on it. This, combined with strong agreement among Wall Street analysts in revising earnings estimates higher, indicates a potential trend reversal for the stock in the near term."
+},
+{
+"date": "2026-11-18",
+"source": "Yahoo",
+"headline": "Green Plains Outlines Strategy to Drive Earnings Growth and Long-Term Shareholder Value",
+"summary": "OMAHA, Neb., November 18, 2026--Green Plains Inc. (NASDAQ: GPRE) today announced that its Board of Directors has approved the company’s 2027–2031 strategic plan, establishing a roadmap to increase the earnings of its existing asset base, maximize the value of its low-carbon advantage, strengthen the"
+},
+{
+"date": "2026-11-18",
+"source": "Benzinga",
+"headline": "Green Plains Expects ~$140M In Total Capital Expenditures For 2027, Including ~$110M For Growth And Efficiency Investments With Expected Base Business Returns Of ~20% To 25%",
+"summary": "Green Plains will deploy capital selectively, prioritizing opportunities that offer compelling risk-adjusted returns and increase free cash flow per share. The plan provides a disciplined framework for evaluating"
+},
+{
+"date": "2026-11-18",
+"source": "Benzinga",
+"headline": "Green Plains Board Approves 2027-2031 Strategic Plan Focused on Free Cash Flow Growth",
+"summary": "Plan prioritizes investments to expand earnings from existing assets, strengthen the balance sheet and maintain disciplined capital allocation.Green Plains Inc. (NASDAQ:GPRE) today announced that its Board of Directors"
+},
+{
+"date": "2026-11-16",
+"source": "Yahoo",
+"headline": "Green Plains to Participate in 2026 Stephens Annual Investment Conference",
+"summary": "OMAHA, Neb., November 16, 2026--Green Plains Inc. (NASDAQ:GPRE) today announced that Chris Osowski, President and Chief Executive Officer, and Ann Reis, Chief Financial Officer, will be participating in a fireside chat at the Stephens Annual Investment Conference on Wednesday, November 18 at 3:45 p."
+},
+{
+"date": "2026-11-12",
+"source": "Yahoo",
+"headline": "Is Green Plains (GPRE) Outperforming Other Basic Materials Stocks This Year?",
+"summary": "Here is how Green Plains Renewable Energy (GPRE) and Reliance (RS) have performed compared to their sector so far this year."
+},
+{
+"date": "2026-11-11",
+"source": "Yahoo",
+"headline": "Replenish Your Portfolio With These 5 Low Price-to-Sales Stocks",
+"summary": "Low P/S ratios, solid fundamentals and manageable debt can help uncover undervalued stocks with upside potential. Explore INVA, DINO, PARR, GPRE and PBF."
+},
+{
+"date": "2026-11-11",
+"source": "Yahoo",
+"headline": "What Green Plains Doubters Got Wrong",
+"summary": "If you only glanced at headlines about Green Plains this year, you saw a business wrestling with flat long term sales, weak free cash flow and heavy short interest, even as tax credits and low carbon projects reshaped its story. Holding Green Plains from the start of the year would have returned 33."
+},
+{
+"date": "2026-11-09",
+"source": "Yahoo",
+"headline": "Green Plains (GPRE) Q3 2026 Earnings Call Transcript",
+"summary": "A tax credit deal and record yields lifted this producer's quarter."
+}
+],
+"metrics": {
+"marketCapitalization": 831.19135,
+"52WeekHigh": 19.645,
+"52WeekLow": 9.31,
+"beta": 1.2092507,
+"currentRatioQuarterly": 2.3086,
+"totalDebt/totalEquityQuarterly": 0.5001,
+"netProfitMarginTTM": 10.87,
+"revenueGrowthTTMYoy": -19.14,
+"netIncomeEmployeeTTM": 0.3076,
+"cashPerSharePerShareQuarterly": 2.2661,
+"bookValuePerShareQuarterly": 13.529,
+"pbQuarterly": 1.1052,
+"psTTM": 0.4575,
+"peTTM": 4.2096,
+"epsTTM": 2.3571000000000004
+},
+"insider_history": {
+"company_past_buys": 7,
+"company": {
+"n": 7,
+"n_measured": 7,
+"avg_excess_63d": -0.1183,
+"share_beating_iwm": 0.29,
+"last": "2026-03-09"
+},
+"this_insider": {
+"n": 1,
+"n_measured": 1,
+"avg_excess_63d": -0.139,
+"share_beating_iwm": 0.0,
+"last": "2026-03-09"
+}
+},
+"earnings": {
+"last_report": "2026-11-05",
+"days_since_last_report": 27,
+"next_report": "2027-02-03",
+"days_to_next_report": 63
+},
+"market": {
+"iwm_ret_20d": -0.0101,
+"iwm_ret_60d": -0.0576
+},
+"buyback": {
+"found": false,
+"searched_days": 365
+}
+},
+"baseline": 55.6,
+"ai": {
+"score": 54,
+"type_achat": "opportuniste",
+"risque_dilution": "faible",
+"these": "Sweeney, likely a director, added about $106k, a 17% increase to his stake, after GPRE fell about 25% over 60 days and about 39% from its 52-week high. That drop came despite raised EBITDA guidance and a P/E near 4. It is a modest single-insider buy, and both his and the company's past buys underperformed IWM. The stock had also already bounced about 10% in the past 5 days. This is a mild positive, not a strong edge.",
+"signaux_positifs": [
+"Stock-specific drop of 25% over 60 days vs IWM -6%, buying the dip",
+"Cheap valuation: P/E about 4.2, P/B about 1.1, raised 2026 EBITDA guidance",
+"Meaningful 17% increase in holding",
+"Recent strategic plan and FQT strategic review could unlock value",
+"No Form 144 sales; only an old S-3ASR shelf"
+],
+"signaux_negatifs": [
+"Single insider, modest dollar amount, role unknown",
+"Insider's past buy lost 13.9% vs IWM; company buys beat IWM only 29% of the time",
+"Already rebounded about 10% in 5 days before entry",
+"Volatile commodity-exposed ethanol business with TTM revenue down 19%",
+"No earnings catalyst inside the 21-day window"
+],
+"catalyseur": "Possible outcome of Fluid Quip Technologies strategic review; next earnings 2027-02-03 (outside window)",
+"model": "claude-opus-5-5",
+"prompt_version": "v1.3.1-2026-12-02",
+"tokens": {
+"in": 4994,
+"out": 519
+},
+"readings": [
+54
+],
+"score_raw": 54
+},
+"scored_at": "2026-12-04T00:31:06+00:00",
 "outcome": {}
 }
 ]
