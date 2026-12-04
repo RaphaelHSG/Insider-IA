@@ -4121,5 +4121,731 @@
 },
 "scored_at": "2026-12-03T00:41:15+00:00",
 "outcome": {}
+},
+{
+"accession": "0ed046ff56ba3d17",
+"ticker": "PFLT",
+"issuer": "PennantPark Floating Rate Capital Ltd. Common Stock",
+"filing_date": "2026-12-02",
+"owners": [
+{
+"name": "PENN ARTHUR H",
+"title": ""
+}
+],
+"trade_first": "2026-11-30",
+"trade_last": "2026-12-01",
+"n_tx": 2,
+"shares": 40000,
+"value": 263548.0,
+"avg_price": 6.5887,
+"owned_after": 416009,
+"pct_own_increase": 10.64,
+"plan_10b5_1": null,
+"market_cap": 649877219,
+"sector": "Finance: Consumer Services",
+"sector_broad": "Finance",
+"url": "https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=PFLT&type=4&dateb=&owner=include&count=40",
+"collected_at": "2026-12-04T00:07:09+00:00",
+"in_universe": true,
+"n_insiders_30d": 1,
+"insiders_30d": [
+"PENN ARTHUR H"
+],
+"value_30d_all_insiders": 470484,
+"ctx": {
+"price": {
+"last_date": "2026-12-02",
+"last_close": 6.54,
+"ret_5d": 0.0414,
+"ret_20d": -0.0248,
+"ret_60d": -0.0666,
+"ret_250d": -0.2003,
+"vol_60d_ann": 0.264,
+"pct_from_52w_high": -0.2334,
+"avg_dollar_volume_20d": 6147491
+},
+"filings": {
+"eightk_120d": [
+"2026-11-23",
+"2026-11-03",
+"2026-10-06",
+"2026-10-02",
+"2026-09-02",
+"2026-08-10",
+"2026-08-04"
+],
+"dilution_365d": [
+{
+"date": "2026-05-28",
+"form": "424B2"
+},
+{
+"date": "2026-05-27",
+"form": "424B2"
+},
+{
+"date": "2026-02-27",
+"form": "424B2"
+},
+{
+"date": "2026-02-25",
+"form": "424B2"
+}
+],
+"periodic": [
+{
+"date": "2026-11-23",
+"form": "10-K"
+},
+{
+"date": "2026-08-10",
+"form": "10-Q"
+}
+],
+"form144_90d": 0
+},
+"news": [
+{
+"date": "2026-12-02",
+"source": "Fintel",
+"headline": "PennantPark Floating Rate Capital Ltd. Announces Monthly Distribution of $0.0817 per Share",
+"summary": ""
+},
+{
+"date": "2026-11-25",
+"source": "Benzinga",
+"headline": "UBS Maintains Buy on PennantPark Floating Rate, Lowers Price Target to $8",
+"summary": "UBS  analyst Melissa Wedel   maintains PennantPark Floating Rate (NYSE:PFLT) with a Buy and lowers the price target from $8.5 to $8."
+},
+{
+"date": "2026-11-24",
+"source": "Yahoo",
+"headline": "PennantPark (PFLT) Q4 2026 Earnings Call Transcript",
+"summary": "Core income covered the dividend while the second JV nears its target."
+},
+{
+"date": "2026-11-24",
+"source": "Yahoo",
+"headline": "PennantPark Floating Rate Capital Q4 Earnings Call Highlights",
+"summary": "PennantPark Floating Rate Capital (NYSE:PFLT) reported fourth-quarter net investment income of $0.25 per share, covering its base dividend, while its net asset value declined about 1% from the prior quarter. Management said it plans to continue expanding its second joint venture and maintain or mode"
+},
+{
+"date": "2026-11-24",
+"source": "Yahoo",
+"headline": "PennantPark Floating Rate Capital Ltd. Q4 2026 Earnings Call Summary",
+"summary": "Moby summary of PennantPark Floating Rate Capital Ltd.'s Q4 2026 earnings call"
+},
+{
+"date": "2026-11-24",
+"source": "SeekingAlpha",
+"headline": "PennantPark Floating Rate Capital (PFLT) Q4 2026 Earnings Call Transcript",
+"summary": "PennantPark Floating Rate Capital (PFLT) Q4 2026 Earnings Call November 24, 2026 9:00 AM ESTCompany ParticipantsArthur Penn - Founder, Chairman &..."
+},
+{
+"date": "2026-11-23",
+"source": "Yahoo",
+"headline": "PennantPark (PFLT) Misses Q4 Earnings and Revenue Estimates",
+"summary": "PennantPark (PFLT) delivered earnings and revenue surprises of -7.41% and -2.96%, respectively, for the quarter ended September 2026. Do the numbers hold clues to what lies ahead for the stock?"
+},
+{
+"date": "2026-11-23",
+"source": "Yahoo",
+"headline": "PennantPark Floating Rate Capital Ltd. Announces Financial Results for the Fourth Quarter and Fiscal Year Ended September 30, 2026",
+"summary": "MIAMI, Nov. 23, 2026 (GLOBE NEWSWIRE) -- PennantPark Floating Rate Capital Ltd. (NYSE: PFLT), today announced its financial results for the fourth quarter and fiscal year ended September 30, 2026. HIGHLIGHTSQuarter ended September 30, 2026($ in millions, except per share amounts) Assets and Liabilit"
+},
+{
+"date": "2026-11-23",
+"source": "Benzinga",
+"headline": "PennantPark Floating Rate Q4 EPS $0.25 Misses $0.26 Estimate, Sales $64.544M Miss $66.103M Estimate",
+"summary": "PennantPark Floating Rate (NYSE:PFLT) reported quarterly earnings of $0.25 per share which missed the analyst consensus estimate of $0.26 by 3.85 percent. This is a 10.71 percent decrease over earnings of $0.28 per"
+},
+{
+"date": "2026-11-19",
+"source": "Yahoo",
+"headline": "The IRS Takes Up to 37% of These 5 Monthly Dividend Payers (Unless You Move Them)",
+"summary": "Monthly dividend checks feel like a paycheck, but in a brokerage account each one arrives with a tax bill attached. Five popular payers hide the biggest bite, and one account choice decides how much of your income you actually keep."
+},
+{
+"date": "2026-11-15",
+"source": "Yahoo",
+"headline": "The Roth IRA Portfolio That Pays $5,825 a Month Without Selling a Single Share",
+"summary": "One fund in this six-part income plan yields 15%, and that number is a warning, not a bargain. Before you copy the portfolio, find out which holding is quietly shrinking and why the slow payers carry the heaviest weights."
+},
+{
+"date": "2026-11-12",
+"source": "Yahoo",
+"headline": "Sound Point Meridian Capital, Inc. (SPMC) Lags Q2 Earnings and Revenue Estimates",
+"summary": "Sound Point Meridian Capital, Inc. (SPMC) delivered earnings and revenue surprises of -3.45% and -1.50%, respectively, for the quarter ended September 2026. Do the numbers hold clues to what lies ahead for the stock?"
+},
+{
+"date": "2026-11-11",
+"source": "Yahoo",
+"headline": "How Much Does a 59-Year-Old Need in a 401(k) Rollover to Collect $8,200 a Month for Life Without Buying an Annuity?",
+"summary": "A 59-year-old wants a lifetime paycheck without handing his savings to an insurer. Seven holdings could make it work, but two high yielders have already cut payouts, and one rollover misstep before 59½ could cost him."
+},
+{
+"date": "2026-11-09",
+"source": "Yahoo",
+"headline": "KKR & Co. Inc. (KKR) Q3 Earnings and Revenues Beat Estimates",
+"summary": "KKR & Co. (KKR) delivered earnings and revenue surprises of +12.66% and +5.96%, respectively, for the quarter ended September 2026. Do the numbers hold clues to what lies ahead for the stock?"
+},
+{
+"date": "2026-11-05",
+"source": "Yahoo",
+"headline": "Moelis (MC) Q3 Earnings Beat Estimates",
+"summary": "Moelis (MC) delivered earnings and revenue surprises of +8.70% and -0.03%, respectively, for the quarter ended September 2026. Do the numbers hold clues to what lies ahead for the stock?"
+}
+],
+"metrics": {
+"marketCapitalization": 648.885,
+"52WeekHigh": 9.75,
+"52WeekLow": 6.01,
+"beta": 0.8489896,
+"currentRatioQuarterly": 3.7296,
+"totalDebt/totalEquityQuarterly": 1.5043,
+"netProfitMarginTTM": 17.7,
+"revenueGrowthTTMYoy": 2.01,
+"cashPerSharePerShareQuarterly": 0.9959,
+"bookValuePerShareQuarterly": 10.1523,
+"pbQuarterly": 0.6806,
+"psTTM": 2.4332,
+"peTTM": 13.7502,
+"epsTTM": 0.4756
+},
+"insider_history": {
+"company_past_buys": 9,
+"company": {
+"n": 10,
+"n_measured": 10,
+"avg_excess_63d": -0.0809,
+"share_beating_iwm": 0.1,
+"last": "2026-05-12"
+},
+"this_insider": {
+"n": 0
+}
+},
+"earnings": {
+"last_report": "2026-11-23",
+"days_since_last_report": 9,
+"next_report": "2027-02-08",
+"days_to_next_report": 68
+},
+"market": {
+"iwm_ret_20d": -0.0101,
+"iwm_ret_60d": -0.0576
+},
+"buyback": {
+"found": false,
+"searched_days": 365
+}
+},
+"baseline": 44.4,
+"ai": {
+"score": 54,
+"type_achat": "opportuniste",
+"risque_dilution": "faible",
+"these": "Arthur Penn, the founder and chairman named on the earnings call, bought about $263k in this filing, roughly $470k across the past 30 days, raising his stake about 11%. He bought a BDC trading near 0.68x book after a Q4 miss and a 1% NAV decline. The discount to NAV limits equity issuance, so dilution risk is low. Past insider buys at PFLT have badly lagged IWM (only 1 in 10 beat it), and a low-beta BDC with weak NII momentum is unlikely to sharply outperform within 21 days. A slight positive at most.",
+"signaux_positifs": [
+"Founder/chairman buying with own money, ~$470k over 30 days",
+"10.6% increase in his holding",
+"Stock at ~0.68x book value, down 20% over the year and 23% below its 52-week high",
+"Bought in the open window after the report; UBS keeps Buy with an $8 target",
+"No Form 144 sales; 424B2 filings at a BDC are likely debt notes, not equity"
+],
+"signaux_negatifs": [
+"Company insider buys have historically lost vs IWM (avg -8.1% over 63 days, 10% hit rate)",
+"Q4 NII and revenue missed; NAV down ~1%; NII down from $0.28 to $0.25",
+"Dividend coverage is thin (monthly $0.0817 against $0.25 quarterly NII)",
+"Low-volatility BDC with limited upside over a 21-day horizon",
+"No buyback programme seen"
+],
+"catalyseur": "none known; next earnings 2027-02-08, outside the 21-day horizon",
+"model": "claude-opus-5-5",
+"prompt_version": "v1.3.1-2026-12-02",
+"tokens": {
+"in": 4907,
+"out": 911
+},
+"readings": [
+54
+],
+"score_raw": 54
+},
+"scored_at": "2026-12-04T00:07:40+00:00",
+"outcome": {}
+},
+{
+"accession": "47453480d85613c2",
+"ticker": "SMWB",
+"issuer": "Similarweb Ltd. Ordinary Shares",
+"filing_date": "2026-12-02",
+"owners": [
+{
+"name": "Vered Ran",
+"title": ""
+}
+],
+"trade_first": "2026-11-30",
+"trade_last": "2026-11-30",
+"n_tx": 1,
+"shares": 700,
+"value": 2588.25,
+"avg_price": 3.6975,
+"owned_after": 100700,
+"pct_own_increase": 0.7,
+"plan_10b5_1": null,
+"market_cap": 765928682,
+"sector": "Computer Software: Programming Data Processing",
+"sector_broad": "Technology",
+"url": "https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=SMWB&type=4&dateb=&owner=include&count=40",
+"collected_at": "2026-12-04T00:07:09+00:00",
+"in_universe": true,
+"n_insiders_30d": 1,
+"insiders_30d": [
+"Vered Ran"
+],
+"value_30d_all_insiders": 2588,
+"ctx": {
+"price": {
+"last_date": "2026-12-02",
+"last_close": 8.56,
+"ret_5d": 0.0581,
+"ret_20d": -0.0217,
+"ret_60d": 0.0215,
+"ret_250d": 0.0863,
+"vol_60d_ann": 0.583,
+"pct_from_52w_high": -0.0786,
+"avg_dollar_volume_20d": 4737394
+},
+"filings": {
+"eightk_120d": [],
+"dilution_365d": [
+{
+"date": "2026-03-02",
+"form": "S-8"
+}
+],
+"periodic": [
+{
+"date": "2026-03-02",
+"form": "20-F"
+}
+],
+"form144_90d": 3
+},
+"news": [
+{
+"date": "2026-12-02",
+"source": "Yahoo",
+"headline": "Scotiabank Makes Surprising U-Turn on Meta Stock",
+"summary": "Wall Street's biggest concern could be overshadowing an opportunity."
+},
+{
+"date": "2026-12-02",
+"source": "Yahoo",
+"headline": "NIQ and Similarweb Launch AI Commerce Measurement Platform to Track Product Recommendations and Online Sales",
+"summary": "NIQ (NYSE:NIQ) has launched its Agentic Commerce Measurement offering, developed in collaboration with Similarweb (NYSE:SMWB), to help brands assess how artificial intelligence influences consumer purchasing decisions, product recommendations and online sales. The US-focused offering is designed to "
+},
+{
+"date": "2026-12-02",
+"source": "Yahoo",
+"headline": "NIQ and Similarweb Launch Agentic Commerce Measurement, Linking AI Product Recommendations to Online Sales",
+"summary": "CHICAGO, December 02, 2026--NIQ (NYSE: NIQ), a leading global consumer intelligence company, today announced the launch of Agentic Commerce Measurement, developed in collaboration with Similarweb (NYSE: SMWB), a leading digital data and web analytics company. This US product offering helps brands se"
+},
+{
+"date": "2026-12-01",
+"source": "Yahoo",
+"headline": "Similarweb Introduces Agentic AI Platform to Track Consumer Journeys and Support Marketing Investment Decisions",
+"summary": "Similarweb (NYSE:SMWB) announced the launch of Similarweb Cue, an agentic artificial intelligence platform designed to help enterprise customers monitor consumer behaviour across digital channels, including websites, paid media and AI-powered search engines. The platform, currently available through"
+},
+{
+"date": "2026-12-01",
+"source": "Yahoo",
+"headline": "Introducing Similarweb Cue, an Agentic AI Platform to Drive Continuous Digital Growth",
+"summary": "NEW YORK & TEL AVIV, Israel, December 01, 2026--Today Similarweb (NYSE: SMWB) introduced Similarweb Cue, an agentic digital growth platform designed to help enterprises grow efficiently across an increasingly fragmented digital landscape. Powered by Similarweb’s vast proprietary market data, Similar"
+},
+{
+"date": "2026-11-28",
+"source": "Benzinga",
+"headline": "Trump's Net Worth at Risk as DJT Stock, TRUMP Memecoin, and WLFI Token Hit Record Lows",
+"summary": "President Donald Trump&#39;s net worth is at risk as the DJT stock, TRUMP Memecoin, and WLFI price continues the downtrend"
+},
+{
+"date": "2026-11-27",
+"source": "SeekingAlpha",
+"headline": "Similarweb: Revenue Acceleration Offers Solid Proof Of AI Tailwinds",
+"summary": "Similarweb (SMWB) is rated a buy, as a counter-cyclical hedge; AI customers drive two-thirds of net-new ARR, and ~2x revenue leaves room for re-rating."
+},
+{
+"date": "2026-11-20",
+"source": "Yahoo",
+"headline": "Apple Might Be About to Become an AI Stock—but It’s Still Dodging the Tech Selloff",
+"summary": "Apple posts a job opening suggesting it’s working toward a personal AI agent to rival Meta’s Muse."
+},
+{
+"date": "2026-11-20",
+"source": "Yahoo",
+"headline": "Similarweb (SMWB) Stock Gets Fair Value Boost After Q3 Strength And NIQ Collaboration",
+"summary": "Similarweb just saw its fair value estimate lifted to US$11.83 from US$10.83, a rise of about 9% in the latest analyst update. That move reflects research that leans constructive overall, with more optimistic analysts pointing to Q3 execution, new growth channels and the NIQ collaboration, while cau"
+},
+{
+"date": "2026-11-19",
+"source": "Yahoo",
+"headline": "Apple May Try to Challenge Meta for Personal Agent Supremacy",
+"summary": "Apple has been posting job openings that reveal its interest in agents, but a new one this week was pretty explicit about what Apple is working toward."
+},
+{
+"date": "2026-11-19",
+"source": "Yahoo",
+"headline": "Similarweb: 3 Key Takeaways for Long-Term Investors",
+"summary": "Its proprietary tracking data, built over nearly two decades, is what management says competitors cannot easily replicate."
+},
+{
+"date": "2026-11-19",
+"source": "Yahoo",
+"headline": "Oppenheimer names AI-driven software company its top small-cap stock pick",
+"summary": "Investing.com -- Oppenheimer has named SimilarWeb (NYSE:SMWB) its top small-cap investment idea, raising its price target on the digital intelligence software provider after stronger enterprise demand, accelerating AI-related sales and improving profitability helped it outperform third-quarter expec"
+},
+{
+"date": "2026-11-18",
+"source": "Benzinga",
+"headline": "Citigroup Maintains Neutral on Similarweb, Raises Price Target to $10",
+"summary": "Citigroup  analyst Tyler Radke   maintains Similarweb (NYSE:SMWB) with a Neutral and raises the price target from $9 to $10."
+},
+{
+"date": "2026-11-18",
+"source": "SeekingAlpha",
+"headline": "Similarweb: Doing Well Despite Earlier SaaSpocalypse Concerns",
+"summary": "Similarweb (SMWB) has rebounded to pre-SaaSpocalypse prices; despite strong execution, we would stay away given potential fragilities in AI-era data..."
+},
+{
+"date": "2026-11-18",
+"source": "Benzinga",
+"headline": "Barclays Maintains Overweight on Similarweb, Raises Price Target to $13",
+"summary": "Barclays  analyst Raimo Lenschow   maintains Similarweb (NYSE:SMWB) with a Overweight and raises the price target from $11 to $13."
+}
+],
+"metrics": {
+"marketCapitalization": 749.8606,
+"52WeekHigh": 9.5,
+"52WeekLow": 2.22,
+"beta": 1.2848663,
+"currentRatioQuarterly": 0.7779,
+"totalDebt/totalEquityQuarterly": 0,
+"netProfitMarginTTM": -4.56,
+"revenueGrowthTTMYoy": 11.4,
+"netIncomeEmployeeTTM": -0.014,
+"cashPerSharePerShareQuarterly": 0.8951,
+"bookValuePerShareQuarterly": 0.3664,
+"pbQuarterly": 20.851,
+"psTTM": 2.4439,
+"epsTTM": -0.1608
+},
+"insider_history": {
+"company_past_buys": 4,
+"company": {
+"n": 4,
+"n_measured": 4,
+"avg_excess_63d": 1.0498,
+"share_beating_iwm": 1.0,
+"last": "2026-06-02"
+},
+"this_insider": {
+"n": 0
+}
+},
+"earnings": {
+"last_report": "2026-11-17",
+"days_since_last_report": 15,
+"next_report": "2027-02-17",
+"days_to_next_report": 77
+},
+"market": {
+"iwm_ret_20d": -0.0101,
+"iwm_ret_60d": -0.0576
+},
+"buyback": {
+"found": false,
+"searched_days": 365
+}
+},
+"baseline": 0.0,
+"ai": {
+"score": 42,
+"type_achat": "symbolique",
+"risque_dilution": "faible",
+"these": "This is a token $2.6k purchase that adds 0.7% to a 100.7k-share holding. The $3.70 price is far below the $8.56 market price, which suggests an ESPP or option-related acquisition rather than a conviction open-market buy. The company backdrop is constructive: a Q3 beat, analyst target raises, the NIQ partnership and AI product launches. But that news is already public and reflected in a stock near its 52-week high. With no insider cluster and three Form 144 sale notices in the past 90 days, the trade carries essentially no informational edge.",
+"signaux_positifs": [
+"Past insider buys at the company all beat IWM over 63 days",
+"Strong recent fundamentals and news flow (Q3 beat, Oppenheimer top small-cap pick, price-target raises)",
+"No pending S-1/S-3 registration; zero debt"
+],
+"signaux_negatifs": [
+"Tiny dollar amount, 0.7% increase in holding",
+"Purchase price ~57% below market suggests a plan or option-linked acquisition, not an open-market buy",
+"Single insider, no cluster",
+"3 Form 144 filings in 90 days point to insider selling",
+"Stock already near its 52-week high after the rerating; good news priced in",
+"Still loss-making; current ratio below 1"
+],
+"catalyseur": "none known; next earnings 2027-02-17, outside the 21-day window",
+"model": "claude-opus-5-5",
+"prompt_version": "v1.3.1-2026-12-02",
+"tokens": {
+"in": 4715,
+"out": 658
+},
+"readings": [
+42
+],
+"score_raw": 42,
+"gate": [
+"under $50k bought in 30 days",
+"token buy"
+]
+},
+"scored_at": "2026-12-04T00:07:47+00:00",
+"outcome": {}
+},
+{
+"accession": "87928ea157b99c5c",
+"ticker": "UVV",
+"issuer": "Universal Corporation Common Stock",
+"filing_date": "2026-12-02",
+"owners": [
+{
+"name": "Diel Steven S.",
+"title": ""
+}
+],
+"trade_first": "2026-11-30",
+"trade_last": "2026-11-30",
+"n_tx": 3,
+"shares": 10000,
+"value": 330621.8,
+"avg_price": 33.0622,
+"owned_after": 46240,
+"pct_own_increase": 27.59,
+"plan_10b5_1": null,
+"market_cap": 884784113,
+"sector": "Farming/Seeds/Milling",
+"sector_broad": "Industrials",
+"url": "https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=UVV&type=4&dateb=&owner=include&count=40",
+"collected_at": "2026-12-04T00:07:09+00:00",
+"in_universe": true,
+"n_insiders_30d": 2,
+"insiders_30d": [
+"Diel Steven S.",
+"Wigner Preston Douglas"
+],
+"value_30d_all_insiders": 531483,
+"ctx": {
+"price": {
+"last_date": "2026-12-02",
+"last_close": 35.52,
+"ret_5d": 0.1014,
+"ret_20d": -0.1001,
+"ret_60d": -0.2074,
+"ret_250d": -0.2805,
+"vol_60d_ann": 0.314,
+"pct_from_52w_high": -0.3638,
+"avg_dollar_volume_20d": 20040155
+},
+"filings": {
+"eightk_120d": [
+"2026-11-04",
+"2026-11-04",
+"2026-10-13",
+"2026-09-18",
+"2026-08-05",
+"2026-08-04"
+],
+"dilution_365d": [
+{
+"date": "2026-11-24",
+"form": "S-3ASR"
+}
+],
+"periodic": [
+{
+"date": "2026-11-04",
+"form": "10-Q"
+},
+{
+"date": "2026-08-05",
+"form": "10-Q"
+}
+],
+"form144_90d": 0
+},
+"news": [
+{
+"date": "2026-11-24",
+"source": "SeekingAlpha",
+"headline": "Best Dividend Kings: November 2026",
+"summary": "The bull case for Dividend Kings: 26 appear undervalued and could deliver annualized returns above 10%; Gorman-Rupp leads at 19.6%."
+},
+{
+"date": "2026-11-23",
+"source": "Yahoo",
+"headline": "Universal Corporation Appoints John Ament as President of Universal Ingredients",
+"summary": "RICHMOND, Va., November 23, 2026--Universal Corporation (NYSE:UVV) (\"Universal\" or the \"Company\"), a global business-to-business agriproducts company, today announced the appointment of John Ament as President of Universal Ingredients, effective December 7, 2026."
+},
+{
+"date": "2026-11-19",
+"source": "SeekingAlpha",
+"headline": "Universal Corporation: This Dividend King's 9% Yield Is Flashing Warning Signs",
+"summary": "The bear case on Universal Corporation: its 9.1% dividend may be cut, with $80.3 million in fiscal 2026 free cash flow below $81.3 million in dividends."
+},
+{
+"date": "2026-11-13",
+"source": "Yahoo",
+"headline": "Small Caps Are Wobbling. These Dividend Stocks Are Solid Buys.",
+"summary": "Small caps are up double digits this year, but one popular income name just dropped 15% in a month. We tested five dividend favorites for cash flow, debt and payout history, and two well-known yields failed badly."
+},
+{
+"date": "2026-11-10",
+"source": "Yahoo",
+"headline": "4 Dividend Kings Paying the Highest Yields Today",
+"summary": "A Dividend King’s yield usually rises for an uncomfortable reason: the share price falls while the payout keeps growing. When a long run and a high yield show up together, the first job is to check whether earnings and cash flow still cover the dividend. Several former Kings broke their run after de"
+},
+{
+"date": "2026-11-09",
+"source": "Yahoo",
+"headline": "Universal: 3 Key Takeaways for Long-Term Investors",
+"summary": "Working capital may ease as smaller global crops loosen cash tied up in inventory, but whether that clears the debt load is still open."
+},
+{
+"date": "2026-11-09",
+"source": "Yahoo",
+"headline": "Universal Corp (UVV) Q2 2027 Earnings Call Transcript",
+"summary": "Delayed tobacco shipments and Ingredients cost pressure weighed on quarterly profit."
+},
+{
+"date": "2026-11-07",
+"source": "SeekingAlpha",
+"headline": "Universal Corporation 2027 Q2 - Results - Earnings Call Presentation",
+"summary": "2026-11-07. The following slide deck was published by Universal Corporation in conjunction with their 2027 Q2 earnings call."
+},
+{
+"date": "2026-11-07",
+"source": "SeekingAlpha",
+"headline": "Universal Corporation (UVV) Q2 2027 Earnings Call Transcript",
+"summary": "Universal Corporation (UVV) Q2 2027 Earnings Call November 5, 2026 10:00 AM ESTCompany ParticipantsWushuang Ma - VP & TreasurerPreston Wigner -..."
+},
+{
+"date": "2026-11-07",
+"source": "Yahoo",
+"headline": "Universal Q2 Earnings Call Highlights",
+"summary": "Universal (NYSE:UVV) reported lower revenue and profit for the second quarter of fiscal 2027 as tobacco shipments slowed and its Ingredients business faced higher costs and weak demand. Executives said customer commitments remain in line with the company’s full-year sales plan and that shipments and"
+},
+{
+"date": "2026-11-06",
+"source": "SeekingAlpha",
+"headline": "Stock Picks From Seeking Alpha's October 2026 New Analysts",
+"summary": ""
+},
+{
+"date": "2026-11-06",
+"source": "Yahoo",
+"headline": "Universal (UVV) Stock May Be Undervalued On New Buyback Plan",
+"summary": "Universal has seen its share price fall this year, and the drop is prompting a simple question for investors who follow the stock closely. Does the current market value still line up with what the company is generating in sales? The share price is down 22.0% year to date. This puts fresh focus on wh"
+},
+{
+"date": "2026-11-05",
+"source": "Yahoo",
+"headline": "5 Dividend Stocks Paying Up to 8.3% That Wall Street May Be Overlooking",
+"summary": "One stock on this list yields more than double its peers, yet its earnings barely cover a fraction of the payout. Five overlooked dividend payers, each with a long record without a cut, reveal which checks look safest and which hinge on a turnaround."
+},
+{
+"date": "2026-11-05",
+"source": "Yahoo",
+"headline": "Universal Corporation Q2 2027 Earnings Call Summary",
+"summary": "Moby summary of Universal Corporation's Q2 2027 earnings call"
+},
+{
+"date": "2026-11-05",
+"source": "Benzinga",
+"headline": "Universal Q2 2027 Earnings Call Transcript",
+"summary": "Universal (NYSE:UVV) reported second-quarter financial results on Thursday. The transcript from the company’s second-quarter earnings call has been provided below.This transcript is brought to you by Benzinga APIs. For"
+}
+],
+"metrics": {
+"marketCapitalization": 811.9983,
+"52WeekHigh": 59.38,
+"52WeekLow": 31.33,
+"beta": 0.6314293,
+"currentRatioQuarterly": 2.5439,
+"totalDebt/totalEquityQuarterly": 0.861,
+"netProfitMarginTTM": -0.09,
+"revenueGrowthTTMYoy": -8.88,
+"netIncomeEmployeeTTM": -0.0001,
+"cashPerSharePerShareQuarterly": 1.8869,
+"bookValuePerShareQuarterly": 55.7561,
+"pbQuarterly": 0.7489,
+"psTTM": 0.2983,
+"epsTTM": -0.10840000000000005
+},
+"insider_history": {
+"company_past_buys": 0
+},
+"earnings": {
+"last_report": "2026-11-04",
+"days_since_last_report": 28,
+"next_report": "2027-02-08",
+"days_to_next_report": 68
+},
+"market": {
+"iwm_ret_20d": -0.0101,
+"iwm_ret_60d": -0.0576
+},
+"buyback": {
+"found": true,
+"announced": "2026-11-06",
+"headline": "Universal (UVV) Stock May Be Undervalued On New Buyback Plan",
+"amount": 100000000.0,
+"pct_mcap": 0.113,
+"mentions": 3
+}
+},
+"baseline": 100.0,
+"ai": {
+"score": 62,
+"type_achat": "opportuniste",
+"risque_dilution": "faible",
+"these": "Two insiders, including Preston Wigner, who spoke on the earnings call and is likely the CEO, made open-market buys within weeks of a weak Q2 report. These are the first insider buys in at least four years. Diel added about 28% to his holding at roughly $33, near the 52-week low. The company also announced a $100M buyback (about 11% of market cap) on Nov 6, so the stock gets a double value signal at 0.75x book. Two things temper the edge: the stock already bounced about 10% in five days, so entry sits about 7% above the insider price, and there is real dividend-cut and leverage risk.",
+"signaux_positifs": [
+"Cluster of 2 insiders buying about $531K in 30 days, including the likely CEO",
+"First open-market insider buys in 4+ years",
+"Diel's position up 27.6%, a meaningful size",
+"Fresh $100M buyback, about 11% of market cap",
+"Stock down 36% from 52w high and about 20% over 60d vs IWM -6%; trades at 0.75x book",
+"Purchase made in the open window after earnings, with no report due within the 21-day horizon"
+],
+"signaux_negatifs": [
+"Stock already up 10% in last 5 days; entry about 7% above insider cost",
+"FCF below dividend payments; risk of a dividend cut flagged in bear articles",
+"Negative TTM EPS, revenue down 9%, debt/equity 0.86, low cash per share",
+"S-3ASR shelf filed Nov 24 (likely a routine WKSI renewal, but a possible issuance vehicle)",
+"Q2 weakness had fundamental causes: delayed tobacco shipments and Ingredients cost pressure"
+],
+"catalyseur": "Execution of the $100M buyback; next earnings 2027-02-08 fall outside the 21-day window; a possible dividend decision is a risk",
+"model": "claude-opus-5-5",
+"prompt_version": "v1.3.1-2026-12-02",
+"tokens": {
+"in": 13575,
+"out": 3217
+},
+"readings": [
+62,
+62,
+63
+],
+"score_raw": 62
+},
+"scored_at": "2026-12-04T00:08:22+00:00",
+"outcome": {}
 }
 ]
