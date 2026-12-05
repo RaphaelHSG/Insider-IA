@@ -10,9 +10,9 @@
 <meta name="mobile-web-app-capable" content="yes">
 <meta name="apple-mobile-web-app-status-bar-style" content="black-translucent">
 <meta name="apple-mobile-web-app-title" content="Meridian">
-<link rel="apple-touch-icon" href="apple-touch-icon.png?v=67">
-<link rel="icon" type="image/png" href="icon-192.png?v=67">
-<link rel="manifest" href="manifest.json?v=67">
+<link rel="apple-touch-icon" href="apple-touch-icon.png?v=68">
+<link rel="icon" type="image/png" href="icon-192.png?v=68">
+<link rel="manifest" href="manifest.json?v=68">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Geist:wght@400;500;600&family=Geist+Mono:wght@400;500&display=swap">
@@ -1141,6 +1141,19 @@ button.gln:hover em{border-color:var(--tx2);color:var(--tx2)}
 .radar .rn.s text,.radar .rn.ic .ck{font-family:var(--mono)!important;font-size:11px!important;font-weight:400!important;letter-spacing:0!important}
 .radar .rn.ic .ck .tk,.radar .rn.s .tk{font-weight:400!important;fill:#FF5A4F}
 .radar .rn.ic .ck .sv,.radar .rn.s .sv{font-weight:400!important;fill:#FF8A80}
+/* v68: alert marker = a normal marker in red; label = the normal pill with a red mark */
+.dot.s .b,.dot.s.sel .b{fill:#6E2520!important;fill-opacity:1!important;stroke:#FF5A4F!important;stroke-width:1.8!important;filter:none!important}
+.dot.s.sel .b{stroke-width:2.5!important;fill:#86302A!important}
+.dot.s .pill rect,.dot.s.sel .pill rect{fill:rgba(18,24,25,.92)!important;stroke:rgba(255,90,79,.55)!important;stroke-width:1!important}
+.dot.s .pill .tk{fill:var(--tx)!important}
+.dot.s .pill .sv,.dot.s.sel .pill .sv{fill:#FF5A4F!important}
+.dot.s .pill .rm{fill:#FF5A4F}
+.dot .pls{border-width:1px!important;border-color:rgba(255,90,79,.7)!important}
+.radar .rn.ic .o,.radar .rn.ic:hover .o,.rn.s .o,.rn.s:hover .o{fill:#6E2520!important;fill-opacity:1!important;stroke:#FF5A4F!important;stroke-width:1.8!important}
+.radar .rn.ic .ck .tk,.radar .rn.s .tk{fill:var(--tx)!important}
+.radar .rn.ic .ck .sv,.radar .rn.s .sv{fill:#FF5A4F!important}
+.radar .rn.ic .ll{stroke:rgba(255,90,79,.45)!important}
+.radar .rn.ic .pr{stroke-width:1!important;stroke:rgba(255,90,79,.7)!important}
 </style>
 </head>
 <body>
@@ -1161,6 +1174,6 @@ button.gln:hover em{border-color:var(--tx2);color:var(--tx2)}
   <main id="view"></main>
   </div>
 </div>
-<script src="app.js?v=67"></script>
+<script src="app.js?v=68"></script>
 </body>
 </html>
