@@ -600,40 +600,40 @@ function radar(rows) {
     a0 += span + gap;
   });
   const pass = nodes.filter((n) => n.r.best.ai.score >= 65).sort((a, b) => b.r.best.ai.score - a.r.best.ai.score || (a.r.c.ticker < b.r.c.ticker ? -1 : 1));
-  // alerts: fixed spots on the left side of the core, stacked and centred vertically; the label sits just outside, level with its dot
-  const shown = pass.slice(0, 3), CW = 7.2, alX = cx - R0 * 0.7, alL = cx - R0 - 8;
-  shown.forEach((n, k) => { n.s = 5; n.x = alX; n.y = cy + (k - (shown.length - 1) / 2) * 22; n.inCore = true; });
-  pass.slice(3).forEach((n) => { n.s = 0; n.x = alX; n.y = cy; n.inCore = true; n.hidden = true; });
-  const alBox = shown.map((n) => { const w = (n.r.c.ticker.length + 3) * CW; return [alL - w - 2, n.y - 9, alL + 2, n.y + 9]; });
-  // a dot that falls under an alert label slides along its own ring (same score), away from the label
-  nodes.forEach((n) => { if (n.inCore) return; const d = Math.hypot(n.x - cx, n.y - cy), dir = Math.sin(n.a) >= 0 ? 1 : -1;
-    for (let k = 0; k < 40 && alBox.some((b) => n.x + n.s + 3 > b[0] && n.x - n.s - 3 < b[2] && n.y + n.s + 3 > b[1] && n.y - n.s - 3 < b[3]); k++) {
-      n.a += dir * 0.02; n.x = cx + Math.cos(n.a) * d; n.y = cy + Math.sin(n.a) * d; } });
-  const more = pass.length > 3 ? `<text class="cmore" x="${f1(alL)}" y="${f1(cy + 2 * 22 + 4)}" text-anchor="end">+${pass.length - 3} more</text>` : "";
+  const top = new Set(rows.slice(0, 10).map((r) => r.c.ticker));
+  // alerts sit on the threshold ring itself, at their sector's angle, kept well apart from one another
+  pass.forEach((n) => { n.s = 6; });
+  const pa = pass.slice().sort((a, b) => a.a - b.a), MIN = Math.min(1.5, (2 * Math.PI / Math.max(2, pass.length)) * 0.62);
+  for (let it = 0; it < 30; it++) for (let k = 0; k < pa.length; k++) { const p_ = pa[k], q = pa[(k + 1) % pa.length]; if (pa.length < 2) break;
+    let d = q.a - p_.a; if (k === pa.length - 1) d += 2 * Math.PI; if (d < MIN) { const m = (MIN - d) / 2; p_.a -= m; q.a += m; } }
+  pass.forEach((n) => { n.x = cx + Math.cos(n.a) * R0; n.y = cy + Math.sin(n.a) * R0; });
+  // a dot that falls on an alert slides along its own ring (same score)
+  nodes.forEach((n) => { if (n.r.best.ai.score >= 65) return; const d = Math.hypot(n.x - cx, n.y - cy), dir = Math.sin(n.a) >= 0 ? 1 : -1;
+    for (let k = 0; k < 40 && pass.some((q) => Math.hypot(q.x - n.x, q.y - n.y) < q.s + n.s + 6); k++) { n.a += dir * 0.02; n.x = cx + Math.cos(n.a) * d; n.y = cy + Math.sin(n.a) * d; } });
+  const more = "";
+  pass.forEach((n) => top.add(n.r.c.ticker));
   const N = {}; nodes.forEach((n) => (N[n.r.c.ticker] = n));
   // companies sharing an insider are linked through the core, like a routing diagram
   const links = [];
   Object.values(S.ins).forEach((ts) => { const p = ts.filter((t) => N[t]); for (let i = 0; i < p.length; i++) for (let j = i + 1; j < p.length; j++) links.push([N[p[i]], N[p[j]]]); });
-  const top = new Set(rows.slice(0, 10).map((r) => r.c.ticker));
   const arcP = (r, a, b) => `M${f1(cx + Math.cos(a) * r)} ${f1(cy + Math.sin(a) * r)}A${r} ${r} 0 ${b - a > Math.PI ? 1 : 0} 1 ${f1(cx + Math.cos(b) * r)} ${f1(cy + Math.sin(b) * r)}`;
   const rings = [60, 55, 50, 45].map((s) => `<circle class="rg${s === 55 ? " k" : ""}" cx="${cx}" cy="${cy}" r="${f1(rad(s))}"/><text class="rl" x="${cx}" y="${f1(cy - rad(s) + 3.5)}" text-anchor="middle">${s}</text>`).join("");
   const sects = arcs.map((s) => { const m = (s.a + s.b) / 2, lx = cx + Math.cos(m) * (R1 + 18), ly = cy + Math.sin(m) * (R1 + 18), c = Math.cos(m);
     return `<path class="sa" d="${arcP(R1 + 6, s.a + 0.01, s.b - 0.01)}"/>${s.b - s.a > 0.3 ? `<text class="sl" x="${f1(lx)}" y="${f1(ly + 4)}" text-anchor="${c > 0.3 ? "start" : c < -0.3 ? "end" : "middle"}">${esc(s.name)}</text>` : ""}`; }).join("");
-  const spokes = nodes.filter((n) => !n.inCore).map((n) => `<line class="sp${top.has(n.r.c.ticker) ? " t" : ""}" data-t="${esc(n.r.c.ticker)}" x1="${f1(cx + Math.cos(n.a) * R0)}" y1="${f1(cy + Math.sin(n.a) * R0)}" x2="${f1(n.x)}" y2="${f1(n.y)}"/>`).join("");
+  const spokes = nodes.filter((n) => n.r.best.ai.score < 65).map((n) => `<line class="sp${top.has(n.r.c.ticker) ? " t" : ""}" data-t="${esc(n.r.c.ticker)}" x1="${f1(cx + Math.cos(n.a) * R0)}" y1="${f1(cy + Math.sin(n.a) * R0)}" x2="${f1(n.x)}" y2="${f1(n.y)}"/>`).join("");
   const lk = links.map(([p, q]) => `<path class="lk" d="M${f1(p.x)} ${f1(p.y)}Q${f1((p.x + q.x) / 2 * 0.5 + cx * 0.5)} ${f1((p.y + q.y) / 2 * 0.5 + cy * 0.5)} ${f1(q.x)} ${f1(q.y)}"/>`).join("");
   const obst = [[cx - 26, cy - 16, cx + 26, cy + 8], [cx - 40, cy + 13, cx + 40, cy + 28]];
   [60, 55, 50, 45].forEach((v) => obst.push([cx - 10, cy - rad(v) - 6, cx + 10, cy - rad(v) + 6]));
   arcs.forEach((a) => { if (a.b - a.a <= 0.3) return; const m = (a.a + a.b) / 2, lx = cx + Math.cos(m) * (R1 + 18), ly = cy + Math.sin(m) * (R1 + 18), c = Math.cos(m), w = a.name.length * 6.4;
     const x0 = c > 0.3 ? lx : c < -0.3 ? lx - w : lx - w / 2; obst.push([x0 - 2, ly - 8, x0 + w + 2, ly + 7]); });
-  obst.push(...alBox);
-  const lbl = radarLabels(nodes.filter((n) => top.has(n.r.c.ticker) && !n.inCore), nodes.filter((n) => !n.inCore), cx, cy, R0, obst);
+  const lbl = radarLabels(nodes.filter((n) => top.has(n.r.c.ticker)), nodes, cx, cy, R0, obst);
   const nd = nodes.sort((a, b) => top.has(a.r.c.ticker) - top.has(b.r.c.ticker)).map((n, i) => {
     const v = n.r.best.ai.score, t = v >= 65 ? "s" : v >= 55 ? "c" : "w", lab = top.has(n.r.c.ticker) && !n.inCore, right = Math.cos(n.a) >= -0.15;
     if (n.hidden) return "";
     if (n.inCore) { const lx = alL - n.x, w = (n.r.c.ticker.length + 3) * CW;
       return `<g class="rn s ic" data-co="${esc(n.r.c.ticker)}" transform="translate(${f1(n.x)} ${f1(n.y)})"><rect class="h" x="${f1(lx - w - 4)}" y="-11" width="${f1(w - lx + 14)}" height="22" rx="6"/><line class="ll" x1="-7" y1="0" x2="${f1(lx + 4)}" y2="0"/><circle class="pr" r="5"/><circle class="pr p2" r="5"/><circle class="o" r="5"/><text class="ck" x="${f1(lx)}" y="4" text-anchor="end"><tspan class="tk">${esc(n.r.c.ticker)}</tspan> <tspan class="sv">${v}</tspan></text></g>`; }
-    return `<g class="rn ${t}${lab ? " top" : ""}" data-co="${esc(n.r.c.ticker)}" transform="translate(${f1(n.x)} ${f1(n.y)})" style="--d:${(i * 18) % 900}ms">
-      <circle class="h" r="${f1(n.s + 9)}"/>${t === "s" ? `<circle class="ha" r="${f1(n.s + 4.5)}"/>` : ""}<circle class="o" r="${f1(n.s)}"/>${t === "s" ? `<circle class="co" r="${f1(Math.max(2.4, n.s * 0.42))}"/>` : ""}${lab && lbl.get(n).ld ? `<line class="ll" x1="${f1(lbl.get(n).ld[0])}" y1="${f1(lbl.get(n).ld[1])}" x2="${f1(lbl.get(n).ld[2])}" y2="${f1(lbl.get(n).ld[3])}"/>` : ""}${lab && lbl.get(n).al ? `<rect class="lp" x="${f1(lbl.get(n).box[0])}" y="${f1(lbl.get(n).box[1])}" width="${f1(lbl.get(n).box[2])}" height="${f1(lbl.get(n).box[3])}" rx="6"/>` : ""}${lab ? `<text x="${f1(lbl.get(n).al ? lbl.get(n).box[0] + lbl.get(n).box[2] / 2 : lbl.get(n).x)}" y="${f1(lbl.get(n).al ? lbl.get(n).box[1] + lbl.get(n).box[3] / 2 : lbl.get(n).y)}" text-anchor="${lbl.get(n).al ? "middle" : lbl.get(n).anchor}"${lbl.get(n).al ? ' dominant-baseline="central"' : ""}><tspan class="tk">${esc(n.r.c.ticker)}</tspan> <tspan class="sv">${v}</tspan></text>` : ""}</g>`;
+    return `<g class="rn ${t}${t === "s" ? " ic" : ""}${lab ? " top" : ""}" data-co="${esc(n.r.c.ticker)}" transform="translate(${f1(n.x)} ${f1(n.y)})" style="--d:${(i * 18) % 900}ms">
+      <circle class="h" r="${f1(n.s + 9)}"/>${t === "s" ? `<circle class="pr" r="${f1(n.s)}"/><circle class="pr p2" r="${f1(n.s)}"/>` : ""}${t === "s" ? `<circle class="ha" r="${f1(n.s + 4.5)}"/>` : ""}<circle class="o" r="${f1(n.s)}"/>${t === "s" ? `<circle class="co" r="${f1(Math.max(2.4, n.s * 0.42))}"/>` : ""}${lab && lbl.get(n).ld ? `<line class="ll" x1="${f1(lbl.get(n).ld[0])}" y1="${f1(lbl.get(n).ld[1])}" x2="${f1(lbl.get(n).ld[2])}" y2="${f1(lbl.get(n).ld[3])}"/>` : ""}${lab && lbl.get(n).al ? `<rect class="lp" x="${f1(lbl.get(n).box[0])}" y="${f1(lbl.get(n).box[1])}" width="${f1(lbl.get(n).box[2])}" height="${f1(lbl.get(n).box[3])}" rx="6"/>` : ""}${lab ? `<text x="${f1(lbl.get(n).al ? lbl.get(n).box[0] + lbl.get(n).box[2] / 2 : lbl.get(n).x)}" y="${f1(lbl.get(n).al ? lbl.get(n).box[1] + lbl.get(n).box[3] / 2 : lbl.get(n).y)}" text-anchor="${lbl.get(n).al ? "middle" : lbl.get(n).anchor}"${lbl.get(n).al ? ' dominant-baseline="central"' : ""}><tspan class="tk">${esc(n.r.c.ticker)}</tspan> <tspan class="sv">${v}</tspan></text>` : ""}</g>`;
   }).join("");
   return `<svg class="radar" viewBox="-40 -10 ${W + 80} ${H + 20}" role="img" aria-label="Signals radar">
     <defs><radialGradient id="core"><stop offset="0" stop-color="${EM}" stop-opacity=".32"/><stop offset="1" stop-color="${EM}" stop-opacity="0"/></radialGradient></defs>
@@ -649,7 +649,7 @@ function radarLabels(ns, all, cx, cy, R0, obst = []) {
   const ov = (a, b) => a[0] < b[2] && a[2] > b[0] && a[1] < b[3] && a[3] > b[1];
   const inCore = (b) => { const px = Math.max(b[0], Math.min(cx, b[2])), py = Math.max(b[1], Math.min(cy, b[3])); return Math.hypot(px - cx, py - cy) < R0 + 4; };
   ns.sort((a, b) => b.r.best.ai.score - a.r.best.ai.score).forEach((n) => {
-    const al = n.r.best.ai.score >= 65, w = (n.r.c.ticker.length + 3) * 6.9 + 2 + (al ? 14 : 0), h = al ? 22 : 14;
+    const al = false, w = (n.r.c.ticker.length + 3) * 6.9 + 2 + (al ? 14 : 0), h = al ? 22 : 14;
     // an alert sits inside the core: its label starts right at the core's edge, on the dot's side
     const base = al ? Math.max(n.s + 5, R0 + 5 - Math.hypot(n.x - cx, n.y - cy)) : n.s + 5;
     const dots = all.filter((m) => m !== n).map((m) => [m.x - m.s - 2, m.y - m.s - 2, m.x + m.s + 2, m.y + m.s + 2]);
