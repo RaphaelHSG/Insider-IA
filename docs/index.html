@@ -10,9 +10,9 @@
 <meta name="mobile-web-app-capable" content="yes">
 <meta name="apple-mobile-web-app-status-bar-style" content="black-translucent">
 <meta name="apple-mobile-web-app-title" content="Meridian">
-<link rel="apple-touch-icon" href="apple-touch-icon.png?v=71">
-<link rel="icon" type="image/png" href="icon-192.png?v=71">
-<link rel="manifest" href="manifest.json?v=71">
+<link rel="apple-touch-icon" href="apple-touch-icon.png?v=72">
+<link rel="icon" type="image/png" href="icon-192.png?v=72">
+<link rel="manifest" href="manifest.json?v=72">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Geist:wght@400;500;600&family=Geist+Mono:wght@400;500&display=swap">
@@ -1171,6 +1171,18 @@ button.gln:hover em{border-color:var(--tx2);color:var(--tx2)}
 .radar .rn.tagd .pr.p2{animation-delay:.35s}
 .radar .rn.tagd:hover .tgp{fill:rgba(70,18,15,.98)}
 @media (prefers-reduced-motion:reduce){.radar .rn.tagd .pr{display:none}}
+/* v72: alert stem from the dot to the rim, name at its end */
+.radar .rn.stm .st{stroke:#FF5A4F;stroke-width:1.4;stroke-linecap:round}
+.radar .rn.stm .se{fill:#FF5A4F}
+.radar .rn.stm text{font-family:var(--mono);font-size:12.5px;stroke:var(--bg);stroke-width:4px;paint-order:stroke;stroke-linejoin:round}
+.radar .rn.stm .tk{fill:#FF5A4F!important;font-weight:600!important}
+.radar .rn.stm .sv{fill:#FF8A80!important;font-weight:400!important}
+.radar .rn.stm .o{stroke-width:2!important}
+.radar .rn.stm .h{fill:transparent}
+.radar .rn.stm .pr{fill:none;stroke:#FF5A4F;stroke-width:1;transform-box:fill-box;transform-origin:center;opacity:0;animation:beat2 2s cubic-bezier(.2,.6,.3,1) infinite}
+.radar .rn.stm .pr.p2{animation-delay:.35s}
+.radar .rn.stm:hover .st{stroke-width:2}
+@media (prefers-reduced-motion:reduce){.radar .rn.stm .pr{display:none}}
 </style>
 </head>
 <body>
@@ -1191,6 +1203,6 @@ button.gln:hover em{border-color:var(--tx2);color:var(--tx2)}
   <main id="view"></main>
   </div>
 </div>
-<script src="app.js?v=71"></script>
+<script src="app.js?v=72"></script>
 </body>
 </html>
