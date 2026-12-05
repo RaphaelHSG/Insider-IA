@@ -7372,6 +7372,250 @@
 "outcome": {}
 },
 {
+"accession": "73d7b43154e75ecb",
+"ticker": "ABTC",
+"issuer": "American Bitcoin Corp. Class A Common Stock",
+"filing_date": "2026-12-03",
+"owners": [
+{
+"name": "Mateen Justin",
+"title": ""
+}
+],
+"trade_first": "2026-12-02",
+"trade_last": "2026-12-02",
+"n_tx": 1,
+"shares": 675000,
+"value": 4038592.5,
+"avg_price": 5.9831,
+"owned_after": 1167297,
+"pct_own_increase": 137.11,
+"plan_10b5_1": null,
+"market_cap": 365203865,
+"sector": "Finance: Consumer Services",
+"sector_broad": "Finance",
+"url": "https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=ABTC&type=4&dateb=&owner=include&count=40",
+"collected_at": "2026-12-05T00:47:30+00:00",
+"in_universe": true,
+"n_insiders_30d": 2,
+"insiders_30d": [
+"Busch Richard",
+"Mateen Justin"
+],
+"value_30d_all_insiders": 4307674,
+"ctx": {
+"price": {
+"last_date": "2026-12-03",
+"last_close": 5.01,
+"ret_5d": 0.3541,
+"ret_20d": -0.1971,
+"ret_60d": -0.3838,
+"ret_250d": -0.862,
+"vol_60d_ann": 1.309,
+"pct_from_52w_high": -0.862,
+"avg_dollar_volume_20d": 8743256
+},
+"filings": {
+"eightk_120d": [
+"2026-12-01",
+"2026-11-23",
+"2026-11-04"
+],
+"dilution_365d": [
+{
+"date": "2026-02-06",
+"form": "S-8"
+}
+],
+"periodic": [
+{
+"date": "2026-11-04",
+"form": "10-Q"
+},
+{
+"date": "2026-08-03",
+"form": "10-Q"
+}
+],
+"form144_90d": 0
+},
+"news": [
+{
+"date": "2026-12-02",
+"source": "Benzinga",
+"headline": "Amgen To Rally Around 18%? Here Are 10 Top Analyst Forecasts For Wednesday",
+"summary": "Analysts raised targets for ASAN, OKTA, GTLB, VSTS and AMGN; cut MDB, ABTC and CRDO. VSTS and AMGN were upgraded."
+},
+{
+"date": "2026-12-02",
+"source": "Benzinga",
+"headline": "HC Wainwright & Co. Maintains Buy on American Bitcoin, Lowers Price Target to $15",
+"summary": "HC Wainwright &amp; Co.  analyst Mike Colonnese   maintains American Bitcoin (NASDAQ:ABTC) with a Buy and lowers the price target from $22 to $15."
+},
+{
+"date": "2026-12-01",
+"source": "Yahoo",
+"headline": "Hut 8 Sparks Rally, Swaps American Bitcoin For $7.2 Bil AI Lease",
+"summary": "Bitcoin miners rally as Hut 8 announces $7.2 billion AI lease. Strikes deal with American Bitcoin to remove mining rigs."
+},
+{
+"date": "2026-12-01",
+"source": "Yahoo",
+"headline": "Sector Update: Financial Stocks Mixed Tuesday",
+"summary": "Financial stocks were mixed Tuesday with the NYSE Financial Index edging up 0.1% and the State Stree"
+},
+{
+"date": "2026-12-01",
+"source": "Yahoo",
+"headline": "Bitcoin Miners Are Chasing AI Money. They Are Also Keeping Their Mining Gear.",
+"summary": "American Bitcoin just got paid to leave Hut 8's sites but kept its miners. What is it keeping them for?"
+},
+{
+"date": "2026-12-01",
+"source": "Yahoo",
+"headline": "American Bitcoin Shares Jump on Deal Worth Up to $460 Million With Hut 8",
+"summary": "American Bitcoin (ABTC) shares jumped 42% in Tuesday trading after the company signed an agreement w"
+},
+{
+"date": "2026-12-01",
+"source": "Yahoo",
+"headline": "Trump family-linked stock jumps 40% on new deal",
+"summary": "The AI boom is making high-power industrial sites increasingly valuable."
+},
+{
+"date": "2026-12-01",
+"source": "Yahoo",
+"headline": "Trump Family’s American Bitcoin Could Get $460M in AI Data Center Deal",
+"summary": "Trump-linked American Bitcoin could get $460M from Hut 8 to leave four sites. Only $25M is guaranteed. Here is the catch."
+},
+{
+"date": "2026-12-01",
+"source": "Yahoo",
+"headline": "To clear debt, Trump Media borrows $450M against Bitcoin",
+"summary": "Truth Social’s parent used a Bitcoin-backed loan and cash to retire all $883.5 million of its outstanding notes."
+},
+{
+"date": "2026-12-01",
+"source": "ChartMill",
+"headline": "Top Small-Cap Stock Gainers and Losers in Today's US Session",
+"summary": "Today's US session top percentage movers include OMH up 107.0% and PSIG down 41.83%, with sharp gains and losses across small-cap stocks."
+},
+{
+"date": "2026-12-01",
+"source": "ChartMill",
+"headline": "Gap Movers: Gap-Up and Gap-Down Stocks in Today's Session",
+"summary": "Today's gap-focused market movers list highlights stocks with sharp opening gaps, including GLAS and TPST on the upside and PSIG and BGL on the downside."
+},
+{
+"date": "2026-12-01",
+"source": "Benzinga",
+"headline": "Hut 8 Stock Soars After $7.2 Billion AI Lease Announcement",
+"summary": "Hut 8 Corp. shares are surging Tuesday after the company said it signed a $7.2 billion, 18-year lease with a developer of frontier AI models."
+},
+{
+"date": "2026-12-01",
+"source": "Yahoo",
+"headline": "Hut 8 To Takeover American Bitcoin’s Crypto Mining Sites",
+"summary": "Hut 8 (NASDAQ: $HUT) has reached a deal worth $460.7 million U.S. to takeover American Bitcoin’s (NASDAQ: $AB..."
+},
+{
+"date": "2026-12-01",
+"source": "Yahoo",
+"headline": "HUT Stock Jumps On $7.2B AI Deal, Trump Brothers-Backed ABTC Also Rallies On $460M Payout",
+"summary": "Hut 8’s $7.2 billion lease for a 200-megawatt AI data center will mark the first project that it will build itself, with completion targeted for the second quarter of 2027."
+},
+{
+"date": "2026-12-01",
+"source": "Benzinga",
+"headline": "American Bitcoin Stock Rallies as Hut 8 Deal Could Unlock $460 Million",
+"summary": "American Bitcoin shares rally after announcing a Hut 8 deal that could unlock up to $460.7 million while retaining ownership of its mining fleet."
+}
+],
+"metrics": {
+"marketCapitalization": 344.81363,
+"52WeekHigh": 41.1,
+"52WeekLow": 3.3,
+"beta": 4.385276,
+"currentRatioQuarterly": 0.7007,
+"totalDebt/totalEquityQuarterly": 0,
+"netProfitMarginTTM": -26.74,
+"revenueGrowthTTMYoy": 281.42,
+"netIncomeEmployeeTTM": -36.205,
+"cashPerSharePerShareQuarterly": 2.8466,
+"bookValuePerShareQuarterly": 10.9645,
+"pbQuarterly": 0.7734,
+"psTTM": 1.2733,
+"epsTTM": -1.2275999999999998
+},
+"insider_history": {
+"company_past_buys": 6,
+"company": {
+"n": 7,
+"n_measured": 7,
+"avg_excess_63d": -0.3479,
+"share_beating_iwm": 0.0,
+"last": "2026-08-07"
+},
+"this_insider": {
+"n": 2,
+"n_measured": 2,
+"avg_excess_63d": -0.2644,
+"share_beating_iwm": 0.0,
+"last": "2026-08-07"
+}
+},
+"earnings": {
+"next_report": "2027-02-24",
+"days_to_next_report": 83
+},
+"market": {
+"iwm_ret_20d": -0.0257,
+"iwm_ret_60d": -0.0454
+},
+"buyback": {
+"found": false,
+"searched_days": 365
+}
+},
+"baseline": 100.0,
+"ai": {
+"score": 51,
+"type_achat": "opportuniste",
+"risque_dilution": "moyen",
+"these": "Justin Mateen, likely a director, bought $4.0M of stock, more than doubling his stake, a day after the Hut 8 site deal sent shares up about 42%. The stock has since closed at $5.01, below his $5.98 cost, so entry is cheaper than the insider's. Offsetting this, every earlier insider buy here, including two by Mateen himself, lagged IWM badly (average -35% over 63 days). The stock also carries extreme volatility tied to bitcoin and only $25M of the $460M Hut 8 payout is guaranteed.",
+"signaux_positifs": [
+"Large $4.0M purchase, +137% increase in holding",
+"Second insider buying within 30 days (Busch Richard)",
+"Trades at ~0.77x book after an 86% drawdown from the 52-week high",
+"Entry price likely below the insider's $5.98 average",
+"Hut 8 deal provides some non-dilutive cash and retained mining fleet",
+"No S-1/S-3 seen; only an S-8 in the past year"
+],
+"signaux_negatifs": [
+"All 7 past insider buys underperformed IWM (0% hit rate, avg -35%)",
+"This insider's 2 prior buys also lost (avg -26%)",
+"Bought into a 42% one-day spike that has already faded",
+"Analyst price-target cut the same day (HC Wainwright $22 to $15)",
+"Beta ~4.4 and 131% annualized volatility; highly bitcoin-dependent",
+"Current ratio 0.7, loss-making; miners often raise equity via ATMs",
+"Most of the $460M deal value is contingent, only $25M guaranteed"
+],
+"catalyseur": "Execution/milestones of the Hut 8 site-exit deal and bitcoin price moves; next earnings 2027-02-24, outside the 21-day horizon",
+"model": "claude-opus-5-5",
+"prompt_version": "v1.3.1-2026-12-02",
+"tokens": {
+"in": 4450,
+"out": 927
+},
+"readings": [
+51
+],
+"score_raw": 51
+},
+"scored_at": "2026-12-05T00:48:17+00:00",
+"outcome": {}
+},
+{
 "accession": "7a3249b234509e37",
 "ticker": "GPRE",
 "issuer": "Green Plains Inc. Common Stock",
@@ -8224,6 +8468,252 @@
 "score_raw": 62
 },
 "scored_at": "2026-12-05T00:21:39+00:00",
+"outcome": {}
+},
+{
+"accession": "8ee5104d28c60e51",
+"ticker": "ABTC",
+"issuer": "American Bitcoin Corp. Class A Common Stock",
+"filing_date": "2026-12-03",
+"owners": [
+{
+"name": "Busch Richard",
+"title": ""
+}
+],
+"trade_first": "2026-12-02",
+"trade_last": "2026-12-02",
+"n_tx": 1,
+"shares": 45000,
+"value": 269082.0,
+"avg_price": 5.9796,
+"owned_after": 168264,
+"pct_own_increase": 36.51,
+"plan_10b5_1": null,
+"market_cap": 365203865,
+"sector": "Finance: Consumer Services",
+"sector_broad": "Finance",
+"url": "https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=ABTC&type=4&dateb=&owner=include&count=40",
+"collected_at": "2026-12-05T00:47:30+00:00",
+"in_universe": true,
+"n_insiders_30d": 2,
+"insiders_30d": [
+"Busch Richard",
+"Mateen Justin"
+],
+"value_30d_all_insiders": 4307674,
+"ctx": {
+"price": {
+"last_date": "2026-12-03",
+"last_close": 5.01,
+"ret_5d": 0.3541,
+"ret_20d": -0.1971,
+"ret_60d": -0.3838,
+"ret_250d": -0.862,
+"vol_60d_ann": 1.309,
+"pct_from_52w_high": -0.862,
+"avg_dollar_volume_20d": 8743256
+},
+"filings": {
+"eightk_120d": [
+"2026-12-01",
+"2026-11-23",
+"2026-11-04"
+],
+"dilution_365d": [
+{
+"date": "2026-02-06",
+"form": "S-8"
+}
+],
+"periodic": [
+{
+"date": "2026-11-04",
+"form": "10-Q"
+},
+{
+"date": "2026-08-03",
+"form": "10-Q"
+}
+],
+"form144_90d": 0
+},
+"news": [
+{
+"date": "2026-12-02",
+"source": "Benzinga",
+"headline": "Amgen To Rally Around 18%? Here Are 10 Top Analyst Forecasts For Wednesday",
+"summary": "Analysts raised targets for ASAN, OKTA, GTLB, VSTS and AMGN; cut MDB, ABTC and CRDO. VSTS and AMGN were upgraded."
+},
+{
+"date": "2026-12-02",
+"source": "Benzinga",
+"headline": "HC Wainwright & Co. Maintains Buy on American Bitcoin, Lowers Price Target to $15",
+"summary": "HC Wainwright &amp; Co.  analyst Mike Colonnese   maintains American Bitcoin (NASDAQ:ABTC) with a Buy and lowers the price target from $22 to $15."
+},
+{
+"date": "2026-12-01",
+"source": "Yahoo",
+"headline": "Hut 8 Sparks Rally, Swaps American Bitcoin For $7.2 Bil AI Lease",
+"summary": "Bitcoin miners rally as Hut 8 announces $7.2 billion AI lease. Strikes deal with American Bitcoin to remove mining rigs."
+},
+{
+"date": "2026-12-01",
+"source": "Yahoo",
+"headline": "Sector Update: Financial Stocks Mixed Tuesday",
+"summary": "Financial stocks were mixed Tuesday with the NYSE Financial Index edging up 0.1% and the State Stree"
+},
+{
+"date": "2026-12-01",
+"source": "Yahoo",
+"headline": "Bitcoin Miners Are Chasing AI Money. They Are Also Keeping Their Mining Gear.",
+"summary": "American Bitcoin just got paid to leave Hut 8's sites but kept its miners. What is it keeping them for?"
+},
+{
+"date": "2026-12-01",
+"source": "Yahoo",
+"headline": "American Bitcoin Shares Jump on Deal Worth Up to $460 Million With Hut 8",
+"summary": "American Bitcoin (ABTC) shares jumped 42% in Tuesday trading after the company signed an agreement w"
+},
+{
+"date": "2026-12-01",
+"source": "Yahoo",
+"headline": "Trump family-linked stock jumps 40% on new deal",
+"summary": "The AI boom is making high-power industrial sites increasingly valuable."
+},
+{
+"date": "2026-12-01",
+"source": "Yahoo",
+"headline": "Trump Family’s American Bitcoin Could Get $460M in AI Data Center Deal",
+"summary": "Trump-linked American Bitcoin could get $460M from Hut 8 to leave four sites. Only $25M is guaranteed. Here is the catch."
+},
+{
+"date": "2026-12-01",
+"source": "Yahoo",
+"headline": "To clear debt, Trump Media borrows $450M against Bitcoin",
+"summary": "Truth Social’s parent used a Bitcoin-backed loan and cash to retire all $883.5 million of its outstanding notes."
+},
+{
+"date": "2026-12-01",
+"source": "ChartMill",
+"headline": "Top Small-Cap Stock Gainers and Losers in Today's US Session",
+"summary": "Today's US session top percentage movers include OMH up 107.0% and PSIG down 41.83%, with sharp gains and losses across small-cap stocks."
+},
+{
+"date": "2026-12-01",
+"source": "ChartMill",
+"headline": "Gap Movers: Gap-Up and Gap-Down Stocks in Today's Session",
+"summary": "Today's gap-focused market movers list highlights stocks with sharp opening gaps, including GLAS and TPST on the upside and PSIG and BGL on the downside."
+},
+{
+"date": "2026-12-01",
+"source": "Benzinga",
+"headline": "Hut 8 Stock Soars After $7.2 Billion AI Lease Announcement",
+"summary": "Hut 8 Corp. shares are surging Tuesday after the company said it signed a $7.2 billion, 18-year lease with a developer of frontier AI models."
+},
+{
+"date": "2026-12-01",
+"source": "Yahoo",
+"headline": "Hut 8 To Takeover American Bitcoin’s Crypto Mining Sites",
+"summary": "Hut 8 (NASDAQ: $HUT) has reached a deal worth $460.7 million U.S. to takeover American Bitcoin’s (NASDAQ: $AB..."
+},
+{
+"date": "2026-12-01",
+"source": "Yahoo",
+"headline": "HUT Stock Jumps On $7.2B AI Deal, Trump Brothers-Backed ABTC Also Rallies On $460M Payout",
+"summary": "Hut 8’s $7.2 billion lease for a 200-megawatt AI data center will mark the first project that it will build itself, with completion targeted for the second quarter of 2027."
+},
+{
+"date": "2026-12-01",
+"source": "Benzinga",
+"headline": "American Bitcoin Stock Rallies as Hut 8 Deal Could Unlock $460 Million",
+"summary": "American Bitcoin shares rally after announcing a Hut 8 deal that could unlock up to $460.7 million while retaining ownership of its mining fleet."
+}
+],
+"metrics": {
+"marketCapitalization": 344.81363,
+"52WeekHigh": 41.1,
+"52WeekLow": 3.3,
+"beta": 4.385276,
+"currentRatioQuarterly": 0.7007,
+"totalDebt/totalEquityQuarterly": 0,
+"netProfitMarginTTM": -26.74,
+"revenueGrowthTTMYoy": 281.42,
+"netIncomeEmployeeTTM": -36.205,
+"cashPerSharePerShareQuarterly": 2.8466,
+"bookValuePerShareQuarterly": 10.9645,
+"pbQuarterly": 0.7734,
+"psTTM": 1.2733,
+"epsTTM": -1.2275999999999998
+},
+"insider_history": {
+"company_past_buys": 6,
+"company": {
+"n": 7,
+"n_measured": 7,
+"avg_excess_63d": -0.3479,
+"share_beating_iwm": 0.0,
+"last": "2026-08-07"
+},
+"this_insider": {
+"n": 5,
+"n_measured": 5,
+"avg_excess_63d": -0.3813,
+"share_beating_iwm": 0.0,
+"last": "2026-06-16"
+}
+},
+"earnings": {
+"next_report": "2027-02-24",
+"days_to_next_report": 83
+},
+"market": {
+"iwm_ret_20d": -0.0257,
+"iwm_ret_60d": -0.0454
+},
+"buyback": {
+"found": false,
+"searched_days": 365
+}
+},
+"baseline": 100.0,
+"ai": {
+"score": 40,
+"type_achat": "routine",
+"risque_dilution": "moyen",
+"these": "Busch added $269k at about $5.98, a 36% increase in his holding, the day after the Hut 8 deal sent ABTC up 42%. He bought into the spike, not a dip. The stock has since fallen to $5.01, below his entry. His five earlier buys all trailed IWM, by about 38% on average, and every past insider buy in this company lost to IWM. The cluster with Mateen (~$4.3M in 30 days) is notable, but the stock moves with bitcoin and is extremely volatile (beta 4.4), so the insider signal carries little weight.",
+"signaux_positifs": [
+"Two insiders bought within 30 days, about $4.3M combined",
+"Purchase raised the insider's stake by 36.5%",
+"Hut 8 deal could bring in up to $460M; company keeps its mining fleet",
+"Trades below book value (P/B 0.77)",
+"HC Wainwright keeps a Buy rating at a $15 target"
+],
+"signaux_negatifs": [
+"This insider's 5 past buys all lost to IWM, averaging -38% over 63 days",
+"Every past company insider buy lost to IWM",
+"Bought after a 42% one-day jump; stock already back to $5.01, below entry",
+"Only $25M of the Hut 8 payout is guaranteed",
+"Analyst price target cut ($22 to $15)",
+"Current ratio 0.7, loss-making, heavily exposed to bitcoin price",
+"Down 86% over the past year; extreme volatility"
+],
+"catalyseur": "Hut 8 deal milestones and payouts; the next earnings report is not due until 2027-02-24, outside the 21-day window",
+"model": "claude-opus-5-5",
+"prompt_version": "v1.3.1-2026-12-02",
+"tokens": {
+"in": 4447,
+"out": 872
+},
+"readings": [
+40
+],
+"score_raw": 40,
+"gate": [
+"routine buy"
+]
+},
+"scored_at": "2026-12-05T00:48:07+00:00",
 "outcome": {}
 },
 {
@@ -9149,6 +9639,242 @@
 "outcome": {}
 },
 {
+"accession": "be93648161e9ca55",
+"ticker": "ADEA",
+"issuer": "Adeia Inc. Common Stock",
+"filing_date": "2026-12-03",
+"owners": [
+{
+"name": "VIJ SANDEEP",
+"title": ""
+}
+],
+"trade_first": "2026-12-02",
+"trade_last": "2026-12-02",
+"n_tx": 1,
+"shares": 6100,
+"value": 98271.0,
+"avg_price": 16.11,
+"owned_after": 27090,
+"pct_own_increase": 29.06,
+"plan_10b5_1": null,
+"market_cap": 1765880976,
+"sector": "Cable & Other Pay Television Services",
+"sector_broad": "Telecommunications",
+"url": "https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=ADEA&type=4&dateb=&owner=include&count=40",
+"collected_at": "2026-12-05T00:47:30+00:00",
+"in_universe": true,
+"n_insiders_30d": 2,
+"insiders_30d": [
+"MOLONEY DANIEL M",
+"VIJ SANDEEP"
+],
+"value_30d_all_insiders": 260971,
+"ctx": {
+"price": {
+"last_date": "2026-12-03",
+"last_close": 15.99,
+"ret_5d": 0.1389,
+"ret_20d": -0.0516,
+"ret_60d": -0.4008,
+"ret_250d": 0.2981,
+"vol_60d_ann": 0.759,
+"pct_from_52w_high": -0.5209,
+"avg_dollar_volume_20d": 23084706
+},
+"filings": {
+"eightk_120d": [
+"2026-11-02",
+"2026-09-28"
+],
+"dilution_365d": [
+{
+"date": "2026-05-08",
+"form": "S-8"
+}
+],
+"periodic": [
+{
+"date": "2026-11-04",
+"form": "10-Q"
+},
+{
+"date": "2026-08-05",
+"form": "10-Q"
+}
+],
+"form144_90d": 0
+},
+"news": [
+{
+"date": "2026-12-01",
+"source": "Yahoo",
+"headline": "Adeia shares climb as board adds $150 million to stock repurchase program",
+"summary": "Investing.com -- Adeia Inc (NASDAQ:ADEA) shares rose 4.5% in premarket trading on Tuesday after the semiconductor and media intellectual property licensing company announced a $150 million expansion to its share repurchase authorization. The board-approved addition builds upon roughly $135 million r"
+},
+{
+"date": "2026-12-01",
+"source": "Yahoo",
+"headline": "Adeia Announces $150 Million Increase to Share Repurchase Authorization",
+"summary": "Brings Total Available Share Repurchase Authorization to Approximately $285 MillionSAN JOSE, Calif., Dec. 01, 2026 (GLOBE NEWSWIRE) -- Adeia Inc. (Nasdaq: ADEA), the technology company pioneering foundational innovations that shape how the world computes, connects and experiences entertainment, toda"
+},
+{
+"date": "2026-11-28",
+"source": "Yahoo",
+"headline": "Is Adeia (ADEA) Still Undervalued After Its New Licensing Deal?",
+"summary": "Adeia has delivered a powerful long term share price run, yet the question today is whether the current US$14.99 price is still in line with the cash flows that underpin the business. After such a move, the real focus shifts from the chart to the stream of money the company can generate and sustain."
+},
+{
+"date": "2026-11-23",
+"source": "Benzinga",
+"headline": "Trading Halt: Halt status updated at 12:10:00 PM ET: Quotation Resumption: News and Resumption Times",
+"summary": ""
+},
+{
+"date": "2026-11-21",
+"source": "Yahoo",
+"headline": "Adeia (ADEA) Signs Rogers Deal, Is The 66% Undervaluation Case Convincing?",
+"summary": "Adeia (ADEA) has drawn fresh attention after signing a multi year media IP license with Rogers Communications that also settles all legal disputes between the two, alongside launching new Clickable Video and Digital Wallet e commerce technologies. Adeia’s latest share price of US$12.85 comes after a"
+},
+{
+"date": "2026-11-20",
+"source": "Benzinga",
+"headline": "Shares of software companies are trading higher as the tech sector rebounds from weakness earlier this week. The sector may be seeing a boost after a report suggested TSMC pitched a joint venture with",
+"summary": ""
+},
+{
+"date": "2026-11-17",
+"source": "Yahoo",
+"headline": "Adeia Enters into Multi-Year IP License Agreement with Rogers Communications",
+"summary": "Agreement reflects the continued value of Adeia’s media innovations in CanadaSAN JOSE, Calif., Nov. 17, 2026 (GLOBE NEWSWIRE) -- Adeia Inc. (Nasdaq: ADEA), the technology company pioneering foundational innovations that shape how the world computes, connects and experiences entertainment, today anno"
+},
+{
+"date": "2026-11-16",
+"source": "Benzinga",
+"headline": "NetSol Technologies Signs MOU With Brasilinvest Group to Launch Joint Venture in Brazil",
+"summary": ""
+},
+{
+"date": "2026-11-12",
+"source": "Yahoo",
+"headline": "Adeia Announces New E-Commerce Technologies for AI-Powered Clickable Objects and Digital Wallet Solutions",
+"summary": "Adeia’s new Clickable Video and Digital Wallet frictionless checkout technologies can be implemented by e-commerce retailers to simplify the path to purchaseSAN JOSE, Calif., Nov. 12, 2026 (GLOBE NEWSWIRE) -- Adeia Inc. (Nasdaq: ADEA), the technology company known for developing foundational innovat"
+},
+{
+"date": "2026-11-07",
+"source": "SeekingAlpha",
+"headline": "Adeia Inc. 2026 Q3 - Results - Earnings Call Presentation",
+"summary": "2026-11-07. The following slide deck was published by Adeia Inc."
+},
+{
+"date": "2026-11-07",
+"source": "Yahoo",
+"headline": "Adeia (ADEA) Cuts Guidance, Is The Stock Now A Bargain?",
+"summary": "Adeia guidance cut after softer quarter Adeia (ADEA) updated investors after a weaker quarter, reporting a decline in third quarter sales and profit along with a lower full year outlook for revenue and net income. The guidance cut appears to have reset expectations quickly, with Adeia’s share price "
+},
+{
+"date": "2026-11-04",
+"source": "SeekingAlpha",
+"headline": "Adeia: The Market Correction Hasn't Gone Far Enough",
+"summary": "Adeia remains a Hold as licensing delays, weaker 2026 guidance, and volatile revenue offset deal momentum. Read more on ADEA stock here."
+},
+{
+"date": "2026-11-03",
+"source": "Benzinga",
+"headline": "Nasdaq Surges 1%; Pfizer Posts Upbeat Q3 Earnings",
+"summary": "U.S. stocks were mixed as Nasdaq gained 1%; Pfizer beat Q3 estimates and raised 2026 guidance, while oil, gold and European shares fell."
+},
+{
+"date": "2026-11-03",
+"source": "Yahoo",
+"headline": "Adeia Inc. Q3 2026 Earnings Call Summary",
+"summary": "Moby summary of Adeia Inc.'s Q3 2026 earnings call"
+},
+{
+"date": "2026-11-03",
+"source": "Benzinga",
+"headline": "Adeia Posts Downbeat Q3 Earnings, Joins Bioventus, Apple And Other Big Stocks Moving Lower In Tuesday’s Pre-Market Session",
+"summary": "U.S. futures mixed as Adeia plunges 23% after missing Q3 estimates and cutting FY26 guidance; Bioventus, Emergent and others also fall premarket."
+}
+],
+"metrics": {
+"marketCapitalization": 1724.4932,
+"52WeekHigh": 34.34,
+"52WeekLow": 12.2815,
+"beta": 1.692114,
+"currentRatioQuarterly": 3.6443,
+"totalDebt/totalEquityQuarterly": 0.7887,
+"netProfitMarginTTM": 25.04,
+"revenueGrowthTTMYoy": 22.06,
+"netIncomeEmployeeTTM": 0.7741,
+"cashPerSharePerShareQuarterly": 1.1577,
+"bookValuePerShareQuarterly": 4.3751,
+"pbQuarterly": 5.8479,
+"psTTM": 3.7188,
+"peTTM": 14.8513,
+"epsTTM": 1.0234999999999999
+},
+"insider_history": {
+"company_past_buys": 0
+},
+"earnings": {
+"next_report": "2027-02-22",
+"days_to_next_report": 81
+},
+"market": {
+"iwm_ret_20d": -0.0257,
+"iwm_ret_60d": -0.0454
+},
+"buyback": {
+"found": true,
+"announced": "2026-12-01",
+"headline": "Adeia shares climb as board adds $150 million to stock repurchase program",
+"amount": 150000000.0,
+"pct_mcap": 0.0849,
+"mentions": 2
+}
+},
+"baseline": 66.7,
+"ai": {
+"score": 63,
+"type_achat": "opportuniste",
+"risque_dilution": "faible",
+"these": "Two insiders (likely directors, given no titles) bought about $261k after a 40% 60-day drawdown driven by a Q3 miss and guidance cut. The day before, the board added $150M to the repurchase authorization, bringing the total to about $285M, roughly 16% of market cap, so the company and insiders are buying together. Valuation is undemanding at about 15x trailing earnings with 25% net margins, and the Rogers license shows licensing momentum. The drop has a fundamental cause and the dollar amounts are modest, which caps the signal.",
+"signaux_positifs": [
+"Cluster of 2 insiders within 30 days",
+"Fresh $150M buyback expansion (8.5% of mcap; ~$285M total available)",
+"Purchase raises holding by 29%",
+"First open-market buys in 4 years for this company",
+"Stock down 40% over 60d and 52% from 52w high; P/E ~15",
+"New Rogers multi-year license settles litigation",
+"No earnings report within 21-day window, so less event risk"
+],
+"signaux_negatifs": [
+"Drop has a fundamental explanation: Q3 miss and FY26 guidance cut",
+"Small absolute amounts (~$98k; $261k total cluster) versus a $1.7B mcap",
+"Buyer roles unknown; likely directors, not confirmed CEO/CFO",
+"Stock already up 14% in last 5 days after buyback news",
+"High volatility (76% annualized) and beta 1.7",
+"Debt/equity ~0.8 with low cash per share"
+],
+"catalyseur": "Buyback execution under the expanded $285M authorization; possible further license deals. Next earnings 2027-02-22, outside the 21-day horizon.",
+"model": "claude-opus-5-5",
+"prompt_version": "v1.3.1-2026-12-02",
+"tokens": {
+"in": 14178,
+"out": 2048
+},
+"readings": [
+61,
+63,
+64
+],
+"score_raw": 63
+},
+"scored_at": "2026-12-05T00:48:39+00:00",
+"outcome": {}
+},
+{
 "accession": "c962a3eb80a7671f",
 "ticker": "KRT",
 "issuer": "Karat Packaging Inc. Common Stock",
@@ -9393,6 +10119,240 @@
 "score_raw": 60
 },
 "scored_at": "2026-12-05T00:24:09+00:00",
+"outcome": {}
+},
+{
+"accession": "fe5641425dcb8231",
+"ticker": "ADEA",
+"issuer": "Adeia Inc. Common Stock",
+"filing_date": "2026-12-03",
+"owners": [
+{
+"name": "MOLONEY DANIEL M",
+"title": ""
+}
+],
+"trade_first": "2026-12-01",
+"trade_last": "2026-12-01",
+"n_tx": 1,
+"shares": 10000,
+"value": 162700.0,
+"avg_price": 16.27,
+"owned_after": 127190,
+"pct_own_increase": 8.53,
+"plan_10b5_1": null,
+"market_cap": 1765880976,
+"sector": "Cable & Other Pay Television Services",
+"sector_broad": "Telecommunications",
+"url": "https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=ADEA&type=4&dateb=&owner=include&count=40",
+"collected_at": "2026-12-05T00:47:30+00:00",
+"in_universe": true,
+"n_insiders_30d": 2,
+"insiders_30d": [
+"MOLONEY DANIEL M",
+"VIJ SANDEEP"
+],
+"value_30d_all_insiders": 260971,
+"ctx": {
+"price": {
+"last_date": "2026-12-03",
+"last_close": 15.99,
+"ret_5d": 0.1389,
+"ret_20d": -0.0516,
+"ret_60d": -0.4008,
+"ret_250d": 0.2981,
+"vol_60d_ann": 0.759,
+"pct_from_52w_high": -0.5209,
+"avg_dollar_volume_20d": 23084706
+},
+"filings": {
+"eightk_120d": [
+"2026-11-02",
+"2026-09-28"
+],
+"dilution_365d": [
+{
+"date": "2026-05-08",
+"form": "S-8"
+}
+],
+"periodic": [
+{
+"date": "2026-11-04",
+"form": "10-Q"
+},
+{
+"date": "2026-08-05",
+"form": "10-Q"
+}
+],
+"form144_90d": 0
+},
+"news": [
+{
+"date": "2026-12-01",
+"source": "Yahoo",
+"headline": "Adeia shares climb as board adds $150 million to stock repurchase program",
+"summary": "Investing.com -- Adeia Inc (NASDAQ:ADEA) shares rose 4.5% in premarket trading on Tuesday after the semiconductor and media intellectual property licensing company announced a $150 million expansion to its share repurchase authorization. The board-approved addition builds upon roughly $135 million r"
+},
+{
+"date": "2026-12-01",
+"source": "Yahoo",
+"headline": "Adeia Announces $150 Million Increase to Share Repurchase Authorization",
+"summary": "Brings Total Available Share Repurchase Authorization to Approximately $285 MillionSAN JOSE, Calif., Dec. 01, 2026 (GLOBE NEWSWIRE) -- Adeia Inc. (Nasdaq: ADEA), the technology company pioneering foundational innovations that shape how the world computes, connects and experiences entertainment, toda"
+},
+{
+"date": "2026-11-28",
+"source": "Yahoo",
+"headline": "Is Adeia (ADEA) Still Undervalued After Its New Licensing Deal?",
+"summary": "Adeia has delivered a powerful long term share price run, yet the question today is whether the current US$14.99 price is still in line with the cash flows that underpin the business. After such a move, the real focus shifts from the chart to the stream of money the company can generate and sustain."
+},
+{
+"date": "2026-11-23",
+"source": "Benzinga",
+"headline": "Trading Halt: Halt status updated at 12:10:00 PM ET: Quotation Resumption: News and Resumption Times",
+"summary": ""
+},
+{
+"date": "2026-11-21",
+"source": "Yahoo",
+"headline": "Adeia (ADEA) Signs Rogers Deal, Is The 66% Undervaluation Case Convincing?",
+"summary": "Adeia (ADEA) has drawn fresh attention after signing a multi year media IP license with Rogers Communications that also settles all legal disputes between the two, alongside launching new Clickable Video and Digital Wallet e commerce technologies. Adeia’s latest share price of US$12.85 comes after a"
+},
+{
+"date": "2026-11-20",
+"source": "Benzinga",
+"headline": "Shares of software companies are trading higher as the tech sector rebounds from weakness earlier this week. The sector may be seeing a boost after a report suggested TSMC pitched a joint venture with",
+"summary": ""
+},
+{
+"date": "2026-11-17",
+"source": "Yahoo",
+"headline": "Adeia Enters into Multi-Year IP License Agreement with Rogers Communications",
+"summary": "Agreement reflects the continued value of Adeia’s media innovations in CanadaSAN JOSE, Calif., Nov. 17, 2026 (GLOBE NEWSWIRE) -- Adeia Inc. (Nasdaq: ADEA), the technology company pioneering foundational innovations that shape how the world computes, connects and experiences entertainment, today anno"
+},
+{
+"date": "2026-11-16",
+"source": "Benzinga",
+"headline": "NetSol Technologies Signs MOU With Brasilinvest Group to Launch Joint Venture in Brazil",
+"summary": ""
+},
+{
+"date": "2026-11-12",
+"source": "Yahoo",
+"headline": "Adeia Announces New E-Commerce Technologies for AI-Powered Clickable Objects and Digital Wallet Solutions",
+"summary": "Adeia’s new Clickable Video and Digital Wallet frictionless checkout technologies can be implemented by e-commerce retailers to simplify the path to purchaseSAN JOSE, Calif., Nov. 12, 2026 (GLOBE NEWSWIRE) -- Adeia Inc. (Nasdaq: ADEA), the technology company known for developing foundational innovat"
+},
+{
+"date": "2026-11-07",
+"source": "SeekingAlpha",
+"headline": "Adeia Inc. 2026 Q3 - Results - Earnings Call Presentation",
+"summary": "2026-11-07. The following slide deck was published by Adeia Inc."
+},
+{
+"date": "2026-11-07",
+"source": "Yahoo",
+"headline": "Adeia (ADEA) Cuts Guidance, Is The Stock Now A Bargain?",
+"summary": "Adeia guidance cut after softer quarter Adeia (ADEA) updated investors after a weaker quarter, reporting a decline in third quarter sales and profit along with a lower full year outlook for revenue and net income. The guidance cut appears to have reset expectations quickly, with Adeia’s share price "
+},
+{
+"date": "2026-11-04",
+"source": "SeekingAlpha",
+"headline": "Adeia: The Market Correction Hasn't Gone Far Enough",
+"summary": "Adeia remains a Hold as licensing delays, weaker 2026 guidance, and volatile revenue offset deal momentum. Read more on ADEA stock here."
+},
+{
+"date": "2026-11-03",
+"source": "Benzinga",
+"headline": "Nasdaq Surges 1%; Pfizer Posts Upbeat Q3 Earnings",
+"summary": "U.S. stocks were mixed as Nasdaq gained 1%; Pfizer beat Q3 estimates and raised 2026 guidance, while oil, gold and European shares fell."
+},
+{
+"date": "2026-11-03",
+"source": "Yahoo",
+"headline": "Adeia Inc. Q3 2026 Earnings Call Summary",
+"summary": "Moby summary of Adeia Inc.'s Q3 2026 earnings call"
+},
+{
+"date": "2026-11-03",
+"source": "Benzinga",
+"headline": "Adeia Posts Downbeat Q3 Earnings, Joins Bioventus, Apple And Other Big Stocks Moving Lower In Tuesday’s Pre-Market Session",
+"summary": "U.S. futures mixed as Adeia plunges 23% after missing Q3 estimates and cutting FY26 guidance; Bioventus, Emergent and others also fall premarket."
+}
+],
+"metrics": {
+"marketCapitalization": 1724.4932,
+"52WeekHigh": 34.34,
+"52WeekLow": 12.2815,
+"beta": 1.692114,
+"currentRatioQuarterly": 3.6443,
+"totalDebt/totalEquityQuarterly": 0.7887,
+"netProfitMarginTTM": 25.04,
+"revenueGrowthTTMYoy": 22.06,
+"netIncomeEmployeeTTM": 0.7741,
+"cashPerSharePerShareQuarterly": 1.1577,
+"bookValuePerShareQuarterly": 4.3751,
+"pbQuarterly": 5.8479,
+"psTTM": 3.7188,
+"peTTM": 14.8513,
+"epsTTM": 1.0234999999999999
+},
+"insider_history": {
+"company_past_buys": 0
+},
+"earnings": {
+"next_report": "2027-02-22",
+"days_to_next_report": 81
+},
+"market": {
+"iwm_ret_20d": -0.0257,
+"iwm_ret_60d": -0.0454
+},
+"buyback": {
+"found": true,
+"announced": "2026-12-01",
+"headline": "Adeia shares climb as board adds $150 million to stock repurchase program",
+"amount": 150000000.0,
+"pct_mcap": 0.0849,
+"mentions": 2
+}
+},
+"baseline": 66.7,
+"ai": {
+"score": 61,
+"type_achat": "opportuniste",
+"risque_dilution": "faible",
+"these": "Two insiders, likely directors, bought about $261k within 30 days after a 40% drop driven by a Q3 miss and a guidance cut. The purchase came the same day the board added $150M to the buyback, bringing total authorization to about $285M, roughly 16% of market cap. This gives a credible double value signal from a profitable licensor trading near 15x earnings. The edge is limited by modest purchase sizes, a drop with a clear fundamental cause, and a 14% bounce in the past 5 days that already priced some of the news.",
+"signaux_positifs": [
+"Cluster of 2 insiders buying within 30 days",
+"First open-market buys in 4 years, no prior buy history",
+"Large buyback expansion ($150M, ~8.5% of mcap; ~$285M total available) announced the same day",
+"Stock down 40% over 60d and 52% from 52w high while IWM is down only ~4.5%",
+"Profitable (25% net margin, P/E ~15), current ratio 3.6, no dilutive registrations beyond an S-8",
+"New Rogers license and litigation settlement show ongoing deal flow"
+],
+"signaux_negatifs": [
+"Drop has a fundamental explanation: Q3 miss and FY26 guidance cut",
+"Modest sizes: $163k purchase adds only 8.5% to the holding; cluster total ~$261k",
+"Stock already up ~14% in 5 days, so the buyback news is partly priced",
+"High volatility (76% annualized) and lumpy licensing revenue",
+"Insiders appear to be directors, not CEO/CFO"
+],
+"catalyseur": "Execution of the expanded $285M buyback; possible new license deals. Next earnings 2027-02-22, outside the 21-day horizon.",
+"model": "claude-opus-5-5",
+"prompt_version": "v1.3.1-2026-12-02",
+"tokens": {
+"in": 14184,
+"out": 2368
+},
+"readings": [
+61,
+61,
+61
+],
+"score_raw": 61
+},
+"scored_at": "2026-12-05T00:49:04+00:00",
 "outcome": {}
 }
 ]
