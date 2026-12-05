@@ -649,7 +649,7 @@ function radarLabels(ns, all, cx, cy, R0, obst = []) {
   const ov = (a, b) => a[0] < b[2] && a[2] > b[0] && a[1] < b[3] && a[3] > b[1];
   const inCore = (b) => { const px = Math.max(b[0], Math.min(cx, b[2])), py = Math.max(b[1], Math.min(cy, b[3])); return Math.hypot(px - cx, py - cy) < R0 + 4; };
   ns.sort((a, b) => b.r.best.ai.score - a.r.best.ai.score).forEach((n) => {
-    const al = false, w = (n.r.c.ticker.length + 3) * 6.9 + 2 + (al ? 14 : 0), h = al ? 22 : 14;
+    const hot = n.r.best.ai.score >= 65, al = false, w = (n.r.c.ticker.length + 3) * 6.9 + 2 + (al ? 14 : 0), h = al ? 22 : 14;
     // an alert sits inside the core: its label starts right at the core's edge, on the dot's side
     const base = al ? Math.max(n.s + 5, R0 + 5 - Math.hypot(n.x - cx, n.y - cy)) : n.s + 5;
     const dots = all.filter((m) => m !== n).map((m) => [m.x - m.s - 2, m.y - m.s - 2, m.x + m.s + 2, m.y + m.s + 2]);
@@ -658,7 +658,7 @@ function radarLabels(ns, all, cx, cy, R0, obst = []) {
     // directions: outward first, then turning both ways
     const dirs = [0]; for (let k = 1; k <= 8; k++) dirs.push(k * Math.PI / 8, -k * Math.PI / 8);
     let pick = null;
-    for (const dist of [0, 8, 16, 26, 38, 52, 68, 86, 106, 130, 160]) {
+    for (const dist of hot ? [14, 22, 32, 44, 58, 74, 92, 112, 136, 160] : [0, 8, 16, 26, 38, 52, 68, 86, 106, 130, 160]) {
       for (const da of dirs) {
         const a = n.a + da, ca = Math.cos(a), sa = Math.sin(a), r = base + dist, px = n.x + ca * r, py = n.y + sa * r;
         const x0 = ca > 0.35 ? px : ca < -0.35 ? px - w : px - w / 2, y0 = sa > 0.35 ? py : sa < -0.35 ? py - h : py - h / 2;
@@ -670,7 +670,7 @@ function radarLabels(ns, all, cx, cy, R0, obst = []) {
     if (!pick) { const x0 = n.x + n.s + 5; pick = { b: [x0, n.y - 7, x0 + w, n.y + 7], dist: 0 }; }
     const b = pick.b; boxes.push(b);
     let ld = null;
-    if (pick.dist > 0 || al) { // leader from the dot's edge to the nearest point of the label
+    if (pick.dist > 0 || al || hot) { // leader from the dot's edge to the nearest point of the label
       const qx = Math.max(b[0], Math.min(n.x, b[2])), qy = Math.max(b[1], Math.min(n.y, b[3])), d = Math.hypot(qx - n.x, qy - n.y) || 1;
       ld = [((qx - n.x) / d) * (n.s + 2), ((qy - n.y) / d) * (n.s + 2), qx - n.x, qy - n.y];
     }
