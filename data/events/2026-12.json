@@ -5681,5 +5681,3718 @@
 },
 "scored_at": "2026-12-04T00:31:06+00:00",
 "outcome": {}
+},
+{
+"accession": "09a63bc28d715b3f",
+"ticker": "GPRE",
+"issuer": "Green Plains Inc. Common Stock",
+"filing_date": "2026-12-03",
+"owners": [
+{
+"name": "Reis Ann",
+"title": ""
+}
+],
+"trade_first": "2026-12-02",
+"trade_last": "2026-12-02",
+"n_tx": 1,
+"shares": 1293,
+"value": 15076.38,
+"avg_price": 11.66,
+"owned_after": 42851,
+"pct_own_increase": 3.11,
+"plan_10b5_1": null,
+"market_cap": 852377220,
+"sector": "Major Chemicals",
+"sector_broad": "Industrials",
+"url": "https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=GPRE&type=4&dateb=&owner=include&count=40",
+"collected_at": "2026-12-05T00:17:42+00:00",
+"in_universe": true,
+"n_insiders_30d": 6,
+"insiders_30d": [
+"Anderson James D",
+"GRASSI CARL J.",
+"Havasi Imre",
+"Osowski Chris",
+"Reis Ann",
+"Sweeney Patrick Francis"
+],
+"value_30d_all_insiders": 452613,
+"ctx": {
+"price": {
+"last_date": "2026-12-03",
+"last_close": 12.06,
+"ret_5d": 0.124,
+"ret_20d": -0.1171,
+"ret_60d": -0.2289,
+"ret_250d": 0.1686,
+"vol_60d_ann": 0.418,
+"pct_from_52w_high": -0.3729,
+"avg_dollar_volume_20d": 17944689
+},
+"filings": {
+"eightk_120d": [
+"2026-11-30",
+"2026-11-05",
+"2026-10-30",
+"2026-08-06"
+],
+"dilution_365d": [
+{
+"date": "2026-06-22",
+"form": "S-3ASR"
+}
+],
+"periodic": [
+{
+"date": "2026-11-06",
+"form": "10-Q"
+},
+{
+"date": "2026-08-06",
+"form": "10-Q"
+}
+],
+"form144_90d": 0
+},
+"news": [
+{
+"date": "2026-11-30",
+"source": "Yahoo",
+"headline": "Green Plains Initiates Strategic Review of Fluid Quip Technologies",
+"summary": "OMAHA, Neb., November 30, 2026--Green Plains Inc. (NASDAQ: GPRE) today announced that it has initiated a strategic review of Fluid Quip Technologies (FQT) as part of its ongoing focus on disciplined capital allocation and long-term value for shareholders."
+},
+{
+"date": "2026-11-30",
+"source": "Yahoo",
+"headline": "Is Green Plains (GPRE) Stock Outpacing Its Basic Materials Peers This Year?",
+"summary": "Here is how Green Plains Renewable Energy (GPRE) and Intrepid Potash (IPI) have performed compared to their sector so far this year."
+},
+{
+"date": "2026-11-30",
+"source": "Yahoo",
+"headline": "Zacks.com featured highlights include SK Telecom, HF Sinclair, Par Pacific, Green Plains and PBF Energy",
+"summary": "SKM, DINO, PARR, GPRE and PBF offer potential hidden value through low price-to-sales ratios, backed by improving fundamentals, operational efficiency and growth opportunities."
+},
+{
+"date": "2026-11-27",
+"source": "Yahoo",
+"headline": "Uncover Hidden Value With These 5 Low Price-to-Sales Stocks",
+"summary": "Low P/S ratios, attractive valuation multiples and manageable debt can help uncover hidden value. Explore SKM, DINO, PARR, GPRE and PBF for upside potential."
+},
+{
+"date": "2026-11-26",
+"source": "Yahoo",
+"headline": "POET, Valero, ADM, Raízen and Green Plains Lead the Bioethanol Market as It Grows to USD 192.57 Billion by 2035",
+"summary": "POET Leads With ~8.8% Share; Top Five Producers Hold ~23% of a Market Growing at 11.14% CAGR From USD 75.83 Billion in 2026: Precedence Research Company Share and Competitive IntelligenceOttawa, Nov. 26, 2026 (GLOBE NEWSWIRE) -- Precedence Research estimates that POET , Valero Energy , Archer Daniel"
+},
+{
+"date": "2026-11-24",
+"source": "SeekingAlpha",
+"headline": "Green Plains: Now A Buy Recommendation Following Price Correction And New Growth Plans",
+"summary": "Green Plains is rated a Buy, as 3.6x trailing EBITDA is below its 7â8x fair-value range, with 2026 EBITDA guidance raised to $240 million."
+},
+{
+"date": "2026-11-19",
+"source": "Yahoo",
+"headline": "Down 17.9% in 4 Weeks, Here's Why You Should You Buy the Dip in Green Plains (GPRE)",
+"summary": "Green Plains (GPRE) has become technically an oversold stock now, which implies exhaustion of the heavy selling pressure on it. This, combined with strong agreement among Wall Street analysts in revising earnings estimates higher, indicates a potential trend reversal for the stock in the near term."
+},
+{
+"date": "2026-11-18",
+"source": "Yahoo",
+"headline": "Green Plains Outlines Strategy to Drive Earnings Growth and Long-Term Shareholder Value",
+"summary": "OMAHA, Neb., November 18, 2026--Green Plains Inc. (NASDAQ: GPRE) today announced that its Board of Directors has approved the company’s 2027–2031 strategic plan, establishing a roadmap to increase the earnings of its existing asset base, maximize the value of its low-carbon advantage, strengthen the"
+},
+{
+"date": "2026-11-18",
+"source": "Benzinga",
+"headline": "Green Plains Expects ~$140M In Total Capital Expenditures For 2027, Including ~$110M For Growth And Efficiency Investments With Expected Base Business Returns Of ~20% To 25%",
+"summary": "Green Plains will deploy capital selectively, prioritizing opportunities that offer compelling risk-adjusted returns and increase free cash flow per share. The plan provides a disciplined framework for evaluating"
+},
+{
+"date": "2026-11-18",
+"source": "Benzinga",
+"headline": "Green Plains Board Approves 2027-2031 Strategic Plan Focused on Free Cash Flow Growth",
+"summary": "Plan prioritizes investments to expand earnings from existing assets, strengthen the balance sheet and maintain disciplined capital allocation.Green Plains Inc. (NASDAQ:GPRE) today announced that its Board of Directors"
+},
+{
+"date": "2026-11-16",
+"source": "Yahoo",
+"headline": "Green Plains to Participate in 2026 Stephens Annual Investment Conference",
+"summary": "OMAHA, Neb., November 16, 2026--Green Plains Inc. (NASDAQ:GPRE) today announced that Chris Osowski, President and Chief Executive Officer, and Ann Reis, Chief Financial Officer, will be participating in a fireside chat at the Stephens Annual Investment Conference on Wednesday, November 18 at 3:45 p."
+},
+{
+"date": "2026-11-12",
+"source": "Yahoo",
+"headline": "Is Green Plains (GPRE) Outperforming Other Basic Materials Stocks This Year?",
+"summary": "Here is how Green Plains Renewable Energy (GPRE) and Reliance (RS) have performed compared to their sector so far this year."
+},
+{
+"date": "2026-11-11",
+"source": "Yahoo",
+"headline": "Replenish Your Portfolio With These 5 Low Price-to-Sales Stocks",
+"summary": "Low P/S ratios, solid fundamentals and manageable debt can help uncover undervalued stocks with upside potential. Explore INVA, DINO, PARR, GPRE and PBF."
+},
+{
+"date": "2026-11-11",
+"source": "Yahoo",
+"headline": "What Green Plains Doubters Got Wrong",
+"summary": "If you only glanced at headlines about Green Plains this year, you saw a business wrestling with flat long term sales, weak free cash flow and heavy short interest, even as tax credits and low carbon projects reshaped its story. Holding Green Plains from the start of the year would have returned 33."
+},
+{
+"date": "2026-11-09",
+"source": "Yahoo",
+"headline": "Green Plains (GPRE) Q3 2026 Earnings Call Transcript",
+"summary": "A tax credit deal and record yields lifted this producer's quarter."
+}
+],
+"metrics": {
+"marketCapitalization": 851.671,
+"52WeekHigh": 19.645,
+"52WeekLow": 9.31,
+"beta": 1.2092972,
+"currentRatioQuarterly": 2.3086,
+"totalDebt/totalEquityQuarterly": 0.5001,
+"netProfitMarginTTM": 10.87,
+"revenueGrowthTTMYoy": -19.14,
+"netIncomeEmployeeTTM": 0.3076,
+"cashPerSharePerShareQuarterly": 2.2661,
+"bookValuePerShareQuarterly": 13.529,
+"pbQuarterly": 1.1052,
+"psTTM": 0.4688,
+"peTTM": 4.3133,
+"epsTTM": 2.3571000000000004
+},
+"insider_history": {
+"company_past_buys": 7,
+"company": {
+"n": 7,
+"n_measured": 7,
+"avg_excess_63d": -0.1183,
+"share_beating_iwm": 0.29,
+"last": "2026-03-09"
+},
+"this_insider": {
+"n": 0
+}
+},
+"earnings": {
+"last_report": "2026-11-05",
+"days_since_last_report": 28,
+"next_report": "2027-02-03",
+"days_to_next_report": 62
+},
+"market": {
+"iwm_ret_20d": -0.0257,
+"iwm_ret_60d": -0.0454
+},
+"buyback": {
+"found": false,
+"searched_days": 365
+}
+},
+"baseline": 55.6,
+"ai": {
+"score": 60,
+"type_achat": "opportuniste",
+"risque_dilution": "faible",
+"these": "The CFO (Ann Reis) made a small $15k buy, about 3% added to her holding. It is part of a six-insider cluster worth about $453k over 30 days, including the CEO, after the stock fell about 23% in 60 days while IWM fell only about 5%. Valuation looks cheap (P/E about 4, P/B about 1.1) and management has just set out a strategic plan and a strategic review of FQT. Weighing against this, the company's past insider buys have lagged IWM badly, and this particular purchase is token-sized.",
+"signaux_positifs": [
+"Cluster of 6 insiders in 30 days including CEO and CFO",
+"Stock-specific drawdown (-23% over 60d vs IWM -4.5%), 37% below 52w high",
+"Cheap valuation: P/E ~4.3, P/B ~1.1, P/S ~0.47, raised EBITDA guidance",
+"Strategic review of Fluid Quip Technologies could unlock value",
+"No earnings report within 21-day horizon; solid current ratio 2.3"
+],
+"signaux_negatifs": [
+"Individual purchase is tiny ($15k)",
+"Past company insider buys averaged -11.8% vs IWM over 63d, only 29% beat",
+"S-3ASR shelf on file since June 2026",
+"Revenue down 19% YoY; earnings partly driven by tax credits",
+"Cyclical ethanol margins, 42% volatility"
+],
+"catalyseur": "Outcome of Fluid Quip Technologies strategic review (timing unknown); next earnings 2027-02-03, outside horizon",
+"model": "claude-opus-5-5",
+"prompt_version": "v1.3.1-2026-12-02",
+"tokens": {
+"in": 14943,
+"out": 1996
+},
+"readings": [
+58,
+60,
+60
+],
+"score_raw": 60
+},
+"scored_at": "2026-12-05T00:22:29+00:00",
+"outcome": {}
+},
+{
+"accession": "0d6b1bf1582f5c16",
+"ticker": "FRST",
+"issuer": "Primis Financial Corp. Common Stock",
+"filing_date": "2026-12-03",
+"owners": [
+{
+"name": "Saunders Jason Brock",
+"title": ""
+}
+],
+"trade_first": "2026-12-01",
+"trade_last": "2026-12-01",
+"n_tx": 3,
+"shares": 1500,
+"value": 20815.0,
+"avg_price": 13.8767,
+"owned_after": 2000,
+"pct_own_increase": 300.0,
+"plan_10b5_1": null,
+"market_cap": 336771398,
+"sector": "Major Banks",
+"sector_broad": "Finance",
+"url": "https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=FRST&type=4&dateb=&owner=include&count=40",
+"collected_at": "2026-12-05T00:17:42+00:00",
+"in_universe": true,
+"n_insiders_30d": 2,
+"insiders_30d": [
+"Saunders Jason Brock",
+"Weichert Margaret M"
+],
+"value_30d_all_insiders": 27550,
+"ctx": {
+"price": {
+"last_date": "2026-12-03",
+"last_close": 13.6,
+"ret_5d": -0.0209,
+"ret_20d": -0.0913,
+"ret_60d": -0.142,
+"ret_250d": 0.1912,
+"vol_60d_ann": 0.203,
+"pct_from_52w_high": -0.1786,
+"avg_dollar_volume_20d": 1657480
+},
+"filings": {
+"eightk_120d": [
+"2026-10-23",
+"2026-08-31"
+],
+"dilution_365d": [
+{
+"date": "2026-07-16",
+"form": "S-3/A"
+},
+{
+"date": "2026-06-25",
+"form": "S-3"
+}
+],
+"periodic": [
+{
+"date": "2026-11-09",
+"form": "10-Q"
+},
+{
+"date": "2026-08-07",
+"form": "10-Q"
+}
+],
+"form144_90d": 0
+},
+"news": [
+{
+"date": "2026-11-03",
+"source": "Benzinga",
+"headline": "Keefe, Bruyette & Woods Maintains Outperform on Primis Finl, Lowers Price Target to $17",
+"summary": "Keefe, Bruyette &amp; Woods  analyst Woody Lay   maintains Primis Finl (NASDAQ:FRST) with a Outperform and lowers the price target from $18 to $17."
+}
+],
+"metrics": {
+"marketCapitalization": 337.2674,
+"52WeekHigh": 16.8758,
+"52WeekLow": 11.07,
+"beta": 0.76590693,
+"totalDebt/totalEquityQuarterly": 0.1994,
+"netProfitMarginTTM": 3.47173,
+"revenueGrowthTTMYoy": 63.06354,
+"netIncomeEmployeeTTM": 0.0927,
+"cashPerSharePerShareQuarterly": 0.9708,
+"bookValuePerShareQuarterly": 17.5745,
+"pbQuarterly": 0.8694,
+"psTTM": 1.61872,
+"peTTM": 6.1377,
+"epsTTM": 2.2252
+},
+"insider_history": {
+"company_past_buys": 54,
+"company": {
+"n": 72,
+"n_measured": 71,
+"avg_excess_63d": -0.0498,
+"share_beating_iwm": 0.38,
+"last": "2026-09-10"
+},
+"this_insider": {
+"n": 1,
+"n_measured": 1,
+"avg_excess_63d": 0.0589,
+"share_beating_iwm": 1.0,
+"last": "2026-06-12"
+}
+},
+"earnings": {
+"next_report": "2027-01-27",
+"days_to_next_report": 55
+},
+"market": {
+"iwm_ret_20d": -0.0257,
+"iwm_ret_60d": -0.0454
+},
+"buyback": {
+"found": true,
+"announced": "2025-12-18",
+"headline": "Primis Financial Corp. Announces Reauthorization of Stock Repurchase Program",
+"amount": null,
+"pct_mcap": null,
+"mentions": 2
+}
+},
+"baseline": 66.7,
+"ai": {
+"score": 50,
+"type_achat": "symbolique",
+"risque_dilution": "faible",
+"these": "A $21k buy that brings the insider to only 2,000 shares is token in size, despite the 300% increase in holding. The stock is down 9% over 20 days and 14% over 60 days against a softer IWM, and trades at 0.87x book and about 6x earnings, so it is cheap, but the company's 72 past insider buys have on average lagged IWM. The two-insider cluster totals only $27.5k, and the S-3 shelf looks like a routine bank shelf rather than an imminent raise.",
+"signaux_positifs": [
+"Stock-specific drop: -9% over 20d vs IWM -2.6%, -14% over 60d vs IWM -4.5%",
+"Valuation looks cheap: P/B 0.87, P/E 6.1",
+"Two insiders bought within 30 days",
+"This insider's prior buy beat IWM by 5.9%",
+"Buyback reauthorized Dec 2025; KBW Outperform with $17 target"
+],
+"signaux_negatifs": [
+"Tiny dollar amounts ($20.8k; $27.5k for the cluster)",
+"Company insider buys historically lag IWM (avg -5% over 63d, 38% hit rate)",
+"S-3 shelf filed in 2026",
+"Analyst price target recently lowered",
+"No earnings catalyst within the 21-day window"
+],
+"catalyseur": "none known (next earnings 2027-01-27, outside the horizon)",
+"model": "claude-opus-5-5",
+"prompt_version": "v1.3.1-2026-12-02",
+"tokens": {
+"in": 2900,
+"out": 503
+},
+"readings": [
+50
+],
+"score_raw": 50,
+"gate": [
+"under $50k bought in 30 days",
+"token buy"
+]
+},
+"scored_at": "2026-12-05T00:20:42+00:00",
+"outcome": {}
+},
+{
+"accession": "0e1d7f2353d82444",
+"ticker": "BCML",
+"issuer": "BayCom Corp Common Stock",
+"filing_date": "2026-12-03",
+"owners": [
+{
+"name": "Laverne Robert G.",
+"title": ""
+}
+],
+"trade_first": "2026-12-03",
+"trade_last": "2026-12-03",
+"n_tx": 1,
+"shares": 2000,
+"value": 59360.0,
+"avg_price": 29.68,
+"owned_after": 96928,
+"pct_own_increase": 2.11,
+"plan_10b5_1": null,
+"market_cap": 327494309,
+"sector": "Major Banks",
+"sector_broad": "Finance",
+"url": "https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=BCML&type=4&dateb=&owner=include&count=40",
+"collected_at": "2026-12-05T00:17:42+00:00",
+"in_universe": true,
+"n_insiders_30d": 2,
+"insiders_30d": [
+"Laverne Robert G.",
+"PERDUE MICHAEL J"
+],
+"value_30d_all_insiders": 279130,
+"ctx": {
+"price": {
+"last_date": "2026-12-03",
+"last_close": 29.98,
+"ret_5d": -0.0089,
+"ret_20d": -0.0455,
+"ret_60d": 0.0074,
+"ret_250d": 0.0487,
+"vol_60d_ann": 0.183,
+"pct_from_52w_high": -0.1296,
+"avg_dollar_volume_20d": 2449405
+},
+"filings": {
+"eightk_120d": [
+"2026-11-20",
+"2026-11-19",
+"2026-10-22",
+"2026-08-19"
+],
+"dilution_365d": [
+{
+"date": "2026-06-18",
+"form": "S-3"
+}
+],
+"periodic": [
+{
+"date": "2026-11-09",
+"form": "10-Q"
+},
+{
+"date": "2026-08-10",
+"form": "10-Q"
+}
+],
+"form144_90d": 0
+},
+"news": [
+{
+"date": "2026-11-20",
+"source": "Yahoo",
+"headline": "BayCom Corp Announces Appointment of New Director",
+"summary": "WALNUT CREEK, Calif., November 20, 2026--BayCom Corp (NASDAQ: BCML) (the \"Company\"), the holding company for United Business Bank (the \"Bank\"), today announced that Stanley R. Ivie was appointed as a director of the Company and as a director of the Bank, effective November 17, 2026."
+},
+{
+"date": "2026-11-19",
+"source": "Yahoo",
+"headline": "BayCom Corp Announces Cash Dividend",
+"summary": "WALNUT CREEK, Calif., November 19, 2026--BayCom Corp (NASDAQ: BCML) (\"BayCom\" or the \"Company\"), the parent company of United Business Bank, today announced that its Board of Directors declared a quarterly cash dividend of $0.30 per share on the Company's common stock. The dividend is payable on Jan"
+},
+{
+"date": "2026-11-17",
+"source": "Yahoo",
+"headline": "Are Finance Stocks Lagging  Bay Commercial Bank (BCML) This Year?",
+"summary": "Here is how Bay Commercial Bank (BCML) and Popular (BPOP) have performed compared to their sector so far this year."
+}
+],
+"metrics": {
+"marketCapitalization": 326.72992,
+"52WeekHigh": 34.98,
+"52WeekLow": 27.34,
+"beta": 0.40798384,
+"totalDebt/totalEquityQuarterly": 0.0176,
+"netIncomeEmployeeTTM": 0.028,
+"bookValuePerShareQuarterly": 30.6607,
+"pbQuarterly": 0.9895,
+"peTTM": 35.4332,
+"epsTTM": 0.8459
+},
+"insider_history": {
+"company_past_buys": 7,
+"company": {
+"n": 7,
+"n_measured": 7,
+"avg_excess_63d": 0.0291,
+"share_beating_iwm": 0.57,
+"last": "2026-08-25"
+},
+"this_insider": {
+"n": 2,
+"n_measured": 2,
+"avg_excess_63d": 0.1195,
+"share_beating_iwm": 1.0,
+"last": "2026-08-25"
+}
+},
+"earnings": {
+"next_report": "2027-01-20",
+"days_to_next_report": 48
+},
+"market": {
+"iwm_ret_20d": -0.0257,
+"iwm_ret_60d": -0.0454
+},
+"buyback": {
+"found": false,
+"searched_days": 365
+}
+},
+"baseline": 44.4,
+"ai": {
+"score": 55,
+"type_achat": "opportuniste",
+"risque_dilution": "faible",
+"these": "Laverne bought about $59k of BCML, a small add of 2.1% to his holding. It is part of a two-insider cluster worth $279k in 30 days. The stock trades at about book value (P/B 0.99), roughly 13% below its 52-week high, and his past buys beat IWM. Against that, the purchase is small relative to his stake, earnings power looks weak (P/E 35 on depressed EPS), and no catalyst falls within 21 days, so the edge is only modest.",
+"signaux_positifs": [
+"Cluster: 2 insiders bought within 30 days, $279k total",
+"This insider's 2 past buys beat IWM by about 12% on average over 63 days",
+"Trades at about 0.99x book value, near the low end of its 52-week range",
+"Low leverage, regular $0.30 quarterly dividend, low beta"
+],
+"signaux_negatifs": [
+"Small purchase, only a 2.1% increase in holding",
+"P/E of about 35 implies weak profitability (ROE about 3%)",
+"S-3 shelf filed in June 2026, a possible though not imminent source of dilution",
+"Insider's role is unknown (likely a director)",
+"No buyback programme found"
+],
+"catalyseur": "none known (next earnings 2027-01-20, outside the 21-day horizon)",
+"model": "claude-opus-5-5",
+"prompt_version": "v1.3.1-2026-12-02",
+"tokens": {
+"in": 9180,
+"out": 1877
+},
+"readings": [
+55,
+55,
+55
+],
+"score_raw": 55
+},
+"scored_at": "2026-12-05T00:19:53+00:00",
+"outcome": {}
+},
+{
+"accession": "0ff5aa6858e3279b",
+"ticker": "RMIX",
+"issuer": "Suncrete Inc. Class A Common Stock",
+"filing_date": "2026-12-03",
+"owners": [
+{
+"name": "Fleming Ned N III",
+"title": ""
+}
+],
+"trade_first": "2026-12-01",
+"trade_last": "2026-12-01",
+"n_tx": 1,
+"shares": 5000,
+"value": 30950.0,
+"avg_price": 6.19,
+"owned_after": 50000,
+"pct_own_increase": 11.11,
+"plan_10b5_1": null,
+"market_cap": 542733509,
+"sector": "Building Materials",
+"sector_broad": "Industrials",
+"url": "https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=RMIX&type=4&dateb=&owner=include&count=40",
+"collected_at": "2026-12-05T00:17:42+00:00",
+"in_universe": true,
+"n_insiders_30d": 8,
+"insiders_30d": [
+"Edgar Randall W.",
+"Fleming Ned N III",
+"HEYER ANDREW R",
+"Johnston Bretton A.",
+"Jones Mark Alan",
+"Matteson Mark R",
+"Rees-Jones David",
+"Wentroth Thomas G."
+],
+"value_30d_all_insiders": 2078747,
+"ctx": {
+"price": {
+"last_date": "2026-12-03",
+"last_close": 7.21,
+"ret_5d": 0.0344,
+"ret_20d": -0.3843,
+"ret_60d": -0.5034,
+"ret_250d": null,
+"vol_60d_ann": 1.437,
+"pct_from_52w_high": -0.7097,
+"avg_dollar_volume_20d": 7868258
+},
+"filings": {
+"eightk_120d": [
+"2026-11-13",
+"2026-11-13",
+"2026-08-14"
+],
+"dilution_365d": [
+{
+"date": "2026-11-16",
+"form": "424B3"
+},
+{
+"date": "2026-11-02",
+"form": "424B3"
+},
+{
+"date": "2026-08-14",
+"form": "424B3"
+},
+{
+"date": "2026-07-07",
+"form": "424B3"
+},
+{
+"date": "2026-06-24",
+"form": "S-8"
+},
+{
+"date": "2026-06-12",
+"form": "424B3"
+},
+{
+"date": "2026-05-21",
+"form": "424B3"
+},
+{
+"date": "2026-05-20",
+"form": "424B3"
+},
+{
+"date": "2026-05-20",
+"form": "424B3"
+},
+{
+"date": "2026-05-15",
+"form": "424B3"
+}
+],
+"periodic": [
+{
+"date": "2026-11-16",
+"form": "10-Q"
+},
+{
+"date": "2026-08-14",
+"form": "10-Q"
+}
+],
+"form144_90d": 0
+},
+"news": [
+{
+"date": "2026-11-23",
+"source": "Yahoo",
+"headline": "Suncrete Stock Jumps 13.8% With No Company News on Nov. 23",
+"summary": "Suncrete rose 13.8% by midday Monday without company-specific news to explain the move."
+},
+{
+"date": "2026-11-23",
+"source": "Benzinga",
+"headline": "CNBC Halftime Report Final Trades: iShares U.S. Aerospace & Defense ETF, iShares MSCI Brazil ETF, Raymond James Financial, Vulcan Materials",
+"summary": ""
+},
+{
+"date": "2026-11-23",
+"source": "Yahoo",
+"headline": "Suncrete (RMIX) Stock Fair Value Moves Lower As Analysts Weigh Demand And Margin Risks",
+"summary": "Suncrete is under fresh scrutiny after a fair value estimate reduction from US$22.50 to US$14.50, a meaningful reset in how analysts are framing the stock. This shift lines up with recent research that mixes optimism about long term consolidation plans with caution around execution risks and softer "
+},
+{
+"date": "2026-11-18",
+"source": "Benzinga",
+"headline": "TJX Posts Strong Q3 Sales, Joins BellRing Brands, Bullish And Other Big Stocks Moving Higher On Wednesday",
+"summary": "U.S. stocks mostly fell, but TJX jumped 10.3% on strong sales and higher guidance; BellRing and other stocks also posted notable gains."
+},
+{
+"date": "2026-11-17",
+"source": "SeekingAlpha",
+"headline": "Suncrete: Pouring On Growth Without Cementing Profitability",
+"summary": ""
+},
+{
+"date": "2026-11-17",
+"source": "Benzinga",
+"headline": "Amer Sports, Sellas Life Sciences, Similarweb And Other Big Stocks Moving Higher On Tuesday",
+"summary": "U.S. stocks fell, but Amer Sports surged on strong results and raised guidance; Sellas jumped 165%, while several other stocks posted gains."
+},
+{
+"date": "2026-11-16",
+"source": "Benzinga",
+"headline": "Baird Maintains Outperform on Suncrete, Lowers Price Target to $9",
+"summary": "Baird  analyst Andrew Wittmann   maintains Suncrete (NASDAQ:RMIX) with a Outperform and lowers the price target from $17 to $9."
+},
+{
+"date": "2026-11-14",
+"source": "Yahoo",
+"headline": "Suncrete: 3 Key Takeaways for Long-Term Investors",
+"summary": "Price pass-through protects margins where management has pricing power, but integration could take up to 18 months to match legacy results."
+},
+{
+"date": "2026-11-13",
+"source": "Yahoo",
+"headline": "Suncrete (RMIX) Q3 2026 Earnings Call Transcript",
+"summary": "Acquisitions lift revenue sharply, but weaker residential demand forces a guidance cut."
+},
+{
+"date": "2026-11-13",
+"source": "Yahoo",
+"headline": "Suncrete Q3 Earnings Call Highlights",
+"summary": "Suncrete (NASDAQ:RMIX) reported higher third-quarter revenue and improved margins, but lowered its full-year outlook as elevated interest rates weighed on residential construction and some larger projects faced delays. Revenue rose to $141 million, up 45% from the second quarter and 163% from a yea"
+},
+{
+"date": "2026-11-13",
+"source": "ChartMill",
+"headline": "SUNCRETE INC-A (NASDAQ:RMIX) Posts Strong Q3 Revenue Growth but Misses on EPS as Shares Rally Premarket",
+"summary": "Suncrete Q3 revenue jumped 163% but missed estimates, while an EPS loss raised profitability concerns; shares rebounded in premarket trading."
+},
+{
+"date": "2026-11-13",
+"source": "Yahoo",
+"headline": "Suncrete Announces Q3 2026 Earnings Results",
+"summary": "Suncrete, Inc. (NASDAQ: RMIX) (the \"Company\"), a ready-mix concrete logistics and distribution platform strategically located in the Sunbelt region of the United States, today announced results for the third quarter ended September 30, 2026."
+},
+{
+"date": "2026-11-13",
+"source": "Benzinga",
+"headline": "Suncrete Q3 EPS $(0.01) Misses $0.08 Estimate, Sales $141.000M Miss $146.078M Estimate",
+"summary": "Suncrete (NASDAQ:RMIX) reported quarterly losses of $(0.01) per share which missed the analyst consensus estimate of $0.08 by 112.5 percent.  The company reported quarterly sales of $141.000 million which missed the"
+},
+{
+"date": "2026-11-13",
+"source": "Benzinga",
+"headline": "Suncrete Lowers FY2026 Sales Guidance from $420.000M-$480.000M to $408.000M-$434.000M vs $443.298M Est",
+"summary": "Suncrete (NASDAQ:RMIX) lowers FY2026 sales outlook from $420.000 million-$480.000 million to $408.000 million-$434.000 million vs $443.298 million estimate."
+},
+{
+"date": "2026-11-13",
+"source": "Benzinga",
+"headline": "Top Wall Street Forecasters Revamp Suncrete Expectations Ahead Of Q3 Earnings",
+"summary": "Suncrete will report Q3 results Nov. 13; analysts expect 8-cent EPS on $146.19M revenue after a weak Q2."
+}
+],
+"metrics": {
+"marketCapitalization": 550.13727,
+"52WeekHigh": 25.5,
+"52WeekLow": 3.97,
+"beta": 0.3796848,
+"currentRatioQuarterly": 2.2121,
+"totalDebt/totalEquityQuarterly": 0.7227,
+"netProfitMarginTTM": 23.35,
+"cashPerSharePerShareQuarterly": 0.6675,
+"bookValuePerShareQuarterly": 4.88,
+"pbQuarterly": 2.6373,
+"psTTM": 1.1116,
+"peTTM": 4.7607,
+"epsTTM": 1.8932
+},
+"insider_history": {
+"company_past_buys": 0
+},
+"earnings": {
+"last_report": "2026-11-13",
+"days_since_last_report": 20
+},
+"market": {
+"iwm_ret_20d": -0.0257,
+"iwm_ret_60d": -0.0454
+},
+"buyback": {
+"found": false,
+"searched_days": 365
+}
+},
+"baseline": 77.8,
+"ai": {
+"score": 60,
+"type_achat": "opportuniste",
+"risque_dilution": "moyen",
+"these": "Eight insiders bought about $2.1M in total within 30 days after a guidance-cut-driven crash of roughly 50% over 60 days, which is a strong cluster signal. This particular buy is small ($31k, +11% holding). The stock already trades about 16% above the $6.19 purchase price by the filing date, so part of the rebound is gone. Frequent 424B3 resale prospectuses point to a recent de-SPAC with a share overhang, and the drop has a real fundamental cause (revenue miss, lowered FY guide). Mild positive edge, but very high volatility.",
+"signaux_positifs": [
+"Cluster of 8 distinct insiders buying ~$2.08M within 30 days",
+"Buying after a ~50% 60-day drop, 71% below the 52-week high",
+"Bought in the open window after Q3 results, signalling conviction post guidance cut",
+"Low trailing P/E (~4.8) and P/S ~1.1; Baird still rates it Outperform with a $9 target"
+],
+"signaux_negatifs": [
+"This insider's buy is small ($31k)",
+"Stock already up ~16% from the purchase price at filing, so the entry is less attractive",
+"Drop has a fundamental explanation: revenue/EPS miss and FY sales guidance cut, weak residential demand",
+"Repeated 424B3 resale registrations suggest a de-SPAC share or warrant overhang",
+"Extreme volatility (~144% annualised) and analyst fair-value cuts",
+"No prior insider buy history to validate"
+],
+"catalyseur": "none known",
+"model": "claude-opus-5-5",
+"prompt_version": "v1.3.1-2026-12-02",
+"tokens": {
+"in": 14139,
+"out": 2336
+},
+"readings": [
+60,
+60,
+60
+],
+"score_raw": 60
+},
+"scored_at": "2026-12-05T00:24:42+00:00",
+"outcome": {}
+},
+{
+"accession": "1884b0177817990b",
+"ticker": "GPRE",
+"issuer": "Green Plains Inc. Common Stock",
+"filing_date": "2026-12-03",
+"owners": [
+{
+"name": "Anderson James D",
+"title": ""
+}
+],
+"trade_first": "2026-12-02",
+"trade_last": "2026-12-02",
+"n_tx": 1,
+"shares": 5000,
+"value": 59350.0,
+"avg_price": 11.87,
+"owned_after": 137150,
+"pct_own_increase": 3.78,
+"plan_10b5_1": null,
+"market_cap": 852377220,
+"sector": "Major Chemicals",
+"sector_broad": "Industrials",
+"url": "https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=GPRE&type=4&dateb=&owner=include&count=40",
+"collected_at": "2026-12-05T00:17:42+00:00",
+"in_universe": true,
+"n_insiders_30d": 6,
+"insiders_30d": [
+"Anderson James D",
+"GRASSI CARL J.",
+"Havasi Imre",
+"Osowski Chris",
+"Reis Ann",
+"Sweeney Patrick Francis"
+],
+"value_30d_all_insiders": 452613,
+"ctx": {
+"price": {
+"last_date": "2026-12-03",
+"last_close": 12.06,
+"ret_5d": 0.124,
+"ret_20d": -0.1171,
+"ret_60d": -0.2289,
+"ret_250d": 0.1686,
+"vol_60d_ann": 0.418,
+"pct_from_52w_high": -0.3729,
+"avg_dollar_volume_20d": 17944689
+},
+"filings": {
+"eightk_120d": [
+"2026-11-30",
+"2026-11-05",
+"2026-10-30",
+"2026-08-06"
+],
+"dilution_365d": [
+{
+"date": "2026-06-22",
+"form": "S-3ASR"
+}
+],
+"periodic": [
+{
+"date": "2026-11-06",
+"form": "10-Q"
+},
+{
+"date": "2026-08-06",
+"form": "10-Q"
+}
+],
+"form144_90d": 0
+},
+"news": [
+{
+"date": "2026-11-30",
+"source": "Yahoo",
+"headline": "Green Plains Initiates Strategic Review of Fluid Quip Technologies",
+"summary": "OMAHA, Neb., November 30, 2026--Green Plains Inc. (NASDAQ: GPRE) today announced that it has initiated a strategic review of Fluid Quip Technologies (FQT) as part of its ongoing focus on disciplined capital allocation and long-term value for shareholders."
+},
+{
+"date": "2026-11-30",
+"source": "Yahoo",
+"headline": "Is Green Plains (GPRE) Stock Outpacing Its Basic Materials Peers This Year?",
+"summary": "Here is how Green Plains Renewable Energy (GPRE) and Intrepid Potash (IPI) have performed compared to their sector so far this year."
+},
+{
+"date": "2026-11-30",
+"source": "Yahoo",
+"headline": "Zacks.com featured highlights include SK Telecom, HF Sinclair, Par Pacific, Green Plains and PBF Energy",
+"summary": "SKM, DINO, PARR, GPRE and PBF offer potential hidden value through low price-to-sales ratios, backed by improving fundamentals, operational efficiency and growth opportunities."
+},
+{
+"date": "2026-11-27",
+"source": "Yahoo",
+"headline": "Uncover Hidden Value With These 5 Low Price-to-Sales Stocks",
+"summary": "Low P/S ratios, attractive valuation multiples and manageable debt can help uncover hidden value. Explore SKM, DINO, PARR, GPRE and PBF for upside potential."
+},
+{
+"date": "2026-11-26",
+"source": "Yahoo",
+"headline": "POET, Valero, ADM, Raízen and Green Plains Lead the Bioethanol Market as It Grows to USD 192.57 Billion by 2035",
+"summary": "POET Leads With ~8.8% Share; Top Five Producers Hold ~23% of a Market Growing at 11.14% CAGR From USD 75.83 Billion in 2026: Precedence Research Company Share and Competitive IntelligenceOttawa, Nov. 26, 2026 (GLOBE NEWSWIRE) -- Precedence Research estimates that POET , Valero Energy , Archer Daniel"
+},
+{
+"date": "2026-11-24",
+"source": "SeekingAlpha",
+"headline": "Green Plains: Now A Buy Recommendation Following Price Correction And New Growth Plans",
+"summary": "Green Plains is rated a Buy, as 3.6x trailing EBITDA is below its 7â8x fair-value range, with 2026 EBITDA guidance raised to $240 million."
+},
+{
+"date": "2026-11-19",
+"source": "Yahoo",
+"headline": "Down 17.9% in 4 Weeks, Here's Why You Should You Buy the Dip in Green Plains (GPRE)",
+"summary": "Green Plains (GPRE) has become technically an oversold stock now, which implies exhaustion of the heavy selling pressure on it. This, combined with strong agreement among Wall Street analysts in revising earnings estimates higher, indicates a potential trend reversal for the stock in the near term."
+},
+{
+"date": "2026-11-18",
+"source": "Yahoo",
+"headline": "Green Plains Outlines Strategy to Drive Earnings Growth and Long-Term Shareholder Value",
+"summary": "OMAHA, Neb., November 18, 2026--Green Plains Inc. (NASDAQ: GPRE) today announced that its Board of Directors has approved the company’s 2027–2031 strategic plan, establishing a roadmap to increase the earnings of its existing asset base, maximize the value of its low-carbon advantage, strengthen the"
+},
+{
+"date": "2026-11-18",
+"source": "Benzinga",
+"headline": "Green Plains Expects ~$140M In Total Capital Expenditures For 2027, Including ~$110M For Growth And Efficiency Investments With Expected Base Business Returns Of ~20% To 25%",
+"summary": "Green Plains will deploy capital selectively, prioritizing opportunities that offer compelling risk-adjusted returns and increase free cash flow per share. The plan provides a disciplined framework for evaluating"
+},
+{
+"date": "2026-11-18",
+"source": "Benzinga",
+"headline": "Green Plains Board Approves 2027-2031 Strategic Plan Focused on Free Cash Flow Growth",
+"summary": "Plan prioritizes investments to expand earnings from existing assets, strengthen the balance sheet and maintain disciplined capital allocation.Green Plains Inc. (NASDAQ:GPRE) today announced that its Board of Directors"
+},
+{
+"date": "2026-11-16",
+"source": "Yahoo",
+"headline": "Green Plains to Participate in 2026 Stephens Annual Investment Conference",
+"summary": "OMAHA, Neb., November 16, 2026--Green Plains Inc. (NASDAQ:GPRE) today announced that Chris Osowski, President and Chief Executive Officer, and Ann Reis, Chief Financial Officer, will be participating in a fireside chat at the Stephens Annual Investment Conference on Wednesday, November 18 at 3:45 p."
+},
+{
+"date": "2026-11-12",
+"source": "Yahoo",
+"headline": "Is Green Plains (GPRE) Outperforming Other Basic Materials Stocks This Year?",
+"summary": "Here is how Green Plains Renewable Energy (GPRE) and Reliance (RS) have performed compared to their sector so far this year."
+},
+{
+"date": "2026-11-11",
+"source": "Yahoo",
+"headline": "Replenish Your Portfolio With These 5 Low Price-to-Sales Stocks",
+"summary": "Low P/S ratios, solid fundamentals and manageable debt can help uncover undervalued stocks with upside potential. Explore INVA, DINO, PARR, GPRE and PBF."
+},
+{
+"date": "2026-11-11",
+"source": "Yahoo",
+"headline": "What Green Plains Doubters Got Wrong",
+"summary": "If you only glanced at headlines about Green Plains this year, you saw a business wrestling with flat long term sales, weak free cash flow and heavy short interest, even as tax credits and low carbon projects reshaped its story. Holding Green Plains from the start of the year would have returned 33."
+},
+{
+"date": "2026-11-09",
+"source": "Yahoo",
+"headline": "Green Plains (GPRE) Q3 2026 Earnings Call Transcript",
+"summary": "A tax credit deal and record yields lifted this producer's quarter."
+}
+],
+"metrics": {
+"marketCapitalization": 851.671,
+"52WeekHigh": 19.645,
+"52WeekLow": 9.31,
+"beta": 1.2092972,
+"currentRatioQuarterly": 2.3086,
+"totalDebt/totalEquityQuarterly": 0.5001,
+"netProfitMarginTTM": 10.87,
+"revenueGrowthTTMYoy": -19.14,
+"netIncomeEmployeeTTM": 0.3076,
+"cashPerSharePerShareQuarterly": 2.2661,
+"bookValuePerShareQuarterly": 13.529,
+"pbQuarterly": 1.1052,
+"psTTM": 0.4688,
+"peTTM": 4.3133,
+"epsTTM": 2.3571000000000004
+},
+"insider_history": {
+"company_past_buys": 7,
+"company": {
+"n": 7,
+"n_measured": 7,
+"avg_excess_63d": -0.1183,
+"share_beating_iwm": 0.29,
+"last": "2026-03-09"
+},
+"this_insider": {
+"n": 2,
+"n_measured": 2,
+"avg_excess_63d": -0.1012,
+"share_beating_iwm": 0.5,
+"last": "2023-12-08"
+}
+},
+"earnings": {
+"last_report": "2026-11-05",
+"days_since_last_report": 28,
+"next_report": "2027-02-03",
+"days_to_next_report": 62
+},
+"market": {
+"iwm_ret_20d": -0.0257,
+"iwm_ret_60d": -0.0454
+},
+"buyback": {
+"found": false,
+"searched_days": 365
+}
+},
+"baseline": 55.6,
+"ai": {
+"score": 60,
+"type_achat": "opportuniste",
+"risque_dilution": "faible",
+"these": "This is part of a six-insider cluster in 30 days that includes the CEO (Osowski) and CFO (Reis). The buying follows a 23% 60-day drop, against IWM down about 4.5%, which looks stock-specific rather than a market move. Valuation is undemanding (P/E about 4, P/B about 1.1), and management has just laid out a 2027-2031 FCF-focused plan and a strategic review of FQT, so insiders appear to be signalling value. The signal is tempered by small dollar amounts ($59k here, $453k total), a weak record for past insider buys at GPRE, and a 12% bounce in the last 5 days that has already captured some of the rebound.",
+"signaux_positifs": [
+"Cluster of 6 insiders in 30 days, including the CEO and CFO",
+"Stock-specific decline: -23% over 60d and -37% from the 52-week high versus a mild IWM drop",
+"Cheap valuation: P/E about 4.3, P/S about 0.47, near book value",
+"Recent strategic plan and FQT strategic review could unlock value",
+"Healthy liquidity: current ratio 2.3, debt/equity 0.5"
+],
+"signaux_negatifs": [
+"Past insider buys at GPRE averaged -11.8% versus IWM over 63d, with only 29% beating it",
+"This insider's own purchase is small: $59k, a 3.8% increase in his holding",
+"Stock is already up 12.4% in 5 days, so part of the rebound may be priced in",
+"Active S-3ASR shelf from June 2026, although it is a routine WKSI filing",
+"No earnings report inside the 21-day window; commodity (ethanol/crush margin) volatility"
+],
+"catalyseur": "Outcome of the Fluid Quip Technologies strategic review (timing unknown); next earnings 2027-02-03, outside the window",
+"model": "claude-opus-5-5",
+"prompt_version": "v1.3.1-2026-12-02",
+"tokens": {
+"in": 15099,
+"out": 2646
+},
+"readings": [
+60,
+60,
+61
+],
+"score_raw": 60
+},
+"scored_at": "2026-12-05T00:23:22+00:00",
+"outcome": {}
+},
+{
+"accession": "3243874e16eaa63e",
+"ticker": "FMBH",
+"issuer": "First Mid Bancshares Inc. Common Stock",
+"filing_date": "2026-12-03",
+"owners": [
+{
+"name": "Zimmer James Edwin",
+"title": ""
+}
+],
+"trade_first": "2026-12-03",
+"trade_last": "2026-12-03",
+"n_tx": 1,
+"shares": 500,
+"value": 23422.4,
+"avg_price": 46.8448,
+"owned_after": 4550,
+"pct_own_increase": 12.35,
+"plan_10b5_1": null,
+"market_cap": 1255327554,
+"sector": "Major Banks",
+"sector_broad": "Finance",
+"url": "https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=FMBH&type=4&dateb=&owner=include&count=40",
+"collected_at": "2026-12-05T00:17:42+00:00",
+"in_universe": true,
+"n_insiders_30d": 1,
+"insiders_30d": [
+"Zimmer James Edwin"
+],
+"value_30d_all_insiders": 23422,
+"ctx": {
+"price": {
+"last_date": "2026-12-03",
+"last_close": 47.22,
+"ret_5d": -0.0326,
+"ret_20d": -0.0862,
+"ret_60d": -0.0598,
+"ret_250d": 0.1981,
+"vol_60d_ann": 0.175,
+"pct_from_52w_high": -0.0928,
+"avg_dollar_volume_20d": 5908657
+},
+"filings": {
+"eightk_120d": [
+"2026-10-29",
+"2026-10-29",
+"2026-10-21"
+],
+"dilution_365d": [
+{
+"date": "2026-10-30",
+"form": "424B3"
+},
+{
+"date": "2026-01-16",
+"form": "424B3"
+}
+],
+"periodic": [
+{
+"date": "2026-11-06",
+"form": "10-Q"
+},
+{
+"date": "2026-08-07",
+"form": "10-Q"
+}
+],
+"form144_90d": 0
+},
+"news": [
+{
+"date": "2026-12-03",
+"source": "Yahoo",
+"headline": "First Mid Bancshares (FMBH) Upgraded to Strong Buy: Here's What You Should Know",
+"summary": "First Mid Bancshares (FMBH) might move higher on growing optimism about its earnings prospects, which is reflected by its upgrade to a Zacks Rank #1 (Strong Buy)."
+},
+{
+"date": "2026-11-27",
+"source": "SeekingAlpha",
+"headline": "Dividend Champion, Contender, And Challenger Highlights: Week November 29",
+"summary": "Dividend Champions, Contenders and Challengers: this week's roundup lists companies that changed payouts and upcoming ex-dividend dates and pay dates."
+},
+{
+"date": "2026-11-24",
+"source": "Yahoo",
+"headline": "Here's Why First Mid Bancshares (FMBH) Is a Great 'Buy the Bottom' Stock Now",
+"summary": "After losing some value lately, a hammer chart pattern has been formed for First Mid Bancshares (FMBH), indicating that the stock has found support. This, combined with an upward trend in earnings estimate revisions, could lead to a trend reversal for the stock in the near term."
+},
+{
+"date": "2026-11-06",
+"source": "Yahoo",
+"headline": "How Investors May Respond To First Mid Bancshares (FMBH) Strong Quarterly Earnings",
+"summary": "First Mid Bancshares reported third quarter 2026 net interest income of US$79.38 million and net income of US$33.3 million, with basic earnings per share from continuing operations of US$1.26, and also recorded unaudited net charge offs of US$194,000 for the period. For the first nine months of 2026"
+},
+{
+"date": "2026-11-06",
+"source": "SeekingAlpha",
+"headline": "Dividend Champion, Contender, And Challenger Highlights: Week of November 8",
+"summary": "Get the latest dividend activity for Dividend Champions, Contenders, and Challengers. Read this week's list here."
+}
+],
+"metrics": {
+"marketCapitalization": 1243.6204,
+"52WeekHigh": 53.36,
+"52WeekLow": 37.82,
+"beta": 0.8134307,
+"totalDebt/totalEquityQuarterly": 0.223,
+"netProfitMarginTTM": 26.99265,
+"revenueGrowthTTMYoy": 34.47819,
+"netIncomeEmployeeTTM": 0.0844,
+"cashPerSharePerShareQuarterly": 5.99101,
+"bookValuePerShareQuarterly": 41.2344,
+"pbQuarterly": 1.182,
+"psTTM": 2.81153,
+"peTTM": 11.1946,
+"epsTTM": 4.3404
+},
+"insider_history": {
+"company_past_buys": 5,
+"company": {
+"n": 5,
+"n_measured": 5,
+"avg_excess_63d": 0.0387,
+"share_beating_iwm": 0.6,
+"last": "2026-02-18"
+},
+"this_insider": {
+"n": 2,
+"n_measured": 2,
+"avg_excess_63d": -0.011,
+"share_beating_iwm": 0.5,
+"last": "2026-02-18"
+}
+},
+"earnings": {
+"next_report": "2027-01-27",
+"days_to_next_report": 55
+},
+"market": {
+"iwm_ret_20d": -0.0257,
+"iwm_ret_60d": -0.0454
+},
+"buyback": {
+"found": false,
+"searched_days": 365
+}
+},
+"baseline": 22.2,
+"ai": {
+"score": 51,
+"type_achat": "routine",
+"risque_dilution": "faible",
+"these": "A director-level insider (role unknown) made a small $23k buy, raising the holding by 12%, after FMBH fell about 8.6% over 20 days against a 2.6% IWM drop. The stock is cheap at 11x earnings and 1.18x book, with a fresh Zacks upgrade, but the purchase is too small to carry much information. This insider's past buys have been roughly flat versus IWM, so the signal adds little beyond a mild value tilt.",
+"signaux_positifs": [
+"Stock down 8.6% in 20d vs IWM -2.6%: modest stock-specific dip bought",
+"Valuation low: P/E ~11, P/B ~1.18, strong Q3 earnings, low charge-offs",
+"Zacks Rank #1 upgrade and rising estimate revisions",
+"Company-wide past insider buys beat IWM on average (+3.9%, 60% hit rate)"
+],
+"signaux_negatifs": [
+"Tiny purchase ($23k), single insider, no cluster",
+"This insider's past buys averaged -1.1% vs IWM",
+"424B3 filings in 2026 (likely acquisition/registration related for a bank, low direct dilution risk)",
+"No earnings catalyst within 21 trading days (next report in 55 days)"
+],
+"catalyseur": "none known",
+"model": "claude-opus-5-5",
+"prompt_version": "v1.3.1-2026-12-02",
+"tokens": {
+"in": 3383,
+"out": 465
+},
+"readings": [
+51
+],
+"score_raw": 51,
+"gate": [
+"under $50k bought in 30 days",
+"routine buy"
+]
+},
+"scored_at": "2026-12-05T00:20:30+00:00",
+"outcome": {}
+},
+{
+"accession": "4521264489b3bf3e",
+"ticker": "NMCO",
+"issuer": "Nuveen Municipal Credit Opportunities Fund Common Shares",
+"filing_date": "2026-12-03",
+"owners": [
+{
+"name": "BANK OF AMERICA CORP /DE/",
+"title": ""
+}
+],
+"trade_first": "2026-12-01",
+"trade_last": "2026-12-01",
+"n_tx": 2,
+"shares": 4591,
+"value": 39712.15,
+"avg_price": 8.65,
+"owned_after": 4591,
+"pct_own_increase": 999.0,
+"plan_10b5_1": null,
+"market_cap": 460354239,
+"sector": "Finance/Investors Services",
+"sector_broad": "Finance",
+"url": "https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=NMCO&type=4&dateb=&owner=include&count=40",
+"collected_at": "2026-12-05T00:17:42+00:00",
+"in_universe": true,
+"n_insiders_30d": 1,
+"insiders_30d": [
+"BANK OF AMERICA CORP /DE/"
+],
+"value_30d_all_insiders": 40113,
+"ctx": {
+"price": {
+"last_date": "2026-12-03",
+"last_close": 8.41,
+"ret_5d": -0.0454,
+"ret_20d": -0.0592,
+"ret_60d": -0.1211,
+"ret_250d": -0.1504,
+"vol_60d_ann": 0.208,
+"pct_from_52w_high": -0.2035,
+"avg_dollar_volume_20d": 5241100
+},
+"filings": {
+"eightk_120d": [],
+"dilution_365d": [
+{
+"date": "2026-10-02",
+"form": "424B3"
+},
+{
+"date": "2026-08-27",
+"form": "424B2"
+},
+{
+"date": "2026-03-12",
+"form": "424B2"
+}
+],
+"periodic": [],
+"form144_90d": 0
+},
+"news": [
+{
+"date": "2026-11-10",
+"source": "SeekingAlpha",
+"headline": "Weekly Closed-End Fund Roundup (November 1, 2026)",
+"summary": "Closed-end fund prices rose 1.13% on average this week, with 21 of 26 sectors up; NAVs gained 0.23%, while MLPs led at 5.68%."
+},
+{
+"date": "2026-11-07",
+"source": "SeekingAlpha",
+"headline": "CEF Weekly Review: Aberdeen Commits To Falling NAVs",
+"summary": "Review late-October CEF market trends, discounts, muni fund rotations, and key fund moves shaping yield, valuation, and relative value opportunities now."
+}
+],
+"metrics": {
+"marketCapitalization": 485.8928,
+"52WeekHigh": 11,
+"52WeekLow": 8.33,
+"beta": 0.93068814,
+"currentRatioQuarterly": 1.161,
+"totalDebt/totalEquityQuarterly": 0.7328,
+"netProfitMarginTTM": -45.6,
+"revenueGrowthTTMYoy": -9.84,
+"cashPerSharePerShareQuarterly": 0.1618,
+"bookValuePerShareQuarterly": 10.625,
+"pbQuarterly": 0.997,
+"psTTM": 8.666,
+"peTTM": 18.2735,
+"epsTTM": 0.4748
+},
+"insider_history": {
+"company_past_buys": 10,
+"company": {
+"n": 11,
+"n_measured": 7,
+"avg_excess_63d": -0.0504,
+"share_beating_iwm": 0.14,
+"last": "2026-10-27"
+},
+"this_insider": {
+"n": 4,
+"n_measured": 3,
+"avg_excess_63d": -0.0301,
+"share_beating_iwm": 0.33,
+"last": "2026-10-22"
+}
+},
+"earnings": {
+"next_report": "2027-01-06",
+"days_to_next_report": 34
+},
+"market": {
+"iwm_ret_20d": -0.0257,
+"iwm_ret_60d": -0.0454
+},
+"buyback": {
+"found": false,
+"searched_days": 365
+}
+},
+"baseline": 22.2,
+"ai": {
+"score": 35,
+"type_achat": "fonds_10pct",
+"risque_dilution": "moyen",
+"these": "This is a routine position by Bank of America, likely a 10%-owner filer of preferred or other shares in a Nuveen closed-end muni fund. The roughly $40k buy is probably market-making or wealth-management flow, not a judgement call by management. Earlier buys by this filer and others in the fund mostly lagged IWM. A muni CEF trading near NAV has little chance of a stock-specific move against small caps over 21 days.",
+"signaux_positifs": [
+"Price is down 12% over 60 days and near its 52-week low",
+"Trades around 1.0x book (NAV), with a possible discount-narrowing trade"
+],
+"signaux_negatifs": [
+"Buyer is Bank of America, an institutional 10%-owner filer, not an operating insider",
+"Tiny $40k amount relative to a $460M fund",
+"Past insider buys averaged -5% vs IWM, and only 14% beat it",
+"Closed-end fund with low beta that tracks muni rates, so there is little idiosyncratic edge",
+"Recent 424B filings suggest ongoing share issuance"
+],
+"catalyseur": "none known",
+"model": "claude-opus-5-5",
+"prompt_version": "v1.3.1-2026-12-02",
+"tokens": {
+"in": 2893,
+"out": 395
+},
+"readings": [
+35
+],
+"score_raw": 35,
+"gate": [
+"under $50k bought in 30 days",
+"10% holder or fund"
+]
+},
+"scored_at": "2026-12-05T00:24:15+00:00",
+"outcome": {}
+},
+{
+"accession": "6c301ddf00ae61e6",
+"ticker": "FUN",
+"issuer": "Six Flags Entertainment Corporation Common Stock New",
+"filing_date": "2026-12-03",
+"owners": [
+{
+"name": "JAFFER REHAN",
+"title": ""
+}
+],
+"trade_first": "2026-12-01",
+"trade_last": "2026-12-03",
+"n_tx": 3,
+"shares": 345000,
+"value": 4079050.0,
+"avg_price": 11.8233,
+"owned_after": 8445000,
+"pct_own_increase": 4.26,
+"plan_10b5_1": null,
+"market_cap": 1208278986,
+"sector": "Services-Misc. Amusement & Recreation",
+"sector_broad": "Consumer Discretionary",
+"url": "https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=FUN&type=4&dateb=&owner=include&count=40",
+"collected_at": "2026-12-05T00:17:42+00:00",
+"in_universe": true,
+"n_insiders_30d": 3,
+"insiders_30d": [
+"Bennett Christopher Lawrence",
+"HADDRILL RICHARD M",
+"JAFFER REHAN"
+],
+"value_30d_all_insiders": 39031370,
+"ctx": {
+"price": {
+"last_date": "2026-12-03",
+"last_close": 11.81,
+"ret_5d": 0.063,
+"ret_20d": 0.4893,
+"ret_60d": -0.1735,
+"ret_250d": -0.2291,
+"vol_60d_ann": 0.857,
+"pct_from_52w_high": -0.5265,
+"avg_dollar_volume_20d": 48262682
+},
+"filings": {
+"eightk_120d": [
+"2026-11-05",
+"2026-08-06"
+],
+"dilution_365d": [],
+"periodic": [
+{
+"date": "2026-11-05",
+"form": "10-Q"
+},
+{
+"date": "2026-08-06",
+"form": "10-Q"
+}
+],
+"form144_90d": 0
+},
+"news": [
+{
+"date": "2026-12-01",
+"source": "Benzinga",
+"headline": "Truist Securities Maintains Buy on Six Flags Entertainment, Lowers Price Target to $18",
+"summary": "Truist Securities  analyst Michael Swartz   maintains Six Flags Entertainment (NYSE:FUN) with a Buy and lowers the price target from $22 to $18."
+},
+{
+"date": "2026-11-25",
+"source": "Yahoo",
+"headline": "A Six Flags Director’s Fund Bought Six Flags Stock Six Days in a Row",
+"summary": "A board seat gives one investor a reason to hold, yet its fund keeps buying Six Flags shares day after day, even after a sharp drop. What does it see that the heavy losses and debt load hide?"
+},
+{
+"date": "2026-11-21",
+"source": "SeekingAlpha",
+"headline": "Dell, HP Earnings In Focus In A Muted Week For Markets",
+"summary": "Dell may beat Q3 earnings consensus of $6.55 EPS and $49.27B revenue, with GF Securities expecting AI server sales to hit $85B."
+},
+{
+"date": "2026-11-21",
+"source": "Yahoo",
+"headline": "Has Six Flags Entertainment (FUN) Fallen Far Enough to Look Undervalued?",
+"summary": "Six Flags Entertainment has seen its share price move sharply over recent years, and that kind of swing naturally leads to one core issue for investors: whether the current valuation really lines up with the revenue the theme park operator is generating. The stock has fallen 76.0% over the past 5 ye"
+},
+{
+"date": "2026-11-20",
+"source": "Yahoo",
+"headline": "Six Flags and 4 More Stocks See Action From Activist Investors",
+"summary": "Activists also report to the SEC on Allot, Orthofix Medical, and Veradermics."
+},
+{
+"date": "2026-11-17",
+"source": "Benzinga",
+"headline": "Under the Radar: 3 Small-Cap Stocks Attracting Insider Buying",
+"summary": "Wall Street spends an astonishing amount of time asking people who do not run businesses what those businesses are worth. Economists offer forecasts, strategists supply price targets, and television personalities"
+},
+{
+"date": "2026-11-17",
+"source": "Benzinga",
+"headline": "Disney Says Continued To See Headwinds In Q4 From Lower International Attendance At Domestic Parks; Now Expect Efficiency Program To Realize Annual Run-Rate Operating Expense Savings Of ~$3B By FY29; ",
+"summary": "– Reuters "
+},
+{
+"date": "2026-11-16",
+"source": "Benzinga",
+"headline": "Jana Partners Cashes Out of One Data Center Stock for Another and Buys Trash Company Stock in Q3",
+"summary": "Jana Partners announces two new stock picks in the third quarter. Here&#39;s a look at the new positions and changes made in the quarter."
+},
+{
+"date": "2026-11-13",
+"source": "Yahoo",
+"headline": "Six Flags Entertainment (FUN) Stock Fair Value Moves Lower After Fresh Analyst Target Cuts",
+"summary": "The average fair value estimate for Six Flags Entertainment has moved from about US$17.00 to roughly US$14.23 per share, a reduction of around 16%, which reflects a reset in price targets across recent research. Analysts link these changes to a mixed setup, with some seeing room for upside if execut"
+},
+{
+"date": "2026-11-12",
+"source": "Yahoo",
+"headline": "Six Flags Lost $366 Million in Q3—Its Insiders Just Went Shopping",
+"summary": "Six Flags directors bought about $15 million in stock near $10 a share after a $366.1 million Q3 loss tied to impairments, as same-park EBITDA and free cash flow improved amid elevated debt and short interest."
+},
+{
+"date": "2026-11-12",
+"source": "Yahoo",
+"headline": "Lucky Strike Stock Has Crashed 59%. Now Its Dividend Is Gone",
+"summary": "Lucky Strike's board just chose debt over shareholders, and management won't say what it would take to bring the check back. Income investors now face a turnaround with a few encouraging signs and one unresolved problem."
+},
+{
+"date": "2026-11-11",
+"source": "Benzinga",
+"headline": "Why Is Six Flags Stock Gaining Wednesday?",
+"summary": "Six Flags (NYSE: FUN) surges 11% as director-linked funds buy 1.45M shares for $14.9M and the company names a new chief procurement officer."
+},
+{
+"date": "2026-11-11",
+"source": "Yahoo",
+"headline": "Six Flags Names Adam Boal Chief Procurement Officer",
+"summary": "ARLINGTON, Texas, November 11, 2026--Six Flags Names Adam Boal Chief Procurement Officer"
+},
+{
+"date": "2026-11-11",
+"source": "SeekingAlpha",
+"headline": "Wall Street Lunch: Cancer Could Become History Thanks To AI, Says Anthropic CEO",
+"summary": "Anthropic (ANT) CEO Dario Amodei says widespread health issues such as cancer will vanish within a decade due to the wonders of artificial intelligence."
+},
+{
+"date": "2026-11-11",
+"source": "SeekingAlpha",
+"headline": "Six Flags: Solvency Doesn't Help The Bigger Issue At Hand",
+"summary": "Six Flags's deferred revenue declined 4.2%, and goodwill impairments totaled $615.9M, signaling deteriorating fundamentals. Read why FUN stock is a Strong Sell."
+}
+],
+"metrics": {
+"marketCapitalization": 1208.279,
+"52WeekHigh": 26.28,
+"52WeekLow": 6.6,
+"beta": 0.3072248,
+"currentRatioQuarterly": 0.5184,
+"totalDebt/totalEquityQuarterly": 43.4682,
+"netProfitMarginTTM": -31.91,
+"revenueGrowthTTMYoy": -7.13,
+"netIncomeEmployeeTTM": -0.2201,
+"cashPerSharePerShareQuarterly": 2.6181,
+"bookValuePerShareQuarterly": 1.1213,
+"pbQuarterly": 18.3158,
+"psTTM": 0.4147,
+"epsTTM": -9.1471
+},
+"insider_history": {
+"company_past_buys": 5,
+"company": {
+"n": 6,
+"n_measured": 6,
+"avg_excess_63d": -0.3214,
+"share_beating_iwm": 0.0,
+"last": "2026-08-12"
+},
+"this_insider": {
+"n": 1,
+"n_measured": 1,
+"avg_excess_63d": -0.4785,
+"share_beating_iwm": 0.0,
+"last": "2026-06-16"
+}
+},
+"earnings": {
+"last_report": "2026-11-05",
+"days_since_last_report": 28,
+"next_report": "2027-02-17",
+"days_to_next_report": 76
+},
+"market": {
+"iwm_ret_20d": -0.0257,
+"iwm_ret_60d": -0.0454
+},
+"buyback": {
+"found": false,
+"searched_days": 365
+}
+},
+"baseline": 66.7,
+"ai": {
+"score": 52,
+"type_achat": "fonds_10pct",
+"risque_dilution": "faible",
+"these": "Rehan Jaffer, apparently tied to the activist H Partners fund that holds a board seat, added 345k shares (~$4.1M), only a 4% increase to an 8.4M-share stake. This is part of a large cluster with three insiders and $39M bought in 30 days after the Q3 impairment-driven loss. The stock has already rebounded ~49% in 20 days off the lows, so much of the cluster signal looks priced in. Past insider buys here have all badly lagged IWM, and the balance sheet is highly levered, so the edge looks modest.",
+"signaux_positifs": [
+"Large multi-insider cluster: 3 insiders, ~$39M in 30 days",
+"Activist/director-linked fund keeps adding with sizeable dollar amounts",
+"No dilution filings in the past year and no Form 144 sales",
+"Stock still ~53% below its 52-week high; Truist keeps a Buy with an $18 target"
+],
+"signaux_negatifs": [
+"Small relative increase (4%) to an existing large fund stake; looks like averaging or continued accumulation",
+"Stock already up ~49% over 20 days, so the rebound is partly priced in",
+"All 6 prior company insider buys lagged IWM by ~32% on average; this insider's prior buy lagged by 48%",
+"Heavy leverage (debt/equity ~43, current ratio 0.52), falling revenue, $616M goodwill impairments",
+"Analyst price targets are being cut; very high volatility (86% annualised)"
+],
+"catalyseur": "none known; next earnings ~2027-02-17, outside the 21-day window",
+"model": "claude-opus-5-5",
+"prompt_version": "v1.3.1-2026-12-02",
+"tokens": {
+"in": 13941,
+"out": 2667
+},
+"readings": [
+50,
+52,
+55
+],
+"score_raw": 52,
+"gate": [
+"10% holder or fund"
+]
+},
+"scored_at": "2026-12-05T00:21:11+00:00",
+"outcome": {}
+},
+{
+"accession": "7a3249b234509e37",
+"ticker": "GPRE",
+"issuer": "Green Plains Inc. Common Stock",
+"filing_date": "2026-12-03",
+"owners": [
+{
+"name": "Osowski Chris",
+"title": ""
+}
+],
+"trade_first": "2026-12-02",
+"trade_last": "2026-12-02",
+"n_tx": 1,
+"shares": 4287,
+"value": 49986.42,
+"avg_price": 11.66,
+"owned_after": 230688,
+"pct_own_increase": 1.89,
+"plan_10b5_1": null,
+"market_cap": 852377220,
+"sector": "Major Chemicals",
+"sector_broad": "Industrials",
+"url": "https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=GPRE&type=4&dateb=&owner=include&count=40",
+"collected_at": "2026-12-05T00:17:42+00:00",
+"in_universe": true,
+"n_insiders_30d": 6,
+"insiders_30d": [
+"Anderson James D",
+"GRASSI CARL J.",
+"Havasi Imre",
+"Osowski Chris",
+"Reis Ann",
+"Sweeney Patrick Francis"
+],
+"value_30d_all_insiders": 452613,
+"ctx": {
+"price": {
+"last_date": "2026-12-03",
+"last_close": 12.06,
+"ret_5d": 0.124,
+"ret_20d": -0.1171,
+"ret_60d": -0.2289,
+"ret_250d": 0.1686,
+"vol_60d_ann": 0.418,
+"pct_from_52w_high": -0.3729,
+"avg_dollar_volume_20d": 17944689
+},
+"filings": {
+"eightk_120d": [
+"2026-11-30",
+"2026-11-05",
+"2026-10-30",
+"2026-08-06"
+],
+"dilution_365d": [
+{
+"date": "2026-06-22",
+"form": "S-3ASR"
+}
+],
+"periodic": [
+{
+"date": "2026-11-06",
+"form": "10-Q"
+},
+{
+"date": "2026-08-06",
+"form": "10-Q"
+}
+],
+"form144_90d": 0
+},
+"news": [
+{
+"date": "2026-11-30",
+"source": "Yahoo",
+"headline": "Green Plains Initiates Strategic Review of Fluid Quip Technologies",
+"summary": "OMAHA, Neb., November 30, 2026--Green Plains Inc. (NASDAQ: GPRE) today announced that it has initiated a strategic review of Fluid Quip Technologies (FQT) as part of its ongoing focus on disciplined capital allocation and long-term value for shareholders."
+},
+{
+"date": "2026-11-30",
+"source": "Yahoo",
+"headline": "Is Green Plains (GPRE) Stock Outpacing Its Basic Materials Peers This Year?",
+"summary": "Here is how Green Plains Renewable Energy (GPRE) and Intrepid Potash (IPI) have performed compared to their sector so far this year."
+},
+{
+"date": "2026-11-30",
+"source": "Yahoo",
+"headline": "Zacks.com featured highlights include SK Telecom, HF Sinclair, Par Pacific, Green Plains and PBF Energy",
+"summary": "SKM, DINO, PARR, GPRE and PBF offer potential hidden value through low price-to-sales ratios, backed by improving fundamentals, operational efficiency and growth opportunities."
+},
+{
+"date": "2026-11-27",
+"source": "Yahoo",
+"headline": "Uncover Hidden Value With These 5 Low Price-to-Sales Stocks",
+"summary": "Low P/S ratios, attractive valuation multiples and manageable debt can help uncover hidden value. Explore SKM, DINO, PARR, GPRE and PBF for upside potential."
+},
+{
+"date": "2026-11-26",
+"source": "Yahoo",
+"headline": "POET, Valero, ADM, Raízen and Green Plains Lead the Bioethanol Market as It Grows to USD 192.57 Billion by 2035",
+"summary": "POET Leads With ~8.8% Share; Top Five Producers Hold ~23% of a Market Growing at 11.14% CAGR From USD 75.83 Billion in 2026: Precedence Research Company Share and Competitive IntelligenceOttawa, Nov. 26, 2026 (GLOBE NEWSWIRE) -- Precedence Research estimates that POET , Valero Energy , Archer Daniel"
+},
+{
+"date": "2026-11-24",
+"source": "SeekingAlpha",
+"headline": "Green Plains: Now A Buy Recommendation Following Price Correction And New Growth Plans",
+"summary": "Green Plains is rated a Buy, as 3.6x trailing EBITDA is below its 7â8x fair-value range, with 2026 EBITDA guidance raised to $240 million."
+},
+{
+"date": "2026-11-19",
+"source": "Yahoo",
+"headline": "Down 17.9% in 4 Weeks, Here's Why You Should You Buy the Dip in Green Plains (GPRE)",
+"summary": "Green Plains (GPRE) has become technically an oversold stock now, which implies exhaustion of the heavy selling pressure on it. This, combined with strong agreement among Wall Street analysts in revising earnings estimates higher, indicates a potential trend reversal for the stock in the near term."
+},
+{
+"date": "2026-11-18",
+"source": "Yahoo",
+"headline": "Green Plains Outlines Strategy to Drive Earnings Growth and Long-Term Shareholder Value",
+"summary": "OMAHA, Neb., November 18, 2026--Green Plains Inc. (NASDAQ: GPRE) today announced that its Board of Directors has approved the company’s 2027–2031 strategic plan, establishing a roadmap to increase the earnings of its existing asset base, maximize the value of its low-carbon advantage, strengthen the"
+},
+{
+"date": "2026-11-18",
+"source": "Benzinga",
+"headline": "Green Plains Expects ~$140M In Total Capital Expenditures For 2027, Including ~$110M For Growth And Efficiency Investments With Expected Base Business Returns Of ~20% To 25%",
+"summary": "Green Plains will deploy capital selectively, prioritizing opportunities that offer compelling risk-adjusted returns and increase free cash flow per share. The plan provides a disciplined framework for evaluating"
+},
+{
+"date": "2026-11-18",
+"source": "Benzinga",
+"headline": "Green Plains Board Approves 2027-2031 Strategic Plan Focused on Free Cash Flow Growth",
+"summary": "Plan prioritizes investments to expand earnings from existing assets, strengthen the balance sheet and maintain disciplined capital allocation.Green Plains Inc. (NASDAQ:GPRE) today announced that its Board of Directors"
+},
+{
+"date": "2026-11-16",
+"source": "Yahoo",
+"headline": "Green Plains to Participate in 2026 Stephens Annual Investment Conference",
+"summary": "OMAHA, Neb., November 16, 2026--Green Plains Inc. (NASDAQ:GPRE) today announced that Chris Osowski, President and Chief Executive Officer, and Ann Reis, Chief Financial Officer, will be participating in a fireside chat at the Stephens Annual Investment Conference on Wednesday, November 18 at 3:45 p."
+},
+{
+"date": "2026-11-12",
+"source": "Yahoo",
+"headline": "Is Green Plains (GPRE) Outperforming Other Basic Materials Stocks This Year?",
+"summary": "Here is how Green Plains Renewable Energy (GPRE) and Reliance (RS) have performed compared to their sector so far this year."
+},
+{
+"date": "2026-11-11",
+"source": "Yahoo",
+"headline": "Replenish Your Portfolio With These 5 Low Price-to-Sales Stocks",
+"summary": "Low P/S ratios, solid fundamentals and manageable debt can help uncover undervalued stocks with upside potential. Explore INVA, DINO, PARR, GPRE and PBF."
+},
+{
+"date": "2026-11-11",
+"source": "Yahoo",
+"headline": "What Green Plains Doubters Got Wrong",
+"summary": "If you only glanced at headlines about Green Plains this year, you saw a business wrestling with flat long term sales, weak free cash flow and heavy short interest, even as tax credits and low carbon projects reshaped its story. Holding Green Plains from the start of the year would have returned 33."
+},
+{
+"date": "2026-11-09",
+"source": "Yahoo",
+"headline": "Green Plains (GPRE) Q3 2026 Earnings Call Transcript",
+"summary": "A tax credit deal and record yields lifted this producer's quarter."
+}
+],
+"metrics": {
+"marketCapitalization": 851.671,
+"52WeekHigh": 19.645,
+"52WeekLow": 9.31,
+"beta": 1.2092972,
+"currentRatioQuarterly": 2.3086,
+"totalDebt/totalEquityQuarterly": 0.5001,
+"netProfitMarginTTM": 10.87,
+"revenueGrowthTTMYoy": -19.14,
+"netIncomeEmployeeTTM": 0.3076,
+"cashPerSharePerShareQuarterly": 2.2661,
+"bookValuePerShareQuarterly": 13.529,
+"pbQuarterly": 1.1052,
+"psTTM": 0.4688,
+"peTTM": 4.3133,
+"epsTTM": 2.3571000000000004
+},
+"insider_history": {
+"company_past_buys": 7,
+"company": {
+"n": 7,
+"n_measured": 7,
+"avg_excess_63d": -0.1183,
+"share_beating_iwm": 0.29,
+"last": "2026-03-09"
+},
+"this_insider": {
+"n": 0
+}
+},
+"earnings": {
+"last_report": "2026-11-05",
+"days_since_last_report": 28,
+"next_report": "2027-02-03",
+"days_to_next_report": 62
+},
+"market": {
+"iwm_ret_20d": -0.0257,
+"iwm_ret_60d": -0.0454
+},
+"buyback": {
+"found": false,
+"searched_days": 365
+}
+},
+"baseline": 55.6,
+"ai": {
+"score": 60,
+"type_achat": "opportuniste",
+"risque_dilution": "faible",
+"these": "The CEO, Chris Osowski, made a modest $50k open-market buy, a 1.9% increase in his holding. It is part of a six-insider cluster worth about $453k that includes the CFO. The cluster follows a 23% 60-day drop against an IWM decline of under 5%, and comes after a new 2027-2031 strategic plan. Valuation is cheap (P/E ~4, P/B ~1.1), which supports a stock-specific dip-buy. However, past insider buys at GPRE have mostly lagged IWM, and the stock has already bounced 12% in five days, so the edge is moderate rather than strong.",
+"signaux_positifs": [
+"Cluster of 6 insiders in 30 days, including the CEO and CFO",
+"Stock down 23% over 60 days and 37% off its 52-week high, far worse than IWM",
+"Low valuation: P/E ~4.3, P/B ~1.1, P/S ~0.47",
+"Recent catalysts: strategic plan approved and strategic review of Fluid Quip Technologies",
+"No Form 144 sales; current ratio 2.3 and moderate leverage"
+],
+"signaux_negatifs": [
+"CEO purchase is small in absolute terms and adds only 1.9% to his holding",
+"Company's 7 past insider buys averaged -11.8% vs IWM over 63 days, with only 29% beating it",
+"Stock already up 12.4% in the last 5 days, so part of the rebound is priced in",
+"S-3ASR shelf filed in June 2026 leaves capacity to issue shares",
+"Ethanol margin volatility; TTM revenue down 19%"
+],
+"catalyseur": "Outcome of the Fluid Quip Technologies strategic review (timing unknown); next earnings on 2027-02-03, outside the 21-day horizon",
+"model": "claude-opus-5-5",
+"prompt_version": "v1.3.1-2026-12-02",
+"tokens": {
+"in": 14946,
+"out": 2545
+},
+"readings": [
+60,
+60,
+61
+],
+"score_raw": 60
+},
+"scored_at": "2026-12-05T00:22:56+00:00",
+"outcome": {}
+},
+{
+"accession": "7c149d4fe877e161",
+"ticker": "JMSB",
+"issuer": "John Marshall Bancorp Inc. Common Stock",
+"filing_date": "2026-12-03",
+"owners": [
+{
+"name": "Kinney Jonathan Craig",
+"title": ""
+}
+],
+"trade_first": "2026-12-02",
+"trade_last": "2026-12-02",
+"n_tx": 2,
+"shares": 2407,
+"value": 54253.78,
+"avg_price": 22.54,
+"owned_after": 331144,
+"pct_own_increase": 0.73,
+"plan_10b5_1": null,
+"market_cap": 311238704,
+"sector": "Major Banks",
+"sector_broad": "Finance",
+"url": "https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=JMSB&type=4&dateb=&owner=include&count=40",
+"collected_at": "2026-12-05T00:17:42+00:00",
+"in_universe": true,
+"n_insiders_30d": 1,
+"insiders_30d": [
+"Kinney Jonathan Craig"
+],
+"value_30d_all_insiders": 54254,
+"ctx": {
+"price": {
+"last_date": "2026-12-03",
+"last_close": 22.06,
+"ret_5d": -0.0099,
+"ret_20d": -0.0592,
+"ret_60d": -0.035,
+"ret_250d": 0.1222,
+"vol_60d_ann": 0.15,
+"pct_from_52w_high": -0.0679,
+"avg_dollar_volume_20d": 2865080
+},
+"filings": {
+"eightk_120d": [
+"2026-12-01",
+"2026-11-19",
+"2026-11-16",
+"2026-10-28",
+"2026-10-28",
+"2026-09-08",
+"2026-08-19"
+],
+"dilution_365d": [
+{
+"date": "2026-10-16",
+"form": "424B3"
+}
+],
+"periodic": [
+{
+"date": "2026-11-06",
+"form": "10-Q"
+},
+{
+"date": "2026-08-07",
+"form": "10-Q"
+}
+],
+"form144_90d": 0
+},
+"news": [
+{
+"date": "2026-12-01",
+"source": "Yahoo",
+"headline": "John Marshall Bancorp, Inc. and Eagle Financial Services, Inc. Announce Receipt of Remaining Regulatory Approval for Merger",
+"summary": "RESTON, Va. & BERRYVILLE, Va., December 01, 2026--John Marshall Bancorp, Inc. (Nasdaq: JMSB) (\"John Marshall\"), the parent company of John Marshall Bank, and Eagle Financial Services, Inc. (Nasdaq: EFSI) (\"EFSI\"), the parent company of Bank of Clarke, today jointly announced the approval by the Virg"
+},
+{
+"date": "2026-11-19",
+"source": "Yahoo",
+"headline": "John Marshall Bancorp, Inc. and Eagle Financial Services, Inc. Announce Receipt of Shareholder Approvals for Merger",
+"summary": "RESTON, Va. & BERRYVILLE, Va., November 19, 2026--John Marshall Bancorp, Inc. (Nasdaq: JMSB) (\"John Marshall\"), the parent company of John Marshall Bank, and Eagle Financial Services, Inc. (Nasdaq: EFSI) (\"EFSI\"), the parent company of Bank of Clarke, today jointly announced that shareholders of bot"
+},
+{
+"date": "2026-11-19",
+"source": "Benzinga",
+"headline": "Eagle Financial Services Q1 Adj. EPS $0.69 Misses $0.88 Estimate, Sales $20.831M Miss $21.192M Estimate",
+"summary": ""
+},
+{
+"date": "2026-11-16",
+"source": "Yahoo",
+"headline": "John Marshall Bancorp, Inc. and Eagle Financial Services, Inc. Announce Receipt of Federal Reserve Approval to Complete Merger",
+"summary": "RESTON, Va. & BERRYVILLE, Va., November 16, 2026--John Marshall Bancorp, Inc. (Nasdaq: JMSB) (\"John Marshall\"), the parent company of John Marshall Bank, and Eagle Financial Services, Inc. (Nasdaq: EFSI) (\"EFSI\"), the parent company of Bank of Clarke, today jointly announced that the Federal Reserve"
+},
+{
+"date": "2026-11-16",
+"source": "Benzinga",
+"headline": "John Marshall Bancorp And Eagle Financial Services Announce Federal Reserve Bank Of Richmond Approves Application To Merge Bank Of Clarke With And Into John Marshall Bank",
+"summary": "John Marshall Bancorp, Inc. (NASDAQ:JMSB) (&#34;John Marshall&#34;), the parent company of John Marshall Bank, and Eagle Financial Services, Inc. (NASDAQ:EFSI) (&#34;EFSI&#34;), the parent company of Bank of Clarke,"
+}
+],
+"metrics": {
+"marketCapitalization": 308.91022,
+"52WeekHigh": 24.26,
+"52WeekLow": 19.02,
+"beta": 0.47917953,
+"totalDebt/totalEquityQuarterly": 0.09,
+"netProfitMarginTTM": 21.54445,
+"revenueGrowthTTMYoy": 23.3768,
+"netIncomeEmployeeTTM": 0.1926,
+"cashPerSharePerShareQuarterly": 0.54099,
+"bookValuePerShareQuarterly": 19.6376,
+"pbQuarterly": 1.1565,
+"psTTM": 6.44203,
+"peTTM": 11.6232,
+"epsTTM": 1.8858000000000001
+},
+"insider_history": {
+"company_past_buys": 39,
+"company": {
+"n": 42,
+"n_measured": 42,
+"avg_excess_63d": 0.0075,
+"share_beating_iwm": 0.62,
+"last": "2026-08-28"
+},
+"this_insider": {
+"n": 34,
+"n_measured": 34,
+"avg_excess_63d": 0.0166,
+"share_beating_iwm": 0.65,
+"last": "2026-08-28"
+}
+},
+"earnings": {
+"next_report": "2027-01-26",
+"days_to_next_report": 54
+},
+"market": {
+"iwm_ret_20d": -0.0257,
+"iwm_ret_60d": -0.0454
+},
+"buyback": {
+"found": true,
+"announced": "2026-08-19",
+"headline": "John Marshall Bancorp, Inc. Announces Extension of Stock Repurchase Program",
+"amount": null,
+"pct_mcap": null,
+"mentions": 2
+}
+},
+"baseline": 0.0,
+"ai": {
+"score": 48,
+"type_achat": "routine",
+"risque_dilution": "moyen",
+"these": "A serial buyer with 34 prior purchases made a small $54k buy, raising his stake by only 0.7%, so this looks like a routine accumulation pattern rather than a conviction signal. His past buys beat IWM modestly on average (+1.7% over 63 days, 65% hit rate), which lends some credibility. The stock dipped about 6% over 20 days versus -2.6% for IWM, ahead of the Eagle Financial merger closing, which will issue shares to EFSI holders. The edge over 21 days is close to neutral.",
+"signaux_positifs": [
+"Insider history: 34 prior buys, 65% beat IWM, avg +1.7% excess over 63 days",
+"Company stock repurchase program extended Aug 2026",
+"Valuation reasonable: ~1.16x book, ~11.6x P/E",
+"All regulatory and shareholder approvals for the EFSI merger received",
+"Mild stock-specific dip (-5.9% over 20d vs IWM -2.6%)"
+],
+"signaux_negatifs": [
+"Tiny purchase: 0.73% increase in holdings, $54k",
+"Routine serial buyer, so low information content",
+"Single insider, no cluster",
+"Merger closing involves issuing stock to EFSI shareholders (424B3 registration); EFSI just missed estimates",
+"Possible merger-arbitrage or integration overhang on the stock"
+],
+"catalyseur": "EFSI merger closing expected imminently after final regulatory approval on 2026-12-01; next earnings 2027-01-26 (outside the 21-day horizon)",
+"model": "claude-opus-5-5",
+"prompt_version": "v1.3.1-2026-12-02",
+"tokens": {
+"in": 3796,
+"out": 544
+},
+"readings": [
+48
+],
+"score_raw": 48,
+"gate": [
+"routine buy"
+]
+},
+"scored_at": "2026-12-05T00:23:43+00:00",
+"outcome": {}
+},
+{
+"accession": "834667fff8814780",
+"ticker": "FRST",
+"issuer": "Primis Financial Corp. Common Stock",
+"filing_date": "2026-12-03",
+"owners": [
+{
+"name": "Weichert Margaret M",
+"title": ""
+}
+],
+"trade_first": "2026-12-03",
+"trade_last": "2026-12-03",
+"n_tx": 1,
+"shares": 500,
+"value": 6735.0,
+"avg_price": 13.47,
+"owned_after": 1234,
+"pct_own_increase": 68.12,
+"plan_10b5_1": null,
+"market_cap": 336771398,
+"sector": "Major Banks",
+"sector_broad": "Finance",
+"url": "https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=FRST&type=4&dateb=&owner=include&count=40",
+"collected_at": "2026-12-05T00:17:42+00:00",
+"in_universe": true,
+"n_insiders_30d": 2,
+"insiders_30d": [
+"Saunders Jason Brock",
+"Weichert Margaret M"
+],
+"value_30d_all_insiders": 27550,
+"ctx": {
+"price": {
+"last_date": "2026-12-03",
+"last_close": 13.6,
+"ret_5d": -0.0209,
+"ret_20d": -0.0913,
+"ret_60d": -0.142,
+"ret_250d": 0.1912,
+"vol_60d_ann": 0.203,
+"pct_from_52w_high": -0.1786,
+"avg_dollar_volume_20d": 1657480
+},
+"filings": {
+"eightk_120d": [
+"2026-10-23",
+"2026-08-31"
+],
+"dilution_365d": [
+{
+"date": "2026-07-16",
+"form": "S-3/A"
+},
+{
+"date": "2026-06-25",
+"form": "S-3"
+}
+],
+"periodic": [
+{
+"date": "2026-11-09",
+"form": "10-Q"
+},
+{
+"date": "2026-08-07",
+"form": "10-Q"
+}
+],
+"form144_90d": 0
+},
+"news": [
+{
+"date": "2026-11-03",
+"source": "Benzinga",
+"headline": "Keefe, Bruyette & Woods Maintains Outperform on Primis Finl, Lowers Price Target to $17",
+"summary": "Keefe, Bruyette &amp; Woods  analyst Woody Lay   maintains Primis Finl (NASDAQ:FRST) with a Outperform and lowers the price target from $18 to $17."
+}
+],
+"metrics": {
+"marketCapitalization": 337.2674,
+"52WeekHigh": 16.8758,
+"52WeekLow": 11.07,
+"beta": 0.76590693,
+"totalDebt/totalEquityQuarterly": 0.1994,
+"netProfitMarginTTM": 3.47173,
+"revenueGrowthTTMYoy": 63.06354,
+"netIncomeEmployeeTTM": 0.0927,
+"cashPerSharePerShareQuarterly": 0.9708,
+"bookValuePerShareQuarterly": 17.5745,
+"pbQuarterly": 0.8694,
+"psTTM": 1.61872,
+"peTTM": 6.1377,
+"epsTTM": 2.2252
+},
+"insider_history": {
+"company_past_buys": 54,
+"company": {
+"n": 72,
+"n_measured": 71,
+"avg_excess_63d": -0.0498,
+"share_beating_iwm": 0.38,
+"last": "2026-09-10"
+},
+"this_insider": {
+"n": 3,
+"n_measured": 3,
+"avg_excess_63d": -0.038,
+"share_beating_iwm": 0.0,
+"last": "2026-09-03"
+}
+},
+"earnings": {
+"next_report": "2027-01-27",
+"days_to_next_report": 55
+},
+"market": {
+"iwm_ret_20d": -0.0257,
+"iwm_ret_60d": -0.0454
+},
+"buyback": {
+"found": true,
+"announced": "2025-12-18",
+"headline": "Primis Financial Corp. Announces Reauthorization of Stock Repurchase Program",
+"amount": null,
+"pct_mcap": null,
+"mentions": 2
+}
+},
+"baseline": 66.7,
+"ai": {
+"score": 48,
+"type_achat": "symbolique",
+"risque_dilution": "faible",
+"these": "A director-type insider bought $6.7k of stock, which looks large relative to the holding (+68%) only because the position is tiny (1,234 shares). The stock has fallen 14% over 60 days against IWM's -4.5% and trades at 0.87x book and about 6x trailing earnings, so it looks cheap. Against that, insider buying here is frequent and has historically lagged IWM, including all three of this insider's earlier buys. The cluster is small ($27.5k total), so the edge is minimal.",
+"signaux_positifs": [
+"Stock-specific drop: -14% over 60d vs IWM -4.5%, 18% below 52w high",
+"Valuation at 0.87x book and about 6x P/E",
+"Two insiders bought within 30 days",
+"KBW maintains Outperform with a $17 target",
+"Buyback reauthorization in Dec 2025"
+],
+"signaux_negatifs": [
+"Token amount ($6.7k); the insider's total holding is under $17k",
+"This insider's 3 past buys all underperformed IWM (avg -3.8%)",
+"Company insider buys frequent (72) with only 38% beating IWM",
+"Shelf S-3 filed mid-2026 gives the option to issue stock",
+"Thin margin history and recent price target cut"
+],
+"catalyseur": "Q4 earnings on 2027-01-27, outside the 21-day horizon; none known within it",
+"model": "claude-opus-5-5",
+"prompt_version": "v1.3.1-2026-12-02",
+"tokens": {
+"in": 2896,
+"out": 494
+},
+"readings": [
+48
+],
+"score_raw": 48,
+"gate": [
+"under $50k bought in 30 days",
+"token buy"
+]
+},
+"scored_at": "2026-12-05T00:20:36+00:00",
+"outcome": {}
+},
+{
+"accession": "84f3f7cb2a767e4b",
+"ticker": "GPRE",
+"issuer": "Green Plains Inc. Common Stock",
+"filing_date": "2026-12-03",
+"owners": [
+{
+"name": "GRASSI CARL J.",
+"title": ""
+}
+],
+"trade_first": "2026-12-02",
+"trade_last": "2026-12-02",
+"n_tx": 1,
+"shares": 10000,
+"value": 116900.0,
+"avg_price": 11.69,
+"owned_after": 10000,
+"pct_own_increase": 999.0,
+"plan_10b5_1": null,
+"market_cap": 852377220,
+"sector": "Major Chemicals",
+"sector_broad": "Industrials",
+"url": "https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=GPRE&type=4&dateb=&owner=include&count=40",
+"collected_at": "2026-12-05T00:17:42+00:00",
+"in_universe": true,
+"n_insiders_30d": 6,
+"insiders_30d": [
+"Anderson James D",
+"GRASSI CARL J.",
+"Havasi Imre",
+"Osowski Chris",
+"Reis Ann",
+"Sweeney Patrick Francis"
+],
+"value_30d_all_insiders": 452613,
+"ctx": {
+"price": {
+"last_date": "2026-12-03",
+"last_close": 12.06,
+"ret_5d": 0.124,
+"ret_20d": -0.1171,
+"ret_60d": -0.2289,
+"ret_250d": 0.1686,
+"vol_60d_ann": 0.418,
+"pct_from_52w_high": -0.3729,
+"avg_dollar_volume_20d": 17944689
+},
+"filings": {
+"eightk_120d": [
+"2026-11-30",
+"2026-11-05",
+"2026-10-30",
+"2026-08-06"
+],
+"dilution_365d": [
+{
+"date": "2026-06-22",
+"form": "S-3ASR"
+}
+],
+"periodic": [
+{
+"date": "2026-11-06",
+"form": "10-Q"
+},
+{
+"date": "2026-08-06",
+"form": "10-Q"
+}
+],
+"form144_90d": 0
+},
+"news": [
+{
+"date": "2026-11-30",
+"source": "Yahoo",
+"headline": "Green Plains Initiates Strategic Review of Fluid Quip Technologies",
+"summary": "OMAHA, Neb., November 30, 2026--Green Plains Inc. (NASDAQ: GPRE) today announced that it has initiated a strategic review of Fluid Quip Technologies (FQT) as part of its ongoing focus on disciplined capital allocation and long-term value for shareholders."
+},
+{
+"date": "2026-11-30",
+"source": "Yahoo",
+"headline": "Is Green Plains (GPRE) Stock Outpacing Its Basic Materials Peers This Year?",
+"summary": "Here is how Green Plains Renewable Energy (GPRE) and Intrepid Potash (IPI) have performed compared to their sector so far this year."
+},
+{
+"date": "2026-11-30",
+"source": "Yahoo",
+"headline": "Zacks.com featured highlights include SK Telecom, HF Sinclair, Par Pacific, Green Plains and PBF Energy",
+"summary": "SKM, DINO, PARR, GPRE and PBF offer potential hidden value through low price-to-sales ratios, backed by improving fundamentals, operational efficiency and growth opportunities."
+},
+{
+"date": "2026-11-27",
+"source": "Yahoo",
+"headline": "Uncover Hidden Value With These 5 Low Price-to-Sales Stocks",
+"summary": "Low P/S ratios, attractive valuation multiples and manageable debt can help uncover hidden value. Explore SKM, DINO, PARR, GPRE and PBF for upside potential."
+},
+{
+"date": "2026-11-26",
+"source": "Yahoo",
+"headline": "POET, Valero, ADM, Raízen and Green Plains Lead the Bioethanol Market as It Grows to USD 192.57 Billion by 2035",
+"summary": "POET Leads With ~8.8% Share; Top Five Producers Hold ~23% of a Market Growing at 11.14% CAGR From USD 75.83 Billion in 2026: Precedence Research Company Share and Competitive IntelligenceOttawa, Nov. 26, 2026 (GLOBE NEWSWIRE) -- Precedence Research estimates that POET , Valero Energy , Archer Daniel"
+},
+{
+"date": "2026-11-24",
+"source": "SeekingAlpha",
+"headline": "Green Plains: Now A Buy Recommendation Following Price Correction And New Growth Plans",
+"summary": "Green Plains is rated a Buy, as 3.6x trailing EBITDA is below its 7â8x fair-value range, with 2026 EBITDA guidance raised to $240 million."
+},
+{
+"date": "2026-11-19",
+"source": "Yahoo",
+"headline": "Down 17.9% in 4 Weeks, Here's Why You Should You Buy the Dip in Green Plains (GPRE)",
+"summary": "Green Plains (GPRE) has become technically an oversold stock now, which implies exhaustion of the heavy selling pressure on it. This, combined with strong agreement among Wall Street analysts in revising earnings estimates higher, indicates a potential trend reversal for the stock in the near term."
+},
+{
+"date": "2026-11-18",
+"source": "Yahoo",
+"headline": "Green Plains Outlines Strategy to Drive Earnings Growth and Long-Term Shareholder Value",
+"summary": "OMAHA, Neb., November 18, 2026--Green Plains Inc. (NASDAQ: GPRE) today announced that its Board of Directors has approved the company’s 2027–2031 strategic plan, establishing a roadmap to increase the earnings of its existing asset base, maximize the value of its low-carbon advantage, strengthen the"
+},
+{
+"date": "2026-11-18",
+"source": "Benzinga",
+"headline": "Green Plains Expects ~$140M In Total Capital Expenditures For 2027, Including ~$110M For Growth And Efficiency Investments With Expected Base Business Returns Of ~20% To 25%",
+"summary": "Green Plains will deploy capital selectively, prioritizing opportunities that offer compelling risk-adjusted returns and increase free cash flow per share. The plan provides a disciplined framework for evaluating"
+},
+{
+"date": "2026-11-18",
+"source": "Benzinga",
+"headline": "Green Plains Board Approves 2027-2031 Strategic Plan Focused on Free Cash Flow Growth",
+"summary": "Plan prioritizes investments to expand earnings from existing assets, strengthen the balance sheet and maintain disciplined capital allocation.Green Plains Inc. (NASDAQ:GPRE) today announced that its Board of Directors"
+},
+{
+"date": "2026-11-16",
+"source": "Yahoo",
+"headline": "Green Plains to Participate in 2026 Stephens Annual Investment Conference",
+"summary": "OMAHA, Neb., November 16, 2026--Green Plains Inc. (NASDAQ:GPRE) today announced that Chris Osowski, President and Chief Executive Officer, and Ann Reis, Chief Financial Officer, will be participating in a fireside chat at the Stephens Annual Investment Conference on Wednesday, November 18 at 3:45 p."
+},
+{
+"date": "2026-11-12",
+"source": "Yahoo",
+"headline": "Is Green Plains (GPRE) Outperforming Other Basic Materials Stocks This Year?",
+"summary": "Here is how Green Plains Renewable Energy (GPRE) and Reliance (RS) have performed compared to their sector so far this year."
+},
+{
+"date": "2026-11-11",
+"source": "Yahoo",
+"headline": "Replenish Your Portfolio With These 5 Low Price-to-Sales Stocks",
+"summary": "Low P/S ratios, solid fundamentals and manageable debt can help uncover undervalued stocks with upside potential. Explore INVA, DINO, PARR, GPRE and PBF."
+},
+{
+"date": "2026-11-11",
+"source": "Yahoo",
+"headline": "What Green Plains Doubters Got Wrong",
+"summary": "If you only glanced at headlines about Green Plains this year, you saw a business wrestling with flat long term sales, weak free cash flow and heavy short interest, even as tax credits and low carbon projects reshaped its story. Holding Green Plains from the start of the year would have returned 33."
+},
+{
+"date": "2026-11-09",
+"source": "Yahoo",
+"headline": "Green Plains (GPRE) Q3 2026 Earnings Call Transcript",
+"summary": "A tax credit deal and record yields lifted this producer's quarter."
+}
+],
+"metrics": {
+"marketCapitalization": 851.671,
+"52WeekHigh": 19.645,
+"52WeekLow": 9.31,
+"beta": 1.2092972,
+"currentRatioQuarterly": 2.3086,
+"totalDebt/totalEquityQuarterly": 0.5001,
+"netProfitMarginTTM": 10.87,
+"revenueGrowthTTMYoy": -19.14,
+"netIncomeEmployeeTTM": 0.3076,
+"cashPerSharePerShareQuarterly": 2.2661,
+"bookValuePerShareQuarterly": 13.529,
+"pbQuarterly": 1.1052,
+"psTTM": 0.4688,
+"peTTM": 4.3133,
+"epsTTM": 2.3571000000000004
+},
+"insider_history": {
+"company_past_buys": 7,
+"company": {
+"n": 7,
+"n_measured": 7,
+"avg_excess_63d": -0.1183,
+"share_beating_iwm": 0.29,
+"last": "2026-03-09"
+},
+"this_insider": {
+"n": 0
+}
+},
+"earnings": {
+"last_report": "2026-11-05",
+"days_since_last_report": 28,
+"next_report": "2027-02-03",
+"days_to_next_report": 62
+},
+"market": {
+"iwm_ret_20d": -0.0257,
+"iwm_ret_60d": -0.0454
+},
+"buyback": {
+"found": false,
+"searched_days": 365
+}
+},
+"baseline": 100.0,
+"ai": {
+"score": 62,
+"type_achat": "opportuniste",
+"risque_dilution": "faible",
+"these": "Six insiders, including CEO Osowski and CFO Reis, bought within 30 days after the stock fell about 23% over 60 days while IWM fell only 4.5%. They bought around a new 2027-2031 strategic plan and a strategic review of FQT. Valuation looks cheap at roughly 4x trailing earnings and 1.1x book, and Grassi is opening a new position. The edge is tempered by small dollar amounts relative to an ~$850M market cap, a poor record for past insider buys here, and a 12% bounce in the last 5 days that already captures part of the rebound.",
+"signaux_positifs": [
+"Cluster of 6 insiders buying within 30 days, including the CEO and CFO by name",
+"Grassi's first-ever buy, opening a new 10,000-share position",
+"Stock-specific drop: -23% over 60d vs IWM -4.5%, and 37% below the 52-week high",
+"Low valuation: P/E ~4.3, P/B ~1.1, EBITDA guidance raised to $240M",
+"Recent catalysts: board-approved strategic plan and a strategic review of FQT that could unlock value",
+"No earnings report inside the 21-day window and no Form 144 sales"
+],
+"signaux_negatifs": [
+"Total cluster value ~$453k is small relative to market cap",
+"Past insider buys at GPRE averaged -11.8% vs IWM over 63 days, with only 29% beating",
+"Stock already up 12.4% in 5 days, so part of the rebound is priced in",
+"S-3ASR shelf filed in June 2026 leaves room to issue shares",
+"TTM revenue down 19%; earnings depend on tax credits; commodity-exposed ethanol margins",
+"No buyback programme seen"
+],
+"catalyseur": "Outcome of the FQT strategic review; next earnings 2027-02-03, outside the horizon",
+"model": "claude-opus-5-5",
+"prompt_version": "v1.3.1-2026-12-02",
+"tokens": {
+"in": 14955,
+"out": 2644
+},
+"readings": [
+61,
+62,
+62
+],
+"score_raw": 62
+},
+"scored_at": "2026-12-05T00:21:39+00:00",
+"outcome": {}
+},
+{
+"accession": "9a5fbee7f5085232",
+"ticker": "GRNT",
+"issuer": "Granite Ridge Resources Inc. Common Stock",
+"filing_date": "2026-12-03",
+"owners": [
+{
+"name": "MCCARTNEY JOHN",
+"title": ""
+}
+],
+"trade_first": "2026-12-02",
+"trade_last": "2026-12-02",
+"n_tx": 1,
+"shares": 2000,
+"value": 11740.0,
+"avg_price": 5.87,
+"owned_after": 160143,
+"pct_own_increase": 1.26,
+"plan_10b5_1": null,
+"market_cap": 725720837,
+"sector": "Oil & Gas Production",
+"sector_broad": "Energy",
+"url": "https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=GRNT&type=4&dateb=&owner=include&count=40",
+"collected_at": "2026-12-05T00:17:42+00:00",
+"in_universe": true,
+"n_insiders_30d": 2,
+"insiders_30d": [
+"Kettler Ronald Kyle",
+"MCCARTNEY JOHN"
+],
+"value_30d_all_insiders": 62090,
+"ctx": {
+"price": {
+"last_date": "2026-12-03",
+"last_close": 5.49,
+"ret_5d": -0.0179,
+"ret_20d": 0.2091,
+"ret_60d": 0.0977,
+"ret_250d": 0.1224,
+"vol_60d_ann": 0.587,
+"pct_from_52w_high": -0.1374,
+"avg_dollar_volume_20d": 9317191
+},
+"filings": {
+"eightk_120d": [
+"2026-11-19",
+"2026-11-05",
+"2026-09-09",
+"2026-08-19",
+"2026-08-06",
+"2026-08-06"
+],
+"dilution_365d": [
+{
+"date": "2026-05-29",
+"form": "S-8"
+}
+],
+"periodic": [
+{
+"date": "2026-11-05",
+"form": "10-Q"
+},
+{
+"date": "2026-08-06",
+"form": "10-Q"
+}
+],
+"form144_90d": 0
+},
+"news": [
+{
+"date": "2026-12-01",
+"source": "Yahoo",
+"headline": "Earnings Estimates Rising for Granite Ridge Resources, Inc. (GRNT): Will It Gain?",
+"summary": "Granite Ridge Resources, Inc. (GRNT) shares have started gaining and might continue moving higher in the near term, as indicated by solid earnings estimate revisions."
+},
+{
+"date": "2026-12-01",
+"source": "Yahoo",
+"headline": "Is Granite Ridge Resources, Inc. (GRNT) Stock Outpacing Its Oils-Energy Peers This Year?",
+"summary": "Here is how Granite Ridge Resources, Inc. (GRNT) and Helmerich & Payne (HP) have performed compared to their sector so far this year."
+},
+{
+"date": "2026-11-30",
+"source": "Yahoo",
+"headline": "Wall Street Analysts Believe Granite Ridge Resources, Inc. (GRNT) Could Rally 54.59%: Here's is How to Trade",
+"summary": "The mean of analysts' price targets for Granite Ridge Resources, Inc. (GRNT) points to a 54.6% upside in the stock. While this highly sought-after metric has not proven reasonably effective, strong agreement among analysts in raising earnings estimates does indicate an upside in the stock."
+},
+{
+"date": "2026-11-20",
+"source": "Yahoo",
+"headline": "Is the Options Market Predicting a Spike in Granite Ridge Resources Stock?",
+"summary": "Investors need to pay close attention to GRNT stock based on the movements in the options market lately."
+},
+{
+"date": "2026-11-19",
+"source": "Yahoo",
+"headline": "Granite Ridge Resources, Inc. Announces Planned Grey Rock Share Distribution",
+"summary": "DALLAS, November 19, 2026--Granite Ridge Resources, Inc. (\"Granite Ridge\" or the \"Company\") (NYSE: GRNT) today announced that affiliates of Grey Rock Investment Partners (\"Grey Rock\") intend to distribute 14,000,000 shares of Granite Ridge common stock on or about November 24, 2026, to the limited p"
+},
+{
+"date": "2026-11-19",
+"source": "Benzinga",
+"headline": "Granite Ridge Says Grey Rock Affiliates Plan Distribution Of 14M Shares To Fund Limited Partners",
+"summary": "Granite Ridge Resources, Inc. (&#34;Granite Ridge&#34; or the &#34;Company&#34;) (NYSE:GRNT) today announced that affiliates of Grey Rock Investment Partners (&#34;Grey Rock&#34;) intend to distribute 14,000,000 shares"
+},
+{
+"date": "2026-11-16",
+"source": "Yahoo",
+"headline": "Granite Ridge Resources, Inc. (GRNT) Now Trades Above Golden Cross: Time to Buy?",
+"summary": "Should investors be excited or worried when a stock's 50-day simple moving average crosses above the 200-day simple moving average?"
+},
+{
+"date": "2026-11-12",
+"source": "Yahoo",
+"headline": "Are Oils-Energy Stocks Lagging  Excelerate Energy (EE) This Year?",
+"summary": "Here is how Excelerate Energy (EE) and Granite Ridge Resources, Inc. (GRNT) have performed compared to their sector so far this year."
+},
+{
+"date": "2026-11-12",
+"source": "Yahoo",
+"headline": "Granite Ridge Stock Just Surged 34%. Is It Still as Cheap as Its CEO Claims?",
+"summary": "Granite Ridge's CEO says the stock trades below 2.5x expected 2027 cash flow, but the shares have rallied hard since he said it. Debt, rising costs, and missing guidance complicate the bargain pitch, and the real test comes next quarter."
+},
+{
+"date": "2026-11-11",
+"source": "Yahoo",
+"headline": "Does Granite Ridge Resources, Inc. (GRNT) Have the Potential to Rally 42.29% as Wall Street Analysts Expect?",
+"summary": "The consensus price target hints at a 42.3% upside potential for Granite Ridge Resources, Inc. (GRNT). While empirical research shows that this sought-after metric is hardly effective, an upward trend in earnings estimate revisions could mean that the stock will witness an upside in the near term."
+},
+{
+"date": "2026-11-11",
+"source": "Yahoo",
+"headline": "Granite Ridge Resources, Inc. (GRNT) Upgraded to Buy: What Does It Mean for the Stock?",
+"summary": "Granite Ridge Resources, Inc. (GRNT) has been upgraded to a Zacks Rank #2 (Buy), reflecting growing optimism about the company's earnings prospects. This might drive the stock higher in the near term."
+},
+{
+"date": "2026-11-10",
+"source": "Yahoo",
+"headline": "GRNT Q3 2026 deep dive: production growth and portfolio strategy drive margin expansion",
+"summary": "Oil and gas company Granite Ridge Resources (NYSE:GRNT) reported Q3 2026 results topping the market’s revenue expectations, with sales up 57.3% year on year to $177.2 million. Its non-GAAP profit of $0.17 per share was 38.8% above analysts’ consensus estimates."
+},
+{
+"date": "2026-11-09",
+"source": "Yahoo",
+"headline": "Granite Ridge Resources Inc (GRNT) (Q3 2026) Earnings Call Highlights: Record EBITDAX, Buyback ...",
+"summary": "Granite Ridge Resources Inc (GRNT) posted record adjusted EBITDAX of $107.3 million despite a GAAP net loss, authorized a $35 million buyback, and outlined roughly 10% production growth for 2027."
+},
+{
+"date": "2026-11-07",
+"source": "Yahoo",
+"headline": "What Granite Ridge Resources (GRNT) Said on Its Q3 Earnings Call",
+"summary": "Granite Ridge Resources (NYSE:GRNT) reported higher production and a 35% sequential increase in adjusted EBITDAX in the third quarter of 2026, as oil volumes grew and natural gas price realizations recovered. The company also authorized a share repurchase program and outlined how it plans to use fut"
+},
+{
+"date": "2026-11-06",
+"source": "SeekingAlpha",
+"headline": "Granite Ridge Resources: Expects Free Cash Flow Generation In 2027",
+"summary": "Granite Ridgeâs adjusted EBITDA rose on higher oil output and better gas pricing. Click here to read a bullish outlook on the GRNT stock."
+}
+],
+"metrics": {
+"marketCapitalization": 717.8039,
+"52WeekHigh": 6.535,
+"52WeekLow": 4.18,
+"beta": 0.15375914,
+"currentRatioQuarterly": 0.9023,
+"totalDebt/totalEquityQuarterly": 0.8516,
+"netProfitMarginTTM": -9.31,
+"revenueGrowthTTMYoy": 24.18,
+"netIncomeEmployeeTTM": -8.6915,
+"cashPerSharePerShareQuarterly": 0.3248,
+"bookValuePerShareQuarterly": 4.0875,
+"pbQuarterly": 1.0614,
+"psTTM": 1.2813,
+"epsTTM": -0.39969999999999994
+},
+"insider_history": {
+"company_past_buys": 95,
+"company": {
+"n": 122,
+"n_measured": 120,
+"avg_excess_63d": -0.0263,
+"share_beating_iwm": 0.29,
+"last": "2026-09-14"
+},
+"this_insider": {
+"n": 40,
+"n_measured": 40,
+"avg_excess_63d": -0.0328,
+"share_beating_iwm": 0.28,
+"last": "2026-09-02"
+}
+},
+"earnings": {
+"last_report": "2026-11-05",
+"days_since_last_report": 28,
+"next_report": "2027-03-03",
+"days_to_next_report": 90
+},
+"market": {
+"iwm_ret_20d": -0.0257,
+"iwm_ret_60d": -0.0454
+},
+"buyback": {
+"found": true,
+"announced": "2026-11-09",
+"headline": "Granite Ridge Resources Inc (GRNT) (Q3 2026) Earnings Call Highlights: Record EBITDAX, Buyback ...",
+"amount": 107300000.0,
+"pct_mcap": 0.1479,
+"mentions": 2
+}
+},
+"baseline": 44.4,
+"ai": {
+"score": 44,
+"type_achat": "routine",
+"risque_dilution": "faible",
+"these": "John McCartney added 2,000 shares (about $11.7k), a 1.26% increase to his stake. He has made 40 earlier buys here, and they lagged IWM on average (only 28% beat it), so this looks like routine accumulation rather than an informed signal. The stock has already rallied about 21% in 20 days on a strong Q3 and estimate upgrades. Grey Rock's distribution of 14M shares to its limited partners creates a near-term supply overhang. A modest $35M buyback, roughly 5% of market cap, partly offsets that.",
+"signaux_positifs": [
+"Two insiders bought within 30 days (about $62k combined)",
+"Strong Q3 beat, record EBITDAX and rising earnings estimates",
+"$35M buyback authorised in Nov 2026 (the $107.3M figure in the data is EBITDAX, not the buyback)",
+"No equity registration beyond an S-8"
+],
+"signaux_negatifs": [
+"Tiny purchase relative to existing holding",
+"Serial buyer with a poor track record (-3.3% avg excess, 28% hit rate)",
+"14M-share Grey Rock distribution to LPs may cause selling pressure",
+"Stock already up 21% in 20 days, so there is little dislocation to buy into",
+"GAAP losses, current ratio below 1, rising costs flagged in coverage"
+],
+"catalyseur": "none known (next earnings ~2027-03-03, outside horizon)",
+"model": "claude-opus-5-5",
+"prompt_version": "v1.3.1-2026-12-02",
+"tokens": {
+"in": 5160,
+"out": 674
+},
+"readings": [
+44
+],
+"score_raw": 44,
+"gate": [
+"routine buy"
+]
+},
+"scored_at": "2026-12-05T00:23:29+00:00",
+"outcome": {}
+},
+{
+"accession": "a4eaf2ddcf2aa4af",
+"ticker": "IBCP",
+"issuer": "Independent Bank Corporation Common Stock",
+"filing_date": "2026-12-03",
+"owners": [
+{
+"name": "Mohr Gavin A.",
+"title": ""
+}
+],
+"trade_first": "2026-12-03",
+"trade_last": "2026-12-03",
+"n_tx": 2,
+"shares": 1000,
+"value": 33928.0,
+"avg_price": 33.928,
+"owned_after": 28396,
+"pct_own_increase": 3.65,
+"plan_10b5_1": null,
+"market_cap": 756409067,
+"sector": "Major Banks",
+"sector_broad": "Finance",
+"url": "https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=IBCP&type=4&dateb=&owner=include&count=40",
+"collected_at": "2026-12-05T00:17:42+00:00",
+"in_universe": true,
+"n_insiders_30d": 1,
+"insiders_30d": [
+"Mohr Gavin A."
+],
+"value_30d_all_insiders": 33928,
+"ctx": {
+"price": {
+"last_date": "2026-12-03",
+"last_close": 34.26,
+"ret_5d": -0.0311,
+"ret_20d": -0.0803,
+"ret_60d": -0.061,
+"ret_250d": 0.0418,
+"vol_60d_ann": 0.175,
+"pct_from_52w_high": -0.1034,
+"avg_dollar_volume_20d": 4908783
+},
+"filings": {
+"eightk_120d": [
+"2026-11-04",
+"2026-10-27"
+],
+"dilution_365d": [
+{
+"date": "2026-05-26",
+"form": "424B3"
+}
+],
+"periodic": [
+{
+"date": "2026-11-04",
+"form": "10-Q"
+},
+{
+"date": "2026-08-05",
+"form": "10-Q"
+}
+],
+"form144_90d": 1
+},
+"news": [
+{
+"date": "2026-11-06",
+"source": "SeekingAlpha",
+"headline": "Dividend Champion, Contender, And Challenger Highlights: Week of November 8",
+"summary": "Get the latest dividend activity for Dividend Champions, Contenders, and Challengers. Read this week's list here."
+},
+{
+"date": "2026-11-04",
+"source": "Yahoo",
+"headline": "Independent Bank: 3 Key Takeaways for Long-Term Investors",
+"summary": "Management discussed a $737M repricing pool and said margin expansion should continue."
+}
+],
+"metrics": {
+"marketCapitalization": 767.00665,
+"52WeekHigh": 39.24,
+"52WeekLow": 31.75,
+"beta": 0.76665366,
+"totalDebt/totalEquityQuarterly": 0.0692,
+"netProfitMarginTTM": 28.81854,
+"revenueGrowthTTMYoy": 46.05391,
+"netIncomeEmployeeTTM": 0.0981,
+"cashPerSharePerShareQuarterly": 2.80891,
+"bookValuePerShareQuarterly": 26.1439,
+"pbQuarterly": 1.3551,
+"psTTM": 2.13849,
+"peTTM": 10.6378,
+"epsTTM": 3.4055
+},
+"insider_history": {
+"company_past_buys": 11,
+"company": {
+"n": 11,
+"n_measured": 11,
+"avg_excess_63d": -0.0116,
+"share_beating_iwm": 0.36,
+"last": "2026-02-27"
+},
+"this_insider": {
+"n": 4,
+"n_measured": 4,
+"avg_excess_63d": -0.0267,
+"share_beating_iwm": 0.25,
+"last": "2025-08-06"
+}
+},
+"earnings": {
+"next_report": "2027-01-20",
+"days_to_next_report": 48
+},
+"market": {
+"iwm_ret_20d": -0.0257,
+"iwm_ret_60d": -0.0454
+},
+"buyback": {
+"found": true,
+"announced": "2026-05-01",
+"headline": "Independent Bank Corp Authorizes Stock Buyback Plan To Repurchase Up To $200M Of Common Stock",
+"amount": 200000000.0,
+"pct_mcap": 0.2644,
+"mentions": 4
+}
+},
+"baseline": 0.0,
+"ai": {
+"score": 51,
+"type_achat": "routine",
+"risque_dilution": "faible",
+"these": "This is a single small open-market buy of about $34k, raising the insider's holding by 3.7%, by Gavin Mohr. He is likely a finance executive, but no title is given. The stock dipped about 8% over 20 days against IWM's -2.6%, with no obvious fundamental trigger, while valuation is undemanding (P/E ~10.6, P/B ~1.36). The size is modest, and this insider's past buys and the company's past buys have mostly lagged IWM, so the edge is minimal.",
+"signaux_positifs": [
+"Stock-specific dip of about 5 points versus IWM over 20 days",
+"Cheap valuation (P/E ~10.6, P/B ~1.36) with strong reported revenue growth and margin expansion commentary",
+"Buyback authorization headline, though the $200M amount looks implausibly large and may refer to a different 'Independent Bank Corp'",
+"Low beta, low-volatility bank with no going-concern or delisting issues"
+],
+"signaux_negatifs": [
+"Small purchase in absolute and relative terms",
+"Single insider, no cluster",
+"This insider's 4 past buys averaged -2.7% vs IWM, beating it only 25% of the time; company buys averaged -1.2%",
+"Form 144 filed in the last 90 days suggests some insider selling",
+"Role not confirmed; 10b5-1 status unknown"
+],
+"catalyseur": "none known within horizon (next earnings 2027-01-20, about 48 days out)",
+"model": "claude-opus-5-5",
+"prompt_version": "v1.3.1-2026-12-02",
+"tokens": {
+"in": 2929,
+"out": 740
+},
+"readings": [
+51
+],
+"score_raw": 51,
+"gate": [
+"under $50k bought in 30 days",
+"routine buy"
+]
+},
+"scored_at": "2026-12-05T00:23:37+00:00",
+"outcome": {}
+},
+{
+"accession": "abd22c2f65b66472",
+"ticker": "FIVN",
+"issuer": "Five9 Inc. Common Stock",
+"filing_date": "2026-12-03",
+"owners": [
+{
+"name": "Ramakrishna Sudhakar",
+"title": ""
+}
+],
+"trade_first": "2026-12-02",
+"trade_last": "2026-12-02",
+"n_tx": 1,
+"shares": 11000,
+"value": 288750.0,
+"avg_price": 26.25,
+"owned_after": 32336,
+"pct_own_increase": 51.56,
+"plan_10b5_1": null,
+"market_cap": 1923924607,
+"sector": "EDP Services",
+"sector_broad": "Technology",
+"url": "https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=FIVN&type=4&dateb=&owner=include&count=40",
+"collected_at": "2026-12-05T00:17:42+00:00",
+"in_universe": true,
+"n_insiders_30d": 2,
+"insiders_30d": [
+"Mathradas Amit",
+"Ramakrishna Sudhakar"
+],
+"value_30d_all_insiders": 1783772,
+"ctx": {
+"price": {
+"last_date": "2026-12-03",
+"last_close": 25.54,
+"ret_5d": 0.0593,
+"ret_20d": -0.2974,
+"ret_60d": -0.159,
+"ret_250d": 0.2314,
+"vol_60d_ann": 0.747,
+"pct_from_52w_high": -0.3392,
+"avg_dollar_volume_20d": 56046243
+},
+"filings": {
+"eightk_120d": [
+"2026-11-24",
+"2026-11-05",
+"2026-11-05",
+"2026-08-06"
+],
+"dilution_365d": [
+{
+"date": "2026-06-08",
+"form": "S-8"
+}
+],
+"periodic": [
+{
+"date": "2026-11-05",
+"form": "10-Q"
+},
+{
+"date": "2026-08-06",
+"form": "10-Q"
+}
+],
+"form144_90d": 11
+},
+"news": [
+{
+"date": "2026-12-02",
+"source": "Yahoo",
+"headline": "Anglian Home Improvements Generates £610,000 in Additional Revenue with Five9",
+"summary": "SAN RAMON, Calif., December 02, 2026--Five9 (Nasdaq: FIVN), provider of the Genius AI Platform, today announced that Anglian Home Improvements has driven new revenue growth by transforming its customer contact operations with Five9. Anglian has been able to scale call volumes, cut customer wait time"
+},
+{
+"date": "2026-12-01",
+"source": "Benzinga",
+"headline": "Scoop: Shopify And ParcelPal To Integrate For Cannabis Delivery In Canada",
+"summary": ""
+},
+{
+"date": "2026-12-01",
+"source": "Yahoo",
+"headline": "Advia Credit Union Cuts Call Abandonment by 74% and Frees Up Agents for High-Value Member Interactions with Five9",
+"summary": "SAN RAMON, Calif., December 01, 2026--Five9 (Nasdaq: FIVN), provider of the Genius CX Platform, today announced that Advia Credit Union, a member-owned financial cooperative serving nearly 200,000 members across Michigan, Wisconsin, and Illinois, has transformed its contact center into an AI-powered"
+},
+{
+"date": "2026-11-30",
+"source": "Benzinga",
+"headline": "Five9 CEO Amit Mathradas Reports Purchase Of 61,957 Shares At Weighted Average $24.13/Share In Form 4 Filing",
+"summary": "https://www.sec.gov/Archives/edgar/data/1288847/000177068626000012/xslF345X06/wk-form4_1796072551.xml"
+},
+{
+"date": "2026-11-27",
+"source": "Yahoo",
+"headline": "SoundHound vs. Five9: Which Conversational AI Stock Has an Edge?",
+"summary": "SOUN and FIVN are accelerating conversational AI initiatives, but contrasting growth, profitability and valuation profiles give one stock an edge."
+},
+{
+"date": "2026-11-24",
+"source": "Yahoo",
+"headline": "Five9 Completes Acquisition of Level AI",
+"summary": "SAN RAMON, Calif., November 24, 2026--Five9, Inc. (NASDAQ: FIVN) (\"Five9\"), provider of the Genius CX Platform, today announced that it has completed its acquisition of Level AI, an AI-native platform for the entire customer journey."
+},
+{
+"date": "2026-11-24",
+"source": "Yahoo",
+"headline": "Five9 (FIVN) Stock Looks Undervalued After An 83% Five Year Fall",
+"summary": "Five9 has seen its share price fall sharply in recent years, and that kind of reset naturally raises the question of whether today's valuation is in line with the earnings power of the business. With the stock now trading at US$24.23, the key issue for you is how that market price stacks up against "
+},
+{
+"date": "2026-11-24",
+"source": "Yahoo",
+"headline": "Five9 AI Revenue Jumps 91% as Level AI Deal Expands Its Reach",
+"summary": "Five9 (NASDAQ:FIVN) executives said demand for artificial intelligence products is growing rapidly as the contact center software provider seeks to expand its offerings through its acquisition of Level AI. Speaking at an RBC event, CEO Amit Mathradas acknowledged that AI could eventually reduce the"
+},
+{
+"date": "2026-11-18",
+"source": "Yahoo",
+"headline": "Five9 Announces Winners of the 2026 New Era of CX Awards",
+"summary": "SAN RAMON, Calif., November 18, 2026--Five9 (Nasdaq: FIVN), provider of the Genius CX Platform, today announced the winners of the 2026 New Era of CX Awards. The awards recognize organizations that are redefining what’s possible in customer and employee experience through innovation, AI, and automat"
+},
+{
+"date": "2026-11-18",
+"source": "Yahoo",
+"headline": "SoundHound Stock Dips 34.2% in a Month: Can AI Growth Fuel a Rebound?",
+"summary": "SOUN shares plunge 34.2% in a month as margin pressures and mounting losses overshadow strong AI growth. Can expansion plans drive a rebound?"
+},
+{
+"date": "2026-11-15",
+"source": "Yahoo",
+"headline": "Five9: 3 Key Takeaways for Long-Term Investors",
+"summary": "Human agents still handle disputes in financial services and healthcare, a deliberate design choice that management ties to customer retention."
+},
+{
+"date": "2026-11-13",
+"source": "Yahoo",
+"headline": "3 U.S. AI Software Stocks Facing A New Nvidia Export Rule Test",
+"summary": "Washington’s tighter grip on advanced Nvidia chips and fresh scrutiny on Chinese AI training hubs in Singapore have turned a niche policy story into a live portfolio question. Supply lines for AI compute are being redrawn in real time, and capital is starting to follow. This article breaks down how "
+},
+{
+"date": "2026-11-12",
+"source": "Yahoo",
+"headline": "Five9 Announces Upcoming Conference Participation",
+"summary": "SAN RAMON, Calif., November 12, 2026--Five9, Inc. (NASDAQ:FIVN), provider of the Genius CX Platform, today announced that members of its management team will present at the following investor conferences:"
+},
+{
+"date": "2026-11-11",
+"source": "Yahoo",
+"headline": "SoundHound's $120M Annual Cost Cuts: A Path to Profitability?",
+"summary": "SOUN targets $120M in annual cost savings after its LivePerson acquisition, aiming for positive adjusted EBITDA in the second half of 2027."
+},
+{
+"date": "2026-11-10",
+"source": "SeekingAlpha",
+"headline": "Five9, Inc. 2026 Q3 - Results - Earnings Call Presentation",
+"summary": "2026-11-10. The following slide deck was published by Five9, Inc."
+}
+],
+"metrics": {
+"marketCapitalization": 1923.1718,
+"52WeekHigh": 40,
+"52WeekLow": 13.29,
+"beta": 1.7042733,
+"currentRatioQuarterly": 4.0006,
+"totalDebt/totalEquityQuarterly": 0.8945,
+"netProfitMarginTTM": 4.51,
+"revenueGrowthTTMYoy": 10.1,
+"netIncomeEmployeeTTM": 0.0192,
+"cashPerSharePerShareQuarterly": 9.2652,
+"bookValuePerShareQuarterly": 11.1311,
+"pbQuarterly": 3.032,
+"psTTM": 1.5493,
+"peTTM": 34.3485,
+"epsTTM": 0.6677
+},
+"insider_history": {
+"company_past_buys": 2,
+"company": {
+"n": 2,
+"n_measured": 2,
+"avg_excess_63d": -0.0379,
+"share_beating_iwm": 0.5,
+"last": "2026-02-09"
+},
+"this_insider": {
+"n": 1,
+"n_measured": 1,
+"avg_excess_63d": 0.1672,
+"share_beating_iwm": 1.0,
+"last": "2026-02-09"
+}
+},
+"earnings": {
+"last_report": "2026-11-05",
+"days_since_last_report": 28,
+"next_report": "2027-02-17",
+"days_to_next_report": 76
+},
+"market": {
+"iwm_ret_20d": -0.0257,
+"iwm_ret_60d": -0.0454
+},
+"buyback": {
+"found": true,
+"announced": "2026-05-05",
+"headline": "Five9 (FIVN) Valuation Check After Q1 2026 Beat AI Momentum And New US$200m Buyback",
+"amount": 200000000.0,
+"pct_mcap": 0.104,
+"mentions": 3
+}
+},
+"baseline": 100.0,
+"ai": {
+"score": 65,
+"type_achat": "opportuniste",
+"risque_dilution": "faible",
+"these": "A director-level insider (likely Sudhakar Ramakrishna) added about 52% to his stake at $26.25. This follows the CEO's roughly $1.5M open-market buy at $24.13 days earlier, forming a two-insider cluster with the CEO using his own money. The stock fell about 30% in 20 days while IWM fell 2.6%, a stock-specific drop with no bad report in the filings: Q3 was reported Nov 5 and AI revenue was up 91%. A $200M buyback (about 10% of market cap) and $9 of cash per share support the value case, though AI-disruption fears and high volatility make the 21-day outcome noisy.",
+"signaux_positifs": [
+"Two-insider cluster within 30 days, including the CEO buying about $1.5M",
+"Purchase raises this insider's holding by about 52%, not a token amount",
+"This insider's previous buy beat IWM by about 17% over 63 days",
+"Sharp stock-specific drop (-30% in 20d vs IWM -2.6%) with no bad earnings report",
+"Large $200M buyback authorisation, about 10% of market cap, plus strong cash (current ratio 4)",
+"No S-1/S-3 shelf; only a routine S-8, and the company is profitable"
+],
+"signaux_negatifs": [
+"11 Form 144 filings in 90 days show ongoing insider selling",
+"Very high volatility (75% annualised, beta 1.7) and an AI-disruption narrative on contact-center seats",
+"Level AI acquisition just closed; integration costs and deal terms are unknown",
+"No earnings catalyst inside the 21-day window (next report Feb 17)",
+"Company-level past insider buys have a mixed record (average -3.8% vs IWM)"
+],
+"catalyseur": "none known; next earnings 2027-02-17, outside the horizon",
+"model": "claude-opus-5-5",
+"prompt_version": "v1.3.1-2026-12-02",
+"tokens": {
+"in": 14685,
+"out": 3038
+},
+"readings": [
+64,
+65,
+65
+],
+"score_raw": 65
+},
+"scored_at": "2026-12-05T00:20:25+00:00",
+"notified": true,
+"notified_at": "2026-12-05T00:24:42+00:00",
+"outcome": {}
+},
+{
+"accession": "bdfea4a6902bfe17",
+"ticker": "GPRE",
+"issuer": "Green Plains Inc. Common Stock",
+"filing_date": "2026-12-03",
+"owners": [
+{
+"name": "Havasi Imre",
+"title": ""
+}
+],
+"trade_first": "2026-12-02",
+"trade_last": "2026-12-02",
+"n_tx": 1,
+"shares": 8983,
+"value": 105460.42,
+"avg_price": 11.74,
+"owned_after": 79983,
+"pct_own_increase": 12.65,
+"plan_10b5_1": null,
+"market_cap": 852377220,
+"sector": "Major Chemicals",
+"sector_broad": "Industrials",
+"url": "https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=GPRE&type=4&dateb=&owner=include&count=40",
+"collected_at": "2026-12-05T00:17:42+00:00",
+"in_universe": true,
+"n_insiders_30d": 6,
+"insiders_30d": [
+"Anderson James D",
+"GRASSI CARL J.",
+"Havasi Imre",
+"Osowski Chris",
+"Reis Ann",
+"Sweeney Patrick Francis"
+],
+"value_30d_all_insiders": 452613,
+"ctx": {
+"price": {
+"last_date": "2026-12-03",
+"last_close": 12.06,
+"ret_5d": 0.124,
+"ret_20d": -0.1171,
+"ret_60d": -0.2289,
+"ret_250d": 0.1686,
+"vol_60d_ann": 0.418,
+"pct_from_52w_high": -0.3729,
+"avg_dollar_volume_20d": 17944689
+},
+"filings": {
+"eightk_120d": [
+"2026-11-30",
+"2026-11-05",
+"2026-10-30",
+"2026-08-06"
+],
+"dilution_365d": [
+{
+"date": "2026-06-22",
+"form": "S-3ASR"
+}
+],
+"periodic": [
+{
+"date": "2026-11-06",
+"form": "10-Q"
+},
+{
+"date": "2026-08-06",
+"form": "10-Q"
+}
+],
+"form144_90d": 0
+},
+"news": [
+{
+"date": "2026-11-30",
+"source": "Yahoo",
+"headline": "Green Plains Initiates Strategic Review of Fluid Quip Technologies",
+"summary": "OMAHA, Neb., November 30, 2026--Green Plains Inc. (NASDAQ: GPRE) today announced that it has initiated a strategic review of Fluid Quip Technologies (FQT) as part of its ongoing focus on disciplined capital allocation and long-term value for shareholders."
+},
+{
+"date": "2026-11-30",
+"source": "Yahoo",
+"headline": "Is Green Plains (GPRE) Stock Outpacing Its Basic Materials Peers This Year?",
+"summary": "Here is how Green Plains Renewable Energy (GPRE) and Intrepid Potash (IPI) have performed compared to their sector so far this year."
+},
+{
+"date": "2026-11-30",
+"source": "Yahoo",
+"headline": "Zacks.com featured highlights include SK Telecom, HF Sinclair, Par Pacific, Green Plains and PBF Energy",
+"summary": "SKM, DINO, PARR, GPRE and PBF offer potential hidden value through low price-to-sales ratios, backed by improving fundamentals, operational efficiency and growth opportunities."
+},
+{
+"date": "2026-11-27",
+"source": "Yahoo",
+"headline": "Uncover Hidden Value With These 5 Low Price-to-Sales Stocks",
+"summary": "Low P/S ratios, attractive valuation multiples and manageable debt can help uncover hidden value. Explore SKM, DINO, PARR, GPRE and PBF for upside potential."
+},
+{
+"date": "2026-11-26",
+"source": "Yahoo",
+"headline": "POET, Valero, ADM, Raízen and Green Plains Lead the Bioethanol Market as It Grows to USD 192.57 Billion by 2035",
+"summary": "POET Leads With ~8.8% Share; Top Five Producers Hold ~23% of a Market Growing at 11.14% CAGR From USD 75.83 Billion in 2026: Precedence Research Company Share and Competitive IntelligenceOttawa, Nov. 26, 2026 (GLOBE NEWSWIRE) -- Precedence Research estimates that POET , Valero Energy , Archer Daniel"
+},
+{
+"date": "2026-11-24",
+"source": "SeekingAlpha",
+"headline": "Green Plains: Now A Buy Recommendation Following Price Correction And New Growth Plans",
+"summary": "Green Plains is rated a Buy, as 3.6x trailing EBITDA is below its 7â8x fair-value range, with 2026 EBITDA guidance raised to $240 million."
+},
+{
+"date": "2026-11-19",
+"source": "Yahoo",
+"headline": "Down 17.9% in 4 Weeks, Here's Why You Should You Buy the Dip in Green Plains (GPRE)",
+"summary": "Green Plains (GPRE) has become technically an oversold stock now, which implies exhaustion of the heavy selling pressure on it. This, combined with strong agreement among Wall Street analysts in revising earnings estimates higher, indicates a potential trend reversal for the stock in the near term."
+},
+{
+"date": "2026-11-18",
+"source": "Yahoo",
+"headline": "Green Plains Outlines Strategy to Drive Earnings Growth and Long-Term Shareholder Value",
+"summary": "OMAHA, Neb., November 18, 2026--Green Plains Inc. (NASDAQ: GPRE) today announced that its Board of Directors has approved the company’s 2027–2031 strategic plan, establishing a roadmap to increase the earnings of its existing asset base, maximize the value of its low-carbon advantage, strengthen the"
+},
+{
+"date": "2026-11-18",
+"source": "Benzinga",
+"headline": "Green Plains Expects ~$140M In Total Capital Expenditures For 2027, Including ~$110M For Growth And Efficiency Investments With Expected Base Business Returns Of ~20% To 25%",
+"summary": "Green Plains will deploy capital selectively, prioritizing opportunities that offer compelling risk-adjusted returns and increase free cash flow per share. The plan provides a disciplined framework for evaluating"
+},
+{
+"date": "2026-11-18",
+"source": "Benzinga",
+"headline": "Green Plains Board Approves 2027-2031 Strategic Plan Focused on Free Cash Flow Growth",
+"summary": "Plan prioritizes investments to expand earnings from existing assets, strengthen the balance sheet and maintain disciplined capital allocation.Green Plains Inc. (NASDAQ:GPRE) today announced that its Board of Directors"
+},
+{
+"date": "2026-11-16",
+"source": "Yahoo",
+"headline": "Green Plains to Participate in 2026 Stephens Annual Investment Conference",
+"summary": "OMAHA, Neb., November 16, 2026--Green Plains Inc. (NASDAQ:GPRE) today announced that Chris Osowski, President and Chief Executive Officer, and Ann Reis, Chief Financial Officer, will be participating in a fireside chat at the Stephens Annual Investment Conference on Wednesday, November 18 at 3:45 p."
+},
+{
+"date": "2026-11-12",
+"source": "Yahoo",
+"headline": "Is Green Plains (GPRE) Outperforming Other Basic Materials Stocks This Year?",
+"summary": "Here is how Green Plains Renewable Energy (GPRE) and Reliance (RS) have performed compared to their sector so far this year."
+},
+{
+"date": "2026-11-11",
+"source": "Yahoo",
+"headline": "Replenish Your Portfolio With These 5 Low Price-to-Sales Stocks",
+"summary": "Low P/S ratios, solid fundamentals and manageable debt can help uncover undervalued stocks with upside potential. Explore INVA, DINO, PARR, GPRE and PBF."
+},
+{
+"date": "2026-11-11",
+"source": "Yahoo",
+"headline": "What Green Plains Doubters Got Wrong",
+"summary": "If you only glanced at headlines about Green Plains this year, you saw a business wrestling with flat long term sales, weak free cash flow and heavy short interest, even as tax credits and low carbon projects reshaped its story. Holding Green Plains from the start of the year would have returned 33."
+},
+{
+"date": "2026-11-09",
+"source": "Yahoo",
+"headline": "Green Plains (GPRE) Q3 2026 Earnings Call Transcript",
+"summary": "A tax credit deal and record yields lifted this producer's quarter."
+}
+],
+"metrics": {
+"marketCapitalization": 851.671,
+"52WeekHigh": 19.645,
+"52WeekLow": 9.31,
+"beta": 1.2092972,
+"currentRatioQuarterly": 2.3086,
+"totalDebt/totalEquityQuarterly": 0.5001,
+"netProfitMarginTTM": 10.87,
+"revenueGrowthTTMYoy": -19.14,
+"netIncomeEmployeeTTM": 0.3076,
+"cashPerSharePerShareQuarterly": 2.2661,
+"bookValuePerShareQuarterly": 13.529,
+"pbQuarterly": 1.1052,
+"psTTM": 0.4688,
+"peTTM": 4.3133,
+"epsTTM": 2.3571000000000004
+},
+"insider_history": {
+"company_past_buys": 7,
+"company": {
+"n": 7,
+"n_measured": 7,
+"avg_excess_63d": -0.1183,
+"share_beating_iwm": 0.29,
+"last": "2026-03-09"
+},
+"this_insider": {
+"n": 0
+}
+},
+"earnings": {
+"last_report": "2026-11-05",
+"days_since_last_report": 28,
+"next_report": "2027-02-03",
+"days_to_next_report": 62
+},
+"market": {
+"iwm_ret_20d": -0.0257,
+"iwm_ret_60d": -0.0454
+},
+"buyback": {
+"found": false,
+"searched_days": 365
+}
+},
+"baseline": 100.0,
+"ai": {
+"score": 63,
+"type_achat": "opportuniste",
+"risque_dilution": "moyen",
+"these": "Director Havasi's first-ever buy (+12.7% to his holding) is part of a broad cluster of six insiders in 30 days, which includes the CEO (Osowski) and CFO (Reis). They are buying after a roughly 23% 60-day drop, far worse than IWM's -4.5%. The stock looks cheap (P/E ~4, P/B ~1.1). Management has just laid out a 2027-2031 plan and opened a strategic review of FQT that could unlock value. The edge is tempered by small dollar amounts, a poor record for past insider buys here, and a 12% bounce in the last 5 days that has already captured part of the rebound.",
+"signaux_positifs": [
+"Cluster of 6 insiders within 30 days, including the CEO and CFO",
+"First-ever purchase by this insider, a meaningful 12.7% increase in his holding",
+"Stock-specific drawdown: -23% over 60d and -37% from the 52w high, vs IWM -4.5%",
+"Low valuation: P/E ~4.3, P/S ~0.47, near book value",
+"Strategic review of Fluid Quip Technologies could lead to a sale and value crystallization",
+"Open-window buying about 4 weeks after Q3 report; no Form 144 selling"
+],
+"signaux_negatifs": [
+"Past company insider buys averaged -11.8% vs IWM over 63d, with only 29% beating",
+"Small dollar amounts: $105k by this insider, $453k total across the cluster",
+"S-3ASR shelf filed in June 2026 leaves open the possibility of equity or convertible issuance",
+"Stock already up 12.4% in the last 5 days, so part of the rebound is priced in",
+"Volatile, commodity-exposed ethanol business with revenue down 19% YoY"
+],
+"catalyseur": "Possible outcome of the FQT strategic review; next earnings 2027-02-03 (outside the 21-day horizon)",
+"model": "claude-opus-5-5",
+"prompt_version": "v1.3.1-2026-12-02",
+"tokens": {
+"in": 14946,
+"out": 2769
+},
+"readings": [
+62,
+63,
+63
+],
+"score_raw": 63
+},
+"scored_at": "2026-12-05T00:22:08+00:00",
+"outcome": {}
+},
+{
+"accession": "c962a3eb80a7671f",
+"ticker": "KRT",
+"issuer": "Karat Packaging Inc. Common Stock",
+"filing_date": "2026-12-03",
+"owners": [
+{
+"name": "Yu Alan",
+"title": ""
+}
+],
+"trade_first": "2026-12-02",
+"trade_last": "2026-12-03",
+"n_tx": 2,
+"shares": 32738,
+"value": 1136974.6,
+"avg_price": 34.7295,
+"owned_after": 6129919,
+"pct_own_increase": 0.54,
+"plan_10b5_1": null,
+"market_cap": 700548065,
+"sector": "Plastic Products",
+"sector_broad": "Industrials",
+"url": "https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=KRT&type=4&dateb=&owner=include&count=40",
+"collected_at": "2026-12-05T00:17:42+00:00",
+"in_universe": true,
+"n_insiders_30d": 2,
+"insiders_30d": [
+"Guo Jian",
+"Yu Alan"
+],
+"value_30d_all_insiders": 1142978,
+"ctx": {
+"price": {
+"last_date": "2026-12-03",
+"last_close": 35.07,
+"ret_5d": 0.0942,
+"ret_20d": -0.3364,
+"ret_60d": -0.2407,
+"ret_250d": 0.6904,
+"vol_60d_ann": 0.962,
+"pct_from_52w_high": -0.3492,
+"avg_dollar_volume_20d": 11125257
+},
+"filings": {
+"eightk_120d": [
+"2026-11-30",
+"2026-11-05",
+"2026-11-04",
+"2026-08-06",
+"2026-08-05"
+],
+"dilution_365d": [],
+"periodic": [
+{
+"date": "2026-11-06",
+"form": "10-Q"
+},
+{
+"date": "2026-08-07",
+"form": "10-Q"
+}
+],
+"form144_90d": 0
+},
+"news": [
+{
+"date": "2026-11-30",
+"source": "Yahoo",
+"headline": "Karat Packaging Board of Directors Increases Share Repurchase Program",
+"summary": "— New Chain Account Wins Enhance Revenue Visibility and Support Long-Term Growth —CHINO, Calif., Nov. 30, 2026 (GLOBE NEWSWIRE) -- Karat Packaging Inc. (Nasdaq: KRT) (the “Company” or “Karat”), a specialty distributor and manufacturer of disposable foodservice products and related items, today annou"
+},
+{
+"date": "2026-11-30",
+"source": "Benzinga",
+"headline": "Karat Packaging Announces $10M Increase To Share Repurchase Program For Total Authorization Of $25M",
+"summary": "As of November 30, 2026, the Company had repurchased $10.5 million of its common stock under the Program. Following the increase, approximately $14.5 million remains available for future repurchases.Karat secured eight"
+},
+{
+"date": "2026-11-25",
+"source": "Benzinga",
+"headline": "Wall Street's Most Accurate Analysts Spotlight On 3 Industrials Stocks Delivering High-Dividend Yields",
+"summary": "Analysts review three high-yield industrial stocks: Robert Half (5.96%), Karat Packaging (6.08%) and Quad/Graphics (5.59%)."
+},
+{
+"date": "2026-11-11",
+"source": "Yahoo",
+"headline": "4 Dividend Stocks Behind Products You Buy Every Week. One Yields Over 6%",
+"summary": "Foil, bacon, Coke and takeout containers all come with a dividend attached, but not every check is safe. One of these four payouts already outruns the earnings behind it, and the warning sign is hiding in plain sight."
+},
+{
+"date": "2026-11-09",
+"source": "Yahoo",
+"headline": "KRT Q3 2026 deep dive: margin pressures persist as new accounts and supply chain actions take center stage",
+"summary": "Foodservice packaging supplier Karat Packaging (NASDAQ:KRT) missed Wall Street’s revenue expectations in Q3 2026, but sales rose 8.2% year on year to $134.7 million. Next quarter’s revenue guidance of $127.2 million underwhelmed, coming in 3.2% below analysts’ estimates. Its non-GAAP profit of $0.24"
+},
+{
+"date": "2026-11-08",
+"source": "Yahoo",
+"headline": "3 Dividend Stocks With Yield Over 5%",
+"summary": "Social Security faces projected benefit cuts from 2032, so reliable income streams matter more than ever. Many retirees may want payouts that do not depend on Washington gridlock. That is where a small group of companies with long dividend records and yields above 5% can appeal. This article breaks "
+},
+{
+"date": "2026-11-07",
+"source": "Yahoo",
+"headline": "Karat Packaging Stock Misses Expectations As Profit And Guidance Fall Short",
+"summary": "Karat Packaging reported Q3 2026 sales of US$134.74 million and net income of US$4.4 million, with quarterly earnings per share from continuing operations of US$0.22. The company reaffirmed its regular dividend policy, declaring a US$0.47 per share payout for late November. The mix of rising year to"
+},
+{
+"date": "2026-11-06",
+"source": "Benzinga",
+"headline": "12 Industrials Stocks Moving In Friday's After-Market Session",
+"summary": "Gainers\n\nKarat Packaging (NASDAQ:KRT) shares rose 34.2% to $45.02 during Friday&#39;s after-market session. The market value of their outstanding shares is at $1.0 billion. As per the news, the Q3 earnings report came"
+},
+{
+"date": "2026-11-06",
+"source": "SeekingAlpha",
+"headline": "Karat Packaging Inc. (KRT) Q3 2026 Earnings Call Transcript",
+"summary": ""
+},
+{
+"date": "2026-11-06",
+"source": "ChartMill",
+"headline": "Premarket Movers Nov. 6: DBGI and CIIT Rebound, FEAM and EFXT Slide",
+"summary": "Nov. 6 premarket movers: DBGI, CIIT and RCT led gainers while FEAM, EFXT and BDMD fell, as low-priced names rebounded and larger companies faced pressure."
+},
+{
+"date": "2026-11-06",
+"source": "Yahoo",
+"headline": "Karat Packaging Inc. Q3 2026 Earnings Call Summary",
+"summary": "Moby summary of Karat Packaging Inc.'s Q3 2026 earnings call"
+},
+{
+"date": "2026-11-06",
+"source": "Benzinga",
+"headline": "12 Industrials Stocks Moving In Friday's Intraday Session",
+"summary": "Gainers\n\nTianci International (NASDAQ:CIIT) stock increased by 44.5% to $2.24 during Friday&#39;s regular session. The company&#39;s market cap stands at $1.8 million. As per the news, the Q4 earnings report came out"
+},
+{
+"date": "2026-11-06",
+"source": "Yahoo",
+"headline": "Karat Packaging Inc (KRT) Q3 2026 Earnings Call Highlights: Sales Growth Outpaces Margin ...",
+"summary": "Karat Packaging Inc (KRT) posted 8.2% net sales growth to $134.7 million and strong e-commerce momentum, but higher ocean freight and product costs squeezed gross margin to 33.5%."
+},
+{
+"date": "2026-11-06",
+"source": "Yahoo",
+"headline": "Karat Packaging (KRT) Q3 2026 Earnings Call Transcript",
+"summary": "Freight and resin costs squeeze margins even as online sales jump"
+},
+{
+"date": "2026-11-06",
+"source": "Yahoo",
+"headline": "What Karat Packaging (KRT) Said on Its Q3 Earnings Call",
+"summary": "Karat Packaging (NASDAQ:KRT) reported higher third-quarter sales as its online business grew, but rising product and freight costs squeezed margins and contributed to a decline in earnings. Net sales rose 8.2% to $134.7 million from $124.5 million a year earlier, while net income attributable to Ka"
+}
+],
+"metrics": {
+"marketCapitalization": 733.35504,
+"52WeekHigh": 56.0614,
+"52WeekLow": 21.595,
+"beta": 0.8286113,
+"currentRatioQuarterly": 1.8297,
+"totalDebt/totalEquityQuarterly": 0.1413,
+"netProfitMarginTTM": 9.39,
+"revenueGrowthTTMYoy": 10.98,
+"netIncomeEmployeeTTM": 0.0743,
+"cashPerSharePerShareQuarterly": 2.1727,
+"bookValuePerShareQuarterly": 8.164,
+"pbQuarterly": 6.4162,
+"psTTM": 1.4562,
+"peTTM": 15.5119,
+"epsTTM": 2.3504
+},
+"insider_history": {
+"company_past_buys": 6,
+"company": {
+"n": 7,
+"n_measured": 7,
+"avg_excess_63d": 0.0232,
+"share_beating_iwm": 0.86,
+"last": "2025-11-14"
+},
+"this_insider": {
+"n": 4,
+"n_measured": 4,
+"avg_excess_63d": 0.0389,
+"share_beating_iwm": 1.0,
+"last": "2022-12-20"
+}
+},
+"earnings": {
+"last_report": "2026-11-05",
+"days_since_last_report": 28
+},
+"market": {
+"iwm_ret_20d": -0.0257,
+"iwm_ret_60d": -0.0454
+},
+"buyback": {
+"found": true,
+"announced": "2026-11-30",
+"headline": "Karat Packaging Board of Directors Increases Share Repurchase Program",
+"amount": 10000000.0,
+"pct_mcap": 0.0143,
+"mentions": 2
+}
+},
+"baseline": 77.8,
+"ai": {
+"score": 60,
+"type_achat": "opportuniste",
+"risque_dilution": "faible",
+"these": "Alan Yu, likely the founder/CEO and a large holder, bought $1.1M of stock after a 34% drop over 20 days, days after the board raised the buyback to $25M total. His four past buys all beat IWM over 63 days. The purchase is small next to his 6.1M-share stake (+0.5%), and the drop follows a real Q3 miss with margin pressure and weak guidance. That makes the edge moderate rather than strong.",
+"signaux_positifs": [
+"Likely CEO/founder buying $1.1M on the open market with own money",
+"Bought after a sharp 34% 20-day drop, far worse than IWM's -2.6%",
+"Buyback raised Nov 30; about $14.5M (~2% of market cap) still available",
+"This insider's past buys beat IWM 4 of 4 times, avg +3.9% over 63 days",
+"Small cluster with a second insider (Guo Jian)",
+"No dilution filings; low leverage; P/E ~15"
+],
+"signaux_negatifs": [
+"Only a 0.54% increase to an already huge holding",
+"Second insider's buy is token (~$6k)",
+"Drop has a fundamental cause: Q3 revenue miss, weak Q4 guidance, freight and resin margin squeeze",
+"Dividend coverage concerns flagged in the press",
+"Very high 60-day volatility (~96% annualized)",
+"Buyback is modest relative to market cap"
+],
+"catalyseur": "none known within 21 days; next earnings likely around March 2027",
+"model": "claude-opus-5-5",
+"prompt_version": "v1.3.1-2026-12-02",
+"tokens": {
+"in": 14721,
+"out": 2505
+},
+"readings": [
+60,
+60,
+60
+],
+"score_raw": 60
+},
+"scored_at": "2026-12-05T00:24:09+00:00",
+"outcome": {}
 }
 ]

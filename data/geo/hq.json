@@ -195,6 +195,14 @@
 "state": "VA",
 "zip": "22201"
 },
+"FMBH": {
+"city": "Mattoon",
+"country": "United States",
+"lat": 39.48,
+"lon": -88.376,
+"state": "IL",
+"zip": "61938"
+},
 "FRAF": {
 "city": "Chambersburg",
 "country": "United States",
@@ -208,6 +216,14 @@
 "lat": 32.788,
 "lon": -96.8,
 "state": "TX"
+},
+"FRST": {
+"city": "Mclean",
+"country": "United States",
+"lat": 38.951,
+"lon": -77.23,
+"state": "VA",
+"zip": "22102"
 },
 "FSBW": {
 "city": "Mountlake Terrace",
@@ -276,6 +292,14 @@
 "lon": -97.819,
 "state": "TX"
 },
+"IBCP": {
+"city": "Grand Rapids",
+"country": null,
+"lat": 42.963,
+"lon": -85.668,
+"src": "wikidata",
+"state": null
+},
 "INR": {
 "city": "Morgantown",
 "country": "United States",
@@ -284,6 +308,14 @@
 "state": "WV",
 "zip": "26508"
 },
+"JMSB": {
+"city": "Reston",
+"country": "United States",
+"lat": 38.959,
+"lon": -77.341,
+"state": "VA",
+"zip": "20190"
+},
 "KMT": {
 "city": "Latrobe",
 "country": null,
@@ -291,6 +323,14 @@
 "lon": -79.381,
 "src": "wikidata",
 "state": null
+},
+"KRT": {
+"city": "Chino",
+"country": "United States",
+"lat": 33.952,
+"lon": -117.64,
+"state": "CA",
+"zip": "91708"
 },
 "KYN": {
 "city": "Houston",
@@ -355,6 +395,14 @@
 "lat": 32.104,
 "lon": -102.06,
 "state": "TX"
+},
+"NMCO": {
+"city": "Chicago",
+"country": "United States",
+"lat": 41.881,
+"lon": -87.637,
+"state": "IL",
+"zip": "60606"
 },
 "NMFC": {
 "city": "New York",
