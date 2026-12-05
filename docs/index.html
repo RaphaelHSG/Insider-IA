@@ -10,9 +10,9 @@
 <meta name="mobile-web-app-capable" content="yes">
 <meta name="apple-mobile-web-app-status-bar-style" content="black-translucent">
 <meta name="apple-mobile-web-app-title" content="Meridian">
-<link rel="apple-touch-icon" href="apple-touch-icon.png?v=70">
-<link rel="icon" type="image/png" href="icon-192.png?v=70">
-<link rel="manifest" href="manifest.json?v=70">
+<link rel="apple-touch-icon" href="apple-touch-icon.png?v=71">
+<link rel="icon" type="image/png" href="icon-192.png?v=71">
+<link rel="manifest" href="manifest.json?v=71">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Geist:wght@400;500;600&family=Geist+Mono:wght@400;500&display=swap">
@@ -1161,6 +1161,16 @@ button.gln:hover em{border-color:var(--tx2);color:var(--tx2)}
 .radar .rn.s .tk{fill:#FF5A4F!important;font-weight:500!important}
 .radar .rn.s .sv{fill:#FF8A80!important}
 .radar .rn.s .ll{stroke:#FF5A4F!important;stroke-width:1.2!important;opacity:.85}
+/* v71: alert tag grows out of its dot */
+.radar .rn.tagd .tgp{fill:rgba(40,12,10,.96);stroke:#FF5A4F;stroke-width:1.2}
+.radar .rn.tagd text{font-family:var(--mono);font-size:11.5px;stroke:none;paint-order:normal}
+.radar .rn.tagd .tk{fill:#fff!important;font-weight:500!important}
+.radar .rn.tagd .sv{fill:#FF8A80!important}
+.radar .rn.tagd .o{stroke-width:2!important}
+.radar .rn.tagd .pr{fill:none;stroke:#FF5A4F;stroke-width:1;transform-box:fill-box;transform-origin:center;opacity:0;animation:beat2 2s cubic-bezier(.2,.6,.3,1) infinite}
+.radar .rn.tagd .pr.p2{animation-delay:.35s}
+.radar .rn.tagd:hover .tgp{fill:rgba(70,18,15,.98)}
+@media (prefers-reduced-motion:reduce){.radar .rn.tagd .pr{display:none}}
 </style>
 </head>
 <body>
@@ -1181,6 +1191,6 @@ button.gln:hover em{border-color:var(--tx2);color:var(--tx2)}
   <main id="view"></main>
   </div>
 </div>
-<script src="app.js?v=70"></script>
+<script src="app.js?v=71"></script>
 </body>
 </html>

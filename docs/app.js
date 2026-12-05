@@ -607,9 +607,12 @@ function radar(rows) {
   for (let it = 0; it < 30; it++) for (let k = 0; k < pa.length; k++) { const p_ = pa[k], q = pa[(k + 1) % pa.length]; if (pa.length < 2) break;
     let d = q.a - p_.a; if (k === pa.length - 1) d += 2 * Math.PI; if (d < MIN) { const m = (MIN - d) / 2; p_.a -= m; q.a += m; } }
   pass.forEach((n) => { n.x = cx + Math.cos(n.a) * R0; n.y = cy + Math.sin(n.a) * R0; });
-  // a dot that falls on an alert slides along its own ring (same score)
+  // each alert wears its name as a tag that grows out of the dot, outward and level with it: no line, no doubt
+  const tagB = pass.map((n) => { const dir = Math.cos(n.a) < 0 ? -1 : 1, w = (n.r.c.ticker.length + 3) * 7.1 + 26;
+    n.tag = { dir, w }; return dir < 0 ? [n.x - w + 11, n.y - 12, n.x + 11, n.y + 12] : [n.x - 11, n.y - 12, n.x + w - 11, n.y + 12]; });
+  // a dot that falls on an alert or its tag slides along its own ring (same score)
   nodes.forEach((n) => { if (n.r.best.ai.score >= 65) return; const d = Math.hypot(n.x - cx, n.y - cy), dir = Math.sin(n.a) >= 0 ? 1 : -1;
-    for (let k = 0; k < 40 && pass.some((q) => Math.hypot(q.x - n.x, q.y - n.y) < q.s + n.s + 6); k++) { n.a += dir * 0.02; n.x = cx + Math.cos(n.a) * d; n.y = cy + Math.sin(n.a) * d; } });
+    for (let k = 0; k < 60 && tagB.some((b) => n.x + n.s + 4 > b[0] && n.x - n.s - 4 < b[2] && n.y + n.s + 4 > b[1] && n.y - n.s - 4 < b[3]); k++) { n.a += dir * 0.02; n.x = cx + Math.cos(n.a) * d; n.y = cy + Math.sin(n.a) * d; } });
   const more = "";
   pass.forEach((n) => top.add(n.r.c.ticker));
   const N = {}; nodes.forEach((n) => (N[n.r.c.ticker] = n));
@@ -626,10 +629,13 @@ function radar(rows) {
   [60, 55, 50, 45].forEach((v) => obst.push([cx - 10, cy - rad(v) - 6, cx + 10, cy - rad(v) + 6]));
   arcs.forEach((a) => { if (a.b - a.a <= 0.3) return; const m = (a.a + a.b) / 2, lx = cx + Math.cos(m) * (R1 + 18), ly = cy + Math.sin(m) * (R1 + 18), c = Math.cos(m), w = a.name.length * 6.4;
     const x0 = c > 0.3 ? lx : c < -0.3 ? lx - w : lx - w / 2; obst.push([x0 - 2, ly - 8, x0 + w + 2, ly + 7]); });
-  const lbl = radarLabels(nodes.filter((n) => top.has(n.r.c.ticker)), nodes, cx, cy, R0, obst);
+  obst.push(...tagB);
+  const lbl = radarLabels(nodes.filter((n) => top.has(n.r.c.ticker) && !n.tag), nodes, cx, cy, R0, obst);
   const nd = nodes.sort((a, b) => top.has(a.r.c.ticker) - top.has(b.r.c.ticker)).map((n, i) => {
     const v = n.r.best.ai.score, t = v >= 65 ? "s" : v >= 55 ? "c" : "w", lab = top.has(n.r.c.ticker) && !n.inCore, right = Math.cos(n.a) >= -0.15;
     if (n.hidden) return "";
+    if (n.tag) { const { dir, w } = n.tag, x0 = dir < 0 ? -w + 11 : -11;
+      return `<g class="rn s tagd" data-co="${esc(n.r.c.ticker)}" transform="translate(${f1(n.x)} ${f1(n.y)})"><rect class="tgp" x="${f1(x0)}" y="-11" width="${f1(w)}" height="22" rx="11"/><circle class="pr" r="6"/><circle class="pr p2" r="6"/><circle class="o" r="6"/><text x="${dir < 0 ? -15 : 15}" y="4" text-anchor="${dir < 0 ? "end" : "start"}"><tspan class="tk">${esc(n.r.c.ticker)}</tspan> <tspan class="sv">${v}</tspan></text></g>`; }
     if (n.inCore) { const lx = alL - n.x, w = (n.r.c.ticker.length + 3) * CW;
       return `<g class="rn s ic" data-co="${esc(n.r.c.ticker)}" transform="translate(${f1(n.x)} ${f1(n.y)})"><rect class="h" x="${f1(lx - w - 4)}" y="-11" width="${f1(w - lx + 14)}" height="22" rx="6"/><line class="ll" x1="-7" y1="0" x2="${f1(lx + 4)}" y2="0"/><circle class="pr" r="5"/><circle class="pr p2" r="5"/><circle class="o" r="5"/><text class="ck" x="${f1(lx)}" y="4" text-anchor="end"><tspan class="tk">${esc(n.r.c.ticker)}</tspan> <tspan class="sv">${v}</tspan></text></g>`; }
     return `<g class="rn ${t}${t === "s" ? " ic" : ""}${lab ? " top" : ""}" data-co="${esc(n.r.c.ticker)}" transform="translate(${f1(n.x)} ${f1(n.y)})" style="--d:${(i * 18) % 900}ms">
