@@ -26,6 +26,8 @@ const seenDay = (e) => (e.collected_at || e.scored_at ? localDay(e.collected_at 
 // the current wave of buys (gaps of 30 days or less between filings)
 const wave = (c) => { const ds = [...new Set(c.events.map((e) => e.filing_date))].sort().reverse(); let f = ds[0]; for (const d of ds.slice(1)) { if ((new Date(f) - new Date(d)) / 864e5 > 30) break; f = d; } return c.events.filter((e) => e.filing_date >= f); };
 const firstFiled = (c) => wave(c).map((e) => e.filing_date).sort()[0];
+// the entry clock starts at the filing that took the company to 65+ (a later buy can push an older wave over the line)
+const hotFiled = (c) => wave(c).filter((x) => x.ai?.score >= 65).map((x) => x.filing_date).sort()[0] || firstFiled(c);
 const firstSeen = (c) => { const w = wave(c), d = w.map(seenDay).sort()[0]; return d < firstFiled(c) ? firstFiled(c) : d; };
 const daysAgo = (d) => Math.max(0, Math.round((new Date(localDay(Date.now())) - new Date(d)) / 864e5));
 const ago = (d) => { const n = daysAgo(d); return n === 0 ? "today" : n === 1 ? "yesterday" : n < 14 ? `${n} days ago` : `${Math.round(n / 7)} weeks ago`; };
@@ -1196,7 +1198,7 @@ async function entry(t) {
   const last = lastRow ? lastRow[4] : e.avg_price, lastD = lastRow ? lastRow[0] : null;
   const ins = c.events.filter((x) => x.avg_price && x.filing_date >= addD(nyToday(), -30));
   const insP = ins.length ? ins.reduce((s_, x) => s_ + x.avg_price * (x.value || 1), 0) / ins.reduce((s_, x) => s_ + (x.value || 1), 0) : e.avg_price;
-  const move = insP && last ? last / insP - 1 : null, age = daysAgo(firstFiled(c));
+  const move = insP && last ? last / insP - 1 : null, age = daysAgo(hotFiled(c));
   const checks = [
     { ok: a?.score >= 65, l: "AI score", v: `${a?.score ?? "–"} / 100`, n: "65 or more", why: "Below 65" },
     { ok: age <= 2, l: "Filed with the SEC", v: age === 0 ? "Today" : age === 1 ? "1 day ago" : age + " days ago", n: "2 days at most", why: `Filed ${age} days ago` },
@@ -1219,7 +1221,7 @@ async function openTrade(t) {
   const last = lastRow ? lastRow[4] : e.avg_price, lastD = lastRow ? lastRow[0] : null;
   const ins = c.events.filter((x) => x.avg_price && x.filing_date >= addD(nyToday(), -30));
   const insP = ins.length ? ins.reduce((s_, x) => s_ + x.avg_price * (x.value || 1), 0) / ins.reduce((s_, x) => s_ + (x.value || 1), 0) : e.avg_price;
-  const move = insP && last ? last / insP - 1 : null, age = daysAgo(firstFiled(c));
+  const move = insP && last ? last / insP - 1 : null, age = daysAgo(hotFiled(c));
   const dp = last < 1 ? 4 : 2, lim = Math.ceil(last * 1.01 * 10 ** dp) / 10 ** dp;
   let amt = 2000; try { amt = +localStorage.getItem(SZ) || 2000; } catch {}
   const W = buyWindow(), sell = sellDay(W.d);
