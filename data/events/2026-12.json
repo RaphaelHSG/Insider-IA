@@ -10355,5 +10355,3056 @@
 },
 "scored_at": "2026-12-05T00:49:04+00:00",
 "outcome": {}
+},
+{
+"accession": "124ab4046183a1f3",
+"ticker": "MNTN",
+"issuer": "MNTN Inc. Class A Common Stock",
+"filing_date": "2026-12-04",
+"owners": [
+{
+"name": "Kaiser Joseph John",
+"title": ""
+}
+],
+"trade_first": "2026-11-10",
+"trade_last": "2026-11-10",
+"n_tx": 1,
+"shares": 2000,
+"value": 10620.0,
+"avg_price": 5.31,
+"owned_after": 31449,
+"pct_own_increase": 6.79,
+"plan_10b5_1": null,
+"market_cap": 399790726,
+"sector": "Advertising",
+"sector_broad": "Consumer Discretionary",
+"url": "https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=MNTN&type=4&dateb=&owner=include&count=40",
+"collected_at": "2026-12-06T00:16:13+00:00",
+"in_universe": true,
+"n_insiders_30d": 1,
+"insiders_30d": [
+"Kaiser Joseph John"
+],
+"value_30d_all_insiders": 10620,
+"ctx": {
+"price": {
+"last_date": "2026-12-04",
+"last_close": 5.55,
+"ret_5d": 0.1122,
+"ret_20d": 0.1809,
+"ret_60d": -0.5244,
+"ret_250d": -0.5747,
+"vol_60d_ann": 1.727,
+"pct_from_52w_high": -0.5886,
+"avg_dollar_volume_20d": 8354125
+},
+"filings": {
+"eightk_120d": [
+"2026-11-04",
+"2026-09-08"
+],
+"dilution_365d": [
+{
+"date": "2026-02-19",
+"form": "S-8"
+}
+],
+"periodic": [
+{
+"date": "2026-11-10",
+"form": "10-Q"
+},
+{
+"date": "2026-08-10",
+"form": "10-Q"
+}
+],
+"form144_90d": 0
+},
+"news": [
+{
+"date": "2026-12-01",
+"source": "Yahoo",
+"headline": "BowFlex eyes a rebound with fourth-wall-breaking ad from Maximum Effort",
+"summary": "Ryan Reynolds stars in a humorous spot for the fitness brand, which is under new ownership."
+},
+{
+"date": "2026-11-28",
+"source": "SeekingAlpha",
+"headline": "MNTN: Too Many Unknowns To Upgrade",
+"summary": "Analyst rates MNTN a Hold, seeing 2.27x EV/EBITDA as compelling; buying awaits 2027 growth guidance above 8% and several quarters of execution."
+},
+{
+"date": "2026-11-26",
+"source": "SeekingAlpha",
+"headline": "MNTN: Valuation Shows A Robust Upside Despite Near-Term Headwinds",
+"summary": "Analyst maintains a Hold on MNTN, Inc., as the 40% seller attrition cut 2026 guidance, and dilution threatens its $11.89-$13.99 DCF value per share."
+},
+{
+"date": "2026-11-25",
+"source": "Fintel",
+"headline": "MNTN Consensus Price Target Lowered 10.31% to $9.86",
+"summary": ""
+},
+{
+"date": "2026-11-13",
+"source": "Benzinga",
+"headline": "Top 3 Tech And Telecom Stocks Which Could Rescue Your Portfolio In November",
+"summary": "Uniti Group, MNTN and Shutterstock are oversold communication-services stocks, with RSI readings below 30, offering potential value."
+},
+{
+"date": "2026-11-09",
+"source": "Fintel",
+"headline": "MNTN Consensus Price Target Cut by 40.45% to $10.99",
+"summary": ""
+},
+{
+"date": "2026-11-09",
+"source": "Yahoo",
+"headline": "MNTN (MNTN) Stock Sees Fair Value Cut After Weak Q3 And Leadership Changes",
+"summary": "MNTN is back in focus after a sharp reset to its analyst fair value estimate, which has moved from US$18.10 to US$12.72, a cut of roughly 30%. This shift lines up with a divided analyst narrative, with some highlighting long term potential around connected TV, while others stress execution risks and"
+},
+{
+"date": "2026-11-07",
+"source": "Yahoo",
+"headline": "What MNTN (MNTN) Said on Its Q3 Earnings Call",
+"summary": "MNTN (NYSE:MNTN) reported third-quarter revenue and adjusted earnings below its guidance and lowered its full-year outlook, as newly appointed CEO Tony Weisman attributed the shortfall to sales force disruption rather than weaker demand or competition. Revenue rose 15% year over year to $80.3 milli"
+},
+{
+"date": "2026-11-07",
+"source": "SeekingAlpha",
+"headline": "MNTN, Inc. 2026 Q3 - Results - Earnings Call Presentation",
+"summary": "2026-11-07. The following slide deck was published by MNTN, Inc."
+},
+{
+"date": "2026-11-06",
+"source": "Fintel",
+"headline": "Citigroup Downgrades MNTN to Neutral from Buy",
+"summary": ""
+},
+{
+"date": "2026-11-06",
+"source": "Benzinga",
+"headline": "Freedom Broker Maintains Buy on MNTN, Lowers Price Target to $9",
+"summary": "Freedom Broker  analyst Saken Ismailov   maintains MNTN (NYSE:MNTN) with a Buy and lowers the price target from $16.5 to $9."
+},
+{
+"date": "2026-11-05",
+"source": "Yahoo",
+"headline": "MNTN to Participate in Upcoming Investor Conferences",
+"summary": "NEW YORK, November 05, 2026--MNTN (NYSE: MNTN), a technology platform that brings performance marketing to Connected TV, announced today, that CEO Tony Weisman will host one-on-one investor meetings along with CFO Patrick Pohlen at the following investor conferences:"
+},
+{
+"date": "2026-11-05",
+"source": "Yahoo",
+"headline": "3 Stocks Riding The Shift Away From Search Ads",
+"summary": "Alphabet’s wobble in search has cracked open a rare window where investors are suddenly forced to rethink where digital ad dollars might flow next. When a long trusted profit engine comes under question, money often goes looking for fresh stories, new business models, and different kinds of pricing "
+},
+{
+"date": "2026-11-05",
+"source": "ChartMill",
+"headline": "Top Gainers and Losers: Nov. 5 Low-Priced Market Movers",
+"summary": "Nov. 5 market movers: low-priced gainers led by NTCL, ZNB and AMTX, while VCYT, MNTN and ELPW posted steep declines among top losers."
+},
+{
+"date": "2026-11-05",
+"source": "Yahoo",
+"headline": "MNTN (MNTN) Q3 2026 Earnings Call Transcript",
+"summary": "Sales turnover and a reset outlook marked the quarter, with a rebuild underway."
+}
+],
+"metrics": {
+"marketCapitalization": 420.6329,
+"52WeekHigh": 13.88,
+"52WeekLow": 4.335,
+"beta": 0.9131612,
+"currentRatioQuarterly": 7.103,
+"totalDebt/totalEquityQuarterly": 0,
+"netProfitMarginTTM": 17.81,
+"revenueGrowthTTMYoy": 18.6,
+"cashPerSharePerShareQuarterly": 3.4002,
+"bookValuePerShareQuarterly": 4.8027,
+"pbQuarterly": 2.1345,
+"psTTM": 1.3,
+"peTTM": 7.2991,
+"epsTTM": 0.7576
+},
+"insider_history": {
+"company_past_buys": 0
+},
+"earnings": {
+"next_report": "2027-02-08",
+"days_to_next_report": 66
+},
+"market": {
+"iwm_ret_20d": 0.0178,
+"iwm_ret_60d": -0.0389
+},
+"buyback": {
+"found": true,
+"announced": "2026-08-04",
+"headline": "MNTN Board Of Directors Authorized A Stock Repurchase Program Of Up To $100M",
+"amount": 100000000.0,
+"pct_mcap": 0.2501,
+"mentions": 1
+}
+},
+"baseline": 0.0,
+"ai": {
+"score": 53,
+"type_achat": "symbolique",
+"risque_dilution": "faible",
+"these": "A single insider bought a small $10.6k stake (+6.8% to his holding) right after a weak Q3, a guidance cut and a CEO change that halved the stock. Valuation is cheap (P/E ~7, $3.40/share cash, no debt) and a $100M buyback worth about 25% of market cap supports the shares. However, the amount is token, the Form 4 was filed about 3.5 weeks late, and the stock has already rebounded about 18% since the trade, so little informational edge remains.",
+"signaux_positifs": [
+"Bought into a stock-specific ~52% 60-day drop after the Q3 miss",
+"Large $100M buyback (~25% of market cap) with a strong net cash position",
+"Profitable, debt-free, current ratio 7, P/E ~7",
+"First recorded open-market buy at the company"
+],
+"signaux_negatifs": [
+"Tiny purchase ($10.6k); insider role unknown",
+"Single buyer, no cluster",
+"Filing delayed ~24 days; stock already up ~18% in 20 days, entry above the insider's price",
+"Fundamental reasons for the drop: sales force attrition, guidance cut, leadership change, analyst downgrades",
+"Very high volatility (~173% annualized)"
+],
+"catalyseur": "none known within 21 days (next earnings 2027-02-08); possible buyback execution",
+"model": "claude-opus-5-5",
+"prompt_version": "v1.3.1-2026-12-02",
+"tokens": {
+"in": 4336,
+"out": 667
+},
+"readings": [
+53
+],
+"score_raw": 53,
+"gate": [
+"under $50k bought in 30 days",
+"token buy"
+]
+},
+"scored_at": "2026-12-06T00:20:14+00:00",
+"outcome": {}
+},
+{
+"accession": "126298fea6feb946",
+"ticker": "PFLT",
+"issuer": "PennantPark Floating Rate Capital Ltd. Common Stock",
+"filing_date": "2026-12-04",
+"owners": [
+{
+"name": "PENN ARTHUR H",
+"title": ""
+}
+],
+"trade_first": "2026-12-02",
+"trade_last": "2026-12-03",
+"n_tx": 2,
+"shares": 30000,
+"value": 195741.0,
+"avg_price": 6.5247,
+"owned_after": 446009,
+"pct_own_increase": 7.21,
+"plan_10b5_1": null,
+"market_cap": 651861577,
+"sector": "Finance: Consumer Services",
+"sector_broad": "Finance",
+"url": "https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=PFLT&type=4&dateb=&owner=include&count=40",
+"collected_at": "2026-12-06T00:16:13+00:00",
+"in_universe": true,
+"n_insiders_30d": 1,
+"insiders_30d": [
+"PENN ARTHUR H"
+],
+"value_30d_all_insiders": 666225,
+"ctx": {
+"price": {
+"last_date": "2026-12-04",
+"last_close": 6.55,
+"ret_5d": -0.0046,
+"ret_20d": -0.029,
+"ret_60d": -0.0401,
+"ret_250d": -0.2083,
+"vol_60d_ann": 0.262,
+"pct_from_52w_high": -0.2323,
+"avg_dollar_volume_20d": 5937368
+},
+"filings": {
+"eightk_120d": [
+"2026-12-02",
+"2026-11-23",
+"2026-11-03",
+"2026-10-06",
+"2026-10-02",
+"2026-09-02",
+"2026-08-10"
+],
+"dilution_365d": [
+{
+"date": "2026-05-28",
+"form": "424B2"
+},
+{
+"date": "2026-05-27",
+"form": "424B2"
+},
+{
+"date": "2026-02-27",
+"form": "424B2"
+},
+{
+"date": "2026-02-25",
+"form": "424B2"
+}
+],
+"periodic": [
+{
+"date": "2026-11-23",
+"form": "10-K"
+},
+{
+"date": "2026-08-10",
+"form": "10-Q"
+}
+],
+"form144_90d": 0
+},
+"news": [
+{
+"date": "2026-12-02",
+"source": "Fintel",
+"headline": "PennantPark Floating Rate Capital Ltd. Announces Monthly Distribution of $0.0817 per Share",
+"summary": ""
+},
+{
+"date": "2026-11-25",
+"source": "Benzinga",
+"headline": "UBS Maintains Buy on PennantPark Floating Rate, Lowers Price Target to $8",
+"summary": "UBS  analyst Melissa Wedel   maintains PennantPark Floating Rate (NYSE:PFLT) with a Buy and lowers the price target from $8.5 to $8."
+},
+{
+"date": "2026-11-24",
+"source": "Yahoo",
+"headline": "PennantPark (PFLT) Q4 2026 Earnings Call Transcript",
+"summary": "Core income covered the dividend while the second JV nears its target."
+},
+{
+"date": "2026-11-24",
+"source": "Yahoo",
+"headline": "PennantPark Floating Rate Capital Q4 Earnings Call Highlights",
+"summary": "PennantPark Floating Rate Capital (NYSE:PFLT) reported fourth-quarter net investment income of $0.25 per share, covering its base dividend, while its net asset value declined about 1% from the prior quarter. Management said it plans to continue expanding its second joint venture and maintain or mode"
+},
+{
+"date": "2026-11-24",
+"source": "Yahoo",
+"headline": "PennantPark Floating Rate Capital Ltd. Q4 2026 Earnings Call Summary",
+"summary": "Moby summary of PennantPark Floating Rate Capital Ltd.'s Q4 2026 earnings call"
+},
+{
+"date": "2026-11-24",
+"source": "SeekingAlpha",
+"headline": "PennantPark Floating Rate Capital (PFLT) Q4 2026 Earnings Call Transcript",
+"summary": "PennantPark Floating Rate Capital (PFLT) Q4 2026 Earnings Call November 24, 2026 9:00 AM ESTCompany ParticipantsArthur Penn - Founder, Chairman &..."
+},
+{
+"date": "2026-11-23",
+"source": "Yahoo",
+"headline": "PennantPark (PFLT) Misses Q4 Earnings and Revenue Estimates",
+"summary": "PennantPark (PFLT) delivered earnings and revenue surprises of -7.41% and -2.96%, respectively, for the quarter ended September 2026. Do the numbers hold clues to what lies ahead for the stock?"
+},
+{
+"date": "2026-11-23",
+"source": "Yahoo",
+"headline": "PennantPark Floating Rate Capital Ltd. Announces Financial Results for the Fourth Quarter and Fiscal Year Ended September 30, 2026",
+"summary": "MIAMI, Nov. 23, 2026 (GLOBE NEWSWIRE) -- PennantPark Floating Rate Capital Ltd. (NYSE: PFLT), today announced its financial results for the fourth quarter and fiscal year ended September 30, 2026. HIGHLIGHTSQuarter ended September 30, 2026($ in millions, except per share amounts) Assets and Liabilit"
+},
+{
+"date": "2026-11-23",
+"source": "Benzinga",
+"headline": "PennantPark Floating Rate Q4 EPS $0.25 Misses $0.26 Estimate, Sales $64.544M Miss $66.103M Estimate",
+"summary": "PennantPark Floating Rate (NYSE:PFLT) reported quarterly earnings of $0.25 per share which missed the analyst consensus estimate of $0.26 by 3.85 percent. This is a 10.71 percent decrease over earnings of $0.28 per"
+},
+{
+"date": "2026-11-19",
+"source": "Yahoo",
+"headline": "The IRS Takes Up to 37% of These 5 Monthly Dividend Payers (Unless You Move Them)",
+"summary": "Monthly dividend checks feel like a paycheck, but in a brokerage account each one arrives with a tax bill attached. Five popular payers hide the biggest bite, and one account choice decides how much of your income you actually keep."
+},
+{
+"date": "2026-11-15",
+"source": "Yahoo",
+"headline": "The Roth IRA Portfolio That Pays $5,825 a Month Without Selling a Single Share",
+"summary": "One fund in this six-part income plan yields 15%, and that number is a warning, not a bargain. Before you copy the portfolio, find out which holding is quietly shrinking and why the slow payers carry the heaviest weights."
+},
+{
+"date": "2026-11-12",
+"source": "Yahoo",
+"headline": "Sound Point Meridian Capital, Inc. (SPMC) Lags Q2 Earnings and Revenue Estimates",
+"summary": "Sound Point Meridian Capital, Inc. (SPMC) delivered earnings and revenue surprises of -3.45% and -1.50%, respectively, for the quarter ended September 2026. Do the numbers hold clues to what lies ahead for the stock?"
+},
+{
+"date": "2026-11-11",
+"source": "Yahoo",
+"headline": "How Much Does a 59-Year-Old Need in a 401(k) Rollover to Collect $8,200 a Month for Life Without Buying an Annuity?",
+"summary": "A 59-year-old wants a lifetime paycheck without handing his savings to an insurer. Seven holdings could make it work, but two high yielders have already cut payouts, and one rollover misstep before 59½ could cost him."
+},
+{
+"date": "2026-11-09",
+"source": "Yahoo",
+"headline": "KKR & Co. Inc. (KKR) Q3 Earnings and Revenues Beat Estimates",
+"summary": "KKR & Co. (KKR) delivered earnings and revenue surprises of +12.66% and +5.96%, respectively, for the quarter ended September 2026. Do the numbers hold clues to what lies ahead for the stock?"
+},
+{
+"date": "2026-11-05",
+"source": "Yahoo",
+"headline": "Moelis (MC) Q3 Earnings Beat Estimates",
+"summary": "Moelis (MC) delivered earnings and revenue surprises of +8.70% and -0.03%, respectively, for the quarter ended September 2026. Do the numbers hold clues to what lies ahead for the stock?"
+}
+],
+"metrics": {
+"marketCapitalization": 649.8772,
+"52WeekHigh": 9.75,
+"52WeekLow": 6.01,
+"beta": 0.8453194,
+"currentRatioQuarterly": 3.7296,
+"totalDebt/totalEquityQuarterly": 1.5043,
+"netProfitMarginTTM": 17.7,
+"revenueGrowthTTMYoy": 2.01,
+"cashPerSharePerShareQuarterly": 0.9959,
+"bookValuePerShareQuarterly": 10.1523,
+"pbQuarterly": 0.6806,
+"psTTM": 2.4369,
+"peTTM": 13.7712,
+"epsTTM": 0.4756
+},
+"insider_history": {
+"company_past_buys": 9,
+"company": {
+"n": 10,
+"n_measured": 10,
+"avg_excess_63d": -0.0809,
+"share_beating_iwm": 0.1,
+"last": "2026-05-12"
+},
+"this_insider": {
+"n": 0
+}
+},
+"earnings": {
+"last_report": "2026-11-23",
+"days_since_last_report": 11,
+"next_report": "2027-02-08",
+"days_to_next_report": 66
+},
+"market": {
+"iwm_ret_20d": 0.0178,
+"iwm_ret_60d": -0.0389
+},
+"buyback": {
+"found": false,
+"searched_days": 365
+}
+},
+"baseline": 22.2,
+"ai": {
+"score": 56,
+"type_achat": "opportuniste",
+"risque_dilution": "faible",
+"these": "Arthur Penn, the founder and chairman (named in the earnings-call transcript), is making his first recorded open-market buy in PFLT. He has spent about $666k in 30 days, adding roughly 7% with this tranche. The stock trades near 0.68x book after a 21% one-year fall and a soft Q4 miss, so the buy reads as a value call on a discounted BDC. Offsetting this, past insider buys at this company lagged IWM badly, and a low-beta BDC rarely produces sharp 21-day outperformance.",
+"signaux_positifs": [
+"Founder/chairman's first-ever open-market buy in the company",
+"Repeated buying in 30 days totalling ~$666k, a meaningful sum",
+"Stock at ~0.68x book value, 23% below its 52-week high",
+"Core income covered the dividend; UBS maintains Buy with an $8 target",
+"Trading below NAV makes equity issuance unlikely; the 424B2 filings look like debt notes"
+],
+"signaux_negatifs": [
+"Past company insider buys: only 10% beat IWM, average -8% excess over 63 days",
+"Q4 missed estimates; NII fell from $0.28 to $0.25 and NAV slipped ~1%",
+"Possible dividend-cut risk given lower NII and falling rates for floating-rate lenders",
+"Low-volatility BDC limits upside versus IWM in 21 days",
+"Leverage around 1.5x debt/equity"
+],
+"catalyseur": "none known (next earnings 2027-02-08, outside the horizon; monthly distributions continue)",
+"model": "claude-opus-5-5",
+"prompt_version": "v1.3.1-2026-12-02",
+"tokens": {
+"in": 14721,
+"out": 2467
+},
+"readings": [
+54,
+56,
+56
+],
+"score_raw": 56
+},
+"scored_at": "2026-12-06T00:20:52+00:00",
+"outcome": {}
+},
+{
+"accession": "18c488ae1b59037b",
+"ticker": "ECVT",
+"issuer": "Ecovyst Inc. Common Stock",
+"filing_date": "2026-12-04",
+"owners": [
+{
+"name": "Brown Bryan K.",
+"title": ""
+}
+],
+"trade_first": "2026-12-02",
+"trade_last": "2026-12-02",
+"n_tx": 1,
+"shares": 1000,
+"value": 9924.0,
+"avg_price": 9.924,
+"owned_after": 110015,
+"pct_own_increase": 0.92,
+"plan_10b5_1": null,
+"market_cap": 1097015338,
+"sector": "Major Chemicals",
+"sector_broad": "Industrials",
+"url": "https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=ECVT&type=4&dateb=&owner=include&count=40",
+"collected_at": "2026-12-06T00:16:13+00:00",
+"in_universe": true,
+"n_insiders_30d": 4,
+"insiders_30d": [
+"Althoff Donald L.",
+"Brown Bryan K.",
+"Catalano Anna C",
+"Fogarty Kevin Michael"
+],
+"value_30d_all_insiders": 410894,
+"ctx": {
+"price": {
+"last_date": "2026-12-04",
+"last_close": 9.91,
+"ret_5d": -0.0149,
+"ret_20d": -0.0265,
+"ret_60d": -0.0159,
+"ret_250d": 0.1339,
+"vol_60d_ann": 0.35,
+"pct_from_52w_high": -0.338,
+"avg_dollar_volume_20d": 14969026
+},
+"filings": {
+"eightk_120d": [
+"2026-11-18",
+"2026-11-05",
+"2026-10-28",
+"2026-08-24"
+],
+"dilution_365d": [],
+"periodic": [
+{
+"date": "2026-11-05",
+"form": "10-Q"
+},
+{
+"date": "2026-08-06",
+"form": "10-Q"
+}
+],
+"form144_90d": 0
+},
+"news": [
+{
+"date": "2026-12-03",
+"source": "Yahoo",
+"headline": "Ecovyst (ECVT) Stock Looks About Right Given Its Current Earnings",
+"summary": "Ecovyst shares have delivered a 9.3% gain over the past year, which naturally raises the question of whether that move is supported by the company’s earnings power. With the stock last closing at US$9.90, the key issue for you is whether the current price is in line with what its profit profile can "
+},
+{
+"date": "2026-11-25",
+"source": "Yahoo",
+"headline": "Ecovyst (ECVT) Names An Interim CEO, Is The Stock Still Cheap?",
+"summary": "Ecovyst (ECVT) drew fresh attention after appointing director David A. Bradley as Interim CEO on 17 November 2026, alongside a reshuffle of key board committees that could influence governance priorities. Against this leadership shake-up, Ecovyst’s share price has moved to US$9.72, with a 1-day shar"
+},
+{
+"date": "2026-11-24",
+"source": "Yahoo",
+"headline": "Ecovyst (ECVT) Stock Is Up 6.1% Today Without Company News",
+"summary": "On Tuesday, Nov. 24, the stock rose 6.1% without company-specific news"
+},
+{
+"date": "2026-11-24",
+"source": "Yahoo",
+"headline": "How Investors Are Reacting To Ecovyst Stock Interim CEO Appointment",
+"summary": "Ecovyst appointed director David A. Bradley as Interim CEO in November 2026 and reconfigured several board committees, including Compensation, Nominating and Corporate Governance, and Health, Safety, Environment & Security, to support the leadership transition following Kurt J. Bitting’s departure. "
+},
+{
+"date": "2026-11-23",
+"source": "Benzinga",
+"headline": "BMO Capital Maintains Outperform on Ecovyst, Lowers Price Target to $14",
+"summary": "BMO Capital  analyst John McNulty   maintains Ecovyst (NYSE:ECVT) with a Outperform and lowers the price target from $16 to $14."
+},
+{
+"date": "2026-11-18",
+"source": "Yahoo",
+"headline": "Ecovyst stock falls as CEO Kurt Bitting steps down",
+"summary": "Investing.com -- Ecovyst Inc (NYSE:ECVT) shares dropped 7.3% in Wednesday trading following the announcement that CEO Kurt Bitting is stepping down from his position."
+},
+{
+"date": "2026-11-18",
+"source": "Fintel",
+"headline": "Ecovyst Inc. Appoints David A. Bradley as Interim Chief Executive Officer and Reaffirms Full-Year 2026 Guidance",
+"summary": ""
+},
+{
+"date": "2026-11-18",
+"source": "Yahoo",
+"headline": "Ecovyst Announces Chief Executive Officer Transition and Reaffirms Full-Year 2026 Guidance",
+"summary": "Ecovyst Inc. (NYSE: ECVT) (\"Ecovyst\" or the \"Company\"), a leading provider of regenerated sulfuric acid, virgin sulfuric acid, and sulfur dioxide and related derivatives, today announced that the Board of Directors of the Company has appointed current director David A. Bradley as Interim Chief Execu"
+},
+{
+"date": "2026-11-18",
+"source": "Benzinga",
+"headline": "Ecovyst Affirms FY2026 Adj EPS Guidance of $0.63-$0.77 vs $0.69 Est; Affirms FY2026 Sales Guidance of $1.050B-$1.070B vs $1.035B Est",
+"summary": "Ecovyst (NYSE:ECVT) affirms FY2026 Adj EPS guidance from $0.63-$0.77 to $0.63-$0.77 vs $0.69 analyst estimate. Affirms FY2026 sales outlook from $1.050 billion-$1.070 billion to $1.050 billion-$1.070 billion vs $1.035"
+},
+{
+"date": "2026-11-13",
+"source": "Yahoo",
+"headline": "Is Ecovyst (ECVT) Overvalued Even After Stronger Earnings?",
+"summary": "Ecovyst has delivered a 25.1% share price gain over the past year, which puts fresh attention on a simple question for investors. Has the move in the stock outpaced what its earnings currently support? The 25.1% return over the last 12 months raises the issue of whether that change in market value s"
+},
+{
+"date": "2026-11-11",
+"source": "Benzinga",
+"headline": "Citigroup Maintains Neutral on Ecovyst, Lowers Price Target to $12",
+"summary": "Citigroup  analyst Patrick Cunningham   maintains Ecovyst (NYSE:ECVT) with a Neutral and lowers the price target from $13 to $12."
+},
+{
+"date": "2026-11-07",
+"source": "Yahoo",
+"headline": "Ecovyst (ECVT) Could Be 31% Undervalued On Raised 2026 Guidance",
+"summary": "Why Ecovyst Stock Is Back on Investors’ Radar Ecovyst (ECVT) just combined strong third quarter 2026 earnings with a higher full year sales outlook, updating guidance to US$1,050 million to US$1,070 million and flagging firmer adjusted EBITDA expectations. The guidance hike and earnings beat have ar"
+},
+{
+"date": "2026-11-07",
+"source": "Yahoo",
+"headline": "What Ecovyst (ECVT) Said on Its Q3 Earnings Call",
+"summary": "Ecovyst (NYSE:ECVT) raised its full-year earnings and cash flow forecasts after third-quarter sales and adjusted earnings increased on higher sulfuric acid volumes, favorable pricing and a contribution from its recently acquired Calabrian business. The company reported third-quarter sales of $309 m"
+},
+{
+"date": "2026-11-06",
+"source": "Yahoo",
+"headline": "Ecovyst Inc. Q3 2026 Earnings Call Summary",
+"summary": "Moby summary of Ecovyst Inc.'s Q3 2026 earnings call"
+},
+{
+"date": "2026-11-06",
+"source": "Yahoo",
+"headline": "Earnings Beat Might Change The Case For Investing In Ecovyst Stock (ECVT)",
+"summary": "Ecovyst reported third quarter 2026 sales of US$308.6 million and net income of US$18.2 million, along with higher earnings guidance and updated adjusted EBITDA expectations for the full year. The swing from prior year losses to positive earnings, combined with plans to accelerate share repurchases,"
+}
+],
+"metrics": {
+"marketCapitalization": 1076.3784,
+"52WeekHigh": 15.085,
+"52WeekLow": 8.35,
+"beta": 1.0715045,
+"currentRatioQuarterly": 1.8242,
+"totalDebt/totalEquityQuarterly": 0.8134,
+"netProfitMarginTTM": 3.71,
+"revenueGrowthTTMYoy": 29.86,
+"netIncomeEmployeeTTM": 0.0585,
+"cashPerSharePerShareQuarterly": 0.6521,
+"bookValuePerShareQuarterly": 5.5515,
+"pbQuarterly": 1.775,
+"psTTM": 1.1063,
+"peTTM": 29.8356,
+"epsTTM": 0.3243
+},
+"insider_history": {
+"company_past_buys": 6,
+"company": {
+"n": 9,
+"n_measured": 8,
+"avg_excess_63d": 0.072,
+"share_beating_iwm": 1.0,
+"last": "2026-09-14"
+},
+"this_insider": {
+"n": 0
+}
+},
+"earnings": {
+"next_report": "2027-02-24",
+"days_to_next_report": 82
+},
+"market": {
+"iwm_ret_20d": 0.0178,
+"iwm_ret_60d": -0.0389
+},
+"buyback": {
+"found": true,
+"announced": "2026-05-11",
+"headline": "How Ecovyst’s (ECVT) Return to Profitability and Completed Buyback Program Could Reframe Earnings Power",
+"amount": 303470000.0,
+"pct_mcap": 0.2766,
+"mentions": 2
+}
+},
+"baseline": 44.4,
+"ai": {
+"score": 59,
+"type_achat": "symbolique",
+"risque_dilution": "faible",
+"these": "Bryan Brown's own buy is token (about $10k, under 1% added to his holding). It does sit inside a 4-insider cluster worth about $411k, bought after the CEO's abrupt exit knocked the stock down while full-year guidance was reaffirmed. The company's past insider buys have all beaten IWM, and an active, large buyback supports the price. The stock is 34% off its high, and there is no catalyst inside 21 days, so the edge is modest.",
+"signaux_positifs": [
+"Cluster of 4 different insiders buying within 30 days (~$411k total)",
+"Insider history: 8 of 8 measured past buys beat IWM over 63d (avg +7.2%)",
+"Buying after a CEO-departure drop while FY2026 guidance was reaffirmed (no fundamental deterioration flagged)",
+"Large repurchase activity (~28% of market cap referenced) and plans to accelerate buybacks",
+"No dilution filings, no Form 144s, profitable with raised guidance after Q3 beat",
+"Stock 34% below 52-week high; BMO Outperform with $14 target"
+],
+"signaux_negatifs": [
+"This specific purchase is tiny (~$10k, +0.9% of holding), largely symbolic",
+"Leadership uncertainty with an interim CEO; a permanent CEO search may weigh on the stock",
+"Analysts lowering price targets (Citi to $12, BMO to $14)",
+"No earnings or other known catalyst within the 21-day window",
+"Rich trailing P/E (~30) and moderate leverage"
+],
+"catalyseur": "none known (next earnings 2027-02-24; possible permanent CEO announcement timing unknown)",
+"model": "claude-opus-5-5",
+"prompt_version": "v1.3.1-2026-12-02",
+"tokens": {
+"in": 15090,
+"out": 2279
+},
+"readings": [
+58,
+59,
+59
+],
+"score_raw": 59,
+"gate": [
+"token buy"
+]
+},
+"scored_at": "2026-12-06T00:19:29+00:00",
+"outcome": {}
+},
+{
+"accession": "2a8519ea2c0022de",
+"ticker": "CWBC",
+"issuer": "Community West Bancshares Common Stock",
+"filing_date": "2026-12-04",
+"owners": [
+{
+"name": "BARTLEIN ROBERT",
+"title": ""
+}
+],
+"trade_first": "2026-12-03",
+"trade_last": "2026-12-03",
+"n_tx": 3,
+"shares": 4000,
+"value": 93450.0,
+"avg_price": 23.3625,
+"owned_after": 452696,
+"pct_own_increase": 0.89,
+"plan_10b5_1": null,
+"market_cap": 633677110,
+"sector": "Major Banks",
+"sector_broad": "Finance",
+"url": "https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=CWBC&type=4&dateb=&owner=include&count=40",
+"collected_at": "2026-12-06T00:16:13+00:00",
+"in_universe": true,
+"n_insiders_30d": 5,
+"insiders_30d": [
+"BARTLEIN ROBERT",
+"CAGLE DAWN M",
+"GILL JAGROOP",
+"LIVINGSTON SHANNON R",
+"STOVESAND KIRK"
+],
+"value_30d_all_insiders": 702187,
+"ctx": {
+"price": {
+"last_date": "2026-12-04",
+"last_close": 23.45,
+"ret_5d": -0.0393,
+"ret_20d": -0.096,
+"ret_60d": -0.1039,
+"ret_250d": 0.0271,
+"vol_60d_ann": 0.205,
+"pct_from_52w_high": -0.1552,
+"avg_dollar_volume_20d": 5146415
+},
+"filings": {
+"eightk_120d": [
+"2026-10-22"
+],
+"dilution_365d": [
+{
+"date": "2026-02-24",
+"form": "424B3"
+}
+],
+"periodic": [
+{
+"date": "2026-11-06",
+"form": "10-Q"
+},
+{
+"date": "2026-08-10",
+"form": "10-Q"
+}
+],
+"form144_90d": 1
+},
+"news": [
+{
+"date": "2026-11-20",
+"source": "Yahoo",
+"headline": "Why Deposit Insurance Could Lift These 3 U.S. Community Bank Stocks",
+"summary": "Regulators are turning up the heat on big banks, private equity giants, AI heavy finance and asset managers, while talk of richer deposit insurance puts a fresh spotlight on community institutions. That mix could quietly reshape where everyday money feels safest and where returns might be more or le"
+}
+],
+"metrics": {
+"marketCapitalization": 636.3909,
+"52WeekHigh": 28.17,
+"52WeekLow": 22,
+"beta": 0.94282407,
+"totalDebt/totalEquityQuarterly": 0.1244,
+"netProfitMarginTTM": 21.2064,
+"revenueGrowthTTMYoy": 18.42733,
+"netIncomeEmployeeTTM": 0.1022,
+"cashPerSharePerShareQuarterly": 0.2096,
+"bookValuePerShareQuarterly": 22.1925,
+"pbQuarterly": 1.1732,
+"psTTM": 2.5452,
+"peTTM": 19.0422,
+"epsTTM": 1.581
+},
+"insider_history": {
+"company_past_buys": 46,
+"company": {
+"n": 77,
+"n_measured": 77,
+"avg_excess_63d": 0.0079,
+"share_beating_iwm": 0.53,
+"last": "2026-09-01"
+},
+"this_insider": {
+"n": 8,
+"n_measured": 8,
+"avg_excess_63d": 0.0283,
+"share_beating_iwm": 0.62,
+"last": "2025-04-28"
+}
+},
+"earnings": {
+"next_report": "2027-01-20",
+"days_to_next_report": 47
+},
+"market": {
+"iwm_ret_20d": 0.0178,
+"iwm_ret_60d": -0.0389
+},
+"buyback": {
+"found": false,
+"searched_days": 365
+}
+},
+"baseline": 44.4,
+"ai": {
+"score": 57,
+"type_achat": "opportuniste",
+"risque_dilution": "faible",
+"these": "Five insiders bought about $702k combined within 30 days, after CWBC fell about 10% in 20 days while IWM rose about 2%. That drop has no visible fundamental cause in the filings, and the stock trades near book (P/B 1.17) with solid margins and growth. The edge is tempered by this board's long habit of frequent buying: 77 past buys with essentially no average excess return. This purchase is also small versus the insider's large existing stake (+0.9%).",
+"signaux_positifs": [
+"Cluster of 5 insiders buying within 30 days, ~$702k total",
+"Stock-specific drop: -9.6% over 20d vs IWM +1.8%, ~15% below 52w high",
+"Valuation near book value (P/B 1.17), net margin 21%, revenue growth 18%",
+"This insider's past buys modestly beat IWM (62% hit rate, +2.8% avg over 63d)",
+"No near-term dilution or distress signals; low debt/equity"
+],
+"signaux_negatifs": [
+"Purchase adds only 0.9% to an existing 452k-share holding",
+"Company insiders buy very frequently (77 past buys) with near-zero average excess return, suggesting routine behaviour",
+"One Form 144 filed in the last 90 days indicates some insider selling",
+"Insider role and 10b5-1 status unknown",
+"No buyback programme seen"
+],
+"catalyseur": "none known; next earnings 2027-01-20, outside the 21-day window",
+"model": "claude-opus-5-5",
+"prompt_version": "v1.3.1-2026-12-02",
+"tokens": {
+"in": 8571,
+"out": 2249
+},
+"readings": [
+57,
+57,
+57
+],
+"score_raw": 57
+},
+"scored_at": "2026-12-06T00:18:37+00:00",
+"outcome": {}
+},
+{
+"accession": "4c4b3010185e7e94",
+"ticker": "NBBK",
+"issuer": "NB Bancorp Inc. Common Stock",
+"filing_date": "2026-12-04",
+"owners": [
+{
+"name": "CAMPANELLI JOSEPH P",
+"title": ""
+}
+],
+"trade_first": "2026-12-03",
+"trade_last": "2026-12-03",
+"n_tx": 1,
+"shares": 5000,
+"value": 103600.0,
+"avg_price": 20.72,
+"owned_after": 384790,
+"pct_own_increase": 1.32,
+"plan_10b5_1": null,
+"market_cap": 903537264,
+"sector": "Banks",
+"sector_broad": "Finance",
+"url": "https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=NBBK&type=4&dateb=&owner=include&count=40",
+"collected_at": "2026-12-06T00:16:13+00:00",
+"in_universe": true,
+"n_insiders_30d": 1,
+"insiders_30d": [
+"CAMPANELLI JOSEPH P"
+],
+"value_30d_all_insiders": 103600,
+"ctx": {
+"price": {
+"last_date": "2026-12-04",
+"last_close": 20.89,
+"ret_5d": -0.0306,
+"ret_20d": -0.0513,
+"ret_60d": -0.0835,
+"ret_250d": 0.0459,
+"vol_60d_ann": 0.202,
+"pct_from_52w_high": -0.0987,
+"avg_dollar_volume_20d": 5807857
+},
+"filings": {
+"eightk_120d": [
+"2026-11-20",
+"2026-11-06",
+"2026-10-15"
+],
+"dilution_365d": [],
+"periodic": [
+{
+"date": "2026-11-04",
+"form": "10-Q"
+},
+{
+"date": "2026-08-07",
+"form": "10-Q"
+}
+],
+"form144_90d": 0
+},
+"news": [
+{
+"date": "2026-11-06",
+"source": "SeekingAlpha",
+"headline": "U.S. Banks Were Safe Havens In October",
+"summary": "Most US bank stocks outperformed the broader market in October, lifting sector-wide valuations close to a year-to-date high."
+}
+],
+"metrics": {
+"marketCapitalization": 852.905,
+"52WeekHigh": 23.4699,
+"52WeekLow": 18.51,
+"beta": 0.1283205,
+"currentRatioQuarterly": 0.0402,
+"totalDebt/totalEquityQuarterly": 7.7813,
+"netProfitMarginTTM": 15.5,
+"revenueGrowthTTMYoy": 36.29,
+"netIncomeEmployeeTTM": 0.1273,
+"cashPerSharePerShareQuarterly": 5.443,
+"bookValuePerShareQuarterly": 19.5672,
+"pbQuarterly": 1.1305,
+"psTTM": 1.9746,
+"peTTM": 12.7402,
+"epsTTM": 1.6699
+},
+"insider_history": {
+"company_past_buys": 41,
+"company": {
+"n": 48,
+"n_measured": 48,
+"avg_excess_63d": -0.0025,
+"share_beating_iwm": 0.56,
+"last": "2026-08-21"
+},
+"this_insider": {
+"n": 12,
+"n_measured": 12,
+"avg_excess_63d": -0.0171,
+"share_beating_iwm": 0.67,
+"last": "2026-08-21"
+}
+},
+"earnings": {
+"next_report": "2027-01-20",
+"days_to_next_report": 47
+},
+"market": {
+"iwm_ret_20d": 0.0178,
+"iwm_ret_60d": -0.0389
+},
+"buyback": {
+"found": true,
+"announced": "2026-01-22",
+"headline": "NB Bancorp, Inc. Reports Fourth Quarter 2025 Financial Results, Declares Quarterly Cash Dividend, Announces Share Repurchase Plan",
+"amount": 15400000.0,
+"pct_mcap": 0.017,
+"mentions": 2
+}
+},
+"baseline": 22.2,
+"ai": {
+"score": 51,
+"type_achat": "routine",
+"risque_dilution": "faible",
+"these": "Joseph Campanelli, likely the CEO/chairman of NB Bancorp, bought $104k of stock, adding only 1.3% to a 385k-share stake. He has bought 12 times before with roughly neutral results (avg -1.7% vs IWM), and the company overall has 48 past buys, so this looks routine rather than opportunistic. The stock has slipped about 5% over 20 days while IWM rose, at 1.13x book and 12.7x earnings, with a modest buyback in place. That is mildly supportive, but there is no catalyst within 21 days and the signal is weak.",
+"signaux_positifs": [
+"Likely CEO buying with own money",
+"Stock down 5% over 20d while IWM up 1.8% (stock-specific weakness)",
+"Modest valuation: P/B 1.13, P/E 12.7",
+"Active buyback program (~1.7% of mcap)",
+"No dilution filings in the past year"
+],
+"signaux_negatifs": [
+"Small purchase relative to holding (+1.3%)",
+"Frequent repeat buyer; past buys averaged slight underperformance",
+"Single insider, no cluster",
+"Small buyback authorization",
+"No catalyst within horizon; next earnings in 47 days"
+],
+"catalyseur": "none known",
+"model": "claude-opus-5-5",
+"prompt_version": "v1.3.1-2026-12-02",
+"tokens": {
+"in": 2865,
+"out": 439
+},
+"readings": [
+51
+],
+"score_raw": 51,
+"gate": [
+"routine buy"
+]
+},
+"scored_at": "2026-12-06T00:20:19+00:00",
+"outcome": {}
+},
+{
+"accession": "50fc2790128f6640",
+"ticker": "FUN",
+"issuer": "Six Flags Entertainment Corporation Common Stock New",
+"filing_date": "2026-12-04",
+"owners": [
+{
+"name": "JAFFER REHAN",
+"title": ""
+}
+],
+"trade_first": "2026-12-04",
+"trade_last": "2026-12-04",
+"n_tx": 1,
+"shares": 155000,
+"value": 1841400.0,
+"avg_price": 11.88,
+"owned_after": 8600000,
+"pct_own_increase": 1.84,
+"plan_10b5_1": null,
+"market_cap": 1208278986,
+"sector": "Services-Misc. Amusement & Recreation",
+"sector_broad": "Consumer Discretionary",
+"url": "https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=FUN&type=4&dateb=&owner=include&count=40",
+"collected_at": "2026-12-06T00:16:13+00:00",
+"in_universe": true,
+"n_insiders_30d": 3,
+"insiders_30d": [
+"Bennett Christopher Lawrence",
+"HADDRILL RICHARD M",
+"JAFFER REHAN"
+],
+"value_30d_all_insiders": 40872770,
+"ctx": {
+"price": {
+"last_date": "2026-12-04",
+"last_close": 12.1,
+"ret_5d": 0.0727,
+"ret_20d": 0.3095,
+"ret_60d": -0.1149,
+"ret_250d": -0.2263,
+"vol_60d_ann": 0.853,
+"pct_from_52w_high": -0.5148,
+"avg_dollar_volume_20d": 43991925
+},
+"filings": {
+"eightk_120d": [
+"2026-11-05",
+"2026-08-06"
+],
+"dilution_365d": [],
+"periodic": [
+{
+"date": "2026-11-05",
+"form": "10-Q"
+},
+{
+"date": "2026-08-06",
+"form": "10-Q"
+}
+],
+"form144_90d": 0
+},
+"news": [
+{
+"date": "2026-12-04",
+"source": "Yahoo",
+"headline": "Two Six Flags Parks Named Among America's Best Theme Park Holiday Events for 2026",
+"summary": "At Six Flags Entertainment Corporation (NYSE: FUN), North America's largest regional amusement park operator, the holidays are shining especially bright this year."
+},
+{
+"date": "2026-12-04",
+"source": "Yahoo",
+"headline": "FUN Stock Rises Overnight: Six Flags Entertainment Director Buys $4M Worth Of Shares Amid Weak Park Attendance",
+"summary": "Six Flags director Rehan Jaffer bought 345,000 shares worth $4.1 million over three days."
+},
+{
+"date": "2026-12-01",
+"source": "Benzinga",
+"headline": "Truist Securities Maintains Buy on Six Flags Entertainment, Lowers Price Target to $18",
+"summary": "Truist Securities  analyst Michael Swartz   maintains Six Flags Entertainment (NYSE:FUN) with a Buy and lowers the price target from $22 to $18."
+},
+{
+"date": "2026-11-25",
+"source": "Yahoo",
+"headline": "A Six Flags Director’s Fund Bought Six Flags Stock Six Days in a Row",
+"summary": "A board seat gives one investor a reason to hold, yet its fund keeps buying Six Flags shares day after day, even after a sharp drop. What does it see that the heavy losses and debt load hide?"
+},
+{
+"date": "2026-11-21",
+"source": "SeekingAlpha",
+"headline": "Dell, HP Earnings In Focus In A Muted Week For Markets",
+"summary": "Dell may beat Q3 earnings consensus of $6.55 EPS and $49.27B revenue, with GF Securities expecting AI server sales to hit $85B."
+},
+{
+"date": "2026-11-21",
+"source": "Yahoo",
+"headline": "Has Six Flags Entertainment (FUN) Fallen Far Enough to Look Undervalued?",
+"summary": "Six Flags Entertainment has seen its share price move sharply over recent years, and that kind of swing naturally leads to one core issue for investors: whether the current valuation really lines up with the revenue the theme park operator is generating. The stock has fallen 76.0% over the past 5 ye"
+},
+{
+"date": "2026-11-20",
+"source": "Yahoo",
+"headline": "Six Flags and 4 More Stocks See Action From Activist Investors",
+"summary": "Activists also report to the SEC on Allot, Orthofix Medical, and Veradermics."
+},
+{
+"date": "2026-11-17",
+"source": "Benzinga",
+"headline": "Under the Radar: 3 Small-Cap Stocks Attracting Insider Buying",
+"summary": "Wall Street spends an astonishing amount of time asking people who do not run businesses what those businesses are worth. Economists offer forecasts, strategists supply price targets, and television personalities"
+},
+{
+"date": "2026-11-17",
+"source": "Benzinga",
+"headline": "Disney Says Continued To See Headwinds In Q4 From Lower International Attendance At Domestic Parks; Now Expect Efficiency Program To Realize Annual Run-Rate Operating Expense Savings Of ~$3B By FY29; ",
+"summary": "– Reuters "
+},
+{
+"date": "2026-11-16",
+"source": "Benzinga",
+"headline": "Jana Partners Cashes Out of One Data Center Stock for Another and Buys Trash Company Stock in Q3",
+"summary": "Jana Partners announces two new stock picks in the third quarter. Here&#39;s a look at the new positions and changes made in the quarter."
+},
+{
+"date": "2026-11-13",
+"source": "Yahoo",
+"headline": "Six Flags Entertainment (FUN) Stock Fair Value Moves Lower After Fresh Analyst Target Cuts",
+"summary": "The average fair value estimate for Six Flags Entertainment has moved from about US$17.00 to roughly US$14.23 per share, a reduction of around 16%, which reflects a reset in price targets across recent research. Analysts link these changes to a mixed setup, with some seeing room for upside if execut"
+},
+{
+"date": "2026-11-12",
+"source": "Yahoo",
+"headline": "Six Flags Lost $366 Million in Q3—Its Insiders Just Went Shopping",
+"summary": "Six Flags directors bought about $15 million in stock near $10 a share after a $366.1 million Q3 loss tied to impairments, as same-park EBITDA and free cash flow improved amid elevated debt and short interest."
+},
+{
+"date": "2026-11-12",
+"source": "Yahoo",
+"headline": "Lucky Strike Stock Has Crashed 59%. Now Its Dividend Is Gone",
+"summary": "Lucky Strike's board just chose debt over shareholders, and management won't say what it would take to bring the check back. Income investors now face a turnaround with a few encouraging signs and one unresolved problem."
+},
+{
+"date": "2026-11-11",
+"source": "Benzinga",
+"headline": "Why Is Six Flags Stock Gaining Wednesday?",
+"summary": "Six Flags (NYSE: FUN) surges 11% as director-linked funds buy 1.45M shares for $14.9M and the company names a new chief procurement officer."
+},
+{
+"date": "2026-11-11",
+"source": "Yahoo",
+"headline": "Six Flags Names Adam Boal Chief Procurement Officer",
+"summary": "ARLINGTON, Texas, November 11, 2026--Six Flags Names Adam Boal Chief Procurement Officer"
+}
+],
+"metrics": {
+"marketCapitalization": 1237.9489,
+"52WeekHigh": 26.28,
+"52WeekLow": 6.6,
+"beta": 0.29753,
+"currentRatioQuarterly": 0.5184,
+"totalDebt/totalEquityQuarterly": 43.4682,
+"netProfitMarginTTM": -31.91,
+"revenueGrowthTTMYoy": -7.13,
+"netIncomeEmployeeTTM": -0.2201,
+"cashPerSharePerShareQuarterly": 2.6181,
+"bookValuePerShareQuarterly": 1.1213,
+"pbQuarterly": 18.3158,
+"psTTM": 0.4249,
+"epsTTM": -9.1471
+},
+"insider_history": {
+"company_past_buys": 5,
+"company": {
+"n": 6,
+"n_measured": 6,
+"avg_excess_63d": -0.3214,
+"share_beating_iwm": 0.0,
+"last": "2026-08-12"
+},
+"this_insider": {
+"n": 1,
+"n_measured": 1,
+"avg_excess_63d": -0.4785,
+"share_beating_iwm": 0.0,
+"last": "2026-06-16"
+}
+},
+"earnings": {
+"next_report": "2027-02-17",
+"days_to_next_report": 75
+},
+"market": {
+"iwm_ret_20d": 0.0178,
+"iwm_ret_60d": -0.0389
+},
+"buyback": {
+"found": false,
+"searched_days": 365
+}
+},
+"baseline": 66.7,
+"ai": {
+"score": 48,
+"type_achat": "fonds_10pct",
+"risque_dilution": "moyen",
+"these": "Director Rehan Jaffer appears to be buying through his fund (headlines describe a director's fund buying daily). This purchase adds under 2% to an 8.6M-share stake, and the stock has already bounced 31% in 20 days off its lows. The cluster is large (3 insiders, ~$41M in 30 days) but looks like an activist-style fund averaging down. Past insider buys here, including this insider's, all lagged IWM badly (-32% average, -48% for his last buy). Heavy leverage, losses and the absence of a near-term catalyst keep this near neutral.",
+"signaux_positifs": [
+"Cluster of 3 insiders buying ~$41M in 30 days",
+"Stock down 51% from 52-week high after a Q3 impairment-driven loss",
+"Activist involvement noted in headlines",
+"No recent S-1/S-3/424B dilution filings",
+"Truist keeps a Buy rating with an $18 target"
+],
+"signaux_negatifs": [
+"Buyer looks like a director-linked fund averaging down repeatedly",
+"Small increase relative to the existing holding (1.8%)",
+"All 6 past insider buys underperformed IWM by ~32% on average; this insider's prior buy lagged by -48%",
+"Stock already up 31% over 20 days, so much of the insider-buying bounce may be priced in",
+"Very high leverage (D/E ~43), current ratio 0.52, revenue down 7% and net margin -32%",
+"Weak attendance and repeated analyst price target cuts"
+],
+"catalyseur": "none known (next earnings 2027-02-17, outside the 21-day horizon)",
+"model": "claude-opus-5-5",
+"prompt_version": "v1.3.1-2026-12-02",
+"tokens": {
+"in": 4601,
+"out": 849
+},
+"readings": [
+48
+],
+"score_raw": 48,
+"gate": [
+"10% holder or fund"
+]
+},
+"scored_at": "2026-12-06T00:20:07+00:00",
+"outcome": {}
+},
+{
+"accession": "8245c49d54b43a99",
+"ticker": "XRN",
+"issuer": "Chiron Real Estate Inc. Common Stock",
+"filing_date": "2026-12-04",
+"owners": [
+{
+"name": "Decker Mark Okey Jr",
+"title": ""
+}
+],
+"trade_first": "2026-12-02",
+"trade_last": "2026-12-02",
+"n_tx": 1,
+"shares": 3000,
+"value": 96551.4,
+"avg_price": 32.1838,
+"owned_after": 78199,
+"pct_own_increase": 3.99,
+"plan_10b5_1": null,
+"market_cap": 443101546,
+"sector": "Real Estate Investment Trusts",
+"sector_broad": "Real Estate",
+"url": "https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=XRN&type=4&dateb=&owner=include&count=40",
+"collected_at": "2026-12-06T00:16:13+00:00",
+"in_universe": true,
+"n_insiders_30d": 3,
+"insiders_30d": [
+"Decker Mark Okey Jr",
+"Fitzgerald Charles",
+"Whitlock Matthew Fitzsimmons"
+],
+"value_30d_all_insiders": 1434522,
+"ctx": {
+"price": {
+"last_date": "2026-12-04",
+"last_close": 32.41,
+"ret_5d": 0.1833,
+"ret_20d": 0.0977,
+"ret_60d": -0.1006,
+"ret_250d": 0.077,
+"vol_60d_ann": 0.466,
+"pct_from_52w_high": -0.1281,
+"avg_dollar_volume_20d": 7092557
+},
+"filings": {
+"eightk_120d": [
+"2026-12-01",
+"2026-11-05",
+"2026-11-04",
+"2026-10-05",
+"2026-08-17"
+],
+"dilution_365d": [
+{
+"date": "2026-06-16",
+"form": "S-3"
+},
+{
+"date": "2026-03-12",
+"form": "424B5"
+},
+{
+"date": "2026-03-12",
+"form": "424B5"
+}
+],
+"periodic": [
+{
+"date": "2026-11-06",
+"form": "10-Q"
+},
+{
+"date": "2026-08-10",
+"form": "10-Q"
+}
+],
+"form144_90d": 0
+},
+"news": [
+{
+"date": "2026-12-02",
+"source": "Benzinga",
+"headline": "Baird Maintains Neutral on Chiron Real Estate, Lowers Price Target to $40",
+"summary": "Baird  analyst Wesley Golladay   maintains Chiron Real Estate (NYSE:XRN) with a Neutral and lowers the price target from $41 to $40."
+},
+{
+"date": "2026-12-02",
+"source": "Fintel",
+"headline": "Global Medical REIT Inc. Enters Into Agreement to Acquire the Harmony Portfolio for $365 Million",
+"summary": ""
+},
+{
+"date": "2026-12-01",
+"source": "SeekingAlpha",
+"headline": "Property Type Round-Up From REITWorld 2026",
+"summary": "The bull case for REITs: falling supply and high construction costs support 2027 rent growth, with healthcare, shopping centers and data centers favored."
+},
+{
+"date": "2026-11-30",
+"source": "Yahoo",
+"headline": "Chiron To Sell $1.2B Medical Office Portfolio As Part Of Rebrand",
+"summary": "The company, formerly known as Global Medical REIT, is using the sale to fund senior housing growth and expand its essential healthcare strategy."
+},
+{
+"date": "2026-11-30",
+"source": "Yahoo",
+"headline": "Chiron Real Estate Inc. Provides Update on Outpatient Medical Portfolio and Senior Housing Investment Activity",
+"summary": "BETHESDA, Md., November 30, 2026--Chiron Real Estate Inc. (NYSE: XRN) (the \"Company\" or \"Chiron\") today provided an update regarding the Company’s outpatient medical disposition process and senior housing investment activity."
+},
+{
+"date": "2026-11-30",
+"source": "Benzinga",
+"headline": "Lindblad, Summit Therapeutics, Western Digital And Other Big Stocks Moving Higher On Monday",
+"summary": "U.S. stocks rose as Lindblad surged on a $3.2B acquisition deal, while Summit Therapeutics jumped 66% on positive trial results."
+},
+{
+"date": "2026-11-30",
+"source": "Benzinga",
+"headline": "Chiron Real Estate Currently Party To Non-Binding LOI For Sale Of Its Outpatient Medical Business; Deal Values Assets To Be Contributed To New Company At ~$1.2B With Retained Minority Stake In NewCo O",
+"summary": "Outpatient Medical Disposition UpdateThe Company is currently party to a non-binding letter of intent with a third party with respect to a sale of its outpatient medical business. The contemplated transaction would"
+},
+{
+"date": "2026-11-26",
+"source": "Fintel",
+"headline": "Global Medical REIT Inc. Appoints Philip Hawkins to Board of Directors",
+"summary": ""
+},
+{
+"date": "2026-11-24",
+"source": "Yahoo",
+"headline": "Chiron Real Estate Appoints Philip L. Hawkins to Board of Directors",
+"summary": "BETHESDA, Md., November 24, 2026--Chiron Real Estate Inc. (NYSE: XRN) (the \"Company\" or \"Chiron\") announced today the appointment of Philip L. Hawkins to its Board of Directors (the \"Board\"), effective immediately. Mr. Hawkins will serve as a member of the Board’s Audit and Compensation Committees."
+},
+{
+"date": "2026-11-24",
+"source": "Yahoo",
+"headline": "Chiron Real Estate (XRN) Stock Is Up 4.6% Today Without Company News",
+"summary": "Chiron Real Estate shares rose 4.6% on Tuesday, Nov. 24, without company-specific news, as healthcare REITs gained and the S&P 500 fell."
+},
+{
+"date": "2026-11-11",
+"source": "SeekingAlpha",
+"headline": "Winners Of REIT Earnings Season",
+"summary": "REITs deliver one of their strongest earnings seasons on record: 78 (80%) raise FFO guidance while outperforming the S&P 500 for five straight weeks."
+},
+{
+"date": "2026-11-11",
+"source": "Benzinga",
+"headline": "Citizens Maintains Market Outperform on Chiron Real Estate, Lowers Price Target to $35",
+"summary": "Citizens  analyst Aaron Hecht   maintains Chiron Real Estate (NYSE:XRN) with a Market Outperform and lowers the price target from $42 to $35."
+},
+{
+"date": "2026-11-10",
+"source": "Yahoo",
+"headline": "Chiron Real Estate: 3 Key Takeaways for Long-Term Investors",
+"summary": "Chiron's plan may hinge on selling its outpatient medical buildings first, so the sale timeline matters as much as the senior housing bets."
+},
+{
+"date": "2026-11-08",
+"source": "Yahoo",
+"headline": "What Global Medical REIT (XRN) Said on Its Q3 Earnings Call",
+"summary": "Chiron Real Estate said it is advancing the potential sale of its legacy outpatient medical portfolio as it shifts toward seniors housing, though executives cautioned that higher Treasury yields have weakened pricing and declined to provide a timetable for a deal. On the company’s third-quarter ear"
+},
+{
+"date": "2026-11-08",
+"source": "SeekingAlpha",
+"headline": "Blue Wave Fuels REIT Rally",
+"summary": ""
+}
+],
+"metrics": {
+"marketCapitalization": 409.7548,
+"52WeekHigh": 38.65,
+"52WeekLow": 25.13,
+"beta": 1.0944619,
+"currentRatioQuarterly": 0.5365,
+"totalDebt/totalEquityQuarterly": 1.0139,
+"netProfitMarginTTM": 36.8,
+"revenueGrowthTTMYoy": 7.98,
+"netIncomeEmployeeTTM": 1.9203,
+"cashPerSharePerShareQuarterly": 1.0154,
+"bookValuePerShareQuarterly": 49.2669,
+"pbQuarterly": 0.7051,
+"psTTM": 2.6176,
+"peTTM": 7.1127,
+"epsTTM": 4.3572
+},
+"insider_history": {
+"company_past_buys": 7,
+"company": {
+"n": 15,
+"n_measured": 15,
+"avg_excess_63d": -0.0762,
+"share_beating_iwm": 0.47,
+"last": "2026-08-17"
+},
+"this_insider": {
+"n": 3,
+"n_measured": 3,
+"avg_excess_63d": -0.1288,
+"share_beating_iwm": 0.33,
+"last": "2026-08-13"
+}
+},
+"earnings": {
+"next_report": "2027-02-23",
+"days_to_next_report": 81
+},
+"market": {
+"iwm_ret_20d": 0.0178,
+"iwm_ret_60d": -0.0389
+},
+"buyback": {
+"found": false,
+"searched_days": 365
+}
+},
+"baseline": 44.4,
+"ai": {
+"score": 54,
+"type_achat": "opportuniste",
+"risque_dilution": "moyen",
+"these": "Mark Decker, likely the CEO of the former Global Medical REIT, added about $97k, a 4% increase in his stake. Two other insiders bought in the same 30 days, about $1.43M in total. The buy came right after an 18% five-day jump on the outpatient medical sale update, so much of the good news looks priced in. The value case is real (P/B ~0.7, low P/FFO-style multiples), but this insider's past buys lagged IWM, and the asset sale rests only on a non-binding LOI.",
+"signaux_positifs": [
+"Cluster of 3 insiders buying within 30 days, ~$1.43M total",
+"Buyer likely the CEO, using personal funds",
+"Trades at ~0.7x book with low earnings multiple",
+"Strategic catalyst: ~$1.2B outpatient medical disposition under LOI",
+"No Form 144 selling"
+],
+"signaux_negatifs": [
+"Bought after an 18% 5-day spike, not into weakness",
+"Small purchase relative to holding (4%)",
+"Insider history weak: this insider avg -12.9% vs IWM, company buys avg -7.6%",
+"Sale is only a non-binding LOI; management flagged weaker pricing from higher yields",
+"Active S-3 shelf and a 424B5 offering earlier in 2026",
+"Analysts cutting price targets (Baird, Citizens)",
+"Low current ratio, debt/equity ~1"
+],
+"catalyseur": "Possible definitive agreement on the outpatient medical portfolio sale (non-binding LOI as of Nov 30); next earnings 2027-02-23, outside the horizon",
+"model": "claude-opus-5-5",
+"prompt_version": "v1.3.1-2026-12-02",
+"tokens": {
+"in": 4652,
+"out": 825
+},
+"readings": [
+54
+],
+"score_raw": 54
+},
+"scored_at": "2026-12-06T00:21:36+00:00",
+"outcome": {}
+},
+{
+"accession": "90e8a30ed8fedb6a",
+"ticker": "PFIS",
+"issuer": "Peoples Financial Services Corp. Common Stock",
+"filing_date": "2026-12-04",
+"owners": [
+{
+"name": "LOCHEN RICHARD S JR",
+"title": ""
+}
+],
+"trade_first": "2026-12-02",
+"trade_last": "2026-12-02",
+"n_tx": 1,
+"shares": 109,
+"value": 7465.1,
+"avg_price": 68.4872,
+"owned_after": 19132,
+"pct_own_increase": 0.57,
+"plan_10b5_1": null,
+"market_cap": 665011387,
+"sector": "Major Banks",
+"sector_broad": "Finance",
+"url": "https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=PFIS&type=4&dateb=&owner=include&count=40",
+"collected_at": "2026-12-06T00:16:13+00:00",
+"in_universe": true,
+"n_insiders_30d": 1,
+"insiders_30d": [
+"LOCHEN RICHARD S JR"
+],
+"value_30d_all_insiders": 7465,
+"ctx": {
+"price": {
+"last_date": "2026-12-04",
+"last_close": 66.59,
+"ret_5d": -0.0458,
+"ret_20d": -0.0789,
+"ret_60d": -0.063,
+"ret_250d": 0.3931,
+"vol_60d_ann": 0.235,
+"pct_from_52w_high": -0.1032,
+"avg_dollar_volume_20d": 3208146
+},
+"filings": {
+"eightk_120d": [
+"2026-11-16",
+"2026-10-30",
+"2026-09-01",
+"2026-08-28",
+"2026-08-19"
+],
+"dilution_365d": [
+{
+"date": "2026-06-11",
+"form": "S-8"
+}
+],
+"periodic": [
+{
+"date": "2026-11-06",
+"form": "10-Q"
+},
+{
+"date": "2026-08-07",
+"form": "10-Q"
+}
+],
+"form144_90d": 4
+},
+"news": [
+{
+"date": "2026-11-20",
+"source": "SeekingAlpha",
+"headline": "Dividend Champion, Contender, And Challenger Highlights: Week Of November 22",
+"summary": "A weekly summary of dividend activity for Dividend Champions, Contenders, and Challengers."
+},
+{
+"date": "2026-11-06",
+"source": "Yahoo",
+"headline": "These 4 Overlooked Dividend Stocks Yield Up to 14%. Are They Worth Buying?",
+"summary": "A lender, a mortgage insurer, a Pennsylvania bank, and a Montana utility all pay dividends that earnings cover. But one of them just cut its payout, and its price tag tells you how nervous investors have become."
+}
+],
+"metrics": {
+"marketCapitalization": 666.5904,
+"52WeekHigh": 76.49,
+"52WeekLow": 47.39,
+"beta": 0.73785275,
+"totalDebt/totalEquityQuarterly": 0.1733,
+"netProfitMarginTTM": 31.93913,
+"revenueGrowthTTMYoy": 36.84526,
+"netIncomeEmployeeTTM": 0.1109,
+"cashPerSharePerShareQuarterly": 5.57958,
+"bookValuePerShareQuarterly": 52.8654,
+"pbQuarterly": 1.2739,
+"psTTM": 2.93876,
+"peTTM": 10.9891,
+"epsTTM": 6.0367999999999995
+},
+"insider_history": {
+"company_past_buys": 14,
+"company": {
+"n": 17,
+"n_measured": 17,
+"avg_excess_63d": -0.0204,
+"share_beating_iwm": 0.53,
+"last": "2025-08-19"
+},
+"this_insider": {
+"n": 7,
+"n_measured": 7,
+"avg_excess_63d": -0.0334,
+"share_beating_iwm": 0.57,
+"last": "2025-08-19"
+}
+},
+"earnings": {
+"next_report": "2027-01-28",
+"days_to_next_report": 55
+},
+"market": {
+"iwm_ret_20d": 0.0178,
+"iwm_ret_60d": -0.0389
+},
+"buyback": {
+"found": false,
+"searched_days": 365
+}
+},
+"baseline": 0.0,
+"ai": {
+"score": 44,
+"type_achat": "symbolique",
+"risque_dilution": "faible",
+"these": "A director-type insider bought $7.5k, which adds 0.57% to his holding. This is a token purchase from someone who buys routinely, and his past buys averaged -3.3% vs IWM. The stock has fallen about 8% over 20 days while IWM rose, so the drop is stock-specific, but the purchase is too small to read as conviction. Valuation is modest (P/E 11, P/B 1.27), yet nothing points to clear outperformance within 21 days.",
+"signaux_positifs": [
+"Stock-specific pullback: -7.9% over 20 days vs IWM +1.8%",
+"Cheap valuation: P/E ~11, P/B ~1.27",
+"Strong TTM revenue growth and margins",
+"No dilutive registration apart from an S-8"
+],
+"signaux_negatifs": [
+"Tiny purchase: $7.5k, +0.57% of holding",
+"Repeat buyer whose past buys averaged negative excess return",
+"Only one insider, no cluster",
+"Four Form 144 filings in 90 days suggest insider selling",
+"No buyback found"
+],
+"catalyseur": "none known (next earnings 2027-01-28, outside the 21-day horizon)",
+"model": "claude-opus-5-5",
+"prompt_version": "v1.3.1-2026-12-02",
+"tokens": {
+"in": 2937,
+"out": 414
+},
+"readings": [
+44
+],
+"score_raw": 44,
+"gate": [
+"under $50k bought in 30 days",
+"token buy"
+]
+},
+"scored_at": "2026-12-06T00:20:24+00:00",
+"outcome": {}
+},
+{
+"accession": "bb9bede8cf276552",
+"ticker": "FISI",
+"issuer": "Financial Institutions Inc. Common Stock",
+"filing_date": "2026-12-04",
+"owners": [
+{
+"name": "HOLLIDAY SUSAN R",
+"title": ""
+}
+],
+"trade_first": "2026-12-03",
+"trade_last": "2026-12-03",
+"n_tx": 3,
+"shares": 1000,
+"value": 37921.4,
+"avg_price": 37.9214,
+"owned_after": 43678,
+"pct_own_increase": 2.34,
+"plan_10b5_1": null,
+"market_cap": 746599614,
+"sector": "Major Banks",
+"sector_broad": "Finance",
+"url": "https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=FISI&type=4&dateb=&owner=include&count=40",
+"collected_at": "2026-12-06T00:16:13+00:00",
+"in_universe": true,
+"n_insiders_30d": 1,
+"insiders_30d": [
+"HOLLIDAY SUSAN R"
+],
+"value_30d_all_insiders": 76696,
+"ctx": {
+"price": {
+"last_date": "2026-12-04",
+"last_close": 38.03,
+"ret_5d": -0.0323,
+"ret_20d": -0.0375,
+"ret_60d": -0.0672,
+"ret_250d": 0.278,
+"vol_60d_ann": 0.188,
+"pct_from_52w_high": -0.1024,
+"avg_dollar_volume_20d": 5230913
+},
+"filings": {
+"eightk_120d": [
+"2026-11-19",
+"2026-10-29",
+"2026-09-08",
+"2026-08-26"
+],
+"dilution_365d": [
+{
+"date": "2026-02-17",
+"form": "424B3"
+}
+],
+"periodic": [
+{
+"date": "2026-11-09",
+"form": "10-Q"
+},
+{
+"date": "2026-08-03",
+"form": "10-Q"
+}
+],
+"form144_90d": 0
+},
+"news": [
+{
+"date": "2026-11-19",
+"source": "Yahoo",
+"headline": "Financial Institutions, Inc. Announces Quarterly Cash Dividend",
+"summary": "WARSAW, N.Y., Nov. 19, 2026 (GLOBE NEWSWIRE) -- Financial Institutions, Inc. (NASDAQ: FISI) (the “Company”), parent company of Five Star Bank and Courier Capital, LLC, announced that on November 18, 2026, its Board of Directors approved a quarterly cash dividend of $0.32 per outstanding common share"
+},
+{
+"date": "2026-11-06",
+"source": "Yahoo",
+"headline": "Financial Institutions: 3 Key Takeaways for Long-Term Investors",
+"summary": "Fee income diversification and disciplined capital allocation are positioning the bank for steady margin expansion."
+}
+],
+"metrics": {
+"marketCapitalization": 745.4236,
+"52WeekHigh": 42.97,
+"52WeekLow": 29.46,
+"beta": 0.66974854,
+"totalDebt/totalEquityQuarterly": 0.1273,
+"netProfitMarginTTM": 24.70593,
+"revenueGrowthTTMYoy": 46.87375,
+"netIncomeEmployeeTTM": 0.1302,
+"cashPerSharePerShareQuarterly": 12.47328,
+"bookValuePerShareQuarterly": 31.7091,
+"pbQuarterly": 1.241,
+"psTTM": 1.29279,
+"peTTM": 9.075,
+"epsTTM": 4.1018
+},
+"insider_history": {
+"company_past_buys": 11,
+"company": {
+"n": 29,
+"n_measured": 28,
+"avg_excess_63d": 0.037,
+"share_beating_iwm": 0.89,
+"last": "2026-11-03"
+},
+"this_insider": {
+"n": 2,
+"n_measured": 2,
+"avg_excess_63d": 0.0383,
+"share_beating_iwm": 1.0,
+"last": "2024-12-16"
+}
+},
+"earnings": {
+"next_report": "2027-01-27",
+"days_to_next_report": 54
+},
+"market": {
+"iwm_ret_20d": 0.0178,
+"iwm_ret_60d": -0.0389
+},
+"buyback": {
+"found": false,
+"searched_days": 365
+}
+},
+"baseline": 0.0,
+"ai": {
+"score": 55,
+"type_achat": "routine",
+"risque_dilution": "faible",
+"these": "A modest purchase of about $38k (2.3% added to her holding) by a likely director, about $77k over 30 days. It follows a mild stock-specific dip of -3.75% over 20 days while IWM rose 1.8%. The valuation is undemanding (P/E ~9, P/B 1.24), and company insider buys have a strong record (89% beat IWM over 63 days). The size is small and the timing matches her prior December buy, which suggests routine accumulation rather than a strong informational signal.",
+"signaux_positifs": [
+"Company insider buys historically beat IWM 89% of the time (avg +3.7% over 63 days)",
+"This insider's 2 prior buys both beat IWM",
+"Stock-specific weakness: -3.75% over 20 days vs IWM +1.8%, 10% below 52-week high",
+"Cheap valuation: P/E ~9, P/B 1.24, strong TTM growth",
+"Second buy within 30 days by the same insider"
+],
+"signaux_negatifs": [
+"Small dollar amount relative to holding (+2.3%)",
+"Single insider, no cluster",
+"Possibly routine year-end buying pattern (prior buy Dec 2024)",
+"Low-beta bank; limited upside dispersion vs IWM over 21 days",
+"424B3 filed Feb 2026, though likely old/benign"
+],
+"catalyseur": "none known (next earnings 2027-01-27, outside the 21-day window)",
+"model": "claude-opus-5-5",
+"prompt_version": "v1.3.1-2026-12-02",
+"tokens": {
+"in": 8916,
+"out": 1996
+},
+"readings": [
+55,
+55,
+56
+],
+"score_raw": 55,
+"gate": [
+"routine buy"
+]
+},
+"scored_at": "2026-12-06T00:19:51+00:00",
+"outcome": {}
+},
+{
+"accession": "c6946df186a63c0c",
+"ticker": "ECVT",
+"issuer": "Ecovyst Inc. Common Stock",
+"filing_date": "2026-12-04",
+"owners": [
+{
+"name": "Althoff Donald L.",
+"title": ""
+}
+],
+"trade_first": "2026-12-02",
+"trade_last": "2026-12-02",
+"n_tx": 1,
+"shares": 10080,
+"value": 100164.96,
+"avg_price": 9.937,
+"owned_after": 68456,
+"pct_own_increase": 17.27,
+"plan_10b5_1": null,
+"market_cap": 1097015338,
+"sector": "Major Chemicals",
+"sector_broad": "Industrials",
+"url": "https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=ECVT&type=4&dateb=&owner=include&count=40",
+"collected_at": "2026-12-06T00:16:13+00:00",
+"in_universe": true,
+"n_insiders_30d": 4,
+"insiders_30d": [
+"Althoff Donald L.",
+"Brown Bryan K.",
+"Catalano Anna C",
+"Fogarty Kevin Michael"
+],
+"value_30d_all_insiders": 410894,
+"ctx": {
+"price": {
+"last_date": "2026-12-04",
+"last_close": 9.91,
+"ret_5d": -0.0149,
+"ret_20d": -0.0265,
+"ret_60d": -0.0159,
+"ret_250d": 0.1339,
+"vol_60d_ann": 0.35,
+"pct_from_52w_high": -0.338,
+"avg_dollar_volume_20d": 14969026
+},
+"filings": {
+"eightk_120d": [
+"2026-11-18",
+"2026-11-05",
+"2026-10-28",
+"2026-08-24"
+],
+"dilution_365d": [],
+"periodic": [
+{
+"date": "2026-11-05",
+"form": "10-Q"
+},
+{
+"date": "2026-08-06",
+"form": "10-Q"
+}
+],
+"form144_90d": 0
+},
+"news": [
+{
+"date": "2026-12-03",
+"source": "Yahoo",
+"headline": "Ecovyst (ECVT) Stock Looks About Right Given Its Current Earnings",
+"summary": "Ecovyst shares have delivered a 9.3% gain over the past year, which naturally raises the question of whether that move is supported by the company’s earnings power. With the stock last closing at US$9.90, the key issue for you is whether the current price is in line with what its profit profile can "
+},
+{
+"date": "2026-11-25",
+"source": "Yahoo",
+"headline": "Ecovyst (ECVT) Names An Interim CEO, Is The Stock Still Cheap?",
+"summary": "Ecovyst (ECVT) drew fresh attention after appointing director David A. Bradley as Interim CEO on 17 November 2026, alongside a reshuffle of key board committees that could influence governance priorities. Against this leadership shake-up, Ecovyst’s share price has moved to US$9.72, with a 1-day shar"
+},
+{
+"date": "2026-11-24",
+"source": "Yahoo",
+"headline": "Ecovyst (ECVT) Stock Is Up 6.1% Today Without Company News",
+"summary": "On Tuesday, Nov. 24, the stock rose 6.1% without company-specific news"
+},
+{
+"date": "2026-11-24",
+"source": "Yahoo",
+"headline": "How Investors Are Reacting To Ecovyst Stock Interim CEO Appointment",
+"summary": "Ecovyst appointed director David A. Bradley as Interim CEO in November 2026 and reconfigured several board committees, including Compensation, Nominating and Corporate Governance, and Health, Safety, Environment & Security, to support the leadership transition following Kurt J. Bitting’s departure. "
+},
+{
+"date": "2026-11-23",
+"source": "Benzinga",
+"headline": "BMO Capital Maintains Outperform on Ecovyst, Lowers Price Target to $14",
+"summary": "BMO Capital  analyst John McNulty   maintains Ecovyst (NYSE:ECVT) with a Outperform and lowers the price target from $16 to $14."
+},
+{
+"date": "2026-11-18",
+"source": "Yahoo",
+"headline": "Ecovyst stock falls as CEO Kurt Bitting steps down",
+"summary": "Investing.com -- Ecovyst Inc (NYSE:ECVT) shares dropped 7.3% in Wednesday trading following the announcement that CEO Kurt Bitting is stepping down from his position."
+},
+{
+"date": "2026-11-18",
+"source": "Fintel",
+"headline": "Ecovyst Inc. Appoints David A. Bradley as Interim Chief Executive Officer and Reaffirms Full-Year 2026 Guidance",
+"summary": ""
+},
+{
+"date": "2026-11-18",
+"source": "Yahoo",
+"headline": "Ecovyst Announces Chief Executive Officer Transition and Reaffirms Full-Year 2026 Guidance",
+"summary": "Ecovyst Inc. (NYSE: ECVT) (\"Ecovyst\" or the \"Company\"), a leading provider of regenerated sulfuric acid, virgin sulfuric acid, and sulfur dioxide and related derivatives, today announced that the Board of Directors of the Company has appointed current director David A. Bradley as Interim Chief Execu"
+},
+{
+"date": "2026-11-18",
+"source": "Benzinga",
+"headline": "Ecovyst Affirms FY2026 Adj EPS Guidance of $0.63-$0.77 vs $0.69 Est; Affirms FY2026 Sales Guidance of $1.050B-$1.070B vs $1.035B Est",
+"summary": "Ecovyst (NYSE:ECVT) affirms FY2026 Adj EPS guidance from $0.63-$0.77 to $0.63-$0.77 vs $0.69 analyst estimate. Affirms FY2026 sales outlook from $1.050 billion-$1.070 billion to $1.050 billion-$1.070 billion vs $1.035"
+},
+{
+"date": "2026-11-13",
+"source": "Yahoo",
+"headline": "Is Ecovyst (ECVT) Overvalued Even After Stronger Earnings?",
+"summary": "Ecovyst has delivered a 25.1% share price gain over the past year, which puts fresh attention on a simple question for investors. Has the move in the stock outpaced what its earnings currently support? The 25.1% return over the last 12 months raises the issue of whether that change in market value s"
+},
+{
+"date": "2026-11-11",
+"source": "Benzinga",
+"headline": "Citigroup Maintains Neutral on Ecovyst, Lowers Price Target to $12",
+"summary": "Citigroup  analyst Patrick Cunningham   maintains Ecovyst (NYSE:ECVT) with a Neutral and lowers the price target from $13 to $12."
+},
+{
+"date": "2026-11-07",
+"source": "Yahoo",
+"headline": "Ecovyst (ECVT) Could Be 31% Undervalued On Raised 2026 Guidance",
+"summary": "Why Ecovyst Stock Is Back on Investors’ Radar Ecovyst (ECVT) just combined strong third quarter 2026 earnings with a higher full year sales outlook, updating guidance to US$1,050 million to US$1,070 million and flagging firmer adjusted EBITDA expectations. The guidance hike and earnings beat have ar"
+},
+{
+"date": "2026-11-07",
+"source": "Yahoo",
+"headline": "What Ecovyst (ECVT) Said on Its Q3 Earnings Call",
+"summary": "Ecovyst (NYSE:ECVT) raised its full-year earnings and cash flow forecasts after third-quarter sales and adjusted earnings increased on higher sulfuric acid volumes, favorable pricing and a contribution from its recently acquired Calabrian business. The company reported third-quarter sales of $309 m"
+},
+{
+"date": "2026-11-06",
+"source": "Yahoo",
+"headline": "Ecovyst Inc. Q3 2026 Earnings Call Summary",
+"summary": "Moby summary of Ecovyst Inc.'s Q3 2026 earnings call"
+},
+{
+"date": "2026-11-06",
+"source": "Yahoo",
+"headline": "Earnings Beat Might Change The Case For Investing In Ecovyst Stock (ECVT)",
+"summary": "Ecovyst reported third quarter 2026 sales of US$308.6 million and net income of US$18.2 million, along with higher earnings guidance and updated adjusted EBITDA expectations for the full year. The swing from prior year losses to positive earnings, combined with plans to accelerate share repurchases,"
+}
+],
+"metrics": {
+"marketCapitalization": 1076.3784,
+"52WeekHigh": 15.085,
+"52WeekLow": 8.35,
+"beta": 1.0715045,
+"currentRatioQuarterly": 1.8242,
+"totalDebt/totalEquityQuarterly": 0.8134,
+"netProfitMarginTTM": 3.71,
+"revenueGrowthTTMYoy": 29.86,
+"netIncomeEmployeeTTM": 0.0585,
+"cashPerSharePerShareQuarterly": 0.6521,
+"bookValuePerShareQuarterly": 5.5515,
+"pbQuarterly": 1.775,
+"psTTM": 1.1063,
+"peTTM": 29.8356,
+"epsTTM": 0.3243
+},
+"insider_history": {
+"company_past_buys": 6,
+"company": {
+"n": 9,
+"n_measured": 8,
+"avg_excess_63d": 0.072,
+"share_beating_iwm": 1.0,
+"last": "2026-09-14"
+},
+"this_insider": {
+"n": 0
+}
+},
+"earnings": {
+"next_report": "2027-02-24",
+"days_to_next_report": 82
+},
+"market": {
+"iwm_ret_20d": 0.0178,
+"iwm_ret_60d": -0.0389
+},
+"buyback": {
+"found": true,
+"announced": "2026-05-11",
+"headline": "How Ecovyst’s (ECVT) Return to Profitability and Completed Buyback Program Could Reframe Earnings Power",
+"amount": 303470000.0,
+"pct_mcap": 0.2766,
+"mentions": 2
+}
+},
+"baseline": 88.9,
+"ai": {
+"score": 64,
+"type_achat": "opportuniste",
+"risque_dilution": "faible",
+"these": "Four insiders bought within 30 days (about $411k combined) after the stock fell on the abrupt CEO departure, while the company reaffirmed FY2026 guidance and is speeding up repurchases. Company insider buys have a perfect record, beating IWM in 8 of 8 measured cases (avg +7.2% over 63 days). The stock sits 34% below its 52-week high despite raised guidance, and there are no dilution filings. Dollar amounts are modest, the buyers look like directors rather than an executive, and the leadership vacuum caps conviction.",
+"signaux_positifs": [
+"Cluster of 4 distinct insiders buying within 30 days",
+"Purchase lifts Althoff's holding by 17%",
+"Past company insider buys all beat IWM (avg +7.2% excess over 63 days)",
+"Bought after a 7% drop on CEO exit while FY2026 guidance was reaffirmed",
+"Large buyback programme (~28% of market cap stated) with plans to accelerate repurchases",
+"No S-1/S-3/424B dilution filings; no Form 144s",
+"Stock 34% below 52-week high after a Q3 beat and raised guidance"
+],
+"signaux_negatifs": [
+"Small dollar amounts (~$100k per insider), likely directors rather than the CEO or CFO",
+"Interim CEO and an unresolved leadership transition add uncertainty",
+"Analysts cutting price targets (Citi to $12, BMO to $14)",
+"TTM P/E near 30 and debt/equity ~0.8",
+"No earnings catalyst within the 21-day window"
+],
+"catalyseur": "none known within 21 days; next earnings 2027-02-24, possible permanent CEO announcement",
+"model": "claude-opus-5-5",
+"prompt_version": "v1.3.1-2026-12-02",
+"tokens": {
+"in": 15090,
+"out": 2494
+},
+"readings": [
+63,
+64,
+64
+],
+"score_raw": 64
+},
+"scored_at": "2026-12-06T00:19:06+00:00",
+"outcome": {}
+},
+{
+"accession": "cac478379b125e0d",
+"ticker": "XRN",
+"issuer": "Chiron Real Estate Inc. Common Stock",
+"filing_date": "2026-12-04",
+"owners": [
+{
+"name": "Fitzgerald Charles",
+"title": ""
+}
+],
+"trade_first": "2026-12-02",
+"trade_last": "2026-12-03",
+"n_tx": 3,
+"shares": 40125,
+"value": 1304440.15,
+"avg_price": 32.5094,
+"owned_after": 148018,
+"pct_own_increase": 37.19,
+"plan_10b5_1": null,
+"market_cap": 443101546,
+"sector": "Real Estate Investment Trusts",
+"sector_broad": "Real Estate",
+"url": "https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=XRN&type=4&dateb=&owner=include&count=40",
+"collected_at": "2026-12-06T00:16:13+00:00",
+"in_universe": true,
+"n_insiders_30d": 3,
+"insiders_30d": [
+"Decker Mark Okey Jr",
+"Fitzgerald Charles",
+"Whitlock Matthew Fitzsimmons"
+],
+"value_30d_all_insiders": 1434522,
+"ctx": {
+"price": {
+"last_date": "2026-12-04",
+"last_close": 32.41,
+"ret_5d": 0.1833,
+"ret_20d": 0.0977,
+"ret_60d": -0.1006,
+"ret_250d": 0.077,
+"vol_60d_ann": 0.466,
+"pct_from_52w_high": -0.1281,
+"avg_dollar_volume_20d": 7092557
+},
+"filings": {
+"eightk_120d": [
+"2026-12-01",
+"2026-11-05",
+"2026-11-04",
+"2026-10-05",
+"2026-08-17"
+],
+"dilution_365d": [
+{
+"date": "2026-06-16",
+"form": "S-3"
+},
+{
+"date": "2026-03-12",
+"form": "424B5"
+},
+{
+"date": "2026-03-12",
+"form": "424B5"
+}
+],
+"periodic": [
+{
+"date": "2026-11-06",
+"form": "10-Q"
+},
+{
+"date": "2026-08-10",
+"form": "10-Q"
+}
+],
+"form144_90d": 0
+},
+"news": [
+{
+"date": "2026-12-02",
+"source": "Benzinga",
+"headline": "Baird Maintains Neutral on Chiron Real Estate, Lowers Price Target to $40",
+"summary": "Baird  analyst Wesley Golladay   maintains Chiron Real Estate (NYSE:XRN) with a Neutral and lowers the price target from $41 to $40."
+},
+{
+"date": "2026-12-02",
+"source": "Fintel",
+"headline": "Global Medical REIT Inc. Enters Into Agreement to Acquire the Harmony Portfolio for $365 Million",
+"summary": ""
+},
+{
+"date": "2026-12-01",
+"source": "SeekingAlpha",
+"headline": "Property Type Round-Up From REITWorld 2026",
+"summary": "The bull case for REITs: falling supply and high construction costs support 2027 rent growth, with healthcare, shopping centers and data centers favored."
+},
+{
+"date": "2026-11-30",
+"source": "Yahoo",
+"headline": "Chiron To Sell $1.2B Medical Office Portfolio As Part Of Rebrand",
+"summary": "The company, formerly known as Global Medical REIT, is using the sale to fund senior housing growth and expand its essential healthcare strategy."
+},
+{
+"date": "2026-11-30",
+"source": "Yahoo",
+"headline": "Chiron Real Estate Inc. Provides Update on Outpatient Medical Portfolio and Senior Housing Investment Activity",
+"summary": "BETHESDA, Md., November 30, 2026--Chiron Real Estate Inc. (NYSE: XRN) (the \"Company\" or \"Chiron\") today provided an update regarding the Company’s outpatient medical disposition process and senior housing investment activity."
+},
+{
+"date": "2026-11-30",
+"source": "Benzinga",
+"headline": "Lindblad, Summit Therapeutics, Western Digital And Other Big Stocks Moving Higher On Monday",
+"summary": "U.S. stocks rose as Lindblad surged on a $3.2B acquisition deal, while Summit Therapeutics jumped 66% on positive trial results."
+},
+{
+"date": "2026-11-30",
+"source": "Benzinga",
+"headline": "Chiron Real Estate Currently Party To Non-Binding LOI For Sale Of Its Outpatient Medical Business; Deal Values Assets To Be Contributed To New Company At ~$1.2B With Retained Minority Stake In NewCo O",
+"summary": "Outpatient Medical Disposition UpdateThe Company is currently party to a non-binding letter of intent with a third party with respect to a sale of its outpatient medical business. The contemplated transaction would"
+},
+{
+"date": "2026-11-26",
+"source": "Fintel",
+"headline": "Global Medical REIT Inc. Appoints Philip Hawkins to Board of Directors",
+"summary": ""
+},
+{
+"date": "2026-11-24",
+"source": "Yahoo",
+"headline": "Chiron Real Estate Appoints Philip L. Hawkins to Board of Directors",
+"summary": "BETHESDA, Md., November 24, 2026--Chiron Real Estate Inc. (NYSE: XRN) (the \"Company\" or \"Chiron\") announced today the appointment of Philip L. Hawkins to its Board of Directors (the \"Board\"), effective immediately. Mr. Hawkins will serve as a member of the Board’s Audit and Compensation Committees."
+},
+{
+"date": "2026-11-24",
+"source": "Yahoo",
+"headline": "Chiron Real Estate (XRN) Stock Is Up 4.6% Today Without Company News",
+"summary": "Chiron Real Estate shares rose 4.6% on Tuesday, Nov. 24, without company-specific news, as healthcare REITs gained and the S&P 500 fell."
+},
+{
+"date": "2026-11-11",
+"source": "SeekingAlpha",
+"headline": "Winners Of REIT Earnings Season",
+"summary": "REITs deliver one of their strongest earnings seasons on record: 78 (80%) raise FFO guidance while outperforming the S&P 500 for five straight weeks."
+},
+{
+"date": "2026-11-11",
+"source": "Benzinga",
+"headline": "Citizens Maintains Market Outperform on Chiron Real Estate, Lowers Price Target to $35",
+"summary": "Citizens  analyst Aaron Hecht   maintains Chiron Real Estate (NYSE:XRN) with a Market Outperform and lowers the price target from $42 to $35."
+},
+{
+"date": "2026-11-10",
+"source": "Yahoo",
+"headline": "Chiron Real Estate: 3 Key Takeaways for Long-Term Investors",
+"summary": "Chiron's plan may hinge on selling its outpatient medical buildings first, so the sale timeline matters as much as the senior housing bets."
+},
+{
+"date": "2026-11-08",
+"source": "Yahoo",
+"headline": "What Global Medical REIT (XRN) Said on Its Q3 Earnings Call",
+"summary": "Chiron Real Estate said it is advancing the potential sale of its legacy outpatient medical portfolio as it shifts toward seniors housing, though executives cautioned that higher Treasury yields have weakened pricing and declined to provide a timetable for a deal. On the company’s third-quarter ear"
+},
+{
+"date": "2026-11-08",
+"source": "SeekingAlpha",
+"headline": "Blue Wave Fuels REIT Rally",
+"summary": ""
+}
+],
+"metrics": {
+"marketCapitalization": 409.7548,
+"52WeekHigh": 38.65,
+"52WeekLow": 25.13,
+"beta": 1.0944619,
+"currentRatioQuarterly": 0.5365,
+"totalDebt/totalEquityQuarterly": 1.0139,
+"netProfitMarginTTM": 36.8,
+"revenueGrowthTTMYoy": 7.98,
+"netIncomeEmployeeTTM": 1.9203,
+"cashPerSharePerShareQuarterly": 1.0154,
+"bookValuePerShareQuarterly": 49.2669,
+"pbQuarterly": 0.7051,
+"psTTM": 2.6176,
+"peTTM": 7.1127,
+"epsTTM": 4.3572
+},
+"insider_history": {
+"company_past_buys": 7,
+"company": {
+"n": 15,
+"n_measured": 15,
+"avg_excess_63d": -0.0762,
+"share_beating_iwm": 0.47,
+"last": "2026-08-17"
+},
+"this_insider": {
+"n": 2,
+"n_measured": 2,
+"avg_excess_63d": -0.1975,
+"share_beating_iwm": 0.0,
+"last": "2026-08-13"
+}
+},
+"earnings": {
+"next_report": "2027-02-23",
+"days_to_next_report": 81
+},
+"market": {
+"iwm_ret_20d": 0.0178,
+"iwm_ret_60d": -0.0389
+},
+"buyback": {
+"found": false,
+"searched_days": 365
+}
+},
+"baseline": 88.9,
+"ai": {
+"score": 55,
+"type_achat": "opportuniste",
+"risque_dilution": "moyen",
+"these": "A $1.3M purchase that raises the insider's stake by 37%, within a 3-insider cluster. It came right after Chiron disclosed a non-binding LOI to sell its ~$1.2B outpatient medical portfolio, a key step in its pivot to senior housing. The buy is sizable and conviction-like, and the stock trades near 0.7x book. However, it was made after an 18% 5-day jump rather than into weakness, the LOI is non-binding, and this insider's past buys lost about 20% vs IWM. The net edge is modest.",
+"signaux_positifs": [
+"Large buy: $1.3M, +37% to existing holding",
+"Cluster of 3 insiders within 30 days",
+"Signals confidence in the outpatient medical sale and senior housing pivot",
+"Trades at ~0.7x book value; stock still ~13% below its 52-week high",
+"Insiders are buying with their own money after a strategic update"
+],
+"signaux_negatifs": [
+"Bought after an 18% 5-day rally, not into a stock-specific drop",
+"This insider's 2 prior buys averaged -19.75% vs IWM over 63 days; company buys overall averaged -7.6%",
+"Outpatient sale is only a non-binding LOI; management earlier warned that higher yields weakened pricing",
+"S-3 shelf on file and 424B5 offerings in March 2026; senior housing growth may require equity",
+"Analysts are cutting targets (Baird to $40, Citizens to $35); leverage is high (D/E ~1.0) with a low current ratio",
+"Role of the insider is unknown and no buyback headline was found"
+],
+"catalyseur": "Possible definitive agreement for the ~$1.2B outpatient medical portfolio sale; next earnings 2027-02-23, outside the 21-day horizon",
+"model": "claude-opus-5-5",
+"prompt_version": "v1.3.1-2026-12-02",
+"tokens": {
+"in": 13953,
+"out": 2546
+},
+"readings": [
+53,
+55,
+55
+],
+"score_raw": 55
+},
+"scored_at": "2026-12-06T00:21:26+00:00",
+"outcome": {}
+},
+{
+"accession": "d4c1965d805cb193",
+"ticker": "CTEV",
+"issuer": "Claritev Corporation Class A Common Stock",
+"filing_date": "2026-12-04",
+"owners": [
+{
+"name": "ARES MANAGEMENT LLC",
+"title": ""
+}
+],
+"trade_first": "2026-12-02",
+"trade_last": "2026-12-02",
+"n_tx": 2,
+"shares": 400000,
+"value": 8200000.0,
+"avg_price": 20.5,
+"owned_after": 2263105,
+"pct_own_increase": 21.47,
+"plan_10b5_1": null,
+"market_cap": 398696230,
+"sector": "Business Services",
+"sector_broad": "Consumer Discretionary",
+"url": "https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=CTEV&type=4&dateb=&owner=include&count=40",
+"collected_at": "2026-12-06T00:16:13+00:00",
+"in_universe": true,
+"n_insiders_30d": 2,
+"insiders_30d": [
+"ARES MANAGEMENT LLC",
+"Dalton Travis"
+],
+"value_30d_all_insiders": 15051936,
+"ctx": {
+"price": {
+"last_date": "2026-12-04",
+"last_close": 23.49,
+"ret_5d": 0.0151,
+"ret_20d": 0.1617,
+"ret_60d": -0.3606,
+"ret_250d": -0.3081,
+"vol_60d_ann": 0.963,
+"pct_from_52w_high": -0.4593,
+"avg_dollar_volume_20d": 6569142
+},
+"filings": {
+"eightk_120d": [
+"2026-11-09",
+"2026-10-15",
+"2026-09-15",
+"2026-08-07"
+],
+"dilution_365d": [
+{
+"date": "2026-05-07",
+"form": "S-8"
+}
+],
+"periodic": [
+{
+"date": "2026-11-09",
+"form": "10-Q"
+},
+{
+"date": "2026-08-07",
+"form": "10-Q"
+}
+],
+"form144_90d": 11
+},
+"news": [
+{
+"date": "2026-11-20",
+"source": "Yahoo",
+"headline": "Claritev Corporation Announces Participation in Upcoming Events",
+"summary": "MCLEAN, Va., Nov. 20, 2026 (GLOBE NEWSWIRE) -- Claritev Corporation (“Claritev” or the “Company”) (NYSE: CTEV), a healthcare technology, data, and insights company, today announced that members of its management team will meet with investors at the following events in December 2026: BofA Securities "
+},
+{
+"date": "2026-11-18",
+"source": "Yahoo",
+"headline": "Saudi Arabia’s Wealth Fund Has 80% of Its U.S. Stock Portfolio in SpaceX",
+"summary": "A single disappearing holding just reshaped one of the world's biggest sovereign portfolios, and the stock that now dominates it is sliding. The next filing could reveal whether Saudi Arabia is doubling down or quietly backing away."
+},
+{
+"date": "2026-11-09",
+"source": "Yahoo",
+"headline": "Claritev Corporation Q3 2026 Earnings Call Summary",
+"summary": "Moby summary of Claritev Corporation's Q3 2026 earnings call"
+},
+{
+"date": "2026-11-09",
+"source": "Yahoo",
+"headline": "Claritev Corp (CTEV) (Q3 2026) Earnings Call Highlights: Record Revenue, Raised Guidance and a ...",
+"summary": "Claritev Corp (CTEV) posts its highest quarterly revenue in 17 quarters, lifts full-year 2026 outlook and now expects at least $1.1 billion in 2027 revenue a year ahead of plan."
+},
+{
+"date": "2026-11-09",
+"source": "Yahoo",
+"headline": "Claritev Corp (CTEV) Q3 2026 Earnings Call Transcript",
+"summary": "Trailing revenue crossed $1 billion as the company runs a year ahead of plan."
+},
+{
+"date": "2026-11-09",
+"source": "Yahoo",
+"headline": "What Claritev (CTEV) Said on Its Q3 Earnings Call",
+"summary": "Claritev (NYSE:CTEV) raised its 2026 revenue, adjusted EBITDA and free cash flow outlook after third-quarter results exceeded management’s expectations, driven in part by higher volumes in its surprise billing services business. The company also said it expects to generate at least $1.1 billion in"
+},
+{
+"date": "2026-11-09",
+"source": "SeekingAlpha",
+"headline": "Claritev Corporation (CTEV) Q3 2026 Earnings Call Transcript",
+"summary": "Claritev Corporation (CTEV) Q3 2026 Earnings Call November 9, 2026 8:00 AM ESTCompany ParticipantsTodd Friedman - Head of IR & Strategic..."
+},
+{
+"date": "2026-11-09",
+"source": "Fintel",
+"headline": "Claritev Corporation Reports Q3 2026 Revenues of $268.3 million and Updates full-year 2026 guidance",
+"summary": ""
+},
+{
+"date": "2026-11-09",
+"source": "ChartMill",
+"headline": "Claritev (NYSE:CTEV) Revenue Beat and Raised Guidance Offset by Debt Concerns",
+"summary": "Claritev (CTEV) Q3 revenue beat and higher 2026 guidance drove a premarket jump, but heavy debt and negative free cash flow remain key risks."
+},
+{
+"date": "2026-11-09",
+"source": "Yahoo",
+"headline": "Claritev Corporation (CTEV) Reports Q3 Loss, Tops Revenue Estimates",
+"summary": "Claritev Corporation (CTEV) delivered earnings and revenue surprises of +1.09% and +4.51%, respectively, for the quarter ended September 2026. Do the numbers hold clues to what lies ahead for the stock?"
+},
+{
+"date": "2026-11-09",
+"source": "Yahoo",
+"headline": "Claritev Corporation Reports Third Quarter 2026 Results",
+"summary": "Q3 2026 Revenues of $268.3 million grew 9.1% compared to Q3 2025Net Loss of $61.8 millionAdjusted EBITDA of $162.0 million increased 4.4% compared to Q3 2025 (Adjusted EBITDA Margin of 60.4% versus 63.1% in Q3 2025) MCLEAN, Va., Nov. 09, 2026 (GLOBE NEWSWIRE) -- Claritev Corporation (\"Claritev\" or t"
+},
+{
+"date": "2026-11-09",
+"source": "Benzinga",
+"headline": "Claritev Q3 2026 Earnings Call Transcript",
+"summary": "Claritev (NYSE:CTEV) reported third-quarter financial results on Monday. The transcript from the company’s third-quarter earnings call has been provided below.This transcript is brought to you by Benzinga APIs. For"
+},
+{
+"date": "2026-11-09",
+"source": "SeekingAlpha",
+"headline": "Claritev Corporation 2026 Q3 - Results - Earnings Call Presentation",
+"summary": "2026-11-09. The following slide deck was published by Claritev Corporation in conjunction with their 2026 Q3 earnings call."
+},
+{
+"date": "2026-11-09",
+"source": "Benzinga",
+"headline": "Claritev Raises FY2026 Sales Guidance from $1.000B-$1.020B to $1.038B-$1.043B vs $1.014B Est",
+"summary": "Claritev (NYSE:CTEV) raises FY2026 sales outlook from $1.000 billion-$1.020 billion to $1.038 billion-$1.043 billion vs $1.014 billion estimate."
+},
+{
+"date": "2026-11-09",
+"source": "Benzinga",
+"headline": "Claritev Q3 EPS $(3.64) Beats $(3.81) Estimate, Sales $268.311M Beat $256.129M Estimate",
+"summary": "Claritev (NYSE:CTEV) reported quarterly losses of $(3.64) per share which beat the analyst consensus estimate of $(3.81) by 4.46 percent. This is a 13.95 percent increase over losses of $(4.23) per share from the same"
+}
+],
+"metrics": {
+"marketCapitalization": 401.0867,
+"52WeekHigh": 44.5,
+"52WeekLow": 11.5,
+"beta": 0.9897361,
+"currentRatioQuarterly": 1.1536,
+"totalDebt/totalEquityQuarterly": 311.2555,
+"netProfitMarginTTM": -27.05,
+"revenueGrowthTTMYoy": 6.94,
+"netIncomeEmployeeTTM": -0.0917,
+"cashPerSharePerShareQuarterly": 0.5945,
+"bookValuePerShareQuarterly": 0.902,
+"pbQuarterly": 22.8723,
+"psTTM": 0.3944,
+"epsTTM": -16.4123
+},
+"insider_history": {
+"company_past_buys": 15,
+"company": {
+"n": 22,
+"n_measured": 21,
+"avg_excess_63d": 0.4773,
+"share_beating_iwm": 0.71,
+"last": "2026-10-27"
+},
+"this_insider": {
+"n": 1,
+"n_measured": 0,
+"avg_excess_63d": null,
+"share_beating_iwm": null,
+"last": "2026-10-27"
+}
+},
+"earnings": {
+"last_report": "2026-11-09",
+"days_since_last_report": 25,
+"next_report": "2027-02-22",
+"days_to_next_report": 80
+},
+"market": {
+"iwm_ret_20d": 0.0178,
+"iwm_ret_60d": -0.0389
+},
+"buyback": {
+"found": true,
+"announced": "2026-02-23",
+"headline": "Claritev Approves $75M, Five-Year Share Buyback Program",
+"amount": 75000000.0,
+"pct_mcap": 0.1881,
+"mentions": 1
+}
+},
+"baseline": 88.9,
+"ai": {
+"score": 62,
+"type_achat": "fonds_10pct",
+"risque_dilution": "faible",
+"these": "Ares Management, likely a large holder or lender-affiliated fund, added $8.2M (+21% to its stake) at $20.50. The stock is down 36% over 60 days despite a Q3 beat-and-raise and early 2027 revenue targets. CEO Travis Dalton also bought within 30 days, and past insider buys at CTEV have beaten IWM by a wide margin. Heavy leverage, fund-style averaging down, frequent Form 144 filings and very high volatility keep this below alert level.",
+"signaux_positifs": [
+"Cluster: Ares plus CEO Travis Dalton buying within 30 days, $15M combined",
+"Large purchase, +21% to an existing big stake",
+"Bought after a 36% 60-day drop that contradicts the Q3 beat and raised guidance",
+"Company insider buys historically beat IWM (avg +48% over 63d, 71% hit rate)",
+"$75M buyback authorized (about 19% of market cap)",
+"No recent S-1/S-3 filing, only an S-8"
+],
+"signaux_negatifs": [
+"Buyer is a fund, likely a 10% owner averaging down rather than an operating insider",
+"Extreme leverage (debt/equity about 311x), net losses, minimal cash per share",
+"11 Form 144 filings in 90 days suggest insider selling alongside the buys",
+"96% annualized volatility; stock already bounced 16% in 20 days",
+"Buyback is spread over five years, and cash to execute it is questionable"
+],
+"catalyseur": "Management presenting at December 2026 investor conferences (BofA etc.); next earnings 2027-02-22, outside the 21-day window",
+"model": "claude-opus-5-5",
+"prompt_version": "v1.3.1-2026-12-02",
+"tokens": {
+"in": 14778,
+"out": 2663
+},
+"readings": [
+61,
+62,
+64
+],
+"score_raw": 62,
+"gate": [
+"10% holder or fund"
+]
+},
+"scored_at": "2026-12-06T00:18:13+00:00",
+"outcome": {}
+},
+{
+"accession": "ec0a6d3060895b55",
+"ticker": "XRN",
+"issuer": "Chiron Real Estate Inc. Common Stock",
+"filing_date": "2026-12-04",
+"owners": [
+{
+"name": "Whitlock Matthew Fitzsimmons",
+"title": ""
+}
+],
+"trade_first": "2026-12-04",
+"trade_last": "2026-12-04",
+"n_tx": 1,
+"shares": 1000,
+"value": 33530.0,
+"avg_price": 33.53,
+"owned_after": 3000,
+"pct_own_increase": 50.0,
+"plan_10b5_1": null,
+"market_cap": 443101546,
+"sector": "Real Estate Investment Trusts",
+"sector_broad": "Real Estate",
+"url": "https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=XRN&type=4&dateb=&owner=include&count=40",
+"collected_at": "2026-12-06T00:16:13+00:00",
+"in_universe": true,
+"n_insiders_30d": 3,
+"insiders_30d": [
+"Decker Mark Okey Jr",
+"Fitzgerald Charles",
+"Whitlock Matthew Fitzsimmons"
+],
+"value_30d_all_insiders": 1434522,
+"ctx": {
+"price": {
+"last_date": "2026-12-04",
+"last_close": 32.41,
+"ret_5d": 0.1833,
+"ret_20d": 0.0977,
+"ret_60d": -0.1006,
+"ret_250d": 0.077,
+"vol_60d_ann": 0.466,
+"pct_from_52w_high": -0.1281,
+"avg_dollar_volume_20d": 7092557
+},
+"filings": {
+"eightk_120d": [
+"2026-12-01",
+"2026-11-05",
+"2026-11-04",
+"2026-10-05",
+"2026-08-17"
+],
+"dilution_365d": [
+{
+"date": "2026-06-16",
+"form": "S-3"
+},
+{
+"date": "2026-03-12",
+"form": "424B5"
+},
+{
+"date": "2026-03-12",
+"form": "424B5"
+}
+],
+"periodic": [
+{
+"date": "2026-11-06",
+"form": "10-Q"
+},
+{
+"date": "2026-08-10",
+"form": "10-Q"
+}
+],
+"form144_90d": 0
+},
+"news": [
+{
+"date": "2026-12-02",
+"source": "Benzinga",
+"headline": "Baird Maintains Neutral on Chiron Real Estate, Lowers Price Target to $40",
+"summary": "Baird  analyst Wesley Golladay   maintains Chiron Real Estate (NYSE:XRN) with a Neutral and lowers the price target from $41 to $40."
+},
+{
+"date": "2026-12-02",
+"source": "Fintel",
+"headline": "Global Medical REIT Inc. Enters Into Agreement to Acquire the Harmony Portfolio for $365 Million",
+"summary": ""
+},
+{
+"date": "2026-12-01",
+"source": "SeekingAlpha",
+"headline": "Property Type Round-Up From REITWorld 2026",
+"summary": "The bull case for REITs: falling supply and high construction costs support 2027 rent growth, with healthcare, shopping centers and data centers favored."
+},
+{
+"date": "2026-11-30",
+"source": "Yahoo",
+"headline": "Chiron To Sell $1.2B Medical Office Portfolio As Part Of Rebrand",
+"summary": "The company, formerly known as Global Medical REIT, is using the sale to fund senior housing growth and expand its essential healthcare strategy."
+},
+{
+"date": "2026-11-30",
+"source": "Yahoo",
+"headline": "Chiron Real Estate Inc. Provides Update on Outpatient Medical Portfolio and Senior Housing Investment Activity",
+"summary": "BETHESDA, Md., November 30, 2026--Chiron Real Estate Inc. (NYSE: XRN) (the \"Company\" or \"Chiron\") today provided an update regarding the Company’s outpatient medical disposition process and senior housing investment activity."
+},
+{
+"date": "2026-11-30",
+"source": "Benzinga",
+"headline": "Lindblad, Summit Therapeutics, Western Digital And Other Big Stocks Moving Higher On Monday",
+"summary": "U.S. stocks rose as Lindblad surged on a $3.2B acquisition deal, while Summit Therapeutics jumped 66% on positive trial results."
+},
+{
+"date": "2026-11-30",
+"source": "Benzinga",
+"headline": "Chiron Real Estate Currently Party To Non-Binding LOI For Sale Of Its Outpatient Medical Business; Deal Values Assets To Be Contributed To New Company At ~$1.2B With Retained Minority Stake In NewCo O",
+"summary": "Outpatient Medical Disposition UpdateThe Company is currently party to a non-binding letter of intent with a third party with respect to a sale of its outpatient medical business. The contemplated transaction would"
+},
+{
+"date": "2026-11-26",
+"source": "Fintel",
+"headline": "Global Medical REIT Inc. Appoints Philip Hawkins to Board of Directors",
+"summary": ""
+},
+{
+"date": "2026-11-24",
+"source": "Yahoo",
+"headline": "Chiron Real Estate Appoints Philip L. Hawkins to Board of Directors",
+"summary": "BETHESDA, Md., November 24, 2026--Chiron Real Estate Inc. (NYSE: XRN) (the \"Company\" or \"Chiron\") announced today the appointment of Philip L. Hawkins to its Board of Directors (the \"Board\"), effective immediately. Mr. Hawkins will serve as a member of the Board’s Audit and Compensation Committees."
+},
+{
+"date": "2026-11-24",
+"source": "Yahoo",
+"headline": "Chiron Real Estate (XRN) Stock Is Up 4.6% Today Without Company News",
+"summary": "Chiron Real Estate shares rose 4.6% on Tuesday, Nov. 24, without company-specific news, as healthcare REITs gained and the S&P 500 fell."
+},
+{
+"date": "2026-11-11",
+"source": "SeekingAlpha",
+"headline": "Winners Of REIT Earnings Season",
+"summary": "REITs deliver one of their strongest earnings seasons on record: 78 (80%) raise FFO guidance while outperforming the S&P 500 for five straight weeks."
+},
+{
+"date": "2026-11-11",
+"source": "Benzinga",
+"headline": "Citizens Maintains Market Outperform on Chiron Real Estate, Lowers Price Target to $35",
+"summary": "Citizens  analyst Aaron Hecht   maintains Chiron Real Estate (NYSE:XRN) with a Market Outperform and lowers the price target from $42 to $35."
+},
+{
+"date": "2026-11-10",
+"source": "Yahoo",
+"headline": "Chiron Real Estate: 3 Key Takeaways for Long-Term Investors",
+"summary": "Chiron's plan may hinge on selling its outpatient medical buildings first, so the sale timeline matters as much as the senior housing bets."
+},
+{
+"date": "2026-11-08",
+"source": "Yahoo",
+"headline": "What Global Medical REIT (XRN) Said on Its Q3 Earnings Call",
+"summary": "Chiron Real Estate said it is advancing the potential sale of its legacy outpatient medical portfolio as it shifts toward seniors housing, though executives cautioned that higher Treasury yields have weakened pricing and declined to provide a timetable for a deal. On the company’s third-quarter ear"
+},
+{
+"date": "2026-11-08",
+"source": "SeekingAlpha",
+"headline": "Blue Wave Fuels REIT Rally",
+"summary": ""
+}
+],
+"metrics": {
+"marketCapitalization": 409.7548,
+"52WeekHigh": 38.65,
+"52WeekLow": 25.13,
+"beta": 1.0944619,
+"currentRatioQuarterly": 0.5365,
+"totalDebt/totalEquityQuarterly": 1.0139,
+"netProfitMarginTTM": 36.8,
+"revenueGrowthTTMYoy": 7.98,
+"netIncomeEmployeeTTM": 1.9203,
+"cashPerSharePerShareQuarterly": 1.0154,
+"bookValuePerShareQuarterly": 49.2669,
+"pbQuarterly": 0.7051,
+"psTTM": 2.6176,
+"peTTM": 7.1127,
+"epsTTM": 4.3572
+},
+"insider_history": {
+"company_past_buys": 7,
+"company": {
+"n": 15,
+"n_measured": 15,
+"avg_excess_63d": -0.0762,
+"share_beating_iwm": 0.47,
+"last": "2026-08-17"
+},
+"this_insider": {
+"n": 1,
+"n_measured": 1,
+"avg_excess_63d": -0.1784,
+"share_beating_iwm": 0.0,
+"last": "2026-08-17"
+}
+},
+"earnings": {
+"next_report": "2027-02-23",
+"days_to_next_report": 81
+},
+"market": {
+"iwm_ret_20d": 0.0178,
+"iwm_ret_60d": -0.0389
+},
+"buyback": {
+"found": false,
+"searched_days": 365
+}
+},
+"baseline": 66.7,
+"ai": {
+"score": 53,
+"type_achat": "opportuniste",
+"risque_dilution": "moyen",
+"these": "A small $33.5k buy, probably by a director, that raises his stake by 50%. It is part of a three-insider cluster worth about $1.43M over 30 days. It comes right after an 18% five-day rally on the non-binding LOI to sell the outpatient medical portfolio for about $1.2B, so the insider is chasing a re-rating rather than buying a dip. Cheap valuation (P/B 0.7, P/E 7) and the cluster help, but this insider's and the company's past buys have lagged IWM, so the edge is modest.",
+"signaux_positifs": [
+"Cluster of 3 insiders buying about $1.43M within 30 days",
+"50% increase in this insider's holding",
+"Deep discount to book (P/B about 0.7) and low P/E",
+"Strategic catalyst: possible sale of the about $1.2B outpatient medical portfolio to fund senior housing"
+],
+"signaux_negatifs": [
+"Small dollar amount ($33.5k)",
+"Bought after an 18% 5-day spike, so much of the LOI news is already priced",
+"This insider's previous buy trailed IWM by 18% over 63 days; company-wide past buys averaged -7.6%",
+"Active S-3 shelf and 424B5 offerings in 2026 point to equity issuance risk for the senior housing pivot",
+"LOI is non-binding; management warned higher yields weakened pricing; analysts cut price targets",
+"Leverage about 1x debt/equity, current ratio 0.54"
+],
+"catalyseur": "Possible definitive agreement on the outpatient medical portfolio sale (non-binding LOI as of 2026-11-30); no earnings report until 2027-02-23",
+"model": "claude-opus-5-5",
+"prompt_version": "v1.3.1-2026-12-02",
+"tokens": {
+"in": 4656,
+"out": 749
+},
+"readings": [
+53
+],
+"score_raw": 53
+},
+"scored_at": "2026-12-06T00:21:01+00:00",
+"outcome": {}
+},
+{
+"accession": "f5ad49c4e4b95926",
+"ticker": "FRST",
+"issuer": "Primis Financial Corp. Common Stock",
+"filing_date": "2026-12-04",
+"owners": [
+{
+"name": "Saunders Jason Brock",
+"title": ""
+}
+],
+"trade_first": "2026-12-04",
+"trade_last": "2026-12-04",
+"n_tx": 2,
+"shares": 1000,
+"value": 13555.0,
+"avg_price": 13.555,
+"owned_after": 3000,
+"pct_own_increase": 50.0,
+"plan_10b5_1": null,
+"market_cap": 336771398,
+"sector": "Major Banks",
+"sector_broad": "Finance",
+"url": "https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=FRST&type=4&dateb=&owner=include&count=40",
+"collected_at": "2026-12-06T00:16:13+00:00",
+"in_universe": true,
+"n_insiders_30d": 2,
+"insiders_30d": [
+"Saunders Jason Brock",
+"Weichert Margaret M"
+],
+"value_30d_all_insiders": 41105,
+"ctx": {
+"price": {
+"last_date": "2026-12-04",
+"last_close": 13.48,
+"ret_5d": -0.0413,
+"ret_20d": -0.0742,
+"ret_60d": -0.157,
+"ret_250d": 0.1847,
+"vol_60d_ann": 0.203,
+"pct_from_52w_high": -0.1858,
+"avg_dollar_volume_20d": 1607929
+},
+"filings": {
+"eightk_120d": [
+"2026-10-23",
+"2026-08-31"
+],
+"dilution_365d": [
+{
+"date": "2026-07-16",
+"form": "S-3/A"
+},
+{
+"date": "2026-06-25",
+"form": "S-3"
+}
+],
+"periodic": [
+{
+"date": "2026-11-09",
+"form": "10-Q"
+},
+{
+"date": "2026-08-07",
+"form": "10-Q"
+}
+],
+"form144_90d": 0
+},
+"news": [],
+"metrics": {
+"marketCapitalization": 334.2915,
+"52WeekHigh": 16.8758,
+"52WeekLow": 11.07,
+"beta": 0.7677071,
+"totalDebt/totalEquityQuarterly": 0.1994,
+"netProfitMarginTTM": 3.47173,
+"revenueGrowthTTMYoy": 63.06354,
+"netIncomeEmployeeTTM": 0.0927,
+"cashPerSharePerShareQuarterly": 0.9708,
+"bookValuePerShareQuarterly": 17.5745,
+"pbQuarterly": 0.8694,
+"psTTM": 1.61872,
+"peTTM": 6.0836,
+"epsTTM": 2.2252
+},
+"insider_history": {
+"company_past_buys": 54,
+"company": {
+"n": 72,
+"n_measured": 71,
+"avg_excess_63d": -0.0498,
+"share_beating_iwm": 0.38,
+"last": "2026-09-10"
+},
+"this_insider": {
+"n": 1,
+"n_measured": 1,
+"avg_excess_63d": 0.0589,
+"share_beating_iwm": 1.0,
+"last": "2026-06-12"
+}
+},
+"earnings": {
+"next_report": "2027-01-27",
+"days_to_next_report": 54
+},
+"market": {
+"iwm_ret_20d": 0.0178,
+"iwm_ret_60d": -0.0389
+},
+"buyback": {
+"found": true,
+"announced": "2025-12-18",
+"headline": "Primis Financial Corp. Announces Reauthorization of Stock Repurchase Program",
+"amount": null,
+"pct_mcap": null,
+"mentions": 2
+}
+},
+"baseline": 66.7,
+"ai": {
+"score": 52,
+"type_achat": "symbolique",
+"risque_dilution": "faible",
+"these": "A director-level buyer (role unknown) added $13.6k, raising a small 3,000-share stake by 50%. A second insider bought in the same 30 days, for a combined $41k. FRST trades below book (0.87x P/B, ~6x trailing P/E) after a 16% fall over 60 days versus -4% for IWM, so the stock-specific weakness has some value appeal. But the dollar amounts are token, and the company's long buy history has lagged IWM on average, so the edge is minimal.",
+"signaux_positifs": [
+"Two insiders buying within 30 days",
+"Stock down 7.4% over 20d while IWM is up 1.8%: a stock-specific drop",
+"Valuation: 0.87x book, ~6x P/E",
+"This insider's prior buy beat IWM by 5.9%",
+"Buyback reauthorization in place (Dec 2025)"
+],
+"signaux_negatifs": [
+"Very small dollar amounts ($13.6k; $41k for the cluster)",
+"Company insiders buy frequently (72 buys), and those buys averaged -5% vs IWM over 63d, with only 38% beating it",
+"S-3 shelf filed mid-2026 (likely routine for a bank, but noted)",
+"Buyback amount not disclosed",
+"No news explaining the drop"
+],
+"catalyseur": "none known; next earnings 2027-01-27, outside the 21-day window",
+"model": "claude-opus-5-5",
+"prompt_version": "v1.3.1-2026-12-02",
+"tokens": {
+"in": 2754,
+"out": 496
+},
+"readings": [
+52
+],
+"score_raw": 52,
+"gate": [
+"under $50k bought in 30 days",
+"token buy"
+]
+},
+"scored_at": "2026-12-06T00:19:57+00:00",
+"outcome": {}
 }
 ]

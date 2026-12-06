@@ -377,6 +377,14 @@
 "lon": -81.189,
 "state": "FL"
 },
+"MNTN": {
+"city": "Austin",
+"country": "United States",
+"lat": 30.303,
+"lon": -97.768,
+"state": "TX",
+"zip": "78768"
+},
 "MOBI": {
 "city": "Austin",
 "country": "United States",
@@ -404,6 +412,14 @@
 "lat": 39.929,
 "lon": -104.954,
 "state": "CO"
+},
+"NBBK": {
+"city": "Needham",
+"country": "United States",
+"lat": 42.276,
+"lon": -71.244,
+"state": "MA",
+"zip": "02492"
 },
 "NGS": {
 "city": "Midland",
@@ -454,6 +470,14 @@
 "lat": 28.542,
 "lon": -81.374,
 "state": "FL"
+},
+"PFIS": {
+"city": "Moosic",
+"country": "United States",
+"lat": 41.359,
+"lon": -75.682,
+"state": "PA",
+"zip": "18507"
 },
 "PFLT": {
 "city": "New York City",
@@ -608,5 +632,13 @@
 "lat": 34.786,
 "lon": -92.415,
 "state": "AR"
+},
+"XRN": {
+"city": "Bethesda",
+"country": "United States",
+"lat": 39.005,
+"lon": -77.103,
+"state": "MD",
+"zip": "20814"
 }
 }
