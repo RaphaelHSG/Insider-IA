@@ -5927,7 +5927,25 @@
 "score_raw": 60
 },
 "scored_at": "2026-12-05T00:22:29+00:00",
-"outcome": {}
+"outcome": {},
+"dette": {
+"p_gain": 0.3894,
+"score": 39,
+"ecart_dette": -3.0,
+"dispersion": 2.6458,
+"p_verbal": 0.46,
+"hypotheses_cles_perte": [
+"Jusqu'à la mi-décembre, des marges de broyage d'éthanol plus faibles ont pesé sur le secteur.",
+"Des rumeurs d'incertitude sur les règles de crédits d'impôt ont pesé sur le secteur.",
+"Les marges de l'éthanol se sont affaiblies pendant la période des fêtes."
+],
+"hypotheses_cles_gain": [
+"Late in the month, reports of outside interest in Fluid Quip Technologies appeared",
+"Year-end ethanol margins firmed",
+"The stock finished the window comfortably"
+],
+"version_methode": "dette-v1"
+}
 },
 {
 "accession": "0d6b1bf1582f5c16",
@@ -6095,7 +6113,25 @@
 ]
 },
 "scored_at": "2026-12-05T00:20:42+00:00",
-"outcome": {}
+"outcome": {},
+"dette": {
+"p_gain": 0.5744,
+"score": 57,
+"ecart_dette": 2.0,
+"dispersion": 1.7321,
+"p_verbal": 0.41,
+"hypotheses_cles_perte": [
+"Début décembre, FRST a évolué latéralement",
+"Les volumes d'échange étaient faibles pendant cette période",
+"Les petites capitalisations ont rebondi en fin d'année"
+],
+"hypotheses_cles_gain": [
+"Une nouvelle autorisation de rachat d'actions a été annoncée à la mi-décembre",
+"Le titre a progressé régulièrement jusqu'à la fin de l'année vers le milieu des 14 $",
+"La banque a renouvelé son programme de rachat d'actions à la mi-décembre"
+],
+"version_methode": "dette-v1"
+}
 },
 {
 "accession": "0e1d7f2353d82444",
@@ -6262,7 +6298,25 @@
 "score_raw": 55
 },
 "scored_at": "2026-12-05T00:19:53+00:00",
-"outcome": {}
+"outcome": {},
+"dette": {
+"p_gain": 0.5622,
+"score": 56,
+"ecart_dette": 1.6667,
+"dispersion": 2.5166,
+"p_verbal": 0.44,
+"hypotheses_cles_perte": [
+"Michael Perdue, administrateur, a aussi acheté des actions plus tôt en décembre",
+"Michael Perdue a aussi acheté des actions plus tôt dans le mois.",
+"Les espoirs de baisse de taux ont soutenu les valeurs risquées."
+],
+"hypotheses_cles_gain": [
+"Mid-month, value-minded buyers noticed the bank trading below book with insider buying.",
+"The stock crept back toward the low thirties mid-month.",
+"BCML kept most of its gains through the year-end period."
+],
+"version_methode": "dette-v1"
+}
 },
 {
 "accession": "0ff5aa6858e3279b",
@@ -6532,7 +6586,25 @@
 "score_raw": 60
 },
 "scored_at": "2026-12-05T00:24:42+00:00",
-"outcome": {}
+"outcome": {},
+"dette": {
+"p_gain": 0.6106,
+"score": 61,
+"ecart_dette": 3.0,
+"dispersion": 6.0828,
+"p_verbal": 0.46,
+"hypotheses_cles_perte": [
+"Les détenteurs visés par les prospectus 424B3 ont ajouté de l'offre en vendant",
+"Suncrete est retombée vers le prix d'entrée des initiés",
+"Le titre a fini la fenêtre en retard sur le marché"
+],
+"hypotheses_cles_gain": [
+"Suncrete a grimpé par à-coups vers l'objectif réduit de Baird.",
+"À la sortie, le rendement de Suncrete a nettement battu celui d'IWM.",
+"Les acheteurs ont continué d'acheter en décembre vers l'objectif de 9 $ de Baird"
+],
+"version_methode": "dette-v1"
+}
 },
 {
 "accession": "1884b0177817990b",
@@ -6783,7 +6855,25 @@
 "score_raw": 60
 },
 "scored_at": "2026-12-05T00:23:22+00:00",
-"outcome": {}
+"outcome": {},
+"dette": {
+"p_gain": 0.4502,
+"score": 45,
+"ecart_dette": -1.3333,
+"dispersion": 0.5774,
+"p_verbal": 0.46,
+"hypotheses_cles_perte": [
+"Les marges de broyage de l'éthanol se sont affaiblies pendant les fêtes",
+"Ethanol crush margins softened through December",
+"Short sellers pressed the stock again"
+],
+"hypotheses_cles_gain": [
+"Les vendeurs à découvert sont devenus prudents face aux achats de la direction.",
+"Jusqu'à la mi-décembre, des rumeurs ont évoqué une possible vente de Fluid Quip.",
+"GPRE a tenu son niveau et a continué de grimper progressivement."
+],
+"version_methode": "dette-v1"
+}
 },
 {
 "accession": "3243874e16eaa63e",
@@ -6969,7 +7059,25 @@
 ]
 },
 "scored_at": "2026-12-05T00:20:30+00:00",
-"outcome": {}
+"outcome": {},
+"dette": {
+"p_gain": 0.6106,
+"score": 61,
+"ecart_dette": 3.0,
+"dispersion": 1.0,
+"p_verbal": 0.42,
+"hypotheses_cles_perte": [
+"Through mid-December small caps staged a year-end rally.",
+"Regional lenders lagged the market in mid-December.",
+"Regional banks were weighed down by worries about deposit costs and loan growth."
+],
+"hypotheses_cles_gain": [
+"By early January the stock had recovered toward its prior highs.",
+"L'action a nettement surperformé le Russell 2000 sur la période.",
+"Le support du marteau a tenu après la décision."
+],
+"version_methode": "dette-v1"
+}
 },
 {
 "accession": "4521264489b3bf3e",
@@ -10586,7 +10694,25 @@
 ]
 },
 "scored_at": "2026-12-06T00:20:14+00:00",
-"outcome": {}
+"outcome": {},
+"dette": {
+"p_gain": 0.31,
+"score": 31,
+"ecart_dette": -5.3333,
+"dispersion": 5.1316,
+"p_verbal": 0.44,
+"hypotheses_cles_perte": [
+"Holders with steep yearly losses used the bounce for tax-loss selling.",
+"Into the holidays the stock drifted back toward Kaiser's entry price.",
+"Much of the oversold rebound was already priced in when the position opened."
+],
+"hypotheses_cles_gain": [
+"L'entreprise a discrètement commencé à utiliser le programme de rachat.",
+"La publicité Maximum Effort pour BowFlex a gardé l'histoire TV connectée de MNTN dans l'actualité.",
+"À la clôture finale, MNTN a surperformé le Russell 2000 d'une marge suffisante."
+],
+"version_methode": "dette-v1"
+}
 },
 {
 "accession": "126298fea6feb946",
@@ -10842,7 +10968,25 @@
 "score_raw": 56
 },
 "scored_at": "2026-12-06T00:20:52+00:00",
-"outcome": {}
+"outcome": {},
+"dette": {
+"p_gain": 0.5125,
+"score": 51,
+"ecart_dette": 0.3333,
+"dispersion": 3.7859,
+"p_verbal": 0.36,
+"hypotheses_cles_perte": [
+"Des ventes de fin d'année pour raisons fiscales ont frappé les fonds de revenu.",
+"Holders with losses sold for tax reasons during December",
+"Des fonds de revenu avaient perdu de l'argent sur l'année"
+],
+"hypotheses_cles_gain": [
+"By early January PFLT was meaningfully ahead of IWM, enough to clear the 0.6 point cost hurdle.",
+"Des gérants se sont repositionnés pour le rendement de janvier",
+"Début janvier, l'action avait assez monté pour battre nettement l'IWM"
+],
+"version_methode": "dette-v1"
+}
 },
 {
 "accession": "18c488ae1b59037b",
@@ -11088,7 +11232,25 @@
 ]
 },
 "scored_at": "2026-12-06T00:19:29+00:00",
-"outcome": {}
+"outcome": {},
+"dette": {
+"p_gain": 0.4502,
+"score": 45,
+"ecart_dette": -1.3333,
+"dispersion": 2.0817,
+"p_verbal": 0.45,
+"hypotheses_cles_perte": [
+"Les détenteurs avec un semestre faible ont vendu en décembre pour des raisons fiscales",
+"Bryan Brown is a director of Ecovyst.",
+"Bradley offered no strategy update afterwards."
+],
+"hypotheses_cles_gain": [
+"Des vendeurs pour pertes fiscales ont fini de se défaire du titre",
+"Le titre a progressé régulièrement jusqu'à fin décembre",
+"L'action a grimpé régulièrement jusqu'aux fêtes."
+],
+"version_methode": "dette-v1"
+}
 },
 {
 "accession": "2a8519ea2c0022de",
@@ -11248,7 +11410,25 @@
 "score_raw": 57
 },
 "scored_at": "2026-12-06T00:18:37+00:00",
-"outcome": {}
+"outcome": {},
+"dette": {
+"p_gain": 0.5744,
+"score": 57,
+"ecart_dette": 2.0,
+"dispersion": 2.0,
+"p_verbal": 0.45,
+"hypotheses_cles_perte": [
+"Des détenteurs ont vendu en décembre pour des raisons fiscales de fin d'année",
+"Cette pression vendeuse a poussé le prix vers le plus bas annuel de 22 $",
+"Le Russell 2000 a surperformé CWBC"
+],
+"hypotheses_cles_gain": [
+"Jusqu'à la mi-décembre, le débat sur l'assurance des dépôts a attiré plus d'intérêt vers les petites banques.",
+"Fin décembre, un appétit général pour les banques communautaires est apparu",
+"L'action a regagné une bonne partie de sa baisse de novembre"
+],
+"version_methode": "dette-v1"
+}
 },
 {
 "accession": "4c4b3010185e7e94",
@@ -11407,7 +11587,25 @@
 ]
 },
 "scored_at": "2026-12-06T00:20:19+00:00",
-"outcome": {}
+"outcome": {},
+"dette": {
+"p_gain": 0.4134,
+"score": 41,
+"ecart_dette": -2.3333,
+"dispersion": 3.5119,
+"p_verbal": 0.42,
+"hypotheses_cles_perte": [
+"La baisse venait de ventes pour raisons fiscales de détenteurs ayant des moins-values de l'automne",
+"Le marché a traité cet achat comme une opération de routine.",
+"Aucune nouvelle de l'entreprise n'est sortie en décembre."
+],
+"hypotheses_cles_gain": [
+"Il restait de la capacité de rachat d'actions dans le plan annoncé en janvier, qui a aidé à absorber les vendeurs.",
+"À la mi-décembre, un contexte de taux plus calme a ravivé l'intérêt pour les banques régionales",
+"Le rachat a probablement aidé à absorber les ventes de fin d'année pour raisons fiscales"
+],
+"version_methode": "dette-v1"
+}
 },
 {
 "accession": "50fc2790128f6640",
@@ -11647,7 +11845,25 @@
 ]
 },
 "scored_at": "2026-12-06T00:20:07+00:00",
-"outcome": {}
+"outcome": {},
+"dette": {
+"p_gain": 0.3659,
+"score": 37,
+"ecart_dette": -3.6667,
+"dispersion": 0.5774,
+"p_verbal": 0.45,
+"hypotheses_cles_perte": [
+"No further insider filings appeared through December.",
+"The overnight pop was the last good day for the stock.",
+"The bounce stalled almost immediately after entry."
+],
+"hypotheses_cles_gain": [
+"Un autre dépôt d'achat d'un administrateur a maintenu la série d'achats dans l'actualité.",
+"Une forte fréquentation des parcs pendant les fêtes a été couverte mi-décembre.",
+"L'action a grimpé vers le milieu de la fourchette des 15 dollars."
+],
+"version_methode": "dette-v1"
+}
 },
 {
 "accession": "8245c49d54b43a99",
@@ -11902,7 +12118,25 @@
 "score_raw": 54
 },
 "scored_at": "2026-12-06T00:21:36+00:00",
-"outcome": {}
+"outcome": {},
+"dette": {
+"p_gain": 0.657,
+"score": 66,
+"ecart_dette": 4.3333,
+"dispersion": 4.7258,
+"p_verbal": 0.44,
+"hypotheses_cles_perte": [
+"No signed deal existed, so the stock had no fresh catalyst.",
+"Higher Treasury yields weighed on REITs into year-end.",
+"XRN slid back after the entry."
+],
+"hypotheses_cles_gain": [
+"Fin décembre, un rapport indiquait que les discussions avec la contrepartie avançaient vers des termes définitifs",
+"Ce rapport a fait remonter le titre",
+"Des informations ont indiqué que l'accord progressait vers des termes définitifs"
+],
+"version_methode": "dette-v1"
+}
 },
 {
 "accession": "90e8a30ed8fedb6a",
@@ -12069,7 +12303,25 @@
 ]
 },
 "scored_at": "2026-12-06T00:20:24+00:00",
-"outcome": {}
+"outcome": {},
+"dette": {
+"p_gain": 0.5866,
+"score": 59,
+"ecart_dette": 2.3333,
+"dispersion": 1.1547,
+"p_verbal": 0.41,
+"hypotheses_cles_perte": [
+"Les banques régionales ont été délaissées par rapport au marché",
+"Les investisseurs se sont tournés vers des valeurs à croissance plus rapide",
+"Les espoirs de baisse de taux ont attiré les capitaux vers les valeurs de croissance plus rapide."
+],
+"hypotheses_cles_gain": [
+"Les investisseurs axés sur les dividendes sont intervenus en achetant le titre.",
+"Jusqu'à la mi-décembre, les banques régionales se sont raffermies grâce aux espoirs de baisse de taux",
+"PFIS a rebondi plus vite que les petites capitalisations en général jusqu'à la mi-décembre"
+],
+"version_methode": "dette-v1"
+}
 },
 {
 "accession": "bb9bede8cf276552",
@@ -12237,7 +12489,25 @@
 ]
 },
 "scored_at": "2026-12-06T00:19:51+00:00",
-"outcome": {}
+"outcome": {},
+"dette": {
+"p_gain": 0.7109,
+"score": 71,
+"ecart_dette": 6.0,
+"dispersion": 7.0,
+"p_verbal": 0.44,
+"hypotheses_cles_perte": [
+"Les banques régionales ont sous-performé le Russell 2000",
+"L'action était loin derrière la performance d'IWM",
+"Début janvier, des inquiétudes sont apparues sur les marges des banques régionales."
+],
+"hypotheses_cles_gain": [
+"Bank stocks drew year-end buying",
+"Investors looking for cheap, profitable regional banks found FISI's valuation appealing",
+"The dividend attracted investors to FISI"
+],
+"version_methode": "dette-v1"
+}
 },
 {
 "accession": "c6946df186a63c0c",
@@ -12481,7 +12751,25 @@
 "score_raw": 64
 },
 "scored_at": "2026-12-06T00:19:06+00:00",
-"outcome": {}
+"outcome": {},
+"dette": {
+"p_gain": 0.4013,
+"score": 40,
+"ecart_dette": -2.6667,
+"dispersion": 2.5166,
+"p_verbal": 0.48,
+"hypotheses_cles_perte": [
+"The stock had sagged since its November highs",
+"The stock opened the following Monday with little reaction",
+"Investors stayed wary through mid-December"
+],
+"hypotheses_cles_gain": [
+"The shares climbed steadily into the holidays.",
+"By early January Ecovyst had outpaced the Russell 2000 ETF.",
+"L'action a grimpé régulièrement pendant la période des fêtes."
+],
+"version_methode": "dette-v1"
+}
 },
 {
 "accession": "cac478379b125e0d",
@@ -12737,7 +13025,25 @@
 "score_raw": 55
 },
 "scored_at": "2026-12-06T00:21:26+00:00",
-"outcome": {}
+"outcome": {},
+"dette": {
+"p_gain": 0.4502,
+"score": 45,
+"ecart_dette": -1.3333,
+"dispersion": 1.5275,
+"p_verbal": 0.45,
+"hypotheses_cles_perte": [
+"No definitive agreement was announced during the holding period.",
+"Les rendements des Treasuries ont augmenté jusqu'à la mi-décembre et pesé sur les REITs",
+"Aucun accord définitif de vente n'a été signé avant les fêtes"
+],
+"hypotheses_cles_gain": [
+"Des informations ont indiqué que les discussions avec l'acheteur avançaient vers un accord définitif.",
+"La contrepartie a précisé et consolidé les termes de l'accord.",
+"Ces informations ont fait revenir les investisseurs sur le titre."
+],
+"version_methode": "dette-v1"
+}
 },
 {
 "accession": "d4c1965d805cb193",
@@ -12991,7 +13297,25 @@
 ]
 },
 "scored_at": "2026-12-06T00:18:13+00:00",
-"outcome": {}
+"outcome": {},
+"dette": {
+"p_gain": 0.5622,
+"score": 56,
+"ecart_dette": 1.6667,
+"dispersion": 1.5275,
+"p_verbal": 0.5,
+"hypotheses_cles_perte": [
+"Tax-loss sellers dumped the stock through mid-December",
+"The post-earnings momentum drained away",
+"CTEV did not rise into the new year and finished behind small caps"
+],
+"hypotheses_cles_gain": [
+"Claritev a terminé devant le Russell 2000",
+"Claritev a continué de grimper progressivement avec de faibles volumes",
+"Au 21e jour, Claritev a surperformé l'ETF Russell 2000"
+],
+"version_methode": "dette-v1"
+}
 },
 {
 "accession": "ec0a6d3060895b55",
@@ -13244,7 +13568,25 @@
 "score_raw": 53
 },
 "scored_at": "2026-12-06T00:21:01+00:00",
-"outcome": {}
+"outcome": {},
+"dette": {
+"p_gain": 0.2592,
+"score": 26,
+"ecart_dette": -7.0,
+"dispersion": 5.5678,
+"p_verbal": 0.42,
+"hypotheses_cles_perte": [
+"Les investisseurs ont commencé à escompter une modification ou un échec de l'opération",
+"Aucune nouvelle fraîche n'est sortie après l'entrée",
+"Des traders momentum ont pris leurs bénéfices tôt"
+],
+"hypotheses_cles_gain": [
+"À la mi-décembre, Chiron a dit que les discussions sur la vente du médical ambulatoire progressaient vers un accord définitif.",
+"À la mi-décembre, Chiron a annoncé que les discussions avançaient vers un accord définitif",
+"Chiron a un accord Harmony de 365 millions de dollars dans le senior housing."
+],
+"version_methode": "dette-v1"
+}
 },
 {
 "accession": "f5ad49c4e4b95926",
@@ -13405,6 +13747,24 @@
 ]
 },
 "scored_at": "2026-12-06T00:19:57+00:00",
-"outcome": {}
+"outcome": {},
+"dette": {
+"p_gain": 0.2891,
+"score": 29,
+"ecart_dette": -6.0,
+"dispersion": 1.7321,
+"p_verbal": 0.41,
+"hypotheses_cles_perte": [
+"Le bon marché n'a pas attiré d'acheteurs",
+"Le titre a dérivé à la baisse tout au long de décembre",
+"Les ventes pour raisons fiscales de fin d'année ont pesé sur le titre"
+],
+"hypotheses_cles_gain": [
+"Mi-décembre, Primis a renouvelé son programme de rachat d'actions",
+"Les acheteurs ont vu le rachat comme un plancher pour la banque décotée",
+"Les banques de petite capitalisation se sont raffermies jusqu'aux fêtes"
+],
+"version_methode": "dette-v1"
+}
 }
 ]
