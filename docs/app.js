@@ -1,5 +1,5 @@
 "use strict";
-/* Meridian: three views (Map, Signals, Trades) and one detail panel. All data comes from the pipeline in data/. */
+/* Meridian: a home terminal, four views (Map, Signals, Trades) and one detail panel. All data comes from the pipeline in data/. */
 const S = { ev: [], st: null, mk: null, view: "map", nf: "all" };
 const $ = (s, r = document) => r.querySelector(s);
 const $$ = (s, r = document) => [...r.querySelectorAll(s)];
@@ -56,8 +56,10 @@ async function load() {
   const upd = s?.updated ? new Date(s.updated) : null;
   $("#upd").textContent = upd ? "Updated " + upd.toLocaleTimeString("en-US", { hour: "numeric", minute: "2-digit" }) : "";
   search();
+  S.loaded = true;
   render();
   preload();
+  bootData();
 }
 
 const VIEWS = [["map", "Map"], ["signals", "Signals"], ["trades", "Trades"], ["research", "Research"]];
@@ -1407,7 +1409,7 @@ async function stayCurrent() {
     if (v > APPV) {
       let tried = null; try { tried = sessionStorage.getItem("meridian.reloadedFor"); } catch {}
       if (tried !== String(v) && !busyUI()) {
-        try { sessionStorage.setItem("meridian.reloadedFor", String(v)); } catch {}
+        try { sessionStorage.setItem("meridian.reloadedFor", String(v)); sessionStorage.setItem("meridian.resume", S.view); } catch {}
         try { await (await navigator.serviceWorker?.getRegistration())?.update(); } catch {}
         location.reload(); return;
       }
@@ -1436,5 +1438,191 @@ function tickCountdown() {
   if (left <= 0 && now - cdLastPoll > 30000 && document.visibilityState === "visible") { cdLastPoll = now; stayCurrent(); }
 }
 setInterval(tickCountdown, 1000);
+/* ---------- Launch terminal: the agent writing its code, then four ways in ----------
+   Every line comes from the real data (events.json, stats.json, research.json): the filing it read, the context,
+   Claude's readings, the verdict. Code lines type themselves in white; output follows. It only runs while on screen. */
+const BT = { on: true, sel: 0, q: [], i: 0, timer: 0, clock: 0, done: null, urgent: [] };
+const BTV = ["map", "signals", "trades", "research"];
+const hhmm = () => new Date().toLocaleTimeString("en-GB", { hour: "2-digit", minute: "2-digit" });
+const btSpan = (c, t) => `<span class="${c}">${esc(t)}</span>`;
+const btTk = (t) => `<button class="tk" data-t="${esc(t)}">${esc(t)}</button>`;
+// light syntax colouring once a code line is typed
+const btHL = (code) => {
+  const [src, cm] = code.split(/\s{2,}#\s?/);
+  let h = esc(src).replace(/(&quot;[^&]*?&quot;)|\b(\d+(?:\.\d+)?)\b|\b(await|for|in|if|return|import|from)\b|([a-z_][\w.]*)(?=\()/gi,
+    (m, st, nm, kw, fn) => st ? `<span class="hs">${st}</span>` : nm ? `<span class="hn">${nm}</span>` : kw ? `<span class="hk">${kw}</span>` : `<span class="hf">${fn}</span>`);
+  return h + (cm ? `  <span class="hc"># ${esc(cm)}</span>` : "");
+};
+function btRow(cls, html) {
+  const box = $("#btlines"); if (!box) return null;
+  $(".bt-cur", box)?.remove();
+  const d = document.createElement("div"); d.className = cls; if (html != null) d.innerHTML = html;
+  box.appendChild(d);
+  while (box.childElementCount > 70) box.firstElementChild.remove();
+  return d;
+}
+const btCursor = (d) => d && d.insertAdjacentHTML("beforeend", '<i class="bt-cur"></i>');
+// one job per filing, written as the code the agent runs and what it prints
+function btJob(e) {
+  const t = e.ticker, ai = e.ai, o = e.owners?.[0], L = [];
+  L.push(["c", `filing = edgar.form4("${t}")  # filed ${e.filing_date}`]);
+  L.push(["o", `${esc(title(o?.name || "insider"))} bought ${btSpan("w", money(e.value))} at $${e.avg_price != null ? (+e.avg_price).toFixed(2) : "–"}${e.pct_own_increase != null ? " · stake " + btSpan("g", "+" + Math.round(e.pct_own_increase) + "%") : ""}`]);
+  L.push(["c", "ctx = enrich(filing)"]);
+  L.push(["o", `${esc(cname(e.issuer))} · cap ${money(e.market_cap)} · 20d ${btSpan(e.ret_20d < 0 ? "r" : "g", pct(e.ret_20d))} · ${pct(e.pct_from_52w_high, 0)} vs 52w high`]);
+  const ex = [(e.n_insiders_30d || 0) > 1 && `${e.n_insiders_30d} insiders buying in 30 days`, bbOf(t) && "buyback announced"].filter(Boolean);
+  if (ex.length) L.push(["o", ex.join(" · ")]);
+  if (!ai) { L.push(["o", btSpan("hc", "not scored yet")], ["gap"]); return L; }
+  const rd = ai.readings?.length ? ai.readings : [ai.score];
+  L.push(["c", `score = claude.read(filing, ctx, n=${rd.length})`]);
+  rd.forEach((r, j) => L.push(["r", `reading ${j + 1}`, r]));
+  const ty = TYPES[ai.type_achat];
+  L.push(["o", `${rd.length > 1 ? "median" : "score"} ${btSpan(ai.score >= 65 ? "r" : "y", ai.score)}${ty ? " · " + esc(ty.toLowerCase()) : ""}${ai.risque_dilution ? " · dilution " + esc(DIL[ai.risque_dilution] || ai.risque_dilution) : ""}`]);
+  if (ai.these) L.push(["o", btSpan("q", "“" + ai.these.split(/(?<=\.)\s/)[0] + "”")]);
+  (ai.signaux_positifs || []).slice(0, 2).forEach((x) => L.push(["o", btSpan("g", "+ ") + esc(x)]));
+  (ai.signaux_negatifs || []).slice(0, 1).forEach((x) => L.push(["o", btSpan("r", "− ") + esc(x)]));
+  L.push(["c", "verdict(score)"]);
+  const sc = ai.score;
+  L.push(["o", sc >= 65 ? `${btTk(t)} ${btSpan("r", sc + " · ALERT, passes 65")}` : sc >= 55 ? `${btTk(t)} ${sc} · close to the line, watching` : `${btTk(t)} ${sc} · pass`]);
+  L.push(["gap"]);
+  return L;
+}
+function btQueue() {
+  const ev = [...S.ev].sort((a, b) => ((b.scored_at || b.filing_date) > (a.scored_at || a.filing_date) ? 1 : -1)).slice(0, 40);
+  const st = S.st, lr = st?.last_run, q = [];
+  ev.forEach((e, k) => {
+    q.push(...btJob(e));
+    if (k % 6 === 5 && lr) q.push(["c", "sync()"], ["o", `universe ${lr.universe_size?.toLocaleString("en-US")} small caps · ${st.events_ai_scored} filings scored`], ["gap"]);
+  });
+  q.push(["c", "await next_run()"], ["o", btSpan("hc", "waiting for new Form 4 filings…"), 2600], ["gap"]);
+  return q;
+}
+function btType(d, code, then) {
+  const tx = document.createElement("span"); d.append(tx); btCursor(d);
+  let n = 0;
+  const tick = () => {
+    n = Math.min(code.length, n + 2 + (Math.random() < 0.3 ? 1 : 0));
+    tx.textContent = code.slice(0, n);
+    if (n < code.length) BT.timer = setTimeout(tick, 16 + Math.random() * 22);
+    else { BT.done = null; d.innerHTML = btHL(code); btCursor(d); then(); }
+  };
+  BT.done = () => { BT.done = null; d.innerHTML = btHL(code); };
+  BT.timer = setTimeout(tick, 60);
+}
+function btStep() {
+  BT.timer = 0;
+  if (!BT.on) return;
+  const it = BT.urgent.length ? BT.urgent.shift() : BT.q.length ? BT.q[BT.i++ % BT.q.length] : null;
+  if (!it) return;
+  const [k, a, b] = it;
+  if (k === "gap") { btRow("gap"); return btNext(120); }
+  if (k === "c") return btType(btRow("c"), a, () => btNext(160 + Math.random() * 140));
+  if (k === "r") {
+    // a reading "thinks" for a moment, then shows its score
+    const d = btRow("o", `${esc(a)} `), tail = document.createElement("span"); tail.className = "hc"; d.append(tail);
+    const sp = "⠋⠙⠹⠸⠼⠴⠦⠧⠇⠏"; let f = 0;
+    const spin = setInterval(() => { tail.textContent = sp[f++ % sp.length]; }, 70);
+    const done = () => { clearInterval(spin); BT.done = null; tail.className = b >= 65 ? "r" : "y"; tail.textContent = "→ " + b; };
+    BT.done = done;
+    BT.timer = setTimeout(() => { done(); btNext(); }, 480 + Math.random() * 420);
+    return;
+  }
+  btCursor(btRow("o", a)); btNext(b ?? null);
+}
+function btNext(ms) { if (BT.on) BT.timer = setTimeout(btStep, ms ?? 60 + Math.random() * 120); }
+function btStatus() {
+  const el = $("#btclock"); if (el) el.textContent = "live · " + hhmm();
+  const nx = $("#btnext"), st = S.st; if (!nx || !st?.updated) return;
+  const left = new Date(st.updated).getTime() + RUN_EVERY - Date.now();
+  nx.textContent = left > 0 ? `next run in ${Math.floor(left / 60000)}:${String(Math.floor((left % 60000) / 1000)).padStart(2, "0")}` : "run in progress";
+}
+// the wordmark decodes itself, letter by letter
+function btName() {
+  const el = $("#btname"); if (!el) return;
+  const W = "MERIDIAN", G = "▚▞░▒▓<>/\\|=+*#", t0 = performance.now();
+  const f = () => {
+    const k = Math.floor((performance.now() - t0) / 75);
+    el.textContent = [...W].map((c, i) => (i < k - 3 ? c : G[(Math.random() * G.length) | 0])).join("");
+    if (k - 3 < W.length) setTimeout(f, 45); else el.innerHTML = W + '<i>_</i>';
+  };
+  f();
+}
+// the four doors, each with a live line from its own view
+async function bootData() {
+  const st = S.st, lr = st?.last_run, cos = Object.values(S.co || {});
+  const ai = S.ev.find((e) => e.ai)?.ai;
+  $("#btsub").innerHTML = `insider-buying agent · <b>${esc(ai?.model || "claude")}</b> · <b>${lr ? lr.universe_size.toLocaleString("en-US") : "–"}</b> US small caps · updated <b>${st?.updated ? new Date(st.updated).toLocaleTimeString("en-GB", { hour: "2-digit", minute: "2-digit" }) : "–"}</b>`;
+  const top = cos.filter((c) => c.top?.ai).sort((a, b) => b.top.ai.score - a.top.ai.score);
+  const hot = top.filter((c) => c.top.ai.score >= 65).length, close = top.filter((c) => c.top.ai.score >= 55 && c.top.ai.score < 65).length;
+  const tr = tLoad(), open = tr.filter((x) => !x.sold), nxt = open.map((x) => [x.t, sellDay(x.date)]).sort((a, b) => (a[1] > b[1] ? 1 : -1))[0];
+  const P = {
+    map: `<span class="w">${cos.length}</span> companies · ${S.ev.length} filings`,
+    signals: `<span class="${hot ? "r" : "w"}">${hot} at 65+</span> · ${close} close · ${top.slice(0, 2).map((c) => esc(c.ticker)).join(", ")}`,
+    trades: tr.length ? `<span class="w">${open.length}</span> open${nxt ? ` · sell ${esc(nxt[0])} ${fdate(nxt[1])}` : ""}` : "no trade logged yet",
+    research: "5 methods · protocol v1.0",
+  };
+  $$("#btch .bt-c").forEach((b) => ($("p", b).innerHTML = P[b.dataset.v]));
+  const first = !BT.q.length;
+  BT.q = btQueue();
+  if (first && BT.on) {
+    clearTimeout(BT.timer); BT.done?.();
+    BT.urgent = [["c", "import meridian"], ["o", `${S.ev.length} filings · ${cos.length} companies · ${(S.mk?.assets || []).slice(0, 3).map((a) => `${esc(a.symbol)} ${btSpan(a.d1 < 0 ? "r" : "g", pct(a.d1))}`).join(" · ")}`], ["gap"], ...BT.urgent];
+    btNext(300);
+  }
+  const R = await rsGet(), h = R?.samples?.history?.net21;
+  if (R && h) $('#btch [data-v="research"] p').innerHTML = `5 methods · <span class="w">${h.n_known.toLocaleString("en-US")}</span> past buys tested`;
+}
+function btSel(i) { BT.sel = (i + 4) % 4; $$("#btch .bt-c").forEach((b, k) => b.classList.toggle("on", k === BT.sel)); }
+function bootOpen(v, tk) {
+  if (!BT.on) return;
+  BT.on = false; clearTimeout(BT.timer); BT.done?.(); clearInterval(BT.clock); $("#btin")?.blur();
+  if (S.view !== v) { S.view = v; if (S.loaded) { render(); const w = $("#view"); w.classList.remove("enter"); void w.offsetWidth; w.classList.add("enter"); } }
+  if (tk && S.co?.[tk]) setTimeout(() => openCompany(tk), 120);
+  const b = $("#boot"); b.classList.add("out"); setTimeout(() => { if (!BT.on) b.hidden = true; }, 300);
+}
+function bootShow() {
+  if (BT.on) return;
+  if ($(".chart")) $(".chart")._close(); if ($(".cn2")) unfocus(); closePanel();
+  const b = $("#boot"); b.hidden = false; b.classList.add("pre"); b.classList.remove("out");
+  void b.offsetWidth; b.classList.remove("pre");
+  BT.on = true; btSel(BTV.indexOf(S.view)); btStatus(); BT.clock = setInterval(btStatus, 1000); btName();
+  if (S.loaded) { bootData(); btNext(250); }
+}
+// typed commands: a view, 1–4, a ticker (the agent re-reads it), help, clear
+function btCommand(raw) {
+  const c = raw.trim(), lc = c.toLowerCase(); if (!c) return;
+  clearTimeout(BT.timer); BT.done?.();
+  const v = BTV.find((x) => x === lc || x.startsWith(lc) && lc.length > 1) || BTV[+lc - 1];
+  btRow("c", btHL(c));
+  if (v) { btRow("o", `opening ${v}…`); setTimeout(() => bootOpen(v), 250); return; }
+  if (lc === "clear") { $("#btlines").innerHTML = ""; }
+  else if (lc === "help") BT.urgent.unshift(["o", `${btSpan("w", "map")} · ${btSpan("w", "signals")} · ${btSpan("w", "trades")} · ${btSpan("w", "research")}  open a view (or 1–4)`], ["o", `${btSpan("w", "<ticker>")}  the agent reads that company again, e.g. ${btTk(Object.keys(S.co || {})[0] || "CTEV")}`], ["o", `${btSpan("w", "clear")}  empty the screen`], ["gap"]);
+  else {
+    const t = c.toUpperCase(), co = S.co?.[t];
+    if (co) BT.urgent.unshift(...btJob(co.top));
+    else BT.urgent.unshift(["o", btSpan("r", `command not found: ${c}`) + btSpan("hc", "  (try help)")], ["gap"]);
+  }
+  btNext(120);
+}
+(function bootInit() {
+  const b = $("#boot"); if (!b) return;
+  $$("#btch .bt-c").forEach((x, k) => { x.onclick = () => { btSel(k); bootOpen(x.dataset.v); }; x.onmouseenter = () => btSel(k); });
+  $("#btlines").addEventListener("click", (e) => { const t = e.target.closest(".tk"); if (t) bootOpen("signals", t.dataset.t); });
+  $("#btcmd").onsubmit = (e) => { e.preventDefault(); const i = $("#btin"); btCommand(i.value); i.value = ""; };
+  $(".rmark")?.addEventListener("click", bootShow);
+  $("#home")?.addEventListener("click", bootShow);
+  document.addEventListener("keydown", (e) => {
+    if (!BT.on || document.activeElement === $("#btin")) return;
+    if (/^[1-4]$/.test(e.key)) bootOpen(BTV[+e.key - 1]);
+    else if (e.key === "ArrowDown" || e.key === "ArrowRight" || e.key === "j") btSel(BT.sel + 1);
+    else if (e.key === "ArrowUp" || e.key === "ArrowLeft" || e.key === "k") btSel(BT.sel - 1);
+    else if (e.key === "Enter") bootOpen(BTV[BT.sel]);
+    else if (e.key.length === 1 && /[a-z]/i.test(e.key) && !e.metaKey && !e.ctrlKey) $("#btin").focus();
+  });
+  let resume = null; try { resume = sessionStorage.getItem("meridian.resume"); sessionStorage.removeItem("meridian.resume"); } catch {}
+  if (resume && BTV.includes(resume)) { S.view = resume; BT.on = false; b.hidden = true; return; }
+  btName();
+  btCursor(btRow("o", btSpan("hc", "connecting to the data feed…")));
+  btStatus(); BT.clock = setInterval(btStatus, 1000);
+})();
 setTimeout(stayCurrent, 4000);
 load();
