@@ -755,38 +755,77 @@ function vSignals() {
 // Shown methods (Raphael, Dec 7 2026: keep rule, model, Agent 2, Agent 4). Agent 1 and Agent 3 are still computed in research.json
 // (frozen protocol) but hidden here; put their keys back in RM_SHOW to show them again.
 const RM_SHOW = ["rule", "model", "ai3", "debt"];
+// Names (Raphael, Dec 7 2026: real names, versioned "agent 2.something"). Version = family . key number of the method
+// (Checklist 0.4 = 4 criteria, Ridge 1.7 = 7 inputs, Triad 2.3 = 3 readings, Occam 4.6 = 6 stories).
+const RNAME = { rule: "Checklist 0.4", model: "Ridge 1.7", ai1: "Agent 1", ai3: "Triad 2.3", both: "Agent 3", debt: "Occam 4.6" };
 const RM = [
-  { k: "rule", n: "Simple rule", d: "No AI: cluster, stake, size, dip", c: "#E8835F" },
-  { k: "model", n: "Statistical model", d: "Ridge regression, walk-forward", c: "#7FA7D9" },
-  { k: "ai1", n: "Agent 1", d: "Claude, one reading", c: "#D8B46A" },
-  { k: "ai3", n: "Agent 2", d: "Claude, 3 readings: the live alerts", c: "#00C896" },
-  { k: "both", n: "Agent 3", d: "Agent 2 and the simple rule agree", c: "#B79CF0" },
-  { k: "debt", n: "Agent 4", d: "Hypothesis debt, shadow test", c: "#5FC9D8" },
+  { k: "rule", n: RNAME.rule, d: "Simple rule, no AI", c: "#E8835F" },
+  { k: "model", n: RNAME.model, d: "Statistical model, no AI", c: "#7FA7D9" },
+  { k: "ai1", n: RNAME.ai1, d: "Claude, one reading", c: "#D8B46A" },
+  { k: "ai3", n: RNAME.ai3, d: "Claude, 3 readings: sends the alerts", c: "#00C896" },
+  { k: "both", n: RNAME.both, d: "Triad and Checklist agree", c: "#B79CF0" },
+  { k: "debt", n: RNAME.debt, d: "Hypothesis debt: the new agent", c: "#5FC9D8" },
 ].filter((m) => RM_SHOW.includes(m.k));
-// what each method is, in plain words (shown in the centred card when a method name is tapped)
+// what each method is, in plain words: the full page opened by tapping a method
 const RINFO = {
-  rule: { t: "No AI", h: "A fixed checklist, scored in a second.", p: ["Points for a few classic signs: several insiders buying within 30 days, an insider raising their stake by 10% or more, a purchase of $100k or more, and a stock down 10% over the past month.", "It was set in advance from an older backtest and never changes."], f: ["4 inputs", "No AI", "Tested on past buys"] },
-  model: { t: "Statistics, no AI", h: "A formula fitted on thousands of past buys.", p: ["It weighs seven numbers (size of the purchase, stake increase, cluster, recent fall, distance from the yearly high, trading volume) according to what worked before.", "Each period is scored only with what was known before it, so the past results are not flattered."], f: ["7 inputs", "Refitted every quarter", "Tested on past buys"] },
-  ai1: { t: "Claude, one reading", h: "The AI reads the filing once.", p: ["Claude reads the purchase with the company's news, filings, numbers and the insider's track record, then gives a score from 0 to 100.", "Only its first reading counts here, to see whether one quick opinion is enough."], f: ["1 reading", "Same information as Agent 2", "Live buys only"] },
-  ai3: { t: "Claude, 3 readings", h: "The AI reads it three times and keeps the middle score.", p: ["Claude reads the purchase with the company's news, filings, numbers and the insider's track record, three times when the first score is promising. The median of the three removes one-off swings.", "This is the method that sends your alerts at 65 and above."], f: ["3 readings", "Sends the alerts", "Live buys only"] },
-  both: { t: "AI and rule together", h: "A signal only when Agent 2 and the simple rule agree.", p: ["It keeps only the buys that both the AI and the checklist like, so fewer signals but, in theory, stronger ones.", "It shows whether the AI adds something on top of the classic signs."], f: ["Agent 2 + Simple rule", "Fewest signals", "Live buys only"] },
-  debt: { t: "Claude, hypothesis debt", h: "Which ending needs fewer made-up events?", p: ["Claude writes three short stories where the trade won and three where it lost. A second AI, which does not know which is which, counts what each story had to invent beyond the facts.", "The ending that needs fewer assumptions is the likelier one. It runs in the background and never sends an alert."], f: ["6 stories", "Blind checker", "No alerts"] },
+  rule: { t: "Simple rule · no AI", h: "A fixed checklist that scores a buy in a second.",
+    steps: [["Read the purchase", "Who bought, how much, at what price."], ["Tick 4 boxes", "Several insiders within 30 days? Stake up 10%+? $100k or more? Stock down 10% this month?"], ["Add the points", "Each box ticked adds points, out of 100."]],
+    ins: ["Cluster of insiders", "Stake increase", "Size of the purchase", "Recent fall of the stock"], buy: "Score 65 or more.", why: "The benchmark: if the AI can't beat a 4-line checklist, it adds nothing.", f: ["4 inputs", "No AI", "Never changes"] },
+  model: { t: "Statistical model · no AI", h: "A formula fitted on thousands of past insider buys.",
+    steps: [["Measure 7 numbers", "Size, stake increase, cluster, recent fall, distance from the yearly high, volume, price."], ["Weigh them", "Each number gets the weight it had in past buys (ridge regression)."], ["Score out of 100", "Refitted every quarter, only with what was known at the time."]],
+    ins: ["Purchase size", "Stake increase", "Cluster", "1-month move", "Distance from 52-week high", "Volume", "Price"], buy: "Score 65 or more.", why: "Shows how far plain statistics go before any AI.", f: ["7 inputs", "Refitted quarterly", "Tested on 5 years"] },
+  ai1: { t: "Claude · one reading", h: "The AI reads the filing once.", steps: [["Read everything", "Filing, news, numbers, the insider's record."], ["Give a score", "One reading, 0 to 100."]], ins: ["Form 4", "News", "Filings", "Financials"], buy: "Score 65 or more.", why: "Hidden for now, still measured.", f: ["1 reading"] },
+  ai3: { t: "Claude · 3 readings · sends your alerts", h: "The AI reads each buy three times and keeps the middle score.",
+    steps: [["Gather the file", "Form 4, company news, SEC filings, financials, buybacks, the insider's past trades."], ["Read it 3 times", "Claude scores the buy from 0 to 100, up to three times when the first score is promising."], ["Keep the median", "The middle score removes one-off swings. 65+ sends you an alert."]],
+    ins: ["Form 4 purchase", "Company news", "SEC filings", "Financials", "Buybacks", "Insider's record"], buy: "Median score 65 or more: you get an alert.", why: "This is the method Meridian uses today.", f: ["3 readings", "Sends the alerts", "Live since Dec 2"] },
+  both: { t: "AI and rule together", h: "A signal only when Triad and Checklist agree.", steps: [["Both must say yes", "Triad 65+ and Checklist 65+."]], ins: ["Triad score", "Checklist score"], buy: "Both 65 or more.", why: "Hidden for now, still measured.", f: ["Fewest signals"] },
+  debt: { t: "Claude · hypothesis debt · the new agent", h: "Which ending needs fewer made-up events?",
+    steps: [["Hide the name", "The company is anonymised so the AI can't use what it remembers."], ["Write 6 stories", "Claude Opus writes 3 short stories where the trade wins and 3 where it loses."], ["Count the inventions", "A second AI, blind to which story is which, counts every fact each story had to invent."], ["Fewer inventions wins", "The ending with less 'debt' is the likelier one. That becomes a chance of winning, then a score."]],
+    ins: ["Form 4 purchase", "Company file (anonymised)", "Market context", "Success rule: beat the Russell 2000 by 0.6% in 21 days"], buy: "Score 65 or more, recorded only: it never sends an alert.", why: "A new way to forecast: judge an outcome by how much fiction it needs, not by gut feeling.", f: ["6 stories", "Blind checker", "Shadow test"] },
 };
+const rnum = (n) => (n || 0).toLocaleString("en-US");
+// live numbers of one method, for the hero and the method page
+function rStats(k) {
+  const R = S.rsR; if (!R) return null;
+  const LR = R.live_rows || [], past = k === "rule" || k === "model";
+  const src = (past ? R.samples.history : R.samples.live).net21.methods[k] || {}, c = src.thr?.fixed || { n: 0 };
+  const read = LR.filter((r) => r.sc[k] != null), sig = LR.filter((r) => r.sig[k]);
+  const due = sig.filter((r) => r.net21 == null).map((r) => r.d).sort()[0];
+  return { c, past, read: read.length, sig: sig.length, last: read.slice(0, 6), due: due ? sellDay(nextTD(addD(due, 1))) : null };
+}
 function methodCard(k) {
   const m = RM.find((x) => x.k === k), I = RINFO[k]; if (!m || !I) return;
   closeMethodCard(true);
-  const w = document.createElement("div"); w.className = "mc-w";
-  w.innerHTML = `<div class="mc-s"></div><div class="mc" role="dialog" aria-modal="true" aria-label="${esc(m.n)}" style="--c:${m.c}">
-    <button class="mc-x" aria-label="Close">${X}</button>
-    <div class="mc-h"><i></i><div><h3>${esc(m.n)}</h3><span>${esc(I.t)}</span></div></div>
-    <p class="mc-l">${esc(I.h)}</p>${I.p.map((x) => `<p>${esc(x)}</p>`).join("")}
-    <div class="mc-f">${I.f.map((x) => `<span>${esc(x)}</span>`).join("")}</div></div>`;
+  const z = rStats(k), c = z?.c || { n: 0 }, n = c.n || 0;
+  const [nm, ver] = m.n.split(" ");
+  const sec = (code, body) => `<section><div class="mp-c"><i>❯</i> ${esc(code)}</div>${body}</section>`;
+  const w = document.createElement("div"); w.className = "mc-w mp-w";
+  w.innerHTML = `<div class="mp" role="dialog" aria-modal="true" aria-label="${esc(m.n)}">
+    <div class="mp-top"><button class="mp-b">← research</button><span>~/research/${esc(nm.toLowerCase())}</span><button class="mc-x" aria-label="Close">${X}</button></div>
+    <div class="mp-in">
+      <div class="mp-c"><i>❯</i> man ${esc(nm.toLowerCase())}</div>
+      <h2 class="mp-n">${esc(nm)}<span>${esc(ver || "")}</span></h2>
+      <div class="mp-t">${esc(I.t)}</div>
+      <p class="mp-h">${esc(I.h)}</p>
+      ${sec("how_it_works()", `<ol class="mp-s">${I.steps.map(([a, b], i) => `<li><span class="mp-k">${String(i + 1).padStart(2, "0")}</span><div><b>${esc(a)}</b><p>${esc(b)}</p></div></li>`).join("")}</ol>`)}
+      ${sec("inputs", `<div class="mp-i">${I.ins.map((x) => `<span>[${esc(x)}]</span>`).join("")}</div>`)}
+      ${sec("signal_when", `<p class="mp-p">${esc(I.buy)}</p>`)}
+      ${sec("why_it_matters", `<p class="mp-p">${esc(I.why)}</p>`)}
+      ${z ? sec(`stats(${z.past ? "past buys" : "live"})`, `<div class="mp-g">
+        <div><b>${rnum(z.past ? c.signals : z.read)}</b><span>${z.past ? "signals in past buys" : "buys read"}</span></div>
+        <div><b>${rnum(z.past ? n : z.sig)}</b><span>${z.past ? "with a result" : "at 65+"}</span></div>
+        <div><b>${n >= 30 ? "judged" : `${n}/30`}</b><span>${n >= 30 ? "30+ results" : z.due ? "first result " + fdate(z.due) : "results"}</span></div>
+        <div><b>${n ? pct(c.mean, 1) : "–"}</b><span>per trade vs Russell 2000</span></div></div>`) : ""}
+      ${z && !z.past && z.last.length ? sec("latest_readings()", `<div class="mp-l">${z.last.map((r) => `<div><span>${esc(r.t)}</span><span>${fdate(r.d)}</span><span class="mp-sc">${Math.round(r.sc[k])}</span><span>${r.sig[k] ? "▲ 65+" : ""}</span></div>`).join("")}</div>`) : ""}
+      <button class="mp-plot" data-plot="${k}">❯ plot("${esc(m.n)}")</button>
+    </div></div>`;
   document.body.appendChild(w);
   requestAnimationFrame(() => w.classList.add("in"));
   const close = () => closeMethodCard();
-  $(".mc-s", w).onclick = close; $(".mc-x", w).onclick = close;
+  $(".mc-x", w).onclick = close; $(".mp-b", w).onclick = close;
+  $(".mp-plot", w).onclick = () => { closeMethodCard(true); if (S.rsSel !== k) { S.rsSel = k; vResearch().then(() => $(".stg")?.scrollIntoView({ block: "start" })); } else $(".stg")?.scrollIntoView({ block: "start" }); };
   S.mcKey = (e) => { if (e.key === "Escape") close(); }; document.addEventListener("keydown", S.mcKey);
-  $(".mc-x", w).focus({ preventScroll: true });
+  $(".mp-b", w).focus({ preventScroll: true });
 }
 function closeMethodCard(now) {
   const w = $(".mc-w"); if (!w) return;
@@ -822,6 +861,7 @@ function typeCmds() {
 async function vResearch() {
   const R = await rsGet();
   if (S.view !== "research") return;
+  S.rsR = R;
   let st = { sample: null, thr: "fixed", hz: "net21" };
   try { st = { ...st, ...JSON.parse(localStorage.getItem(RS_K) || "{}") }; } catch {}
   if (!R) { $("#view").innerHTML = `<div class="page sig rsr"><div class="wrap"><div class="empty"><i></i>The research data is being prepared. It appears after the next data run, in about 20 minutes.</div></div></div>`; return; }
@@ -971,7 +1011,7 @@ async function vResearch() {
 
   // ---- per-buy table (live)
   const LR = R.live_rows || [];
-  const tbl = `<div class="rtb"><div class="rtr rth"><span>Buy</span>${RM.map((m) => `<span title="${m.n}"><i style="background:${m.c}"></i>${m.k === "rule" ? "Rule" : m.k === "model" ? "Model" : m.k === "ai1" ? "Agent 1" : m.k === "ai3" ? "Agent 2" : m.k === "both" ? "Agent 3" : "Agent 4"}</span>`).join("")}<span>5 d</span><span>21 d</span></div>
+  const tbl = `<div class="rtb"><div class="rtr rth"><span>Buy</span>${RM.map((m) => `<span title="${m.n}"><i style="background:${m.c}"></i>${m.n.split(" ")[0]}</span>`).join("")}<span>5 d</span><span>21 d</span></div>
     ${LR.slice(0, S.rsAll ? LR.length : 25).map((r) => `<div class="rtr"><span><b class="mono">${esc(r.t)}</b><small>${fdate(r.d)}</small></span>${RM.map((m) => { const v = r.sc[m.k]; return `<span class="mono${r.sig[m.k] ? " on" : ""}" ${r.sig[m.k] ? `style="--c:${m.c}"` : ""}>${m.k === "both" ? (r.sig[m.k] ? "yes" : "·") : v == null ? "–" : Math.round(v)}</span>`; }).join("")}<span class="mono ${cls(r.net5)}">${pp(r.net5)}</span><span class="mono ${cls(r.net21)}">${pp(r.net21)}</span></div>`).join("")}
     ${LR.length > 25 && !S.rsAll ? `<button class="showall rsa">Show all ${LR.length} buys</button>` : ""}</div>`;
 
@@ -983,23 +1023,36 @@ async function vResearch() {
     const st2 = !done ? "" : g.c.sig ? "beats average" : g.c.edge < 0 ? "below average" : "not proven";
     return `<div class="tr2${sel ? " sel" : ""}${n ? "" : " off"}" data-sel="${g.m.k}" role="button" tabindex="0" aria-pressed="${sel}">
       <span class="t-p">${sel ? "❯" : ""}</span><span class="t-k">${String(trk).padStart(2, "0")}</span>
-      <span class="t-n"><b>${esc(g.m.n)}</b><button class="mi" data-mi="${g.m.k}" aria-label="What is ${esc(g.m.n)}?">?</button><small>${esc(g.m.d)} · ${g.past ? "past buys" : "live"}</small></span>
+      <span class="t-n"><b>${esc(g.m.n)}</b><em class="t-go">man ›</em><small>${esc(g.m.d)} · ${g.past ? "past buys" : "live"}</small></span>
       <span class="t-t">${n.toLocaleString("en-US")}<small>${n ? Math.round((g.c.hit || 0) * 100) + "% won" : "trades"}</small></span>
       <span class="t-b">${done ? "judged ✓" : `[${bar(n)}] ${n}/30`}<small>${done ? st2 : due ? "first result " + fdate(due) : "no result yet"}</small></span>
       <span class="t-r">${n ? pp(g.c.mean) : "–"}<small>${sel ? "on the plot" : "per trade"}</small></span></div>`; };
   const tlist = `<div class="tlist"><div class="tr2 th"><span></span><span></span><span>method</span><span>trades</span><span>results</span><span>per trade</span></div>
     ${jd.map(trow).join("")}${jd.length && wt.length ? `<div class="tsep">-- under 30 trades: not judged yet --</div>` : ""}${wt.map(trow).join("")}</div>`;
   const cmd = (code, cm) => `<div class="xc" data-ty="${esc(code)}">${esc(code)}${cm ? `<span class="xcm">  # ${esc(cm)}</span>` : ""}</div>`;
+  // ---- the new agent first (Raphael: centre the page on it)
+  const hz = rStats("debt"), hm = RM.find((m) => m.k === "debt"), hI = RINFO.debt;
+  const hero = hz && hm ? `<section class="tblk hero">${cmd("occam.status()", "the new agent, shadow test")}
+      <div class="hr-g"><div class="hr-a">
+        <h2 class="hr-n">${esc(hm.n.split(" ")[0])}<span>${esc(hm.n.split(" ")[1] || "")}</span></h2>
+        <p class="hr-h">${esc(hI.h)}</p>
+        <ol class="hr-s">${hI.steps.map(([a]) => `<li>${esc(a)}</li>`).join("")}</ol>
+        <button class="hr-o" data-mi="debt">❯ man occam<span>how it works, in plain words</span></button></div>
+      <div class="hr-b">
+        <div class="hr-k"><div><b>${rnum(hz.read)}</b><span>buys read</span></div><div><b>${rnum(hz.sig)}</b><span>at 65+</span></div><div><b>${(hz.c.n || 0) >= 30 ? "judged" : `${hz.c.n || 0}/30`}</b><span>${hz.due ? "first result " + fdate(hz.due) : "results"}</span></div></div>
+        <div class="hr-l"><div class="hr-lh">latest readings</div>${hz.last.slice(0, 5).map((r) => `<div><span>${esc(r.t)}</span><i style="--w:${Math.max(2, Math.round(r.sc.debt))}%"></i><b>${Math.round(r.sc.debt)}</b></div>`).join("") || `<div class="dim">waiting for the first reading</div>`}</div>
+      </div></div></section>` : "";
   $("#view").innerHTML = `<div class="page sig rsr term">
     <div class="wrap">
       ${cmd(`research.compare(methods=${G.length}, protocol="v${P.version}")`, "fixed " + fdate(P.registered) + " " + P.registered.slice(0, 4) + ", before any live result")}
       <div class="xo">${(bf.events || 0).toLocaleString("en-US")} past buys · ${live.net21.n_all} live buys · ${liveKnown} live results · fingerprint ${esc(String(R.protocol_sha || "").slice(0, 12))}</div>
+      ${hero}
       <section class="tblk">${cmd("verdict()")}
         <div class="xo dim">${esc(vE.toLowerCase())}</div><h2 class="tv">${vH}</h2>${vS ? `<div class="xo">${vS}</div>` : ""}</section>
       <section class="tblk stg">${cmd(`plot("${pick.m.n}", vs="Russell 2000")`, "$1,000 per trade, held 21 days, after costs")}
         <div class="tlg"><span><i class="k1"></i>${esc(pick.m.n)}</span><span><i class="k2"></i>same money in the Russell 2000</span></div>
         ${chart}${kpis}</section>
-      <section class="tblk">${cmd("methods.rank()", "tap one to plot it")}${tlist}</section>
+      <section class="tblk">${cmd("methods.rank()", "tap one to see what it does")}${tlist}</section>
       <details class="rdx"><summary><span>details --stats --calibration --protocol</span></summary>
         <div class="rctl"><div class="seg">${btn("sample", "live", "Live")}${btn("sample", "history", "Past buys")}</div><div class="seg">${Object.entries(RTHR).map(([k, l]) => btn("thr", k, l)).join("")}</div><div class="seg">${btn("hz", "net21", "21 days")}${btn("hz", "net5", "5 days")}</div></div>
         <p class="rvd2 ${vc}"><b>${vh}</b> <span>${vt}</span></p>
@@ -1009,7 +1062,7 @@ async function vResearch() {
         <section class="blk2"><header><h3>Method</h3><span>Fixed on ${fdate(P.registered)} ${P.registered.slice(0, 4)}, before any live result. Fingerprint ${esc(R.protocol_sha)}.</span></header>
           <div class="rme">
             <p class="rq">${esc(P.question)}</p>
-            <details open><summary>The methods shown (Agent 1 and Agent 3 are still measured, hidden)</summary><ol>${RM.map((m) => `<li style="--c:${m.c}"><b>${m.n}.</b> ${esc((P.methods[m.k] || "").replace(/^\d\.\s*/, ""))}</li>`).join("")}</ol></details>
+            <details open><summary>The methods shown (two older agents are still measured, hidden)</summary><ol>${RM.map((m) => `<li style="--c:${m.c}"><b>${m.n}.</b> ${esc((P.methods[m.k] || "").replace(/^\d\.\s*/, ""))}</li>`).join("")}</ol></details>
             <details><summary>Population, entry and exit</summary><p>${esc(P.population)}</p><p>${esc(P.entry_exit)}</p><p><b>Primary endpoint.</b> ${esc(P.primary_endpoint)}</p></details>
             <details><summary>Thresholds</summary>${Object.entries(P.thresholds).map(([k, v]) => `<p><b>${RTHR[k]}.</b> ${esc(v)}</p>`).join("")}</details>
             <details><summary>Samples</summary>${Object.entries(P.samples).map(([k, v]) => `<p><b>${k === "live" ? "Live" : "Past buys"}.</b> ${esc(v)}</p>`).join("")}</details>
@@ -1046,7 +1099,7 @@ async function vResearch() {
       const out = () => { cancelAnimationFrame(raf); last = -1; xh.style.display = "none"; tip.hidden = true; };
       const hit = $(".hit", svg); hit.addEventListener("pointermove", mv); hit.addEventListener("pointerdown", mv); hit.addEventListener("pointerleave", out); hit.addEventListener("pointercancel", out);
     } }
-  $$("[data-sel]").forEach((el) => { const go = () => { if (S.rsSel === el.dataset.sel) return; S.rsSel = el.dataset.sel; const y = $(".page")?.scrollTop; vResearch().then(() => { const pg = $(".page"); if (pg && y != null) pg.scrollTop = y; }); };
+  $$("[data-sel]").forEach((el) => { const go = () => methodCard(el.dataset.sel);
     el.onclick = go; el.onkeydown = (e) => { if (e.key === "Enter" || e.key === " ") { e.preventDefault(); go(); } }; });
   { const dx = $(".rdx"); if (dx) { if (S.rsOpen) dx.open = true; dx.ontoggle = () => (S.rsOpen = dx.open); } }
   $$(".rctl [data-g]").forEach((b) => (b.onclick = () => { st[b.dataset.g] = b.dataset.v; try { localStorage.setItem(RS_K, JSON.stringify(st)); } catch {} const y = $(".page")?.scrollTop; vResearch().then(() => { const pg = $(".page"); if (pg && y != null) pg.scrollTop = y; }); }));
