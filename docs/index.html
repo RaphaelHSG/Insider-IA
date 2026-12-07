@@ -10,9 +10,9 @@
 <meta name="mobile-web-app-capable" content="yes">
 <meta name="apple-mobile-web-app-status-bar-style" content="black-translucent">
 <meta name="apple-mobile-web-app-title" content="Meridian">
-<link rel="apple-touch-icon" href="apple-touch-icon.png?v=77">
-<link rel="icon" type="image/png" href="icon-192.png?v=77">
-<link rel="manifest" href="manifest.json?v=77">
+<link rel="apple-touch-icon" href="apple-touch-icon.png?v=78">
+<link rel="icon" type="image/png" href="icon-192.png?v=78">
+<link rel="manifest" href="manifest.json?v=78">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Geist:wght@400;500;600&family=Geist+Mono:wght@400;500&display=swap">
@@ -1252,6 +1252,12 @@ button.gln:hover em{border-color:var(--tx2);color:var(--tx2)}
 @media (max-width:600px){.bt-name{font-size:19px;letter-spacing:.22em}.bt-sub,.bt-cmd span{display:none}#boot{font-size:12px}}
 .rmark{cursor:pointer}
 @media (prefers-reduced-motion:reduce){#boot,.bt-lines>div,.bt-mark *{transition:none;animation:none!important;opacity:1!important;stroke-dashoffset:0!important}}
+/* v78: the terminal is the home page; a clear button in every tab goes back to it */
+header .home{height:36px;display:flex;align-items:center;gap:9px;margin-right:-8px;padding:0 14px 0 12px;border:1px solid var(--line2);border-radius:9px;background:#060809;color:var(--tx);font:500 13px var(--mono);letter-spacing:.02em;transition:border-color .15s,transform .12s}
+header .home b{font-weight:500;color:var(--em)}
+header .home:hover{border-color:var(--em)}
+header .home:active{transform:scale(.97)}
+@media (max-width:600px){header .home span{display:none}header .home{padding:0 10px}}
 </style>
 </head>
 <body>
@@ -1282,6 +1288,7 @@ button.gln:hover em{border-color:var(--tx2);color:var(--tx2)}
   </aside>
   <div class="main2">
   <header>
+    <button class="home" id="home" type="button" aria-label="Back to the Meridian menu"><b>❯_</b><span>Menu</span></button>
     <nav class="tabs" id="tabs" aria-label="Sections"></nav>
     <div class="fx"></div>
     <div class="upd" id="upd"></div>
@@ -1290,6 +1297,6 @@ button.gln:hover em{border-color:var(--tx2);color:var(--tx2)}
   <main id="view"></main>
   </div>
 </div>
-<script src="app.js?v=77"></script>
+<script src="app.js?v=78"></script>
 </body>
 </html>
