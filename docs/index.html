@@ -10,9 +10,9 @@
 <meta name="mobile-web-app-capable" content="yes">
 <meta name="apple-mobile-web-app-status-bar-style" content="black-translucent">
 <meta name="apple-mobile-web-app-title" content="Meridian">
-<link rel="apple-touch-icon" href="apple-touch-icon.png?v=76">
-<link rel="icon" type="image/png" href="icon-192.png?v=76">
-<link rel="manifest" href="manifest.json?v=76">
+<link rel="apple-touch-icon" href="apple-touch-icon.png?v=77">
+<link rel="icon" type="image/png" href="icon-192.png?v=77">
+<link rel="manifest" href="manifest.json?v=77">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Geist:wght@400;500;600&family=Geist+Mono:wght@400;500&display=swap">
@@ -1222,6 +1222,12 @@ button.gln:hover em{border-color:var(--tx2);color:var(--tx2)}
 .bt-lines .w{color:#E3E9E7}.bt-lines .g{color:#00C896}.bt-lines .r{color:#FF5A4F}.bt-lines .y{color:#D8B46A}.bt-lines .q{color:#9AA8A5;font-style:italic}
 .bt-lines .tk{padding:0 3px;margin:0 -3px;border:0;border-radius:3px;background:transparent;color:#F4F7F6;font:inherit;text-decoration:underline;text-decoration-color:rgba(0,200,150,.5);text-underline-offset:3px}
 .bt-lines .tk:hover{background:rgba(0,200,150,.12)}
+/* v77: one colour for the whole code (Raphael: "tout de la même couleur") */
+.bt-lines{color:#D5DDDA}
+#btlines *,#btlines .c::before{color:inherit!important}
+.bt-lines .q{font-style:normal}
+.bt-lines .tk{text-decoration-color:rgba(213,221,218,.35)}
+.bt-lines .tk:hover{background:rgba(213,221,218,.08)}
 .bt-cur{display:inline-block;width:.55em;height:1.1em;margin-left:2px;vertical-align:-3px;background:#00C896;animation:btb 1s steps(2,jump-none) infinite}
 .bt-go{display:flex;flex-direction:column;justify-content:center;gap:4px;min-height:0}
 .bt-go small{font-size:11.5px;color:#4A5755;margin-bottom:8px;letter-spacing:.04em}
@@ -1284,6 +1290,6 @@ button.gln:hover em{border-color:var(--tx2);color:var(--tx2)}
   <main id="view"></main>
   </div>
 </div>
-<script src="app.js?v=76"></script>
+<script src="app.js?v=77"></script>
 </body>
 </html>
