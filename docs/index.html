@@ -12,7 +12,7 @@
 <meta name="apple-mobile-web-app-title" content="Meridian">
 <link rel="apple-touch-icon" href="apple-touch-icon.png?v=82">
 <link rel="icon" type="image/png" href="icon-192.png?v=82">
-<link rel="manifest" href="manifest.json?v=83">
+<link rel="manifest" href="manifest.json?v=84">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Geist:wght@400;500;600&family=Geist+Mono:wght@400;500&display=swap">
@@ -1436,6 +1436,43 @@ header .home,.tabs,.tabs button,.search input,.sres,.sres button,.back,.cdn,.zoo
   .mp-in{padding:24px 18px 50px}
 }
 @media (prefers-reduced-motion:reduce){.mp{transition:none}}
+/* v84: Research opens on a model picker; each model has its own page with tabs */
+.rsr.term .xo+.xc{margin-top:18px}
+.pk .pk-d{width:100%;max-width:none}
+.pk{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:12px;margin:16px 0 8px}
+.pk-d{position:relative;display:flex;flex-direction:column;align-items:flex-start;gap:6px;min-height:200px;padding:20px 20px 18px;border:1px solid rgba(213,221,218,.14);background:transparent;color:#D5DDDA;text-align:left;cursor:pointer;transition:border-color .15s,background .15s,transform .15s}
+.pk-d:hover{border-color:rgba(0,200,150,.6);background:rgba(0,200,150,.03)}
+.pk-d:active{transform:scale(.99)}
+.pk-d.lead{grid-column:1/-1;min-height:0;padding:26px 26px 22px;border-color:rgba(0,200,150,.45)}
+.pk-k{font-size:11px;color:#4A5755}
+.pk-n{font-size:30px;line-height:1.05;font-weight:500;letter-spacing:-.02em;color:#F4F7F6}
+.pk-d.lead .pk-n{font-size:52px}
+.pk-n sup{margin-left:.3em;font-size:.42em;color:#00C896;letter-spacing:0;vertical-align:.9em}
+.pk-t{font-size:11.5px;color:#6E7F7B}
+.pk-h{margin-top:4px;color:#AEBAB7;line-height:1.5}
+.pk-d.lead .pk-h{font-size:18px;color:#F4F7F6}
+.pk-by{font-size:12px;color:#00C896}
+.pk-s{margin-top:auto;padding-top:12px;font-size:12px;color:#D5DDDA}
+.pk-go{position:absolute;right:18px;bottom:16px;font-size:12px;color:#4A5755}
+.pk-d:hover .pk-go{color:#00C896}
+.pk-b{margin:18px 0 6px;padding:6px 0;border:0;background:none;color:#AEBAB7;cursor:pointer}
+.pk-b:hover{color:#F4F7F6}
+.rsr.term .mp-c{margin-top:10px}
+.pk-tabs{display:flex;gap:0;margin-top:26px;border-bottom:1px solid rgba(213,221,218,.12)}
+.pk-tabs button{padding:10px 18px;border:0;background:none;color:#6E7F7B;cursor:pointer;border-bottom:1px solid transparent;margin-bottom:-1px}
+.pk-tabs button::before{content:"--"}
+.pk-tabs button[aria-pressed=true]{color:#F4F7F6;border-bottom-color:#00C896}
+.pk-body{max-width:860px;padding-bottom:20px}
+.pk-body .mp-h{margin-top:22px}
+.mp-lh{font-size:11px;color:#4A5755!important}
+.mp-l div{grid-template-columns:80px 1fr 50px 70px 80px}
+.mp-l div span:last-child{text-align:right}
+@media (max-width:900px){
+  .pk{grid-template-columns:1fr}
+  .pk-d{min-height:0}
+  .pk-d.lead .pk-n{font-size:42px}
+  .pk-tabs button{padding:10px 12px}
+}
 </style>
 </head>
 <body>
@@ -1474,6 +1511,6 @@ header .home,.tabs,.tabs button,.search input,.sres,.sres button,.back,.cdn,.zoo
   <main id="view"></main>
   </div>
 </div>
-<script src="app.js?v=83"></script>
+<script src="app.js?v=84"></script>
 </body>
 </html>

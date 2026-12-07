@@ -73,7 +73,7 @@ function render() {
     const v = $("#view"); S.view = b.dataset.v; render();
     v.classList.remove("enter"); void v.offsetWidth; v.classList.add("enter");
   }));
-  if (S.lastView !== S.view) { S.typedFor = null; S.lastView = S.view; }
+  if (S.lastView !== S.view) { S.typedFor = null; S.lastView = S.view; S.rsModel = null; }
   closePanel(); ({ map: vMap, signals: vSignals, trades: vTrades, research: vResearch })[S.view]();
   if (typeof tickCountdown === "function") tickCountdown();
 }
@@ -793,39 +793,30 @@ function rStats(k) {
   const due = sig.filter((r) => r.net21 == null).map((r) => r.d).sort()[0];
   return { c, past, read: read.length, sig: sig.length, last: read.slice(0, 6), due: due ? sellDay(nextTD(addD(due, 1))) : null };
 }
-function methodCard(k) {
-  const m = RM.find((x) => x.k === k), I = RINFO[k]; if (!m || !I) return;
-  closeMethodCard(true);
-  const z = rStats(k), c = z?.c || { n: 0 }, n = c.n || 0;
-  const [nm, ver] = m.n.split(" ");
-  const sec = (code, body) => `<section><div class="mp-c"><i>❯</i> ${esc(code)}</div>${body}</section>`;
-  const w = document.createElement("div"); w.className = "mc-w mp-w";
-  w.innerHTML = `<div class="mp" role="dialog" aria-modal="true" aria-label="${esc(m.n)}">
-    <div class="mp-top"><button class="mp-b">← research</button><span>~/research/${esc(nm.toLowerCase())}</span><button class="mc-x" aria-label="Close">${X}</button></div>
-    <div class="mp-in">
-      <div class="mp-c"><i>❯</i> man ${esc(nm.toLowerCase())}</div>
-      <h2 class="mp-n">${esc(nm)}<span>${esc(ver || "")}</span></h2>
-      <div class="mp-t">${esc(I.t)}</div>${I.by ? `<div class="mp-by">— ${esc(I.by)}</div>` : ""}
-      <p class="mp-h">${esc(I.h)}</p>
-      ${sec("how_it_works()", `<ol class="mp-s">${I.steps.map(([a, b], i) => `<li><span class="mp-k">${String(i + 1).padStart(2, "0")}</span><div><b>${esc(a)}</b><p>${esc(b)}</p></div></li>`).join("")}</ol>`)}
-      ${sec("inputs", `<div class="mp-i">${I.ins.map((x) => `<span>[${esc(x)}]</span>`).join("")}</div>`)}
-      ${sec("signal_when", `<p class="mp-p">${esc(I.buy)}</p>`)}
-      ${sec("why_it_matters", `<p class="mp-p">${esc(I.why)}</p>`)}
-      ${z ? sec(`stats(${z.past ? "past buys" : "live"})`, `<div class="mp-g">
-        <div><b>${rnum(z.past ? c.signals : z.read)}</b><span>${z.past ? "signals in past buys" : "buys read"}</span></div>
-        <div><b>${rnum(z.past ? n : z.sig)}</b><span>${z.past ? "with a result" : "at 65+"}</span></div>
-        <div><b>${n >= 30 ? "judged" : `${n}/30`}</b><span>${n >= 30 ? "30+ results" : z.due ? "first result " + fdate(z.due) : "results"}</span></div>
-        <div><b>${n ? pct(c.mean, 1) : "–"}</b><span>per trade vs Russell 2000</span></div></div>`) : ""}
-      ${z && !z.past && z.last.length ? sec("latest_readings()", `<div class="mp-l">${z.last.map((r) => `<div><span>${esc(r.t)}</span><span>${fdate(r.d)}</span><span class="mp-sc">${Math.round(r.sc[k])}</span><span>${r.sig[k] ? "▲ 65+" : ""}</span></div>`).join("")}</div>`) : ""}
-      <button class="mp-plot" data-plot="${k}">❯ plot("${esc(m.n)}")</button>
-    </div></div>`;
-  document.body.appendChild(w);
-  requestAnimationFrame(() => w.classList.add("in"));
-  const close = () => closeMethodCard();
-  $(".mc-x", w).onclick = close; $(".mp-b", w).onclick = close;
-  $(".mp-plot", w).onclick = () => { closeMethodCard(true); if (S.rsSel !== k) { S.rsSel = k; vResearch().then(() => $(".stg")?.scrollIntoView({ block: "start" })); } else $(".stg")?.scrollIntoView({ block: "start" }); };
-  S.mcKey = (e) => { if (e.key === "Escape") close(); }; document.addEventListener("keydown", S.mcKey);
-  $(".mp-b", w).focus({ preventScroll: true });
+const rsec = (code, body) => `<section><div class="mp-c"><i>❯</i> ${esc(code)}</div>${body}</section>`;
+// "what it does": plain words, steps, inputs, signal rule, why it matters
+function mWhat(k) {
+  const I = RINFO[k];
+  return `<p class="mp-h">${esc(I.h)}</p>
+    ${rsec("how_it_works()", `<ol class="mp-s">${I.steps.map(([a, b], i) => `<li><span class="mp-k">${String(i + 1).padStart(2, "0")}</span><div><b>${esc(a)}</b><p>${esc(b)}</p></div></li>`).join("")}</ol>`)}
+    ${rsec("inputs", `<div class="mp-i">${I.ins.map((x) => `<span>[${esc(x)}]</span>`).join("")}</div>`)}
+    ${rsec("signal_when", `<p class="mp-p">${esc(I.buy)}</p>`)}
+    ${rsec("why_it_matters", `<p class="mp-p">${esc(I.why)}</p>`)}`;
+}
+function mStats(k) {
+  const z = rStats(k); if (!z) return "";
+  const c = z.c || { n: 0 }, n = c.n || 0;
+  return `<div class="mp-g">
+    <div><b>${rnum(z.past ? c.signals : z.read)}</b><span>${z.past ? "signals in past buys" : "buys read"}</span></div>
+    <div><b>${rnum(z.past ? n : z.sig)}</b><span>${z.past ? "with a result" : "at 65+"}</span></div>
+    <div><b>${n >= 30 ? "judged" : `${n}/30`}</b><span>${n >= 30 ? "30+ results" : z.due ? "first result " + fdate(z.due) : "results"}</span></div>
+    <div><b>${n ? pct(c.mean, 1) : "–"}</b><span>per trade vs Russell 2000</span></div></div>`;
+}
+// latest live readings of one model
+function mReads(k) {
+  const LR = (S.rsR?.live_rows || []).filter((r) => r.sc[k] != null).slice(0, 30);
+  if (!LR.length) return `<p class="mp-p">No reading yet.</p>`;
+  return `<div class="mp-l"><div class="mp-lh"><span>ticker</span><span>filed</span><span>score</span><span>signal</span><span>21 d</span></div>${LR.map((r) => `<div><span>${esc(r.t)}</span><span>${fdate(r.d)}</span><span class="mp-sc">${Math.round(r.sc[k])}</span><span>${r.sig[k] ? "▲ 65+" : "·"}</span><span>${r.net21 == null ? "pending" : pct(r.net21, 1)}</span></div>`).join("")}</div>`;
 }
 function closeMethodCard(now) {
   const w = $(".mc-w"); if (!w) return;
@@ -931,6 +922,7 @@ async function vResearch() {
   else { vE = "Live test in progress"; vH = "Too early to judge the AI."; vS = aiDue ? `First result ${fdate(aiDue)}.` : ""; vC = "wait"; }
 
   // ---- picked method (tap a column to change it)
+  if (S.rsModel) S.rsSel = S.rsModel;
   const pick = G.find((g) => g.m.k === S.rsSel) || G.filter((g) => g.curve.length > 1).sort((a, b) => b.curve[b.curve.length - 1][1] - a.curve[a.curve.length - 1][1])[0] || G[3];
   S.rsSel = pick.m.k;
 
@@ -1016,43 +1008,24 @@ async function vResearch() {
     ${LR.length > 25 && !S.rsAll ? `<button class="showall rsa">Show all ${LR.length} buys</button>` : ""}</div>`;
 
   const bf = R.backfill || {};
-  // terminal rows for the six methods: tap one to plot it
-  const bar = (n) => { const f = Math.min(10, Math.round((n / 30) * 10)); return "■".repeat(f) + "·".repeat(10 - f); };
-  let trk = 0;
-  const trow = (g) => { trk++; const n = g.c.n || 0, done = n >= 30, due = firstDue(g.m.k), sel = pick === g;
-    const st2 = !done ? "" : g.c.sig ? "beats average" : g.c.edge < 0 ? "below average" : "not proven";
-    return `<div class="tr2${sel ? " sel" : ""}${n ? "" : " off"}" data-sel="${g.m.k}" role="button" tabindex="0" aria-pressed="${sel}">
-      <span class="t-p">${sel ? "❯" : ""}</span><span class="t-k">${String(trk).padStart(2, "0")}</span>
-      <span class="t-n"><b>${esc(g.m.n)}</b><em class="t-go">man ›</em><small>${esc(g.m.d)} · ${g.past ? "past buys" : "live"}</small></span>
-      <span class="t-t">${n.toLocaleString("en-US")}<small>${n ? Math.round((g.c.hit || 0) * 100) + "% won" : "trades"}</small></span>
-      <span class="t-b">${done ? "judged ✓" : `[${bar(n)}] ${n}/30`}<small>${done ? st2 : due ? "first result " + fdate(due) : "no result yet"}</small></span>
-      <span class="t-r">${n ? pp(g.c.mean) : "–"}<small>${sel ? "on the plot" : "per trade"}</small></span></div>`; };
-  const tlist = `<div class="tlist"><div class="tr2 th"><span></span><span></span><span>method</span><span>trades</span><span>results</span><span>per trade</span></div>
-    ${jd.map(trow).join("")}${jd.length && wt.length ? `<div class="tsep">-- under 30 trades: not judged yet --</div>` : ""}${wt.map(trow).join("")}</div>`;
   const cmd = (code, cm) => `<div class="xc" data-ty="${esc(code)}">${esc(code)}${cm ? `<span class="xcm">  # ${esc(cm)}</span>` : ""}</div>`;
-  // ---- the new agent first (Raphael: centre the page on it)
-  const hz = rStats("debt"), hm = RM.find((m) => m.k === "debt"), hI = RINFO.debt;
-  const hero = hz && hm ? `<section class="tblk hero">${cmd("page.status()", "Raphael Page's method, shadow test")}
-      <div class="hr-g"><div class="hr-a">
-        <h2 class="hr-n">${esc(hm.n.split(" ")[0])}<span>${esc(hm.n.split(" ")[1] || "")}</span></h2>
-        <p class="hr-h">${esc(hI.h)}</p>
-        <ol class="hr-s">${hI.steps.map(([a]) => `<li>${esc(a)}</li>`).join("")}</ol>
-        <button class="hr-o" data-mi="debt">❯ man page<span>how it works, in plain words</span></button></div>
-      <div class="hr-b">
-        <div class="hr-k"><div><b>${rnum(hz.read)}</b><span>buys read</span></div><div><b>${rnum(hz.sig)}</b><span>at 65+</span></div><div><b>${(hz.c.n || 0) >= 30 ? "judged" : `${hz.c.n || 0}/30`}</b><span>${hz.due ? "first result " + fdate(hz.due) : "results"}</span></div></div>
-        <div class="hr-l"><div class="hr-lh">latest readings</div>${hz.last.slice(0, 5).map((r) => `<div><span>${esc(r.t)}</span><i style="--w:${Math.max(2, Math.round(r.sc.debt))}%"></i><b>${Math.round(r.sc.debt)}</b></div>`).join("") || `<div class="dim">waiting for the first reading</div>`}</div>
-      </div></div></section>` : "";
-  $("#view").innerHTML = `<div class="page sig rsr term">
-    <div class="wrap">
-      ${cmd(`research.compare(methods=${G.length}, protocol="v${P.version}")`, "fixed " + fdate(P.registered) + " " + P.registered.slice(0, 4) + ", before any live result")}
-      <div class="xo">${(bf.events || 0).toLocaleString("en-US")} past buys · ${live.net21.n_all} live buys · ${liveKnown} live results · fingerprint ${esc(String(R.protocol_sha || "").slice(0, 12))}</div>
-      ${hero}
+  // ---- arrival: pick one of the models (Raphael, Dec 7 2026); the new agent comes first
+  const door = (g, i) => { const I = RINFO[g.m.k], z = rStats(g.m.k), n = g.c.n || 0, [nm, ver] = g.m.n.split(" ");
+    const stat = n >= 30 ? `${pp(g.c.mean)} per trade · ${g.c.sig ? "beats average" : g.c.edge < 0 ? "below average" : "not proven"}` : `${n}/30 results${z?.due ? " · first " + fdate(z.due) : ""}`;
+    return `<button class="pk-d${g.m.k === "debt" ? " lead" : ""}" data-model="${g.m.k}">
+      <span class="pk-k">${String(i + 1).padStart(2, "0")}</span>
+      <span class="pk-n">${esc(nm)}<sup>${esc(ver || "")}</sup></span>
+      <span class="pk-t">${esc(I.t)}</span>
+      <span class="pk-h">${esc(I.h)}</span>
+      ${g.m.k === "debt" ? `<span class="pk-by">— ${esc(I.by || "")}</span>` : ""}
+      <span class="pk-s">${stat}</span><span class="pk-go">open ›</span></button>`; };
+  const order = ["debt", "ai3", "model", "rule"].map((k) => G.find((g) => g.m.k === k)).filter(Boolean);
+  let body;
+  if (!S.rsModel) {
+    body = `${cmd("research.select()", "pick a model")}
+      <div class="pk">${order.map(door).join("")}</div>
       <section class="tblk">${cmd("verdict()")}
         <div class="xo dim">${esc(vE.toLowerCase())}</div><h2 class="tv">${vH}</h2>${vS ? `<div class="xo">${vS}</div>` : ""}</section>
-      <section class="tblk stg">${cmd(`plot("${pick.m.n}", vs="Russell 2000")`, "$1,000 per trade, held 21 days, after costs")}
-        <div class="tlg"><span><i class="k1"></i>${esc(pick.m.n)}</span><span><i class="k2"></i>same money in the Russell 2000</span></div>
-        ${chart}${kpis}</section>
-      <section class="tblk">${cmd("methods.rank()", "tap one to see what it does")}${tlist}</section>
       <details class="rdx"><summary><span>details --stats --calibration --protocol</span></summary>
         <div class="rctl"><div class="seg">${btn("sample", "live", "Live")}${btn("sample", "history", "Past buys")}</div><div class="seg">${Object.entries(RTHR).map(([k, l]) => btn("thr", k, l)).join("")}</div><div class="seg">${btn("hz", "net21", "21 days")}${btn("hz", "net5", "5 days")}</div></div>
         <p class="rvd2 ${vc}"><b>${vh}</b> <span>${vt}</span></p>
@@ -1072,9 +1045,32 @@ async function vResearch() {
           </div>
           <div class="rdl"><span>Data</span><a class="btn2" href="data/research_history.csv" download>Past buys, CSV</a><button class="btn2" data-a="lcsv">Live buys, CSV</button><button class="btn2" data-a="pj">Protocol, JSON</button></div></section>
       </details>
+    `;
+  } else {
+    const k = S.rsModel, I = RINFO[k], [nm, ver] = pick.m.n.split(" "), tab = S.rsTab || "what";
+    const tb = (v, l) => `<button data-tab="${v}" aria-pressed="${tab === v}">${l}</button>`;
+    const perf = `${rsec(`stats(${rStats(k)?.past ? "past buys" : "live"})`, mStats(k))}
+      <section class="tblk stg">${cmd(`plot("${pick.m.n}", vs="Russell 2000")`, "$1,000 per trade, held 21 days, after costs")}
+        <div class="tlg"><span><i class="k1"></i>${esc(pick.m.n)}</span><span><i class="k2"></i>same money in the Russell 2000</span></div>
+        ${chart}${kpis}</section>`;
+    body = `<button class="pk-b" data-back>← research.select()</button>
+      <div class="mp-c"><i>❯</i> open ${esc(nm.toLowerCase())}</div>
+      <h2 class="mp-n">${esc(nm)}<span>${esc(ver || "")}</span></h2>
+      <div class="mp-t">${esc(I.t)}</div>${I.by ? `<div class="mp-by">— ${esc(I.by)}</div>` : ""}
+      <div class="pk-tabs">${tb("what", "what_it_does")}${tb("perf", "performance")}${tb("reads", "readings")}</div>
+      <div class="pk-body">${tab === "perf" ? perf : tab === "reads" ? rsec("latest_readings()", mReads(k)) : mWhat(k)}</div>`;
+  }
+  $("#view").innerHTML = `<div class="page sig rsr term">
+    <div class="wrap">
+      ${cmd(`research.compare(methods=${G.length}, protocol="v${P.version}")`, "fixed " + fdate(P.registered) + " " + P.registered.slice(0, 4) + ", before any live result")}
+      <div class="xo">${(bf.events || 0).toLocaleString("en-US")} past buys · ${live.net21.n_all} live buys · ${liveKnown} live results · fingerprint ${esc(String(R.protocol_sha || "").slice(0, 12))}</div>
+      ${body}
       <p class="note">Updated ${new Date(R.updated).toLocaleString("en-US", { month: "short", day: "numeric", hour: "numeric", minute: "2-digit" })}. Research only, not financial advice.</p>
     </div></div>`;
-  $$("[data-mi]").forEach((b) => (b.onclick = (e) => { e.stopPropagation(); methodCard(b.dataset.mi); }));
+  { const goM = (k, tab) => { S.rsModel = k; S.rsTab = tab; S.typedFor = null; vResearch().then(() => { const pg = $(".page"); if (pg) pg.scrollTop = 0; }); };
+    $$("[data-model]").forEach((b) => (b.onclick = () => goM(b.dataset.model, "what")));
+    const bk = $("[data-back]"); if (bk) bk.onclick = () => goM(null, null);
+    $$("[data-tab]").forEach((b) => (b.onclick = () => { if (S.rsTab === b.dataset.tab) return; S.rsTab = b.dataset.tab; const y = $(".page")?.scrollTop; vResearch().then(() => { const pg = $(".page"); if (pg && y != null) pg.scrollTop = y; }); })); }
   typeCmds();
   { const C = S.rsChart, svg = $(".rch2");
     if (C && svg) {
@@ -1099,16 +1095,15 @@ async function vResearch() {
       const out = () => { cancelAnimationFrame(raf); last = -1; xh.style.display = "none"; tip.hidden = true; };
       const hit = $(".hit", svg); hit.addEventListener("pointermove", mv); hit.addEventListener("pointerdown", mv); hit.addEventListener("pointerleave", out); hit.addEventListener("pointercancel", out);
     } }
-  $$("[data-sel]").forEach((el) => { const go = () => methodCard(el.dataset.sel);
-    el.onclick = go; el.onkeydown = (e) => { if (e.key === "Enter" || e.key === " ") { e.preventDefault(); go(); } }; });
   { const dx = $(".rdx"); if (dx) { if (S.rsOpen) dx.open = true; dx.ontoggle = () => (S.rsOpen = dx.open); } }
   $$(".rctl [data-g]").forEach((b) => (b.onclick = () => { st[b.dataset.g] = b.dataset.v; try { localStorage.setItem(RS_K, JSON.stringify(st)); } catch {} const y = $(".page")?.scrollTop; vResearch().then(() => { const pg = $(".page"); if (pg && y != null) pg.scrollTop = y; }); }));
   const sa = $(".rsa"); if (sa) sa.onclick = () => { S.rsAll = true; const y = $(".page").scrollTop; vResearch().then(() => ($(".page").scrollTop = y)); };
   const save = (name, txt, type) => { const f = new File([txt], name, { type }); if (navigator.canShare?.({ files: [f] })) { navigator.share({ files: [f] }).catch(() => {}); return; }
     const u = URL.createObjectURL(f), l = Object.assign(document.createElement("a"), { href: u, download: name }); l.click(); setTimeout(() => URL.revokeObjectURL(u), 4000); };
-  $('[data-a="lcsv"]').onclick = () => save("meridian-research-live.csv", ["ticker,filing_date," + RM.map((m) => "score_" + m.k).join(",") + "," + RM.map((m) => "signal65_" + m.k).join(",") + ",net5,net21"]
+  const lcsv = $('[data-a="lcsv"]'), pjb = $('[data-a="pj"]'); if (!lcsv) return;
+  lcsv.onclick = () => save("meridian-research-live.csv", ["ticker,filing_date," + RM.map((m) => "score_" + m.k).join(",") + "," + RM.map((m) => "signal65_" + m.k).join(",") + ",net5,net21"]
     .concat(LR.map((r) => [r.t, r.d, ...RM.map((m) => r.sc[m.k] ?? ""), ...RM.map((m) => (r.sig[m.k] ? 1 : 0)), r.net5 ?? "", r.net21 ?? ""].join(","))).join("\n"), "text/csv");
-  $('[data-a="pj"]').onclick = () => save("meridian-research-protocol.json", JSON.stringify(P, null, 1), "application/json");
+  pjb.onclick = () => save("meridian-research-protocol.json", JSON.stringify(P, null, 1), "application/json");
 }
 
 /* ---------- Trades: Raphael's own buys, held 21 trading days, measured against the Russell 2000 (IWM) ----------
