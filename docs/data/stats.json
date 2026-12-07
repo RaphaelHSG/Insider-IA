@@ -5,26 +5,26 @@
  "target_events": 3600,
  "horizons": {
   "5": {
-   "n": 85,
-   "mean_net_all": 0.01284,
-   "hit_rate_all": 0.412,
+   "n": 86,
+   "mean_net_all": 0.01344,
+   "hit_rate_all": 0.419,
    "ai": {
-    "spearman": 0.0439,
+    "spearman": 0.0492,
     "terciles": {
-     "top": -0.01364,
+     "top": -0.01125,
      "bottom": 0.01487,
-     "spread": -0.02851,
-     "t": -0.88,
+     "spread": -0.02612,
+     "t": -0.81,
      "n_per_tercile": 28
     }
    },
    "baseline": {
-    "spearman": 0.0141,
+    "spearman": 0.0021,
     "terciles": {
      "top": 0.00319,
-     "bottom": 0.03911,
-     "spread": -0.03592,
-     "t": -1.05,
+     "bottom": 0.03779,
+     "spread": -0.0346,
+     "t": -1.02,
      "n_per_tercile": 28
     }
    },
@@ -40,9 +40,9 @@
      "hit_rate": 0.258
     },
     "55-64": {
-     "n": 46,
-     "mean_net": 0.01381,
-     "hit_rate": 0.478
+     "n": 47,
+     "mean_net": 0.0149,
+     "hit_rate": 0.489
     },
     "65+": {
      "n": 0,
@@ -59,7 +59,7 @@
   }
  },
  "last_run": {
-  "started": "2026-12-07T14:09:38+00:00",
+  "started": "2026-12-07T14:35:09+00:00",
   "new_events": 0,
   "new_universe": 0,
   "ai_scored": 0,
@@ -69,10 +69,10 @@
   "dette": {
    "evaluated": 20,
    "failed": 0,
-   "pending": 107
+   "pending": 87
   },
-  "seconds": 1490
+  "seconds": 1500
  },
- "updated": "2026-12-07T14:34:28+00:00",
+ "updated": "2026-12-07T15:00:09+00:00",
  "excluded_counts": {}
 }

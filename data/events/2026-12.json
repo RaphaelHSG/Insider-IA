@@ -251,7 +251,25 @@
 ]
 },
 "scored_at": "2026-12-03T00:15:22+00:00",
-"outcome": {}
+"outcome": {},
+"dette": {
+"p_gain": 0.4626,
+"score": 46,
+"ecart_dette": -1.0,
+"dispersion": 4.3589,
+"p_verbal": 0.42,
+"hypotheses_cles_perte": [
+"Des inquiétudes sur le dividende persistaient",
+"Des discussions sur des négociations avec les créanciers ont continué de peser",
+"L'avenir du dividende semblait incertain"
+],
+"hypotheses_cles_gain": [
+"Les ventes à découvert qui poussaient l'histoire de la dette ont commencé à se couvrir.",
+"Tronox a clôturé bien au-dessus du Russell 2000, qui était faible.",
+"Des vendeurs à découvert s'étaient accumulés pendant la chute."
+],
+"version_methode": "dette-v1"
+}
 },
 {
 "accession": "06e859bc986e512f",
@@ -493,7 +511,25 @@
 ]
 },
 "scored_at": "2026-12-03T00:40:45+00:00",
-"outcome": {}
+"outcome": {},
+"dette": {
+"p_gain": 0.5622,
+"score": 56,
+"ecart_dette": 1.6667,
+"dispersion": 3.2146,
+"p_verbal": 0.48,
+"hypotheses_cles_perte": [
+"December tax-related selling hit the stock",
+"ChronoScale finished the 21-day window trailing the Russell 2000 ETF",
+"Des articles sur le paiement de 200 M$ en GPU à Super Micro ont maintenu les titres sur le scandale de contrebande liés au nom."
+],
+"hypotheses_cles_gain": [
+"À la mi-décembre, des mises à jour sont sorties sur le financement allant jusqu'à 750 M$.",
+"À la mi-décembre, des mises à jour sont sorties sur les livraisons de GPU.",
+"L'action est remontée vers ses plus hauts récents."
+],
+"version_methode": "dette-v1"
+}
 },
 {
 "accession": "07ec329be35a2dcc",
@@ -718,7 +754,25 @@
 ]
 },
 "scored_at": "2026-12-03T00:15:13+00:00",
-"outcome": {}
+"outcome": {},
+"dette": {
+"p_gain": 0.5622,
+"score": 56,
+"ecart_dette": 1.6667,
+"dispersion": 4.0415,
+"p_verbal": 0.45,
+"hypotheses_cles_perte": [
+"Un nouveau prospectus de revente a été déposé après la date de décision.",
+"Des détenteurs enregistrés sous des prospectus de revente 424B3 ont continué à vendre des actions",
+"Jusqu'à la mi-décembre, l'action a reculé vers 4,24 $, le prix moyen des initiés"
+],
+"hypotheses_cles_gain": [
+"La direction a tenu des réunions individuelles à la conférence StoneX début décembre",
+"Des actionnaires avaient vendu leurs titres à cause des gros titres sur les actions privilégiées",
+"Ces actionnaires ont commencé à racheter/couvrir leurs positions"
+],
+"version_methode": "dette-v1"
+}
 },
 {
 "accession": "121ff5f4b54c4951",
@@ -985,7 +1039,25 @@
 ]
 },
 "scored_at": "2026-12-03T00:12:57+00:00",
-"outcome": {}
+"outcome": {},
+"dette": {
+"p_gain": 0.6225,
+"score": 62,
+"ecart_dette": 3.3333,
+"dispersion": 3.5119,
+"p_verbal": 0.45,
+"hypotheses_cles_perte": [
+"The stock slid through the first week of the trade",
+"Fresh headlines reported Washington pulling clean-energy funding, weighing on the sector again",
+"By the twenty-first day NRGV had given back gains"
+],
+"hypotheses_cles_gain": [
+"À la mi-décembre, un nouvel élan de projets est apparu.",
+"Le titre a terminé la fenêtre nettement en avance sur le marché.",
+"À la mi-décembre, le positionnement de fin d'année sur les valeurs d'énergie propre a relancé le titre"
+],
+"version_methode": "dette-v1"
+}
 },
 {
 "accession": "2ae1e73c10ef7c6f",
@@ -1183,7 +1255,25 @@
 ]
 },
 "scored_at": "2026-12-03T00:41:29+00:00",
-"outcome": {}
+"outcome": {},
+"dette": {
+"p_gain": 0.4256,
+"score": 43,
+"ecart_dette": -2.0,
+"dispersion": 6.0,
+"p_verbal": 0.42,
+"hypotheses_cles_perte": [
+"Les petites capitalisations ont rebondi et progressé jusqu'à la fin de l'année, portant IWM.",
+"Au 21e jour, CZFS avait nettement sous-performé IWM.",
+"Le rebond a favorisé les valeurs à bêta élevé plutôt que les banques à faible volatilité"
+],
+"hypotheses_cles_gain": [
+"L'action est remontée vers le milieu des 80 $.",
+"Au 21e jour, CZFS a battu le Russell 2000.",
+"Au 21e jour de bourse, CZFS a battu IWM de plus du seuil de la transaction"
+],
+"version_methode": "dette-v1"
+}
 },
 {
 "accession": "2b6f91b9cbe81f1c",
@@ -1392,7 +1482,25 @@
 "score_raw": 57
 },
 "scored_at": "2026-12-03T00:13:29+00:00",
-"outcome": {}
+"outcome": {},
+"dette": {
+"p_gain": 0.3894,
+"score": 39,
+"ecart_dette": -3.0,
+"dispersion": 1.0,
+"p_verbal": 0.44,
+"hypotheses_cles_perte": [
+"Le titre avait reculé depuis l'été",
+"Le titre a dérivé à la baisse jusqu'aux fêtes",
+"The rally was lifted by these results (revenue, FCF, buyback)"
+],
+"hypotheses_cles_gain": [
+"Mid-December the company began executing its buyback",
+"By late December Strata pushed toward its 52-week high",
+"Jusqu'à la mi-décembre, l'entreprise a commencé à utiliser son programme de rachat"
+],
+"version_methode": "dette-v1"
+}
 },
 {
 "accession": "4634d5497e7450a0",
@@ -1655,7 +1763,25 @@
 ]
 },
 "scored_at": "2026-12-03T00:41:35+00:00",
-"outcome": {}
+"outcome": {},
+"dette": {
+"p_gain": 0.4013,
+"score": 40,
+"ecart_dette": -2.6667,
+"dispersion": 2.3094,
+"p_verbal": 0.42,
+"hypotheses_cles_perte": [
+"En décembre, des détenteurs ont vendu pour des raisons fiscales.",
+"La faiblesse du sentiment sur le lithium et les batteries en Chine a ajouté de la pression.",
+"La faiblesse du lithium et du secteur des batteries a pesé sur le groupe après la décision."
+],
+"hypotheses_cles_gain": [
+"L'action a ensuite trouvé un support nettement au-dessus du prix d'achat du dirigeant.",
+"En décembre, les investisseurs se sont concentrés sur le partenariat Linxon et le projet de stockage au Texas plutôt que sur les baisses d'objectifs de cours.",
+"Les investisseurs se sont aussi concentrés sur la montée en cadence de la production à Houston."
+],
+"version_methode": "dette-v1"
+}
 },
 {
 "accession": "5102bcc325c7b659",
@@ -1863,7 +1989,25 @@
 ]
 },
 "scored_at": "2026-12-03T00:13:53+00:00",
-"outcome": {}
+"outcome": {},
+"dette": {
+"p_gain": 0.4378,
+"score": 44,
+"ecart_dette": -1.6667,
+"dispersion": 2.0817,
+"p_verbal": 0.45,
+"hypotheses_cles_perte": [
+"Pendant la période des fêtes, l'action a rendu une grande partie de la hausse de novembre",
+"Les initiés ont acheté près de 4,70 $.",
+"Les traders ayant profité du rebond ont pris leurs bénéfices."
+],
+"hypotheses_cles_gain": [
+"Le programme de rachat de la société a probablement soutenu le cours lors des baisses",
+"SRTA a progressé graduellement vers ses plus hauts précédents pendant les semaines de fêtes",
+"D'ici la fin de l'année, les actions sont remontées vers leurs sommets d'automne."
+],
+"version_methode": "dette-v1"
+}
 },
 {
 "accession": "5f285ac47a58e3d8",
@@ -2113,7 +2257,25 @@
 ]
 },
 "scored_at": "2026-12-03T00:13:08+00:00",
-"outcome": {}
+"outcome": {},
+"dette": {
+"p_gain": 0.4013,
+"score": 40,
+"ecart_dette": -2.6667,
+"dispersion": 4.7258,
+"p_verbal": 0.44,
+"hypotheses_cles_perte": [
+"Les opérateurs craignaient une nouvelle émission d'actions",
+"Plug a terminé la fenêtre nettement derrière IWM",
+"Les détenteurs craignaient un avis de radiation ou un reverse split entraînant davantage de dilution."
+],
+"hypotheses_cles_gain": [
+"Plug n'a jamais cassé le seuil de 1 $ début décembre",
+"L'histoire des data centers de Bloom a gagné en crédibilité à la mi-décembre",
+"Des vendeurs à découvert s'étaient accumulés après la baisse de l'objectif par UBS"
+],
+"version_methode": "dette-v1"
+}
 },
 {
 "accession": "7b84b88594f7e8ed",
@@ -2363,7 +2525,25 @@
 ]
 },
 "scored_at": "2026-12-03T00:42:01+00:00",
-"outcome": {}
+"outcome": {},
+"dette": {
+"p_gain": 0.343,
+"score": 34,
+"ecart_dette": -4.3333,
+"dispersion": 10.4083,
+"p_verbal": 0.38,
+"hypotheses_cles_perte": [
+"The distributed shares kept surfacing as supply over the following weeks",
+"Many of the limited partners sold into strength",
+"The buyback could not absorb the selling"
+],
+"hypotheses_cles_gain": [
+"Le rachat d'actions a absorbé l'offre de titres apparue",
+"À la mi-décembre, les prix du pétrole se sont raffermis",
+"Le titre est remonté vers son plus haut sur 52 semaines"
+],
+"version_methode": "dette-v1"
+}
 },
 {
 "accession": "90ae125136c767f1",
@@ -2573,7 +2753,25 @@
 "score_raw": 56
 },
 "scored_at": "2026-12-03T00:14:15+00:00",
-"outcome": {}
+"outcome": {},
+"dette": {
+"p_gain": 0.5744,
+"score": 57,
+"ecart_dette": 2.0,
+"dispersion": 8.6603,
+"p_verbal": 0.44,
+"hypotheses_cles_perte": [
+"Le bêta élevé de l'action a pesé alors que les small caps fléchissaient.",
+"Des ventes de type fiscal à mi-décembre ont frappé les titres encore loin de leurs plus hauts.",
+"Le rachat d'actions n'a presque pas absorbé l'offre de titres."
+],
+"hypotheses_cles_gain": [
+"The buying possibly included the start of the repurchase program.",
+"The company began using its buyback authorization during December",
+"Traders read the insider filing together with the quarterly results."
+],
+"version_methode": "dette-v1"
+}
 },
 {
 "accession": "9d9caf42ee8d1eea",
@@ -2745,7 +2943,25 @@
 ]
 },
 "scored_at": "2026-12-03T00:41:44+00:00",
-"outcome": {}
+"outcome": {},
+"dette": {
+"p_gain": 0.6225,
+"score": 62,
+"ecart_dette": 3.3333,
+"dispersion": 1.1547,
+"p_verbal": 0.41,
+"hypotheses_cles_perte": [
+"Les petites capitalisations ont dérivé vers un rallye de fin d'année",
+"La décote de la valeur liquidative du fonds s'est légèrement creusée",
+"Des ventes pour raisons fiscales ont touché les fonds fermés"
+],
+"hypotheses_cles_gain": [
+"Le tax-loss selling dans les fonds fermés s'est atténué début décembre",
+"La décote de GAM par rapport à la valeur liquidative a commencé à se réduire",
+"Des acheteurs en quête de revenu sont revenus sur GAM"
+],
+"version_methode": "dette-v1"
+}
 },
 {
 "accession": "9e0f183803effab7",
@@ -2906,7 +3122,25 @@
 ]
 },
 "scored_at": "2026-12-03T00:41:06+00:00",
-"outcome": {}
+"outcome": {},
+"dette": {
+"p_gain": 0.4626,
+"score": 46,
+"ecart_dette": -1.0,
+"dispersion": 2.0,
+"p_verbal": 0.45,
+"hypotheses_cles_perte": [
+"Community banks lagged the small-cap rebound",
+"Rate-cut hopes compressed expected lending margins",
+"Les espoirs de baisse de taux ont diminué."
+],
+"hypotheses_cles_gain": [
+"Les investisseurs ont remarqué le groupe d'achats d'initiés.",
+"À la mi-décembre, CWBC s'est redressé vers le milieu des 20 $.",
+"Des investisseurs chasseurs de bonnes affaires ont remarqué le groupe d'achats d'initiés."
+],
+"version_methode": "dette-v1"
+}
 },
 {
 "accession": "af520985c56d0723",
@@ -3079,7 +3313,25 @@
 ]
 },
 "scored_at": "2026-12-03T00:41:53+00:00",
-"outcome": {}
+"outcome": {},
+"dette": {
+"p_gain": 0.657,
+"score": 66,
+"ecart_dette": 4.3333,
+"dispersion": 2.5166,
+"p_verbal": 0.3,
+"hypotheses_cles_perte": [
+"Le titre a détaché la distribution en décembre et le cours a chuté d'environ ce montant.",
+"La position était nettement en perte en termes de prix.",
+"Les ventes pour raisons fiscales sur les fonds fermés ont élargi la décote de GAM jusqu'à fin décembre."
+],
+"hypotheses_cles_gain": [
+"La décote par rapport à la valeur liquidative de GAM a commencé à se réduire.",
+"Au 21e jour de bourse, GAM a battu le Russell 2000 de plus que les coûts de transaction.",
+"Des investisseurs en quête de revenu et de décotes sont intervenus à l'achat sur GAM."
+],
+"version_methode": "dette-v1"
+}
 },
 {
 "accession": "bad4bfa59d389d03",
@@ -3301,7 +3553,25 @@
 ]
 },
 "scored_at": "2026-12-03T00:14:45+00:00",
-"outcome": {}
+"outcome": {},
+"dette": {
+"p_gain": 0.5374,
+"score": 54,
+"ecart_dette": 1.0,
+"dispersion": 5.2915,
+"p_verbal": 0.47,
+"hypotheses_cles_perte": [
+"Un nouveau supplément de prospectus (424B3) a été déposé à la mi-décembre",
+"Des ventes pour raisons fiscales en décembre ont pesé sur le titre",
+"By the twenty-first day Teamshares had slipped below its starting level"
+],
+"hypotheses_cles_gain": [
+"Ces nominations ont apaisé les inquiétudes de gouvernance",
+"TMS a progressé régulièrement après la date de décision",
+"Les vendeurs à court terme se sont épuisés"
+],
+"version_methode": "dette-v1"
+}
 },
 {
 "accession": "bbc7d721b3fbf6be",
@@ -3537,7 +3807,25 @@
 "score_raw": 62
 },
 "scored_at": "2026-12-03T00:16:27+00:00",
-"outcome": {}
+"outcome": {},
+"dette": {
+"p_gain": 0.5622,
+"score": 56,
+"ecart_dette": 1.6667,
+"dispersion": 1.1547,
+"p_verbal": 0.48,
+"hypotheses_cles_perte": [
+"En décembre, des vendeurs ont vendu le titre pour des raisons fiscales (tax-loss selling)",
+"UVV a fini en retrait par rapport à IWM",
+"Les détenteurs en forte perte sur l'année ont continué à vendre en décembre pour des raisons fiscales"
+],
+"hypotheses_cles_gain": [
+"L'entreprise a ensuite commencé à racheter des actions.",
+"Le conseil a maintenu le dividende trimestriel inchangé.",
+"Les investisseurs de revenu attirés par les listes de Dividend Kings sont revenus."
+],
+"version_methode": "dette-v1"
+}
 },
 {
 "accession": "c79e5c7c901e5c7d",
@@ -3695,7 +3983,25 @@
 ]
 },
 "scored_at": "2026-12-03T00:41:23+00:00",
-"outcome": {}
+"outcome": {},
+"dette": {
+"p_gain": 0.4502,
+"score": 45,
+"ecart_dette": -1.3333,
+"dispersion": 2.5166,
+"p_verbal": 0.44,
+"hypotheses_cles_perte": [
+"Les banques communautaires ont sous-performé ce rebond.",
+"Les discussions sur une assurance-dépôts plus généreuse se sont estompées sans suite.",
+"Des ventes de fin d'année pour raisons fiscales ont pesé sur le titre."
+],
+"hypotheses_cles_gain": [
+"Jusqu'à la mi-décembre, l'action a grimpé régulièrement",
+"Le mouvement s'est maintenu pendant les fêtes",
+"À la clôture de la position, l'action a battu l'IWM"
+],
+"version_methode": "dette-v1"
+}
 },
 {
 "accession": "d8b2cb4078582623",
@@ -3961,7 +4267,25 @@
 "notified": true,
 "outcome": {},
 "notified_at": "2026-12-03T00:15:55+00:00",
-"reminded": true
+"reminded": true,
+"dette": {
+"p_gain": 0.5374,
+"score": 54,
+"ecart_dette": 1.0,
+"dispersion": 5.5678,
+"p_verbal": 0.47,
+"hypotheses_cles_perte": [
+"L'Investor Day a réaffirmé l'objectif de revenus du quatrième trimestre.",
+"Les actions enregistrées sous ce prospectus ont continué d'arriver sur le marché.",
+"La crainte que le Pentagone fasse appel aux constructeurs automobiles de Detroit est revenue à la mi-décembre."
+],
+"hypotheses_cles_gain": [
+"By day 21 UMAC comfortably outperformed the Russell 2000",
+"La direction a réaffirmé l'objectif de 25 millions de dollars de revenus au T4",
+"La direction a soutenu que les composants conformes NDAA complètent l'effort des constructeurs de Detroit plutôt que de le concurrencer"
+],
+"version_methode": "dette-v1"
+}
 },
 {
 "accession": "f110a7f5ecd6323d",
@@ -5526,7 +5850,25 @@
 "score_raw": 62
 },
 "scored_at": "2026-12-04T00:08:22+00:00",
-"outcome": {}
+"outcome": {},
+"dette": {
+"p_gain": 0.5744,
+"score": 57,
+"ecart_dette": 2.0,
+"dispersion": 2.0,
+"p_verbal": 0.45,
+"hypotheses_cles_perte": [
+"Le dépôt S-3ASR a rendu certains actionnaires méfiants face à une possible émission d'actions",
+"Le titre a subi des ventes de moins-values fiscales en décembre",
+"Le titre est reparti vers les bas 30 $"
+],
+"hypotheses_cles_gain": [
+"Les investisseurs de revenu ont interprété les dépôts comme un vote contre les craintes de baisse du dividende.",
+"Les traders s'attendaient à ce que le rachat commence à absorber l'offre.",
+"Les investisseurs ont perçu cette nomination comme une nouvelle impulsion pour corriger les problèmes de coûts de la division."
+],
+"version_methode": "dette-v1"
+}
 },
 {
 "accession": "8c5d2c336ff8068a",
@@ -5770,7 +6112,25 @@
 "score_raw": 54
 },
 "scored_at": "2026-12-04T00:31:06+00:00",
-"outcome": {}
+"outcome": {},
+"dette": {
+"p_gain": 0.5744,
+"score": 57,
+"ecart_dette": 2.0,
+"dispersion": 10.4403,
+"p_verbal": 0.42,
+"hypotheses_cles_perte": [
+"Les marges de broyage d'éthanol se sont affaiblies jusqu'à la mi-décembre.",
+"En décembre, les marges de broyage de l'éthanol se sont affaiblies",
+"Les stocks d'éthanol ont augmenté en décembre"
+],
+"hypotheses_cles_gain": [
+"Des analyses haussières citant la hausse des prévisions d'EBITDA ont soutenu l'intérêt",
+"Mi-décembre, les marges de l'éthanol se sont raffermies",
+"Des rumeurs d'acquéreurs potentiels pour Fluid Quip ont circulé"
+],
+"version_methode": "dette-v1"
+}
 },
 {
 "accession": "09a63bc28d715b3f",
