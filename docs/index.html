@@ -10,9 +10,9 @@
 <meta name="mobile-web-app-capable" content="yes">
 <meta name="apple-mobile-web-app-status-bar-style" content="black-translucent">
 <meta name="apple-mobile-web-app-title" content="Meridian">
-<link rel="apple-touch-icon" href="apple-touch-icon.png?v=74">
-<link rel="icon" type="image/png" href="icon-192.png?v=74">
-<link rel="manifest" href="manifest.json?v=74">
+<link rel="apple-touch-icon" href="apple-touch-icon.png?v=75">
+<link rel="icon" type="image/png" href="icon-192.png?v=75">
+<link rel="manifest" href="manifest.json?v=75">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Geist:wght@400;500;600&family=Geist+Mono:wght@400;500&display=swap">
@@ -1183,9 +1183,88 @@ button.gln:hover em{border-color:var(--tx2);color:var(--tx2)}
 .radar .rn.stm .pr.p2{animation-delay:.35s}
 .radar .rn.stm:hover .st{stroke-width:2}
 @media (prefers-reduced-motion:reduce){.radar .rn.stm .pr{display:none}}
+
+/* ---------- Launch terminal (v75): the agent at work, four ways in ---------- */
+#boot{position:fixed;inset:0;z-index:200;display:flex;background:#060809;color:#AEBBB7;font:13px/1.55 var(--mono);font-feature-settings:"tnum";
+  padding:calc(env(safe-area-inset-top,0px) + 12px) calc(env(safe-area-inset-right,0px) + 12px) calc(env(safe-area-inset-bottom,0px) + 12px) calc(env(safe-area-inset-left,0px) + 12px);
+  transition:opacity .26s ease,transform .26s cubic-bezier(.2,.8,.2,1);will-change:opacity,transform}
+@media (display-mode:standalone){#boot{padding-top:calc(env(safe-area-inset-top,0px) + 26px)}}
+#boot.out{opacity:0;transform:scale(1.015);pointer-events:none}
+#boot.pre{opacity:0;transform:scale(.99)}
+.bt{flex:1;display:grid;grid-template-rows:auto minmax(0,1fr) auto;border:1px solid rgba(174,187,183,.22);min-height:0}
+.bt-top{display:flex;gap:40px;align-items:flex-start;padding:18px 22px 14px;border-bottom:1px solid rgba(174,187,183,.14)}
+.bt-logo{margin:0;color:#ECF1EF;font:13px/1.12 var(--mono);white-space:pre;letter-spacing:0}
+.bt-logo i{font-style:normal;color:#00C896}
+.bt-kv{display:grid;grid-template-columns:auto auto;column-gap:18px;font-size:12px;line-height:1.6}
+.bt-kv dt{color:#6E7F7B}.bt-kv dd{margin:0;color:#ECF1EF}
+.bt-live{margin-left:auto;display:flex;align-items:center;gap:8px;font-size:12px;color:#6E7F7B;white-space:nowrap}
+.bt-live b{width:7px;height:7px;border-radius:50%;background:#00C896;animation:btb 1.6s steps(2,jump-none) infinite}
+@keyframes btb{50%{opacity:.25}}
+.bt-mid{display:grid;grid-template-columns:minmax(0,1fr) 340px;min-height:0}
+.bt-log{position:relative;display:flex;flex-direction:column;min-height:0;border-right:1px solid rgba(174,187,183,.14)}
+.bt-h{flex:none;display:flex;gap:10px;padding:10px 22px;font-size:12px;color:#6E7F7B;border-bottom:1px dashed rgba(174,187,183,.14)}
+.bt-h em{font-style:normal;color:#ECF1EF}
+.bt-lines{flex:1;min-height:0;overflow:hidden;display:flex;flex-direction:column;justify-content:flex-end;padding:8px 22px 12px;contain:strict}
+.bt-lines>div{display:grid;grid-template-columns:64px 74px minmax(0,1fr);gap:12px;white-space:nowrap;animation:btl .16s ease-out}
+.bt-lines>div>span:last-child{overflow:hidden;text-overflow:ellipsis}
+@keyframes btl{from{opacity:0}}
+.bt-lines .ts{color:#4E5C59}
+.bt-lines .k{color:#7FA7D9}.bt-lines .k.ai{color:#D8B46A}.bt-lines .k.ok{color:#00C896}.bt-lines .k.al{color:#FF5A4F}.bt-lines .k.sy{color:#6E7F7B}
+.bt-lines .w{color:#ECF1EF}.bt-lines .g{color:#00C896}.bt-lines .r{color:#FF5A4F}.bt-lines .m{color:#6E7F7B}.bt-lines .y{color:#D8B46A}
+.bt-lines .q{color:#AEBBB7;font-style:italic}
+.bt-cur{display:inline-block;width:.6em;height:1.05em;vertical-align:-2px;background:#00C896;animation:btb 1s steps(2,jump-none) infinite}
+.bt-go{display:flex;flex-direction:column;min-height:0}
+.bt-go .bt-h{padding-left:18px}
+.bt-ch{flex:1;display:grid;grid-template-rows:repeat(4,minmax(0,1fr));gap:10px;padding:12px}
+.bt-c{position:relative;display:flex;flex-direction:column;align-items:stretch;text-align:left;min-height:0;padding:0;border:1px solid rgba(174,187,183,.2);border-radius:0;background:#0A0D0E;color:#AEBBB7;font:12px/1.5 var(--mono);overflow:hidden;transition:border-color .12s}
+.bt-c>header{height:auto;display:flex;align-items:center;gap:8px;padding:4px 10px;border:0;border-bottom:1px solid rgba(174,187,183,.14);color:#6E7F7B;font-size:11.5px}
+.bt-c>header i{font-style:normal;margin-left:auto}
+.bt-c strong{display:block;padding:8px 12px 2px;font:500 21px/1.2 'Geist',sans-serif;letter-spacing:-.01em;color:#ECF1EF}
+.bt-c p{margin:0;padding:0 12px;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.bt-c p:last-child{padding-bottom:10px}
+.bt-c .g{color:#00C896}.bt-c .r{color:#FF5A4F}.bt-c .w{color:#ECF1EF}.bt-c .m{color:#6E7F7B}
+.bt-c.on,.bt-c:hover{border-color:#00C896}
+.bt-c.on>header,.bt-c:hover>header{background:#00C896;color:#04150F}
+.bt-c:active{transform:scale(.99)}
+.bt-bar{display:flex;align-items:stretch;font-size:11.5px;border-top:1px solid rgba(174,187,183,.14);white-space:nowrap;overflow:hidden}
+.bt-bar>span{padding:4px 12px;border-right:1px solid rgba(174,187,183,.14)}
+.bt-bar .md{background:#00C896;color:#04150F;font-weight:500}
+.bt-bar .fx{flex:1;border:0}
+.bt-bar .m{color:#6E7F7B}
+@media (max-width:900px){.bt-mid{grid-template-columns:1fr;grid-template-rows:auto minmax(0,1fr)}.bt-go{order:-1}.bt-log{border-right:0;border-top:1px solid rgba(174,187,183,.14)}
+  .bt-ch{grid-template-rows:none;grid-template-columns:1fr 1fr}.bt-c strong{font-size:18px}.bt-kv{display:none}.bt-lines>div{grid-template-columns:70px 70px minmax(0,1fr);gap:8px}}
+@media (max-width:600px){.bt-logo{font-size:9px}.bt-lines{padding:8px 10px}.bt-lines>div{grid-template-columns:62px minmax(0,1fr)}.bt-lines .ts{display:none}.bt-bar .hide{display:none}}
+.rmark{cursor:pointer}
+@media (prefers-reduced-motion:reduce){#boot,.bt-lines>div{transition:none;animation:none}}
 </style>
 </head>
 <body>
+<div id="boot" role="dialog" aria-label="Meridian terminal">
+ <div class="bt">
+  <div class="bt-top">
+   <pre class="bt-logo" aria-label="Meridian"><i>▐</i>█▀▄▀█ █▀▀ █▀█ █ █▀▄ █ ▄▀█ █▄ █
+<i>▐</i>█ ▀ █ ██▄ █▀▄ █ █▄▀ █ █▀█ █ ▀█</pre>
+   <dl class="bt-kv" id="btkv"><dt>Agent</dt><dd>starting…</dd></dl>
+   <div class="bt-live"><b></b><span id="btclock">live</span></div>
+  </div>
+  <div class="bt-mid">
+   <section class="bt-log" aria-label="What the agent is doing">
+    <div class="bt-h"><span>~/meridian</span><em>tail -f agent.log</em></div>
+    <div class="bt-lines" id="btlines" aria-live="off"></div>
+   </section>
+   <nav class="bt-go" aria-label="Open">
+    <div class="bt-h"><span>open</span><em>1–4 · ↵</em></div>
+    <div class="bt-ch" id="btch">
+     <button class="bt-c on" data-v="map"><header>[1] ~/map<i>↵</i></header><strong>Map</strong><p class="m">loading…</p></button>
+     <button class="bt-c" data-v="signals"><header>[2] ~/signals<i>↵</i></header><strong>Signals</strong><p class="m">loading…</p></button>
+     <button class="bt-c" data-v="trades"><header>[3] ~/trades<i>↵</i></header><strong>Trades</strong><p class="m">loading…</p></button>
+     <button class="bt-c" data-v="research"><header>[4] ~/research<i>↵</i></header><strong>Research</strong><p class="m">loading…</p></button>
+    </div>
+   </nav>
+  </div>
+  <div class="bt-bar" id="btbar"><span class="md">AGENT</span><span>meridian/score.py</span><span class="fx"></span><span class="m hide">tap the logo to come back here</span></div>
+ </div>
+</div>
 <div id="app">
   <aside class="rail" aria-label="Meridian">
     <div class="rmark"><svg aria-hidden="true" width="26" height="26" viewBox="0 0 32 32"><circle cx="16" cy="16" r="12.5" fill="none" stroke="#ECF1EF" stroke-width="1.6"/><path d="M16 3.5v25" stroke="#ECF1EF" stroke-width="1.6"/><path d="M16 3.5c-5.5 3.5-5.5 21.5 0 25" fill="none" stroke="#ECF1EF" stroke-width="1.2" opacity=".55"/><circle cx="16" cy="11" r="3" fill="#00C896"/></svg></div>
@@ -1203,6 +1282,6 @@ button.gln:hover em{border-color:var(--tx2);color:var(--tx2)}
   <main id="view"></main>
   </div>
 </div>
-<script src="app.js?v=74"></script>
+<script src="app.js?v=75"></script>
 </body>
 </html>

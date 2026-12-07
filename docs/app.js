@@ -56,8 +56,10 @@ async function load() {
   const upd = s?.updated ? new Date(s.updated) : null;
   $("#upd").textContent = upd ? "Updated " + upd.toLocaleTimeString("en-US", { hour: "numeric", minute: "2-digit" }) : "";
   search();
+  S.loaded = true;
   render();
   preload();
+  bootData();
 }
 
 const VIEWS = [["map", "Map"], ["signals", "Signals"], ["trades", "Trades"], ["research", "Research"]];
@@ -1405,7 +1407,7 @@ async function stayCurrent() {
     if (v > APPV) {
       let tried = null; try { tried = sessionStorage.getItem("meridian.reloadedFor"); } catch {}
       if (tried !== String(v) && !busyUI()) {
-        try { sessionStorage.setItem("meridian.reloadedFor", String(v)); } catch {}
+        try { sessionStorage.setItem("meridian.reloadedFor", String(v)); sessionStorage.setItem("meridian.resume", S.view); } catch {}
         try { await (await navigator.serviceWorker?.getRegistration())?.update(); } catch {}
         location.reload(); return;
       }
@@ -1434,5 +1436,143 @@ function tickCountdown() {
   if (left <= 0 && now - cdLastPoll > 30000 && document.visibilityState === "visible") { cdLastPoll = now; stayCurrent(); }
 }
 setInterval(tickCountdown, 1000);
+/* ---------- Launch terminal: the agent at work, then four ways in ----------
+   Every line is built from the real data (events.json, stats.json, research.json): the filings it read,
+   the context it pulled, Claude's three readings, the verdict. It only runs while the terminal is on screen. */
+const BT = { on: true, sel: 0, q: [], i: 0, timer: 0, clock: 0, n: 0 };
+const BTV = ["map", "signals", "trades", "research"];
+const hhmmss = (d = new Date()) => d.toLocaleTimeString("en-GB", { hour12: false });
+const btSpan = (c, t) => `<span class="${c}">${esc(t)}</span>`;
+function btLine(k, kc, html) {
+  const box = $("#btlines"); if (!box) return null;
+  const d = document.createElement("div");
+  d.innerHTML = `<span class="ts">${hhmmss()}</span><span class="k ${kc || ""}">${esc(k)}</span><span>${html}</span>`;
+  $(".bt-cur", box)?.remove();
+  box.appendChild(d);
+  while (box.childElementCount > 90) box.firstElementChild.remove();
+  return d;
+}
+const btCursor = (d) => d && d.lastElementChild.insertAdjacentHTML("beforeend", ' <i class="bt-cur"></i>');
+// one job per filing: read it, gather context, three Claude readings, verdict
+function btJob(e) {
+  const t = e.ticker, ai = e.ai, o = e.owners?.[0], L = [];
+  L.push(["edgar", "", `Form 4 ${btSpan("m", e.accession || "")} · ${btSpan("w", t)} filed ${e.filing_date}`]);
+  L.push(["parse", "", `${esc(title(o?.name || "insider"))}${o?.title ? btSpan("m", " (" + o.title + ")") : ""} bought ${btSpan("w", money(e.value))} @ $${e.avg_price ?? "–"}${e.pct_own_increase != null ? " · stake " + btSpan("g", "+" + Math.round(e.pct_own_increase) + "%") : ""}`]);
+  L.push(["context", "", `${esc(cname(e.issuer))} · cap ${money(e.market_cap)} · 20d ${btSpan(e.ret_20d < 0 ? "r" : "g", pct(e.ret_20d))} · ${pct(e.pct_from_52w_high, 0)} from 52w high`]);
+  if ((e.n_insiders_30d || 0) > 1) L.push(["cluster", "", `${e.n_insiders_30d} insiders buying within 30 days`]);
+  if (bbOf(t)) L.push(["news", "", `share buyback announced in the past year`]);
+  if (!ai) { L.push(["skip", "sy", btSpan("m", "not scored yet")]); return L; }
+  const rd = ai.readings?.length ? ai.readings : [ai.score];
+  rd.forEach((r, j) => L.push(["claude", "ai", `${esc(ai.model || "claude")} reading ${j + 1}/${rd.length}`, r]));
+  const ty = TYPES[ai.type_achat];
+  L.push(["claude", "ai", `${rd.length > 1 ? "median" : "score"} ${btSpan("y", ai.score)}${ty ? " · " + esc(ty.toLowerCase()) : ""}${ai.risque_dilution ? " · dilution " + esc(DIL[ai.risque_dilution] || ai.risque_dilution) : ""}`]);
+  if (ai.these) L.push(["thesis", "ai", btSpan("q", "“" + ai.these.split(/(?<=\.)\s/)[0] + "”")]);
+  (ai.signaux_positifs || []).slice(0, 2).forEach((x) => L.push(["  +", "ok", esc(x)]));
+  (ai.signaux_negatifs || []).slice(0, 1).forEach((x) => L.push(["  −", "al", esc(x)]));
+  const sc = ai.score;
+  L.push(sc >= 65 ? ["ALERT", "al", `${btSpan("w", t)} ${btSpan("r", sc)} ≥ 65 · alert sent`]
+    : sc >= 55 ? ["verdict", "ok", `${btSpan("w", t)} ${sc} · close to the line, watching`]
+    : ["verdict", "sy", `${btSpan("w", t)} ${sc} · pass`]);
+  return L;
+}
+function btQueue() {
+  const ev = [...S.ev].sort((a, b) => ((b.scored_at || b.filing_date) > (a.scored_at || a.filing_date) ? 1 : -1)).slice(0, 40);
+  const q = [];
+  const st = S.st, lr = st?.last_run;
+  ev.forEach((e, k) => {
+    q.push(...btJob(e));
+    if (k % 6 === 5 && lr) q.push(["sync", "sy", `universe ${lr.universe_size?.toLocaleString("en-US") || "–"} small caps · ${st.events_ai_scored} filings scored · ${(st.target_events || 0).toLocaleString("en-US")} target`]);
+  });
+  q.push(["sleep", "sy", btSpan("m", "waiting for the next run…")]);
+  return q;
+}
+function btStep() {
+  BT.timer = 0;
+  if (!BT.on || !BT.q.length) return;
+  const it = BT.q[BT.i % BT.q.length]; BT.i++;
+  const [k, kc, html, reading] = it;
+  const d = btLine(k, kc, html);
+  if (reading != null) {
+    // a reading "thinks" for a moment, then shows its score
+    const sp = "⠋⠙⠹⠸⠼⠴⠦⠧⠇⠏"; let f = 0;
+    const tail = document.createElement("span"); tail.className = "m"; d.lastElementChild.append(" ", tail);
+    const spin = setInterval(() => { tail.textContent = sp[f++ % sp.length]; }, 70);
+    const done = () => { clearInterval(spin); BT.done = null; tail.className = reading >= 65 ? "r" : "y"; tail.textContent = "→ " + reading; btCursor(d); };
+    BT.done = done;
+    BT.timer = setTimeout(() => { done(); btNext(); }, 520 + Math.random() * 420);
+    return;
+  }
+  btCursor(d); btNext(k === "sleep" ? 2400 : k === "verdict" || k === "ALERT" ? 700 : null);
+}
+function btNext(ms) { if (BT.on) BT.timer = setTimeout(btStep, ms ?? 70 + Math.random() * 190); }
+function btStatus() {
+  const st = S.st, el = $("#btclock"); if (el) el.textContent = "live · " + hhmmss().slice(0, 5);
+  const bar = $("#btbar"); if (!bar || !st?.updated) return;
+  const left = new Date(st.updated).getTime() + RUN_EVERY - Date.now();
+  const nx = left > 0 ? `next run ${Math.floor(left / 60000)}:${String(Math.floor((left % 60000) / 1000)).padStart(2, "0")}` : "run in progress";
+  bar.children[1].textContent = `meridian/score.py · ${nx}`;
+}
+// the four doors, each with a live line or two from its own view
+async function bootData() {
+  const st = S.st, lr = st?.last_run, cos = Object.values(S.co || {});
+  const ai = S.ev.find((e) => e.ai)?.ai;
+  $("#btkv").innerHTML = [["Agent", "Meridian · Form 4 reader"], ["Model", ai?.model || "–"], ["Prompt", ai?.prompt_version?.split("-")[0] || "–"],
+    ["Universe", lr ? lr.universe_size.toLocaleString("en-US") + " US small caps" : "–"], ["Updated", st?.updated ? new Date(st.updated).toLocaleTimeString("en-US", { hour: "numeric", minute: "2-digit" }) : "–"]]
+    .map(([a, b]) => `<dt>${a}</dt><dd>${esc(b)}</dd>`).join("");
+  const top = cos.filter((c) => c.top?.ai).sort((a, b) => b.top.ai.score - a.top.ai.score);
+  const hot = top.filter((c) => c.top.ai.score >= 65).length, close = top.filter((c) => c.top.ai.score >= 55 && c.top.ai.score < 65).length;
+  const states = new Set(cos.map((c) => c.last?.hq?.state || c.last?.hq?.city).filter(Boolean)).size;
+  const tr = tLoad(), open = tr.filter((x) => !x.sold), nxt = open.map((x) => [x.t, sellDay(x.date)]).sort((a, b) => (a[1] > b[1] ? 1 : -1))[0];
+  const P = {
+    map: [`<span class="w">${cos.length}</span> companies · ${S.ev.length} filings`, `latest: <span class="w">${esc(cos.sort((a, b) => (b.last.filing_date > a.last.filing_date ? 1 : -1))[0]?.ticker || "–")}</span>${states ? ` · ${states} places` : ""}`],
+    signals: [`<span class="${hot ? "r" : "m"}">${hot} at 65+</span> · ${close} close (55–64)`, top.slice(0, 3).map((c) => `<span class="w">${esc(c.ticker)}</span> <span class="${c.top.ai.score >= 65 ? "r" : "g"}">${c.top.ai.score}</span>`).join("  ") || "–"],
+    trades: tr.length ? [`<span class="w">${open.length}</span> open · ${tr.length - open.length} closed`, nxt ? `next sale: <span class="w">${esc(nxt[0])}</span> on ${fdate(nxt[1])}` : "nothing to sell"] : ["No trade logged yet", '<span class="m">day 21 sale rule · Mexem</span>'],
+    research: ["5 methods · protocol v1.0 frozen", '<span class="m">loading results…</span>'],
+  };
+  $$("#btch .bt-c").forEach((b) => { $$("p", b).forEach((x) => x.remove()); b.insertAdjacentHTML("beforeend", P[b.dataset.v].map((x) => `<p>${x}</p>`).join("")); });
+  const first = !BT.q.length;
+  BT.q = btQueue();
+  if (first && BT.on) {
+    [["boot", "sy", `meridian agent · ${esc(ai?.model || "claude")}`], ["load", "sy", `events.json · ${S.ev.length} filings`], ["load", "sy", `stats.json · universe ${lr?.universe_size?.toLocaleString("en-US") || "–"}`],
+      ["load", "sy", `markets.json · ${(S.mk?.assets || []).slice(0, 3).map((a) => `${esc(a.symbol)} ${btSpan(a.d1 < 0 ? "r" : "g", pct(a.d1))}`).join(" · ")}`], ["ready", "ok", "reading the latest filings"]]
+      .forEach((x) => btLine(...x));
+    clearTimeout(BT.timer); btNext(400);
+  }
+  const R = await rsGet(), h = R?.samples?.history?.net21, lv = R?.samples?.live?.net21;
+  const rp = $('#btch [data-v="research"] p:last-child');
+  if (rp && R) rp.innerHTML = `<span class="w">${(h?.n_known || 0).toLocaleString("en-US")}</span> past buys tested · ${lv?.n_known || 0} live`;
+}
+function btSel(i) { BT.sel = (i + 4) % 4; $$("#btch .bt-c").forEach((b, k) => b.classList.toggle("on", k === BT.sel)); }
+function bootOpen(v) {
+  if (!BT.on) return;
+  BT.on = false; clearTimeout(BT.timer); BT.done?.(); clearInterval(BT.clock);
+  if (S.view !== v) { S.view = v; if (S.loaded) { render(); const w = $("#view"); w.classList.remove("enter"); void w.offsetWidth; w.classList.add("enter"); } }
+  const b = $("#boot"); b.classList.add("out"); setTimeout(() => { if (!BT.on) b.hidden = true; }, 280);
+}
+function bootShow() {
+  if (BT.on) return;
+  if ($(".chart")) $(".chart")._close(); if ($(".cn2")) unfocus(); closePanel();
+  const b = $("#boot"); b.hidden = false; b.classList.add("pre"); b.classList.remove("out");
+  void b.offsetWidth; b.classList.remove("pre");
+  BT.on = true; btSel(BTV.indexOf(S.view)); btStatus(); BT.clock = setInterval(btStatus, 1000);
+  if (S.loaded) { bootData(); btLine("resume", "sy", "back in the terminal"); btNext(300); }
+}
+(function bootInit() {
+  const b = $("#boot"); if (!b) return;
+  $$("#btch .bt-c").forEach((x, k) => { x.onclick = () => { btSel(k); bootOpen(x.dataset.v); }; });
+  $(".rmark")?.addEventListener("click", bootShow);
+  document.addEventListener("keydown", (e) => {
+    if (!BT.on) return;
+    if (/^[1-4]$/.test(e.key)) bootOpen(BTV[+e.key - 1]);
+    else if (e.key === "ArrowDown" || e.key === "ArrowRight" || e.key === "j") btSel(BT.sel + 1);
+    else if (e.key === "ArrowUp" || e.key === "ArrowLeft" || e.key === "k") btSel(BT.sel - 1);
+    else if (e.key === "Enter") bootOpen(BTV[BT.sel]);
+  });
+  let resume = null; try { resume = sessionStorage.getItem("meridian.resume"); sessionStorage.removeItem("meridian.resume"); } catch {}
+  if (resume && BTV.includes(resume)) { S.view = resume; BT.on = false; b.hidden = true; return; }
+  btLine("boot", "sy", "connecting to the data feed…"); btCursor($("#btlines").lastElementChild);
+  btStatus(); BT.clock = setInterval(btStatus, 1000);
+})();
+
 setTimeout(stayCurrent, 4000);
 load();
