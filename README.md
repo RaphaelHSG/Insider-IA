@@ -26,3 +26,36 @@ les achats que la règle simple.
 - Variable `MAX_AI_PER_RUN` (facultatif, 60 par défaut) : plafond de notations IA par jour, pour maîtriser le coût.
 
 Lancement manuel : onglet Actions > « Collecte quotidienne » > Run workflow.
+
+## Agent 4 : « dette d'hypothèses » (mode shadow, recherche)
+
+Un 6e agent note chaque nouvel achat **à côté** des agents actuels. Il ne change ni les alertes (qui restent sur
+Agent 2 ≥ 65), ni le filtre, ni les trades, et ne passe aucun ordre. Il sert à mesurer la calibration et à collecter
+des données propres pour un article.
+
+Méthode (`insider/dette.py`, version `dette-v1`) : au lieu de demander une probabilité, Claude écrit 3 récits « le
+trade a GAGNÉ » et 3 récits « le trade a PERDU » (consigne identique à un mot près, 120 mots max). Un vérificateur
+séparé (Sonnet 5.5 par défaut), qui ne sait pas quel récit il lit (mots d'issue neutralisés, ordre mélangé), découpe
+chaque récit en affirmations F (dans le dossier) ou H (inventées, invraisemblance 1 à 3). Dette d'un récit = somme des
+invraisemblances de ses H. `logit P(gain) = b0 + b1 × (dette_perte − dette_gain)`. Score Meridian = 100 × P(gain).
+Un appel séparé donne la probabilité verbalisée classique `p_verbal`, référence de l'article, jamais mélangée au score.
+
+- Règle de succès : `net21 > 0` (l'action bat IWM sur 21 séances, frais de 0,6 % déduits), comme le protocole Research.
+- Calibration : `b0 = 0`, `b1 = 0,15`, p borné entre 0,2 et 0,8 (valeurs de départ prudentes, non estimées) tant
+  qu'il y a moins de 200 trades résolus ; ensuite régression logistique mensuelle, uniquement sur les issues connues
+  avant la date du réajustement. Chaque jeu de coefficients est versionné dans `data/research/dette_calib.json`.
+- Prompts : fichiers séparés dans `insider/prompts/dette/`, leur hash est journalisé avec chaque trade.
+- Journal de l'article, jamais réécrit : `data/research/dette.jsonl` (une ligne par trade : dossier, modèles exacts,
+  N, efforts, hash des prompts, calibration, récits bruts, JSON du vérificateur, dettes par tirage, p_verbal, p_gain,
+  score) et `data/research/dette_issues.jsonl` (issue, rendement, rendement de l'indice, date de résolution, ajoutés
+  par le job de résolution à chaque passage). Échecs : `data/research/dette_echecs.jsonl`.
+- Garde-fous : aucun accès web pendant la génération ; tout élément daté après la date de décision est retiré du
+  dossier ; l'id réel du modèle de chaque appel est journalisé, avec un drapeau `apres_coupure` (date de décision
+  postérieure à la coupure déclarée du narrateur) pour filtrer l'échantillon de l'article.
+- Analyse : `python scripts/dette_analyse.py` (AUROC, Brier, ECE, IC bootstrap, courbe de fiabilité pour p_verbal et
+  p_gain, dans `data/research/dette_analyse/`). `export-annotation` sort 100 récits à annoter F/H, `kappa FICHIER.csv`
+  mesure l'accord humain/vérificateur. Il faut environ 2 000 trades résolus avant de conclure.
+- Tests : `python -m unittest discover tests`.
+- Réglages (variables Actions) : `DETTE_ACTIF` (1/0), `MAX_DETTE_PER_RUN` (20), `DETTE_N` (3), `DETTE_NARRATEUR`,
+  `DETTE_VERIFICATEUR`, `DETTE_CALIB_DISPERSION` (1 = ajoute la dispersion à la régression). Coût : 13 appels par
+  trade, environ 0,40 $ (estimation).

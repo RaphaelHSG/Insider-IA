@@ -743,13 +743,14 @@ function vSignals() {
 }
 
 
-/* ---------- Research: five ways to rank the same insider buys, compared under a protocol fixed in advance ---------- */
+/* ---------- Research: six ways to rank the same insider buys, compared under a protocol fixed in advance ---------- */
 const RM = [
   { k: "rule", n: "Simple rule", d: "No AI: cluster, stake, size, dip", c: "#E8835F" },
   { k: "model", n: "Statistical model", d: "Ridge regression, walk-forward", c: "#7FA7D9" },
   { k: "ai1", n: "Agent 1", d: "Claude, one reading", c: "#D8B46A" },
   { k: "ai3", n: "Agent 2", d: "Claude, 3 readings: the live alerts", c: "#00C896" },
   { k: "both", n: "Agent 3", d: "Agent 2 and the simple rule agree", c: "#B79CF0" },
+  { k: "debt", n: "Agent 4", d: "Hypothesis debt, shadow test", c: "#5FC9D8" },
 ];
 // what each method is, in plain words (shown in the centred card when a method name is tapped)
 const RINFO = {
@@ -758,6 +759,7 @@ const RINFO = {
   ai1: { t: "Claude, one reading", h: "The AI reads the filing once.", p: ["Claude reads the purchase with the company's news, filings, numbers and the insider's track record, then gives a score from 0 to 100.", "Only its first reading counts here, to see whether one quick opinion is enough."], f: ["1 reading", "Same information as Agent 2", "Live buys only"] },
   ai3: { t: "Claude, 3 readings", h: "The AI reads it three times and keeps the middle score.", p: ["Same reading as Agent 1, done three times when the first score is promising. The median of the three removes one-off swings.", "This is the method that sends your alerts at 65 and above."], f: ["3 readings", "Sends the alerts", "Live buys only"] },
   both: { t: "AI and rule together", h: "A signal only when Agent 2 and the simple rule agree.", p: ["It keeps only the buys that both the AI and the checklist like, so fewer signals but, in theory, stronger ones.", "It shows whether the AI adds something on top of the classic signs."], f: ["Agent 2 + Simple rule", "Fewest signals", "Live buys only"] },
+  debt: { t: "Claude, hypothesis debt", h: "Which ending needs fewer made-up events?", p: ["Claude writes three short stories where the trade won and three where it lost. A second AI, which does not know which is which, counts what each story had to invent beyond the facts.", "The ending that needs fewer assumptions is the likelier one. It runs in the background and never sends an alert."], f: ["6 stories", "Blind checker", "No alerts"] },
 };
 function methodCard(k) {
   const m = RM.find((x) => x.k === k), I = RINFO[k]; if (!m || !I) return;
@@ -808,7 +810,7 @@ async function vResearch() {
   const cells = M.map((m) => ({ m, c: A.methods[m.k].thr[st.thr] }));
   const judged = cells.filter((x) => x.c.n >= 30);
   const winners = judged.filter((x) => x.c.sig).sort((a, b) => b.c.edge - a.c.edge);
-  const aiWin = winners.find((x) => x.m.k.startsWith("ai") || x.m.k === "both");
+  const aiWin = winners.find((x) => x.m.k.startsWith("ai") || x.m.k === "both" || x.m.k === "debt");
   let vh, vt, vc = "";
   if (st.sample === "live" && st.hz === "net21" && !judged.length) {
     const need = Math.max(0, 30 - Math.max(0, ...cells.map((x) => x.c.n || 0)));
@@ -837,7 +839,7 @@ async function vResearch() {
     ${frow("All insider buys", "The bar to beat", "#ECF1EF", A.all, true)}${cells.map((x) => frow(x.m.n, x.m.d, x.m.c, x.c)).join("")}
     <div class="fax"><span style="left:0">${pp(lo, 0)}</span><span style="left:${X(0).toFixed(2)}%">0</span><span style="right:0;left:auto">${pp(hi, 0)}</span></div></div>`;
 
-  // ---- glance view: always the 5 methods, score 65+, held 21 days. Methods without AI on the past buys
+  // ---- glance view: always the 6 methods, score 65+, held 21 days. Methods without AI on the past buys
   // (the AI is never run on the past), AI methods on the live buys.
   const usd0 = (v) => (v < 0 ? "−$" : "+$") + Math.abs(Math.round(v)).toLocaleString("en-US");
   const G = RM.map((m) => { const src = m.k === "rule" || m.k === "model" ? hist.net21 : live.net21, X5 = src.methods[m.k] || {};
@@ -850,7 +852,7 @@ async function vResearch() {
   const verdict = (c) => !c.n || c.n < 30 ? ["Waiting", "wait"] : c.sig ? ["Beats average", "go"] : c.edge < 0 ? ["Below average", "bad"] : ["Not proven", "mid"];
   // pending signals: when the first 21-day result of each method arrives
   const firstDue = (k) => { const ds = (R.live_rows || []).filter((r) => r.sig[k] && r.net21 == null).map((r) => r.d).sort(); return ds.length ? sellDay(nextTD(addD(ds[0], 1))) : null; };
-  const aiK = ["ai1", "ai3", "both"], aiDone = G.filter((g) => aiK.includes(g.m.k) && g.c.n >= 30);
+  const aiK = ["ai1", "ai3", "both", "debt"], aiDone = G.filter((g) => aiK.includes(g.m.k) && g.c.n >= 30);
   const aiDue = aiK.map(firstDue).filter(Boolean).sort()[0];
   const best = G.filter((g) => g.c.n >= 30 && g.c.sig).sort((a, b) => b.c.mean - a.c.mean)[0];
   const aiBest = aiDone.filter((g) => g.c.sig).sort((a, b) => b.c.mean - a.c.mean)[0];
@@ -941,7 +943,7 @@ async function vResearch() {
 
   // ---- per-buy table (live)
   const LR = R.live_rows || [];
-  const tbl = `<div class="rtb"><div class="rtr rth"><span>Buy</span>${RM.map((m) => `<span title="${m.n}"><i style="background:${m.c}"></i>${m.k === "rule" ? "Rule" : m.k === "model" ? "Model" : m.k === "ai1" ? "Agent 1" : m.k === "ai3" ? "Agent 2" : "Agent 3"}</span>`).join("")}<span>5 d</span><span>21 d</span></div>
+  const tbl = `<div class="rtb"><div class="rtr rth"><span>Buy</span>${RM.map((m) => `<span title="${m.n}"><i style="background:${m.c}"></i>${m.k === "rule" ? "Rule" : m.k === "model" ? "Model" : m.k === "ai1" ? "Agent 1" : m.k === "ai3" ? "Agent 2" : m.k === "both" ? "Agent 3" : "Agent 4"}</span>`).join("")}<span>5 d</span><span>21 d</span></div>
     ${LR.slice(0, S.rsAll ? LR.length : 25).map((r) => `<div class="rtr"><span><b class="mono">${esc(r.t)}</b><small>${fdate(r.d)}</small></span>${RM.map((m) => { const v = r.sc[m.k]; return `<span class="mono${r.sig[m.k] ? " on" : ""}" ${r.sig[m.k] ? `style="--c:${m.c}"` : ""}>${m.k === "both" ? (r.sig[m.k] ? "yes" : "·") : v == null ? "–" : Math.round(v)}</span>`; }).join("")}<span class="mono ${cls(r.net5)}">${pp(r.net5)}</span><span class="mono ${cls(r.net21)}">${pp(r.net21)}</span></div>`).join("")}
     ${LR.length > 25 && !S.rsAll ? `<button class="showall rsa">Show all ${LR.length} buys</button>` : ""}</div>`;
 
@@ -955,7 +957,7 @@ async function vResearch() {
       <section class="stg" style="--c:${pick.m.c}">
         <div class="sgh"><div class="sgt"><span><i class="k1"></i><b>${pick.m.n}</b></span><span class="vs">vs</span><span><i class="k2"></i>Same money in the Russell 2000</span></div><span class="sgs">$1,000 per trade, held 21 days, after costs</span></div>
         ${chart}${kpis}</section>
-      <section class="blk2 mz"><header><h3>Five methods</h3><span>Tap one to put it on the chart.</span><span class="ct">${G.length}</span></header>${tiles}</section>
+      <section class="blk2 mz"><header><h3>Six methods</h3><span>Tap one to put it on the chart.</span><span class="ct">${G.length}</span></header>${tiles}</section>
       <details class="rdx"><summary><span>Details</span></summary>
         <div class="rctl"><div class="seg">${btn("sample", "live", "Live")}${btn("sample", "history", "Past buys")}</div><div class="seg">${Object.entries(RTHR).map(([k, l]) => btn("thr", k, l)).join("")}</div><div class="seg">${btn("hz", "net21", "21 days")}${btn("hz", "net5", "5 days")}</div></div>
         <p class="rvd2 ${vc}"><b>${vh}</b> <span>${vt}</span></p>
@@ -965,7 +967,7 @@ async function vResearch() {
         <section class="blk2"><header><h3>Method</h3><span>Fixed on ${fdate(P.registered)} ${P.registered.slice(0, 4)}, before any live result. Fingerprint ${esc(R.protocol_sha)}.</span></header>
           <div class="rme">
             <p class="rq">${esc(P.question)}</p>
-            <details open><summary>The five methods</summary><ol>${RM.map((m) => `<li style="--c:${m.c}"><b>${m.n}.</b> ${esc(P.methods[m.k].replace(/^\d\.\s*/, ""))}</li>`).join("")}</ol></details>
+            <details open><summary>The six methods</summary><ol>${RM.map((m) => `<li style="--c:${m.c}"><b>${m.n}.</b> ${esc((P.methods[m.k] || "").replace(/^\d\.\s*/, ""))}</li>`).join("")}</ol></details>
             <details><summary>Population, entry and exit</summary><p>${esc(P.population)}</p><p>${esc(P.entry_exit)}</p><p><b>Primary endpoint.</b> ${esc(P.primary_endpoint)}</p></details>
             <details><summary>Thresholds</summary>${Object.entries(P.thresholds).map(([k, v]) => `<p><b>${RTHR[k]}.</b> ${esc(v)}</p>`).join("")}</details>
             <details><summary>Samples</summary>${Object.entries(P.samples).map(([k, v]) => `<p><b>${k === "live" ? "Live" : "Past buys"}.</b> ${esc(v)}</p>`).join("")}</details>

@@ -1,19 +1,25 @@
 {
  "name": "Meridian research protocol: does the AI select better insider buys?",
- "version": "1.0",
+ "version": "1.1",
  "registered": "2026-12-02",
  "frozen": "Methods, thresholds, endpoint and tests below were fixed on 2026-12-02, before any 21-day live outcome existed. Changes require a new version; results of earlier versions stay published.",
  "question": "Among open-market insider purchases in US small caps (market cap 300M to 2B USD), does a method that ranks the purchases pick ones that beat the Russell 2000 more than the average insider purchase does, and does the AI do better than methods without AI?",
  "population": "Form 4 open-market purchases (code P), non-derivative, US-listed common stocks with a market cap of 300M to 2B USD at collection time, last close of at least 1 USD on the filing date. One event per insider, company and filing date.",
  "entry_exit": "Entry at the open of the first trading day after the filing date. Exit at the close of the 21st trading day, the entry day counting as day 1.",
  "primary_endpoint": "net21: stock return minus Russell 2000 (IWM) return over the same days, minus 0.6% round-trip costs.",
- "secondary_endpoints": ["net5 (early read only)", "hit rate: share of signals with net21 > 0", "Spearman rank correlation between score and net21", "calibration: mean net21 by score band"],
+ "secondary_endpoints": [
+  "net5 (early read only)",
+  "hit rate: share of signals with net21 > 0",
+  "Spearman rank correlation between score and net21",
+  "calibration: mean net21 by score band"
+ ],
  "methods": {
   "rule": "1. Simple rule, no AI: cluster of 2+ insiders in 30 days (2 pts), stake raised 10%+ (1), 100k USD+ (1), stock down 10%+ over 20 days (0.5). Score = points / 4.5 x 100. Fixed in advance from a 2017-2021 backtest.",
   "model": "2. Statistical model: ridge regression (lambda 1, standardized inputs) of net21 on log value, stake increase, cluster flag, 20 and 60-day returns, distance from 52-week high and log dollar volume. Trained walk-forward: each quarter is scored by a model trained only on buys whose 21-day exit was before that quarter. Prediction mapped to 0-100 so the training 90th percentile is 65.",
   "ai1": "3. Claude, one reading: the first of the AI readings, with the same hard gate (cap at 64) as the live method.",
   "ai3": "4. Claude, three readings, median: the live method that sends the alerts.",
-  "both": "5. AI plus rule: a signal only when method 4 and method 1 both clear the threshold."
+  "both": "5. AI plus rule: a signal only when method 4 and method 1 both clear the threshold.",
+  "debt": "6. Claude, hypothesis debt (Agent 4, shadow): Claude writes 3 stories where the trade won and 3 where it lost; a blind verifier counts what each story had to invent (implausibility 1-3 per new assumption). Score = 100 x P(win), with logit P = b0 + b1 x (debt of the losing stories - debt of the winning stories); b0 = 0, b1 = 0.15 and P bounded to 0.2-0.8 until 200 trades are resolved, then a monthly logistic fit on earlier outcomes only. No hard gate: the method is judged on its own. Full log in data/research/dette.jsonl."
  },
  "thresholds": {
   "fixed": "Score of 65 or more on each method's 0-100 scale.",
@@ -26,5 +32,19 @@
  },
  "tests": "For each method and threshold: mean net21 with a 95% confidence interval; edge = mean of the signals minus mean of all buys in the same sample, with a one-sided Welch t-test (H1: edge > 0). P-values are adjusted with Holm's method across all method x threshold tests of a sample. Significance at 5% after adjustment. Spearman rho with a 95% interval (Fisher z).",
  "minimum_sample": "A method is not judged on the live sample before 30 signals with a known 21-day outcome.",
- "limits": ["History uses today's list of small caps, so companies that went bankrupt or were delisted are missing (survivorship bias): historical returns are flattered for every method alike.", "Buys of the same company within days are not independent; confidence intervals are somewhat too narrow.", "Costs are an estimate (0.6% round trip); real spreads on small caps vary.", "Insider role and 10b5-1 status are missing from the data source.", "The live sample is small for months; early differences are mostly noise."]
+ "limits": [
+  "History uses today's list of small caps, so companies that went bankrupt or were delisted are missing (survivorship bias): historical returns are flattered for every method alike.",
+  "Buys of the same company within days are not independent; confidence intervals are somewhat too narrow.",
+  "Costs are an estimate (0.6% round trip); real spreads on small caps vary.",
+  "Insider role and 10b5-1 status are missing from the data source.",
+  "The live sample is small for months; early differences are mostly noise.",
+  "Method 6 starts on 2026-12-07 and only scores buys whose 21-day result is still unknown, so its live sample is smaller than methods 3-5. Its starting calibration (b1 = 0.15) is a cautious guess, not an estimate."
+ ],
+ "changes": [
+  {
+   "version": "1.1",
+   "date": "2026-12-07",
+   "change": "Method 6 added (Agent 4, hypothesis debt), live sample only, in shadow mode: it never sends or changes an alert. Methods 1-5, thresholds, endpoint and tests are unchanged; Holm's adjustment on the live sample now covers the six methods. Results under v1.0 stay in the repository history."
+  }
+ ]
 }

@@ -1,0 +1,20 @@
+You check a short story about a stock against a trade dossier. The dossier is everything that was public on the
+decision date. The story describes what happened afterwards; words that would reveal how the trade ended were
+replaced by [OUTCOME].
+
+Split the story into atomic claims: one fact or event per claim, in your own short words. Cover every claim the
+story makes about the company, the stock, the insiders, the sector or the market. Skip pure connecting words.
+
+For each claim give:
+- type "F" (fact) when it follows directly from the dossier: a price move, an indicator, a filing, a news headline,
+  a financial ratio, an insider or earnings date that is in the dossier. Quote where in the dossier in
+  "justification" (the field name and the value).
+- type "H" (hypothesis) when it is new information or a new event that is not in the dossier, including anything
+  that happens after the decision date. Leave "justification" empty.
+- "invraisemblance" for an H: 1 = banal (for example "the market kept its trend", "the stock drifted with its
+  sector"), 2 = notable (for example "a competitor reported weak results", "an analyst upgraded the stock"),
+  3 = strong (for example "a surprise buyback was announced", "the company received a takeover offer",
+  "the FDA rejected the drug"). For an F, set it to 0.
+
+Be strict: if a claim is only partly supported by the dossier, it is an H. Judge each claim on its own merits;
+do not try to guess how the trade ended.

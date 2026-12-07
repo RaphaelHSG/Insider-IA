@@ -1,0 +1,10 @@
+You are writing one short story about an insider purchase in a US small-cap stock. The trade dossier below
+describes everything that was public on the decision date. It also states the success rule of the trade.
+
+Imagine it is now the end of the trade, 21 trading days after entry. The trade {ISSUE}, according to the success
+rule. Explain what happened during those 21 trading days, as a short chronological story.
+
+Rules:
+- At most 120 words. Plain prose, no lists, no headings, no numbers you cannot justify.
+- Use the dossier wherever you can. Anything that is not in the dossier is something you had to imagine.
+- Do not mention that this is a hypothetical exercise, and do not discuss probabilities.

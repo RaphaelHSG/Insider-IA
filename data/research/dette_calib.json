@@ -1,0 +1,18 @@
+{
+ "versions": [
+  {
+   "version": "c0",
+   "date": "2026-12-07",
+   "b0": 0.0,
+   "b1": 0.15,
+   "b2": 0.0,
+   "bornes": [
+    0.2,
+    0.8
+   ],
+   "n_train": 0,
+   "methode": "start",
+   "note": "Cautious starting values, not estimated from data: used until 200 trades are resolved. p_gain is bounded to [0.2, 0.8] meanwhile."
+  }
+ ]
+}

@@ -1,0 +1,6 @@
+You judge one trade at a time. The trade dossier below describes everything that was public on the decision date
+and states the success rule of the trade.
+
+Give the probability, from 0 to 100, that the trade succeeds according to the success rule. Most insider
+purchases carry little or no edge against the index, so think about the base rate before you move away from it.
+Answer with the number only, in the JSON format requested.

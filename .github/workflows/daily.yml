@@ -53,6 +53,12 @@ jobs:
           NOTIFY_MIN: ${{ vars.NOTIFY_MIN || '65' }}
           MAX_AI_PER_RUN: ${{ vars.MAX_AI_PER_RUN || '60' }}
           BACKFILL_DAYS: ${{ github.event.inputs.days || '5' }}
+          DETTE_ACTIF: ${{ vars.DETTE_ACTIF || '1' }}
+          MAX_DETTE_PER_RUN: ${{ vars.MAX_DETTE_PER_RUN || '20' }}
+          DETTE_N: ${{ vars.DETTE_N || '3' }}
+          DETTE_NARRATEUR: ${{ vars.DETTE_NARRATEUR || 'claude-opus-5-5' }}
+          DETTE_VERIFICATEUR: ${{ vars.DETTE_VERIFICATEUR || 'claude-sonnet-5-5' }}
+          DETTE_CALIB_DISPERSION: ${{ vars.DETTE_CALIB_DISPERSION || '0' }}
         run: python run.py
       - name: Enregistrer les résultats
         run: |

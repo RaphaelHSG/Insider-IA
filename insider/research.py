@@ -1,5 +1,6 @@
-"""Research tab: five ways to rank the same insider buys, compared under a protocol fixed in advance
-(insider/research_protocol.json). No extra AI calls: methods 3-5 reuse the scores the live pipeline already made.
+"""Research tab: six ways to rank the same insider buys, compared under a protocol fixed in advance
+(insider/research_protocol.json), plus method 6 (Agent 4, hypothesis debt, shadow mode) since protocol v1.1.
+No extra AI calls: methods 3-6 reuse the scores the live pipeline already made.
 
 - backfill(): rebuilds historical buys a few dozen tickers per run (Finnhub Form 4 + Yahoo prices), for methods 1-2.
 - build(): computes every method, threshold and test, writes docs/data/research.json and a CSV for reproducibility."""
@@ -16,7 +17,7 @@ HIST = os.path.join(ROOT, "data", "research", "history.json")
 PROTO = os.path.join(ROOT, "insider", "research_protocol.json")
 START = "2021-06-01"
 COST = 0.006
-METHODS = ["rule", "model", "ai1", "ai3", "both"]
+METHODS = ["rule", "model", "ai1", "ai3", "both", "debt"]
 THRS = ["fixed", "top10", "learned"]
 
 
@@ -367,7 +368,8 @@ def live_rows(evs):
         ai1 = rd[0] if rd else a["score"]
         if a.get("gate"):
             ai1 = min(ai1, 64)
-        r["sc"] = {"rule": rule_score(r["n_ins"], r["pct"], r["value"], r["r20"]), "ai1": ai1, "ai3": a["score"]}
+        r["sc"] = {"rule": rule_score(r["n_ins"], r["pct"], r["value"], r["r20"]), "ai1": ai1, "ai3": a["score"],
+                   "debt": (e.get("dette") or {}).get("score")}  # Agent 4, shadow: None until it has scored the buy
         out.append(r)
     return out
 
@@ -433,7 +435,7 @@ def build(evs, site, log=print):
                 r.setdefault("sig", {}).setdefault(k, {})[kind] = s["sig"][k][kind]
                 if "learned" in s:
                     r.setdefault("learned", {})[k] = s["learned"].get(k)
-    for k in ("ai1", "ai3"):
+    for k in ("ai1", "ai3", "debt"):
         for kind in THRS:
             flag(live, k, kind)
     for r in live:
