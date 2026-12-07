@@ -4374,7 +4374,25 @@
 "score_raw": 54
 },
 "scored_at": "2026-12-04T00:07:40+00:00",
-"outcome": {}
+"outcome": {},
+"dette": {
+"p_gain": 0.5125,
+"score": 51,
+"ecart_dette": 0.3333,
+"dispersion": 4.1633,
+"p_verbal": 0.36,
+"hypotheses_cles_perte": [
+"Small caps rallied through the holidays and into early January.",
+"PFLT ended the window behind IWM.",
+"Des détenteurs ont vendu pour des raisons fiscales (récolte de pertes)"
+],
+"hypotheses_cles_gain": [
+"En décembre, les investisseurs de rendement ont interprété l'achat du président comme un signe que le dividende est sûr",
+"La vente pour raisons fiscales dans les BDC dévalorisées s'est estompée",
+"Le titre est remonté légèrement vers la trajectoire de reprise soutenue par UBS"
+],
+"version_methode": "dette-v1"
+}
 },
 {
 "accession": "15b4da047901ea00",
@@ -4590,7 +4608,25 @@
 ]
 },
 "scored_at": "2026-12-04T02:16:30+00:00",
-"outcome": {}
+"outcome": {},
+"dette": {
+"p_gain": 0.5744,
+"score": 57,
+"ecart_dette": 2.0,
+"dispersion": 5.1962,
+"p_verbal": 0.4,
+"hypotheses_cles_perte": [
+"No follow-on contract was announced after the delivery",
+"In mid-December holders with large gains/losses for the year sold for tax purposes",
+"An earlier shelf filing raised fears of fresh share sales"
+],
+"hypotheses_cles_gain": [
+"À la mi-décembre, les valeurs de drones de défense ont bénéficié d'un regain d'intérêt sectoriel.",
+"Powerus a publié une mise à jour qui a nourri les espoirs de nouvelles livraisons.",
+"Une nouvelle annonce de contrat de défense a fait monter PUSA."
+],
+"version_methode": "dette-v1"
+}
 },
 {
 "accession": "36f94e509354a311",
@@ -4750,7 +4786,25 @@
 "score_raw": 57
 },
 "scored_at": "2026-12-04T00:31:00+00:00",
-"outcome": {}
+"outcome": {},
+"dette": {
+"p_gain": 0.4626,
+"score": 46,
+"ecart_dette": -1.0,
+"dispersion": 3.0,
+"p_verbal": 0.46,
+"hypotheses_cles_perte": [
+"Les craintes sur les taux pesaient sur l'action tout l'automne",
+"Des chasseurs de bonnes affaires ont suivi les déclarations des initiés",
+"Les ventes de fin d'année pour raisons fiscales ont pesé sur les petites banques communautaires"
+],
+"hypotheses_cles_gain": [
+"À la mi-décembre, des chasseurs de bonnes affaires ont remarqué le groupe d'achats d'initiés",
+"Le thème des banques communautaires lié à l'article sur l'assurance des dépôts a aidé l'action",
+"Des achats soutenus ont ramené l'action vers 25 $"
+],
+"version_methode": "dette-v1"
+}
 },
 {
 "accession": "47453480d85613c2",
@@ -4983,7 +5037,25 @@
 ]
 },
 "scored_at": "2026-12-04T00:07:47+00:00",
-"outcome": {}
+"outcome": {},
+"dette": {
+"p_gain": 0.6682,
+"score": 67,
+"ecart_dette": 4.6667,
+"dispersion": 2.0817,
+"p_verbal": 0.42,
+"hypotheses_cles_perte": [
+"L'achat a été fait à un prix très inférieur au marché",
+"Software stocks weakened through mid-December.",
+"SMWB fell more than most software stocks in the mid-December weakness."
+],
+"hypotheses_cles_gain": [
+"En décembre, un intérêt précoce des entreprises pour Cue a maintenu l'attention sur le titre.",
+"L'action a dépassé son précédent plus haut.",
+"En décembre, un intérêt précoce des clients pour Cue est apparu"
+],
+"version_methode": "dette-v1"
+}
 },
 {
 "accession": "4e0fb2d9fb471df9",
@@ -5197,7 +5269,25 @@
 ]
 },
 "scored_at": "2026-12-04T02:16:39+00:00",
-"outcome": {}
+"outcome": {},
+"dette": {
+"p_gain": 0.4256,
+"score": 43,
+"ecart_dette": -2.0,
+"dispersion": 4.0,
+"p_verbal": 0.4,
+"hypotheses_cles_perte": [
+"Year-end tax-loss selling hit the stock",
+"The filings kept dilution worries alive among investors",
+"Thin trading magnified the slide, and the stock fell"
+],
+"hypotheses_cles_gain": [
+"Une nouvelle commande de suivi a été annoncée",
+"À la mi-décembre, Powerus a annoncé une commande de drones de suivi",
+"Le rebond ne s'est pas estompé après l'entrée"
+],
+"version_methode": "dette-v1"
+}
 },
 {
 "accession": "87928ea157b99c5c",
@@ -7235,7 +7325,25 @@
 ]
 },
 "scored_at": "2026-12-05T00:24:15+00:00",
-"outcome": {}
+"outcome": {},
+"dette": {
+"p_gain": 0.475,
+"score": 48,
+"ecart_dette": -0.6667,
+"dispersion": 4.0415,
+"p_verbal": 0.42,
+"hypotheses_cles_perte": [
+"Les détenteurs avec une année de pertes ont vendu NMCO",
+"La décote par rapport à la valeur liquidative s'est élargie",
+"Les obligations sous-jacentes sont restées à peu près stables"
+],
+"hypotheses_cles_gain": [
+"Rates eased into year-end",
+"Municipal bonds firmed",
+"The discount to net asset value narrowed"
+],
+"version_methode": "dette-v1"
+}
 },
 {
 "accession": "6c301ddf00ae61e6",
@@ -7477,7 +7585,25 @@
 ]
 },
 "scored_at": "2026-12-05T00:21:11+00:00",
-"outcome": {}
+"outcome": {},
+"dette": {
+"p_gain": 0.475,
+"score": 48,
+"ecart_dette": -0.6667,
+"dispersion": 1.5275,
+"p_verbal": 0.44,
+"hypotheses_cles_perte": [
+"No new insider filings appeared after the decision date",
+"FUN drifted back toward ten dollars",
+"The shares slid back toward their November levels"
+],
+"hypotheses_cles_gain": [
+"L'intérêt à découvert élevé a servi de carburant à la hausse (short squeeze).",
+"L'objectif de cours de Truist à 18 $ a paru atteignable.",
+"À la mi-décembre, les vendeurs à découvert semblaient se retirer"
+],
+"version_methode": "dette-v1"
+}
 },
 {
 "accession": "73d7b43154e75ecb",
@@ -7721,7 +7847,25 @@
 "score_raw": 51
 },
 "scored_at": "2026-12-05T00:48:17+00:00",
-"outcome": {}
+"outcome": {},
+"dette": {
+"p_gain": 0.4378,
+"score": 44,
+"ecart_dette": -1.6667,
+"dispersion": 6.4291,
+"p_verbal": 0.42,
+"hypotheses_cles_perte": [
+"ABTC bled lower through December",
+"No new catalyst arrived before February earnings",
+"Les mineurs de bitcoin ont dérivé à la baisse jusqu'à la fin de l'année"
+],
+"hypotheses_cles_gain": [
+"Steady accumulation pushed shares back toward Mateen's purchase price.",
+"Le titre a regagné du terrain vers le prix d'achat de Mateen.",
+"Des vendeurs ont mis en doute la faible part garantie des 460 millions de dollars."
+],
+"version_methode": "dette-v1"
+}
 },
 {
 "accession": "7a3249b234509e37",
@@ -7968,7 +8112,25 @@
 "score_raw": 60
 },
 "scored_at": "2026-12-05T00:22:56+00:00",
-"outcome": {}
+"outcome": {},
+"dette": {
+"p_gain": 0.3318,
+"score": 33,
+"ecart_dette": -4.6667,
+"dispersion": 7.0238,
+"p_verbal": 0.46,
+"hypotheses_cles_perte": [
+"Les acheteurs de creux ont pris leurs bénéfices",
+"À la mi-décembre, les marges de broyage de l'éthanol se sont affaiblies",
+"Des vendeurs pour raisons fiscales ont pesé sur le titre"
+],
+"hypotheses_cles_gain": [
+"Ethanol margins stayed steady.",
+"Short covering helped the stock.",
+"Les vendeurs à découvert qui avaient pesé sur le titre ont couvert leurs positions."
+],
+"version_methode": "dette-v1"
+}
 },
 {
 "accession": "7c149d4fe877e161",
@@ -8159,7 +8321,25 @@
 ]
 },
 "scored_at": "2026-12-05T00:23:43+00:00",
-"outcome": {}
+"outcome": {},
+"dette": {
+"p_gain": 0.6457,
+"score": 65,
+"ecart_dette": 4.0,
+"dispersion": 5.5678,
+"p_verbal": 0.44,
+"hypotheses_cles_perte": [
+"Les actionnaires d'Eagle Financial ont vendu les actions John Marshall qu'ils devaient recevoir",
+"Les opérateurs attendaient que les coûts d'intégration apparaissent dans les résultats de janvier",
+"Les actionnaires d'Eagle Financial ont commencé à recevoir des actions John Marshall à l'approche de la clôture"
+],
+"hypotheses_cles_gain": [
+"La fusion a été finalisée dans les semaines suivantes, comme prévu.",
+"À la mi-décembre, la société a confirmé que la fusion était finalisée.",
+"Après l'entrée, le titre est resté stable."
+],
+"version_methode": "dette-v1"
+}
 },
 {
 "accession": "834667fff8814780",
@@ -8327,7 +8507,25 @@
 ]
 },
 "scored_at": "2026-12-05T00:20:36+00:00",
-"outcome": {}
+"outcome": {},
+"dette": {
+"p_gain": 0.4502,
+"score": 45,
+"ecart_dette": -1.3333,
+"dispersion": 4.6188,
+"p_verbal": 0.36,
+"hypotheses_cles_perte": [
+"Des détenteurs en moins-value depuis la baisse d'automne ont vendu pour raisons fiscales",
+"Des actionnaires ont vendu en décembre pour des raisons fiscales (tax-loss selling).",
+"L'entrée a eu lieu le lendemain matin autour de 13,60 $"
+],
+"hypotheses_cles_gain": [
+"In mid-December Primis renewed its repurchase program",
+"Le cours est remonté vers ses niveaux d'automne",
+"Le titre a nettement surperformé IWM sur la période"
+],
+"version_methode": "dette-v1"
+}
 },
 {
 "accession": "84f3f7cb2a767e4b",
@@ -8576,7 +8774,25 @@
 "score_raw": 62
 },
 "scored_at": "2026-12-05T00:21:39+00:00",
-"outcome": {}
+"outcome": {},
+"dette": {
+"p_gain": 0.5744,
+"score": 57,
+"ecart_dette": 2.0,
+"dispersion": 8.8882,
+"p_verbal": 0.47,
+"hypotheses_cles_perte": [
+"Dans les semaines suivantes, le titre a reculé",
+"Les marges de broyage d'éthanol se sont affaiblies",
+"Des ventes de fin d'année pour raisons fiscales ont pesé sur le titre"
+],
+"hypotheses_cles_gain": [
+"Des acquéreurs intéressés par Fluid Quip ont été évoqués en décembre",
+"En décembre, les marges de broyage d'éthanol se sont raffermies",
+"Les vendeurs à découvert ont réduit leurs positions d'ici la fin de l'année"
+],
+"version_methode": "dette-v1"
+}
 },
 {
 "accession": "8ee5104d28c60e51",
@@ -8822,7 +9038,25 @@
 ]
 },
 "scored_at": "2026-12-05T00:48:07+00:00",
-"outcome": {}
+"outcome": {},
+"dette": {
+"p_gain": 0.4013,
+"score": 40,
+"ecart_dette": -2.6667,
+"dispersion": 5.1316,
+"p_verbal": 0.4,
+"hypotheses_cles_perte": [
+"Aucun site n'était prévu pour les mineurs d'ABTC.",
+"Pendant les semaines suivantes, l'enthousiasme pour l'accord s'est estompé.",
+"Des commentaires ont continué de souligner que seuls 25 M$ des 460 M$ étaient garantis."
+],
+"hypotheses_cles_gain": [
+"Au 21e jour, le titre a fini nettement [OUTCOME].",
+"Le sentiment s'est retourné après l'accord.",
+"La direction a présenté des plans pour redéployer les mineurs conservés."
+],
+"version_methode": "dette-v1"
+}
 },
 {
 "accession": "9a5fbee7f5085232",
@@ -9074,7 +9308,25 @@
 ]
 },
 "scored_at": "2026-12-05T00:23:29+00:00",
-"outcome": {}
+"outcome": {},
+"dette": {
+"p_gain": 0.6106,
+"score": 61,
+"ecart_dette": 3.0,
+"dispersion": 2.6458,
+"p_verbal": 0.38,
+"hypotheses_cles_perte": [
+"The distributed shares kept coming to market in the weeks after entry",
+"Some recipients sold into year-end for liquidity or tax reasons",
+"The selling capped every bounce in the stock"
+],
+"hypotheses_cles_gain": [
+"Dans les jours suivant l'entrée, le surplomb de titres s'est dissipé car les destinataires voulant sortir ont fini de vendre",
+"Le titre à faible bêta a regagné ses sommets de novembre",
+"Au 21e jour de bourse, GRNT a battu IWM de plus que les coûts de transaction"
+],
+"version_methode": "dette-v1"
+}
 },
 {
 "accession": "a4eaf2ddcf2aa4af",
@@ -9242,7 +9494,25 @@
 ]
 },
 "scored_at": "2026-12-05T00:23:37+00:00",
-"outcome": {}
+"outcome": {},
+"dette": {
+"p_gain": 0.4502,
+"score": 45,
+"ecart_dette": -1.3333,
+"dispersion": 1.5275,
+"p_verbal": 0.4,
+"hypotheses_cles_perte": [
+"Les banques régionales ont fait moins bien que l'IWM",
+"Des ventes pour raisons fiscales ont pesé sur IBCP",
+"L'action était plus proche de son plus bas sur 52 semaines que de son plus haut."
+],
+"hypotheses_cles_gain": [
+"Jusqu'à la mi-décembre, les investisseurs sont revenus sur le message de la direction de novembre",
+"La hausse a probablement été aidée par des rachats d'actions et des acheteurs de dividendes",
+"IBCP a terminé la fenêtre devant IWM."
+],
+"version_methode": "dette-v1"
+}
 },
 {
 "accession": "abd22c2f65b66472",
@@ -9497,7 +9767,25 @@
 "notified": true,
 "notified_at": "2026-12-05T00:24:42+00:00",
 "outcome": {},
-"reminded": true
+"reminded": true,
+"dette": {
+"p_gain": 0.4378,
+"score": 44,
+"ecart_dette": -1.6667,
+"dispersion": 6.3509,
+"p_verbal": 0.48,
+"hypotheses_cles_perte": [
+"December tax-loss sellers pressured the stock",
+"Worries returned that AI agents would shrink the contact-center seat base.",
+"De nouveaux commentaires ont indiqué que l'IA réduirait le nombre de postes dans les centres de contact."
+],
+"hypotheses_cles_gain": [
+"Les actions de Five9, à bêta élevé, sont remontées vers la fin des 20 dollars",
+"Five9 a continué à publier des annonces de réussite client.",
+"Le marché a interprété ces éléments comme un vrai élan plutôt qu'une défense."
+],
+"version_methode": "dette-v1"
+}
 },
 {
 "accession": "bdfea4a6902bfe17",
@@ -9745,7 +10033,25 @@
 "score_raw": 63
 },
 "scored_at": "2026-12-05T00:22:08+00:00",
-"outcome": {}
+"outcome": {},
+"dette": {
+"p_gain": 0.4502,
+"score": 45,
+"ecart_dette": -1.3333,
+"dispersion": 4.0415,
+"p_verbal": 0.45,
+"hypotheses_cles_perte": [
+"Les marges de l'éthanol se sont affaiblies jusqu'à mi-décembre avec le recul de la demande hivernale.",
+"Des détenteurs en position depuis l'automne ont vendu dans la hausse pour des raisons fiscales de fin d'année.",
+"Le dépôt S-3ASR antérieur a entretenu les craintes de dilution."
+],
+"hypotheses_cles_gain": [
+"Les vendeurs à découvert ont couvert leurs positions vers la fin de l'année",
+"GPRE a battu l'IWM de plus que le seuil de coûts sur la fenêtre",
+"Les vendeurs à découvert ont racheté leurs positions d'ici la fin d'année"
+],
+"version_methode": "dette-v1"
+}
 },
 {
 "accession": "be93648161e9ca55",
@@ -9981,7 +10287,25 @@
 "score_raw": 63
 },
 "scored_at": "2026-12-05T00:48:39+00:00",
-"outcome": {}
+"outcome": {},
+"dette": {
+"p_gain": 0.5866,
+"score": 59,
+"ecart_dette": 2.3333,
+"dispersion": 1.1547,
+"p_verbal": 0.5,
+"hypotheses_cles_perte": [
+"Adeia est retombée vers le niveau où le rebond avait commencé",
+"À la sortie, Adeia a sous-performé l'ETF Russell 2000",
+"Le titre a dérivé à la baisse pendant les semaines des fêtes"
+],
+"hypotheses_cles_gain": [
+"Adeia climbed steadily through the holiday weeks as sellers thinned out",
+"Adeia beat the Russell 2000 comfortably by exit",
+"Pendant décembre l'entreprise a semblé racheter régulièrement ses actions"
+],
+"version_methode": "dette-v1"
+}
 },
 {
 "accession": "c962a3eb80a7671f",
@@ -10228,7 +10552,25 @@
 "score_raw": 60
 },
 "scored_at": "2026-12-05T00:24:09+00:00",
-"outcome": {}
+"outcome": {},
+"dette": {
+"p_gain": 0.5744,
+"score": 57,
+"ecart_dette": 2.0,
+"dispersion": 1.0,
+"p_verbal": 0.48,
+"hypotheses_cles_perte": [
+"Des commentaires ont de nouveau mis en doute que le dividende soit couvert par les bénéfices",
+"Des ventes pour raisons fiscales en décembre ont continué de peser sur le titre",
+"Ces articles ont ravivé les doutes sur le dividende en décembre"
+],
+"hypotheses_cles_gain": [
+"La société a utilisé discrètement le rachat d'actions durant cette période",
+"L'action a grimpé régulièrement jusqu'à début janvier",
+"L'action a fini nettement au-dessus de l'indice de référence"
+],
+"version_methode": "dette-v1"
+}
 },
 {
 "accession": "fe5641425dcb8231",
@@ -10462,7 +10804,25 @@
 "score_raw": 61
 },
 "scored_at": "2026-12-05T00:49:04+00:00",
-"outcome": {}
+"outcome": {},
+"dette": {
+"p_gain": 0.4256,
+"score": 43,
+"ecart_dette": -2.0,
+"dispersion": 3.0,
+"p_verbal": 0.47,
+"hypotheses_cles_perte": [
+"Holders who had gained heavily since the November earnings plunge sold for tax reasons",
+"The buyback absorbed only part of the selling supply",
+"Les rachats d'actions ont peu stabilisé le cours"
+],
+"hypotheses_cles_gain": [
+"Jusqu'à la mi-décembre, l'entreprise semblait racheter des actions de façon régulière.",
+"Les rachats ont absorbé la vente liée aux impôts de fin d'année.",
+"Les analystes sont revenus à l'argument des flux de trésorerie."
+],
+"version_methode": "dette-v1"
+}
 },
 {
 "accession": "124ab4046183a1f3",
