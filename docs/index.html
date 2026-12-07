@@ -10,9 +10,9 @@
 <meta name="mobile-web-app-capable" content="yes">
 <meta name="apple-mobile-web-app-status-bar-style" content="black-translucent">
 <meta name="apple-mobile-web-app-title" content="Meridian">
-<link rel="apple-touch-icon" href="apple-touch-icon.png?v=80">
-<link rel="icon" type="image/png" href="icon-192.png?v=80">
-<link rel="manifest" href="manifest.json?v=80">
+<link rel="apple-touch-icon" href="apple-touch-icon.png?v=81">
+<link rel="icon" type="image/png" href="icon-192.png?v=81">
+<link rel="manifest" href="manifest.json?v=81">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Geist:wght@400;500;600&family=Geist+Mono:wght@400;500&display=swap">
@@ -1248,7 +1248,7 @@ button.gln:hover em{border-color:var(--tx2);color:var(--tx2)}
 .bt-cmd input::placeholder{color:#3E4A48}
 .bt-cmd span{font-size:11.5px;color:#4A5755;white-space:nowrap}
 @media (max-width:900px){#boot{padding-left:24px;padding-right:24px}.bt-mid{grid-template-columns:1fr;grid-template-rows:auto minmax(0,1fr);gap:24px;margin-top:26px}
-  .bt-go{order:-1;display:grid;grid-template-columns:1fr 1fr;column-gap:24px;align-content:start;grid-auto-rows:min-content}.bt-go small{grid-column:1/-1}.bt-c:nth-last-child(2){border-bottom:1px solid rgba(174,187,183,.09)}}
+  .bt-go{order:-1;display:grid;grid-template-columns:repeat(3,minmax(0,1fr));column-gap:24px;align-content:start;grid-auto-rows:min-content}.bt-go small{grid-column:1/-1}.bt-c{border-bottom:1px solid rgba(174,187,183,.09)}}
 @media (max-width:600px){.bt-name{font-size:19px;letter-spacing:.22em}.bt-sub,.bt-cmd span{display:none}#boot{font-size:12px}}
 .rmark{cursor:pointer}
 @media (prefers-reduced-motion:reduce){#boot,.bt-lines>div,.bt-mark *{transition:none;animation:none!important;opacity:1!important;stroke-dashoffset:0!important}}
@@ -1337,14 +1337,13 @@ header .home:active{transform:scale(.97)}
  <div class="bt-mid">
   <section class="bt-log" aria-label="What the agent is doing"><div class="bt-lines" id="btlines" aria-live="off"></div></section>
   <nav class="bt-go" id="btch" aria-label="Open">
-   <small>OPEN · tap, or type 1–4</small>
+   <small>OPEN · tap, or type 1–3</small>
    <button class="bt-c on" data-v="map"><u>01</u><strong>Map</strong><p>loading…</p></button>
    <button class="bt-c" data-v="signals"><u>02</u><strong>Signals</strong><p>loading…</p></button>
-   <button class="bt-c" data-v="trades"><u>03</u><strong>Trades</strong><p>loading…</p></button>
-   <button class="bt-c" data-v="research"><u>04</u><strong>Research</strong><p>loading…</p></button>
+   <button class="bt-c" data-v="research"><u>03</u><strong>Research</strong><p>loading…</p></button>
   </nav>
  </div>
- <form class="bt-cmd" id="btcmd" autocomplete="off"><label for="btin">meridian ❯</label><input id="btin" spellcheck="false" autocapitalize="off" autocorrect="off" enterkeyhint="go" placeholder="map, signals, trades, research, a ticker, or help"><span id="btnext"></span></form>
+ <form class="bt-cmd" id="btcmd" autocomplete="off"><label for="btin">meridian ❯</label><input id="btin" spellcheck="false" autocapitalize="off" autocorrect="off" enterkeyhint="go" placeholder="map, signals, research, a ticker, or help"><span id="btnext"></span></form>
 </div>
 <div id="app">
   <aside class="rail" aria-label="Meridian">
@@ -1364,6 +1363,6 @@ header .home:active{transform:scale(.97)}
   <main id="view"></main>
   </div>
 </div>
-<script src="app.js?v=80"></script>
+<script src="app.js?v=81"></script>
 </body>
 </html>

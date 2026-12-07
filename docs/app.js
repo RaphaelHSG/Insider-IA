@@ -62,7 +62,9 @@ async function load() {
   bootData();
 }
 
-const VIEWS = [["map", "Map"], ["signals", "Signals"], ["trades", "Trades"], ["research", "Research"]];
+// Trades is hidden for now (Raphael, Dec 7 2026): set TRADES_ON to true to bring it back. The trade log in localStorage is kept.
+const TRADES_ON = false;
+const VIEWS = [["map", "Map"], ["signals", "Signals"], ["trades", "Trades"], ["research", "Research"]].filter(([k]) => TRADES_ON || k !== "trades");
 function render() {
   $("#tabs").innerHTML = VIEWS.map(([k, l]) => `<button data-v="${k}" ${S.view === k ? 'aria-current="page"' : ""}>${l}</button>`).join("");
   $$("#tabs button").forEach((b) => (b.onclick = () => {
@@ -1286,7 +1288,7 @@ async function openTrade(t) {
     <div class="blk"><h4>When</h4><div class="tp-w">
       <div><span>Buy</span><b>${W.day}, ${W.from} to ${W.to}</b><small>15 to 30 min after the US open (${W.open} Swiss time), once the spread narrows</small></div>
       <div><span>Sell</span><b>${new Date(sell + "T12:00:00").toLocaleDateString("en-US", { weekday: "short", month: "short", day: "numeric" })}, before ${W.close}</b><small>Day ${HOLD}, whatever the result. No tight stop. Sell earlier only on major bad news.</small></div></div></div>
-    <div class="tp-a"><button class="btn2 big pri" data-a="copy">Copy the order</button><button class="btn2 big" data-a="bought">I bought it</button></div>
+    <div class="tp-a"><button class="btn2 big pri" data-a="copy">Copy the order</button>${TRADES_ON ? '<button class="btn2 big" data-a="bought">I bought it</button>' : ""}</div>
     <p class="tp-h">Meridian never places an order. Check the numbers in Mexem before you confirm. Not financial advice.</p>`, S.view !== "map");
   const el = $(".panel"), inp = $(".tp-amt input", el), box = $(".tp-o", el);
   const rows = () => { const A = parseFloat(String(inp.value).replace(",", ".")) || 0, q = Math.floor(A / lim), f = fee(q);
@@ -1299,7 +1301,7 @@ async function openTrade(t) {
   draw();
   inp.oninput = () => { draw(); try { localStorage.setItem(SZ, String(parseFloat(inp.value.replace(",", ".")) || "")); } catch {} };
   $('[data-a="copy"]', el).onclick = (ev) => { const R = rows(); copyTxt(R.list.map(([k, v]) => `${k}: ${v}`).join("\n") + `\nBuy: ${W.day}, ${W.from}-${W.to} (Swiss time)\nSell: ${sell}, day ${HOLD}, before ${W.close}`, ev.currentTarget); };
-  $('[data-a="bought"]', el).onclick = () => { const R = rows(); S.prefill = { t, d: W.d <= nyToday() ? W.d : nyToday(), p: "", a: R.q ? (R.q * lim).toFixed(0) : "" };
+  const bo = $('[data-a="bought"]', el); if (bo) bo.onclick = () => { const R = rows(); S.prefill = { t, d: W.d <= nyToday() ? W.d : nyToday(), p: "", a: R.q ? (R.q * lim).toFixed(0) : "" };
     closePanel(); $('#tabs button[data-v="trades"]')?.click(); };
 }
 async function copyTxt(txt, b) {
@@ -1475,7 +1477,7 @@ setInterval(tickCountdown, 1000);
    Every line comes from the real data (events.json, stats.json, research.json): the filing it read, the context,
    Claude's readings, the verdict. Code lines type themselves in white; output follows. It only runs while on screen. */
 const BT = { on: true, sel: 0, q: [], i: 0, timer: 0, clock: 0, done: null, urgent: [] };
-const BTV = ["map", "signals", "trades", "research"];
+const BTV = VIEWS.map(([k]) => k);
 const hhmm = () => new Date().toLocaleTimeString("en-GB", { hour: "2-digit", minute: "2-digit" });
 const btSpan = (c, t) => `<span class="${c}">${esc(t)}</span>`;
 const btTk = (t) => `<button class="tk" data-t="${esc(t)}">${esc(t)}</button>`;
@@ -1591,7 +1593,7 @@ async function bootData() {
     map: `<span class="w">${cos.length}</span> companies · ${S.ev.length} filings`,
     signals: `<span class="${hot ? "r" : "w"}">${hot} at 65+</span> · ${close} close · ${top.slice(0, 2).map((c) => esc(c.ticker)).join(", ")}`,
     trades: tr.length ? `<span class="w">${open.length}</span> open${nxt ? ` · sell ${esc(nxt[0])} ${fdate(nxt[1])}` : ""}` : "no trade logged yet",
-    research: "5 methods · protocol v1.0",
+    research: `${RM.length} methods · protocol v1.0`,
   };
   $$("#btch .bt-c").forEach((b) => ($("p", b).innerHTML = P[b.dataset.v]));
   const first = !BT.q.length;
@@ -1602,9 +1604,9 @@ async function bootData() {
     btNext(300);
   }
   const R = await rsGet(), h = R?.samples?.history?.net21;
-  if (R && h) $('#btch [data-v="research"] p').innerHTML = `5 methods · <span class="w">${h.n_known.toLocaleString("en-US")}</span> past buys tested`;
+  if (R && h) $('#btch [data-v="research"] p').innerHTML = `${RM.length} methods · <span class="w">${h.n_known.toLocaleString("en-US")}</span> past buys tested`;
 }
-function btSel(i) { BT.sel = (i + 4) % 4; $$("#btch .bt-c").forEach((b, k) => b.classList.toggle("on", k === BT.sel)); }
+function btSel(i) { BT.sel = (i + BTV.length) % BTV.length; $$("#btch .bt-c").forEach((b, k) => b.classList.toggle("on", k === BT.sel)); }
 function bootOpen(v, tk) {
   if (!BT.on) return;
   BT.on = false; clearTimeout(BT.timer); BT.done?.(); clearInterval(BT.clock); $("#btin")?.blur();
@@ -1620,7 +1622,7 @@ function bootShow() {
   BT.on = true; btSel(BTV.indexOf(S.view)); btStatus(); BT.clock = setInterval(btStatus, 1000); btName();
   if (S.loaded) { bootData(); btNext(250); }
 }
-// typed commands: a view, 1–4, a ticker (the agent re-reads it), help, clear
+// typed commands: a view, its number, a ticker (the agent re-reads it), help, clear
 function btCommand(raw) {
   const c = raw.trim(), lc = c.toLowerCase(); if (!c) return;
   clearTimeout(BT.timer); BT.done?.();
@@ -1628,7 +1630,7 @@ function btCommand(raw) {
   btRow("c", btHL(c));
   if (v) { btRow("o", `opening ${v}…`); setTimeout(() => bootOpen(v), 250); return; }
   if (lc === "clear") { $("#btlines").innerHTML = ""; }
-  else if (lc === "help") BT.urgent.unshift(["o", `${btSpan("w", "map")} · ${btSpan("w", "signals")} · ${btSpan("w", "trades")} · ${btSpan("w", "research")}  open a view (or 1–4)`], ["o", `${btSpan("w", "<ticker>")}  the agent reads that company again, e.g. ${btTk(Object.keys(S.co || {})[0] || "CTEV")}`], ["o", `${btSpan("w", "clear")}  empty the screen`], ["gap"]);
+  else if (lc === "help") BT.urgent.unshift(["o", `${BTV.map((v) => btSpan("w", v)).join(" · ")}  open a view (or 1–${BTV.length})`], ["o", `${btSpan("w", "<ticker>")}  the agent reads that company again, e.g. ${btTk(Object.keys(S.co || {})[0] || "CTEV")}`], ["o", `${btSpan("w", "clear")}  empty the screen`], ["gap"]);
   else {
     const t = c.toUpperCase(), co = S.co?.[t];
     if (co) BT.urgent.unshift(...btJob(co.top));
@@ -1645,7 +1647,7 @@ function btCommand(raw) {
   $("#home")?.addEventListener("click", bootShow);
   document.addEventListener("keydown", (e) => {
     if (!BT.on || document.activeElement === $("#btin")) return;
-    if (/^[1-4]$/.test(e.key)) bootOpen(BTV[+e.key - 1]);
+    if (/^[1-9]$/.test(e.key) && +e.key <= BTV.length) bootOpen(BTV[+e.key - 1]);
     else if (e.key === "ArrowDown" || e.key === "ArrowRight" || e.key === "j") btSel(BT.sel + 1);
     else if (e.key === "ArrowUp" || e.key === "ArrowLeft" || e.key === "k") btSel(BT.sel - 1);
     else if (e.key === "Enter") bootOpen(BTV[BT.sel]);
