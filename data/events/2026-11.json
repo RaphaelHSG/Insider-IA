@@ -11060,7 +11060,25 @@
 "score": 52,
 "prompt_version": "v1.1-2026-12-01"
 }
-]
+],
+"dette": {
+"p_gain": 0.525,
+"score": 52,
+"ecart_dette": 0.6667,
+"dispersion": 4.7258,
+"p_verbal": 0.41,
+"hypotheses_cles_perte": [
+"IWM a fortement progressé pendant la période",
+"Les petites capitalisations ont connu un rebond de fin d'année",
+"Le titre a ouvert près de 32 $ le jour suivant"
+],
+"hypotheses_cles_gain": [
+"The stock ground back toward its highs into year-end.",
+"The stock finished comfortably ahead of the Russell 2000.",
+"Income buyers nibbled at the stock ahead of the dividend."
+],
+"version_methode": "dette-v1"
+}
 },
 {
 "accession": "360b6f3a58cc4545",
@@ -11308,7 +11326,25 @@
 "score": 52,
 "prompt_version": "v1.1-2026-12-01"
 }
-]
+],
+"dette": {
+"p_gain": 0.475,
+"score": 48,
+"ecart_dette": -0.6667,
+"dispersion": 0.5774,
+"p_verbal": 0.45,
+"hypotheses_cles_perte": [
+"Le Russell 2000 a fortement rebondi sur la période",
+"Le rebond était mené par les valeurs à bêta élevé",
+"Cette ouverture tombe la veille de Thanksgiving."
+],
+"hypotheses_cles_gain": [
+"FISI a remonté vers son plus haut sur 52 semaines",
+"Fin décembre, FISI avait nettement surperformé IWM",
+"En décembre, l'action est remontée vers les 40 $ bas (low forties)"
+],
+"version_methode": "dette-v1"
+}
 },
 {
 "accession": "48ab8c171ad4f02e",
@@ -16618,7 +16654,25 @@
 "score": 50,
 "prompt_version": "v1.1-2026-12-01"
 }
-]
+],
+"dette": {
+"p_gain": 0.4875,
+"score": 49,
+"ecart_dette": -0.3333,
+"dispersion": 1.5275,
+"p_verbal": 0.38,
+"hypotheses_cles_perte": [
+"Après l'ouverture du trade, les porteurs nouvellement libérés ont commencé à vendre dans le rallye post-résultats",
+"Le surplus d'offre a plafonné chaque rebond",
+"Le rachat modeste n'a pas pu absorber la pression vendeuse"
+],
+"hypotheses_cles_gain": [
+"Some recipients of the distributed shares sold in the first few sessions",
+"Analyst upgrades kept coming after the quarter",
+"In early December a few distribution recipients sold shares"
+],
+"version_methode": "dette-v1"
+}
 },
 {
 "accession": "9cad3bec28218be4",
@@ -16868,7 +16922,25 @@
 "score": 55,
 "prompt_version": "v1.1-2026-12-01"
 }
-]
+],
+"dette": {
+"p_gain": 0.69,
+"score": 69,
+"ecart_dette": 5.3333,
+"dispersion": 5.5076,
+"p_verbal": 0.45,
+"hypotheses_cles_perte": [
+"Le sentiment envers les services pétroliers s'est dégradé et a freiné tout rebond",
+"Le rebond s'est estompé sous la pression de ventes pour pertes fiscales",
+"À mi-décembre, les prix du gaz naturel ont reculé"
+],
+"hypotheses_cles_gain": [
+"Buyers seeking undervalued, dividend-raising energy names pushed shares up through mid-December.",
+"Shares moved back toward book-value-plus territory.",
+"By the exit, NGS had beaten the benchmark."
+],
+"version_methode": "dette-v1"
+}
 },
 {
 "accession": "d1d4b6f9d7366173",
@@ -17085,7 +17157,25 @@
 "score": 52,
 "prompt_version": "v1.1-2026-12-01"
 }
-]
+],
+"dette": {
+"p_gain": 0.7685,
+"score": 77,
+"ecart_dette": 8.0,
+"dispersion": 6.5574,
+"p_verbal": 0.43,
+"hypotheses_cles_perte": [
+"Early December brought a broad small-cap rebound",
+"IWM rallied hard in early December",
+"A modest year-end bid for banks helped THFF slightly"
+],
+"hypotheses_cles_gain": [
+"Une rotation de fin d'année vers les banques régionales bon marché a eu lieu",
+"Le titre est remonté vers la fourchette haute des 70 dollars",
+"Au 21e jour, First Financial a nettement surperformé IWM"
+],
+"version_methode": "dette-v1"
+}
 },
 {
 "accession": "f35cf178020ca04f",
@@ -17313,7 +17403,25 @@
 "score": 46,
 "prompt_version": "v1.1-2026-12-01"
 }
-]
+],
+"dette": {
+"p_gain": 0.4502,
+"score": 45,
+"ecart_dette": -1.3333,
+"dispersion": 6.6583,
+"p_verbal": 0.42,
+"hypotheses_cles_perte": [
+"Certains investisseurs en dividendes ont pris des profits avant la fin d'année",
+"L'achat a eu peu d'effet sur le titre",
+"Les opérateurs ont jugé le dépôt routinier et non un nouveau signal"
+],
+"hypotheses_cles_gain": [
+"Au 21e jour de bourse, Donegal a surperformé l'IWM",
+"Le Russell 2000 est resté volatil et sans direction jusqu'en décembre",
+"L'action a bien tenu pendant cette période"
+],
+"version_methode": "dette-v1"
+}
 },
 {
 "accession": "f953c774defeda86",
@@ -17480,7 +17588,25 @@
 "score": 49,
 "prompt_version": "v1.1-2026-12-01"
 }
-]
+],
+"dette": {
+"p_gain": 0.6225,
+"score": 62,
+"ecart_dette": 3.3333,
+"dispersion": 1.5275,
+"p_verbal": 0.42,
+"hypotheses_cles_perte": [
+"Des ventes de fin d'année pour raisons fiscales ont pesé sur le titre",
+"Les inquiétudes sur les prêts non performants signalées en octobre ont refait surface.",
+"Les investisseurs ont pris des bénéfices sur les banques régionales avant la fin de l'année."
+],
+"hypotheses_cles_gain": [
+"The small-cap market kept sliding in early December.",
+"La position s'ouvre juste au-dessus de 68 $",
+"Pendant les deux premières semaines l'action a peu bougé"
+],
+"version_methode": "dette-v1"
+}
 },
 {
 "accession": "0c234b4e4c626725",
@@ -17644,6 +17770,24 @@
 "r5": 0.07091,
 "ab5": 0.07095,
 "net5": 0.06495
+},
+"dette": {
+"p_gain": 0.5374,
+"score": 54,
+"ecart_dette": 1.0,
+"dispersion": 3.0,
+"p_verbal": 0.46,
+"hypotheses_cles_perte": [
+"Les petites capitalisations ont connu un rallye de fin d'année qui a porté IWM régulièrement jusqu'aux fêtes.",
+"À la clôture du 21e jour, BH a sous-performé l'indice de plus que le seuil.",
+"Les acheteurs qui ont couru après le titre n'ont trouvé que peu de suite dans le mouvement."
+],
+"hypotheses_cles_gain": [
+"L'action a progressé régulièrement au début de décembre",
+"L'optimisme des fêtes sur la fréquentation des restaurants a porté le titre jusqu'à la fin de l'année",
+"À la clôture de sortie, BH avait battu l'indice"
+],
+"version_methode": "dette-v1"
 }
 },
 {
@@ -17918,6 +18062,24 @@
 "r5": -0.00442,
 "ab5": -0.00785,
 "net5": -0.01385
+},
+"dette": {
+"p_gain": 0.5498,
+"score": 55,
+"ecart_dette": 1.3333,
+"dispersion": 4.5092,
+"p_verbal": 0.47,
+"hypotheses_cles_perte": [
+"Renewed headlines about Washington pulling clean-energy funding weighed on the sector again in December",
+"Investors worried a fourth-quarter shipment slip would bring another equity raise",
+"Le titre est retombé vers le prix payé par les initiés"
+],
+"hypotheses_cles_gain": [
+"NRGV a gardé ses gains et en a ajouté",
+"À la mi-décembre, de nouvelles notes d'analystes sont parues.",
+"NRGV a terminé la fenêtre confortablement."
+],
+"version_methode": "dette-v1"
 }
 },
 {
@@ -18137,6 +18299,24 @@
 "r5": 0.01175,
 "ab5": 0.00832,
 "net5": 0.00232
+},
+"dette": {
+"p_gain": 0.5622,
+"score": 56,
+"ecart_dette": 1.6667,
+"dispersion": 9.7125,
+"p_verbal": 0.45,
+"hypotheses_cles_perte": [
+"La réorganisation a rapproché ces propriétaires d'actions de classe A librement négociables.",
+"Les investisseurs ont commencé à anticiper d'éventuelles ventes des sponsors.",
+"Les investisseurs surveillaient une éventuelle vente par ces détenteurs pré-IPO."
+],
+"hypotheses_cles_gain": [
+"Des progrès ont été réalisés sur la simplification de la structure Up-C après le 18 novembre",
+"Les progrès sur l'Up-C ont apaisé les craintes de surplomb des détenteurs pré-IPO",
+"INR a progressé de façon régulière en décembre"
+],
+"version_methode": "dette-v1"
 }
 },
 {
@@ -18301,6 +18481,24 @@
 "r5": -0.0385,
 "ab5": -0.04193,
 "net5": -0.04793
+},
+"dette": {
+"p_gain": 0.5622,
+"score": 56,
+"ecart_dette": 1.6667,
+"dispersion": 1.1547,
+"p_verbal": 0.38,
+"hypotheses_cles_perte": [
+"En décembre, les petites capitalisations ont rebondi.",
+"The stock gave up a little almost immediately after entry",
+"Small caps staged a year-end bounce through mid-December"
+],
+"hypotheses_cles_gain": [
+"Des investisseurs value ont réexaminé la banque.",
+"À la mi-décembre, les banques régionales ont reçu des achats sur l'espoir que les craintes sur les pertes de prêts étaient exagérées",
+"Le titre a reculé brièvement après le détachement du dividende."
+],
+"version_methode": "dette-v1"
 }
 },
 {
@@ -18559,6 +18757,24 @@
 "r5": -0.00949,
 "ab5": -0.01292,
 "net5": -0.01892
+},
+"dette": {
+"p_gain": 0.4134,
+"score": 41,
+"ecart_dette": -2.3333,
+"dispersion": 3.2146,
+"p_verbal": 0.34,
+"hypotheses_cles_perte": [
+"Income investors kept trimming beaten-down BDCs for tax reasons during December",
+"Les petites capitalisations ont connu un rallye de fin d'année.",
+"PFLT n'a pas participé à ce rallye."
+],
+"hypotheses_cles_gain": [
+"La société a déclaré sa prochaine distribution mensuelle inchangée",
+"Cela a atténué les craintes d'une baisse du dividende",
+"Les investisseurs en quête de revenu sont revenus quand les ventes fiscales de fin d'année ont diminué"
+],
+"version_methode": "dette-v1"
 }
 },
 {
@@ -18774,6 +18990,24 @@
 "r5": 0.20707,
 "ab5": 0.20364,
 "net5": 0.19764
+},
+"dette": {
+"p_gain": 0.4013,
+"score": 40,
+"ecart_dette": -2.6667,
+"dispersion": 2.3094,
+"p_verbal": 0.45,
+"hypotheses_cles_perte": [
+"Fin décembre, MOBI avait rendu une partie de ses gains",
+"En décembre, les traders momentum ont pris leurs profits",
+"Le titre est retombé vers son niveau d'avant Thanksgiving"
+],
+"hypotheses_cles_gain": [
+"Les réunions de la conférence Piper Sandler ont rassuré les investisseurs.",
+"Le titre a dépassé son plus haut précédent.",
+"Au 21e jour, Mobia a battu l'IWM."
+],
+"version_methode": "dette-v1"
 }
 },
 {
@@ -19036,6 +19270,24 @@
 "r5": -0.01866,
 "ab5": -0.02209,
 "net5": -0.02809
+},
+"dette": {
+"p_gain": 0.2994,
+"score": 30,
+"ecart_dette": -5.6667,
+"dispersion": 5.0332,
+"p_verbal": 0.47,
+"hypotheses_cles_perte": [
+"The shares drifted back in the opening days of December",
+"Holders who were down for the year sold the rebound for tax-loss harvesting",
+"Bearish write-ups pointed to the net loss"
+],
+"hypotheses_cles_gain": [
+"De nouvelles ventes de biens non essentiels ont réduit l'exposition aux bureaux",
+"GNL a terminé la période devant l'IWM",
+"Des espoirs de baisse de taux ont soutenu les valeurs à rendement à la mi-décembre"
+],
+"version_methode": "dette-v1"
 }
 },
 {
@@ -19262,6 +19514,24 @@
 "r5": 0.02114,
 "ab5": 0.01771,
 "net5": 0.01171
+},
+"dette": {
+"p_gain": 0.5125,
+"score": 51,
+"ecart_dette": 0.3333,
+"dispersion": 2.5166,
+"p_verbal": 0.44,
+"hypotheses_cles_perte": [
+"En décembre, des investisseurs ont vendu pour des raisons fiscales (tax-loss selling) lors de rebonds",
+"LINC a sous-performé IWM sur la période de 21 jours",
+"Les séances du début décembre ont rendu une grande partie de ce rebond"
+],
+"hypotheses_cles_gain": [
+"By the 21st day LINC had beaten the Russell 2000 by a comfortable margin.",
+"James Burke est administrateur (director) de Lincoln Educational.",
+"Début décembre, des acheteurs ont maintenu une pression haussière sur le titre."
+],
+"version_methode": "dette-v1"
 }
 },
 {
@@ -19486,6 +19756,24 @@
 "r5": 0.01175,
 "ab5": 0.00832,
 "net5": 0.00232
+},
+"dette": {
+"p_gain": 0.4875,
+"score": 49,
+"ecart_dette": -0.3333,
+"dispersion": 5.8595,
+"p_verbal": 0.45,
+"hypotheses_cles_perte": [
+"Les investisseurs y ont vu un pas vers une vente d'actions par ces propriétaires pré-IPO.",
+"Les prix régionaux du gaz se sont affaiblis après la date de décision.",
+"Ce recul des prix du gaz a ajouté de la pression sur l'action."
+],
+"hypotheses_cles_gain": [
+"INR climbed steadily from its lows during the window.",
+"INR finished the window comfortably ahead of small caps.",
+"Le titre a nettement battu un marché (Russell 2000) faible."
+],
+"version_methode": "dette-v1"
 }
 },
 {
@@ -19636,6 +19924,24 @@
 "r5": -0.0337,
 "ab5": -0.03713,
 "net5": -0.04313
+},
+"dette": {
+"p_gain": 0.6682,
+"score": 67,
+"ecart_dette": 4.6667,
+"dispersion": 0.5774,
+"p_verbal": 0.42,
+"hypotheses_cles_perte": [
+"Les petites capitalisations ont rebondi après leur repli d'automne",
+"Le Russell 2000 a progressé jusqu'aux semaines des fêtes",
+"À la clôture du 21e jour, le titre a sous-performé IWM"
+],
+"hypotheses_cles_gain": [
+"À la mi-décembre, les investisseurs se sont tournés vers les prêteurs régionaux rentables susceptibles de profiter de taux élevés plus longtemps.",
+"Le titre s'est rapproché de son plus haut sur 52 semaines après décembre début.",
+"À la mi-décembre, des anticipations de taux plus fermes ont soutenu les prêteurs."
+],
+"version_methode": "dette-v1"
 }
 },
 {
@@ -19879,6 +20185,24 @@
 "r5": 0.11125,
 "ab5": 0.10782,
 "net5": 0.10182
+},
+"dette": {
+"p_gain": 0.4134,
+"score": 41,
+"ecart_dette": -2.3333,
+"dispersion": 1.5275,
+"p_verbal": 0.5,
+"hypotheses_cles_perte": [
+"Les actionnaires ayant subi la longue baisse ont vendu pour raisons fiscales avant la fin d'année",
+"Ces notifications montrent que d'autres initiés continuaient de vendre",
+"Ces Form 144 ont pesé sur le sentiment plus que l'achat du PDG"
+],
+"hypotheses_cles_gain": [
+"Mid-December, management talked up the Level AI integration and AI revenue momentum",
+"The management comments eased fears that automation would erode the core contact-center business",
+"Short sellers who had profited from the slide began covering"
+],
+"version_methode": "dette-v1"
 }
 },
 {
@@ -20051,6 +20375,24 @@
 "r5": -0.03572,
 "ab5": -0.03915,
 "net5": -0.04515
+},
+"dette": {
+"p_gain": 0.5622,
+"score": 56,
+"ecart_dette": 1.6667,
+"dispersion": 2.0817,
+"p_verbal": 0.4,
+"hypotheses_cles_perte": [
+"Des actions enregistrées via le 424B3 d'octobre ont été remises aux anciens actionnaires de Lincoln.",
+"Certains anciens détenteurs de Lincoln ont vendu leurs actions en décembre.",
+"Les investisseurs ont attendu des précisions sur les coûts d'intégration."
+],
+"hypotheses_cles_gain": [
+"Une rotation de fin d'année vers les petites banques régionales a peut-être aidé.",
+"EQBK est remontée vers le haut de sa fourchette sur 52 semaines.",
+"À la sortie fin décembre, l'action avait surperformé."
+],
+"version_methode": "dette-v1"
 }
 }
 ]

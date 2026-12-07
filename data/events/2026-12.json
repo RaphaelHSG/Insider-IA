@@ -4444,7 +4444,25 @@
 ]
 },
 "scored_at": "2026-12-03T00:41:15+00:00",
-"outcome": {}
+"outcome": {},
+"dette": {
+"p_gain": 0.343,
+"score": 34,
+"ecart_dette": -4.3333,
+"dispersion": 7.6376,
+"p_verbal": 0.45,
+"hypotheses_cles_perte": [
+"The stock was trading below its 52-week low",
+"Des ventes de fin d'année pour des raisons fiscales ont pesé sur CWBC",
+"Early December brought a brief bounce in the stock"
+],
+"hypotheses_cles_gain": [
+"Des chasseurs de bonnes affaires ont traité les prêteurs régionaux bon marché comme des valeurs refuges.",
+"Les achats de fin d'année pour embellir les portefeuilles ont soutenu le titre.",
+"CWBC slowly recovered from its lows in early December"
+],
+"version_methode": "dette-v1"
+}
 },
 {
 "accession": "0ed046ff56ba3d17",
