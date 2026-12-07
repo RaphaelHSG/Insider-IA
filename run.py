@@ -8,7 +8,7 @@ import sys
 import time
 from datetime import date, datetime, timedelta, timezone
 
-from insider import collect, enrich, geo, markets, outcomes, research, score
+from insider import collect, dette, enrich, geo, markets, outcomes, research, score
 
 ROOT = os.path.dirname(os.path.abspath(__file__))
 MASTER = os.path.join(ROOT, "data", "events")
@@ -200,9 +200,22 @@ def main():
                     except Exception as e:
                         run["errors"].append(f"reminder {ev['ticker']}: {e}"[:200])
 
+    # 2c. Agent 4, hypothesis debt, in shadow mode: runs after the alerts, never changes them (research only)
+    if not a.no_ai and os.environ.get("ANTHROPIC_API_KEY") and os.environ.get("DETTE_ACTIF", "1") == "1":
+        try:
+            run["dette"] = dette.run_shadow(evs, log)
+            save_events(evs)
+        except Exception as e:
+            run["errors"].append(f"dette: {e}"[:200])
+            log("dette failed", e)
+
     # 3. outcomes + stats
     outcomes.update_outcomes(evs, log)
     save_events(evs)
+    try:  # resolution job of Agent 4: appends the outcome of every logged trade whose 21-day result is known
+        dette.resolve(evs, log)
+    except Exception as e:
+        run["errors"].append(f"dette resolve: {e}"[:200])
     st = outcomes.stats(evs)
 
     # 3b. research tab: rebuild history a few dozen tickers per run (methods 1-2), then compare all five methods
