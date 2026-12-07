@@ -1,5 +1,5 @@
 "use strict";
-/* Meridian: three views (Map, Signals, Trades) and one detail panel. All data comes from the pipeline in data/. */
+/* Meridian: a home terminal, four views (Map, Signals, Trades) and one detail panel. All data comes from the pipeline in data/. */
 const S = { ev: [], st: null, mk: null, view: "map", nf: "all" };
 const $ = (s, r = document) => r.querySelector(s);
 const $$ = (s, r = document) => [...r.querySelectorAll(s)];
@@ -1607,6 +1607,7 @@ function btCommand(raw) {
   $("#btlines").addEventListener("click", (e) => { const t = e.target.closest(".tk"); if (t) bootOpen("signals", t.dataset.t); });
   $("#btcmd").onsubmit = (e) => { e.preventDefault(); const i = $("#btin"); btCommand(i.value); i.value = ""; };
   $(".rmark")?.addEventListener("click", bootShow);
+  $("#home")?.addEventListener("click", bootShow);
   document.addEventListener("keydown", (e) => {
     if (!BT.on || document.activeElement === $("#btin")) return;
     if (/^[1-4]$/.test(e.key)) bootOpen(BTV[+e.key - 1]);
