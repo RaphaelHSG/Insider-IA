@@ -10,9 +10,9 @@
 <meta name="mobile-web-app-capable" content="yes">
 <meta name="apple-mobile-web-app-status-bar-style" content="black-translucent">
 <meta name="apple-mobile-web-app-title" content="Meridian">
-<link rel="apple-touch-icon" href="apple-touch-icon.png?v=81">
-<link rel="icon" type="image/png" href="icon-192.png?v=81">
-<link rel="manifest" href="manifest.json?v=81">
+<link rel="apple-touch-icon" href="apple-touch-icon.png?v=82">
+<link rel="icon" type="image/png" href="icon-192.png?v=82">
+<link rel="manifest" href="manifest.json?v=82">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Geist:wght@400;500;600&family=Geist+Mono:wght@400;500&display=swap">
@@ -1325,6 +1325,53 @@ header .home:active{transform:scale(.97)}
 .rsr.term .note{color:#4A5755;font-size:11.5px}
 @media (max-width:900px){.rsr.term .tr2{grid-template-columns:14px 24px minmax(0,1fr) 150px 80px}.rsr.term .t-t,.rsr.term .tr2.th span:nth-child(4){display:none}.rsr.term .tv{font-size:24px}}
 @media (max-width:600px){.rsr.term .tr2{grid-template-columns:12px minmax(0,1fr) 70px}.rsr.term .t-k,.rsr.term .t-b,.rsr.term .tr2.th span:nth-child(2),.rsr.term .tr2.th span:nth-child(5){display:none}}
+/* ---------- v82: the terminal look on every tab (Raphael: "applique ce design à toutes les slides") ---------- */
+html,body,#app,.page,.rail{background:#050707}
+#app *,.panel,.panel *,.cn2,.cn2 *,.chart,.chart *,.mc-w *{font-family:var(--mono)!important}
+.rail{border-right-color:rgba(213,221,218,.08)}
+header{border-bottom-color:rgba(213,221,218,.08)}
+header .home,.tabs,.tabs button,.search input,.sres,.sres button,.back,.cdn,.zoom,.zoom button,.btn2,.showall,.seg button,.blk2.pz,.cb,.tip,.cn2,.panel,.sc,
+.cn2 div,.cn2 button,.cn2 a,.panel div,.panel button,.panel a,.chart div,.chart button{border-radius:0!important}
+.tabs{border:0;padding:0;gap:6px}
+.tabs button{padding:0 10px;color:#6E7F7B;font-size:13px}
+.tabs button::before{content:"~/";color:#3E4A48}
+.tabs button[aria-current=page]{background:none;box-shadow:none;color:#F4F7F6}
+.tabs button[aria-current=page]::before{content:"❯ ";color:#00C896}
+.search input{border-color:rgba(213,221,218,.12);background:transparent!important}
+.search input::placeholder{color:#3E4A48}
+.upd{font-size:11.5px;color:#4A5755}
+.sres{background:#0A0D0E;box-shadow:none}
+/* command lines */
+.xc{color:#F4F7F6;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.xc::before{content:"❯ ";color:#00C896}
+.xcm{color:#4A5755;transition:opacity .2s}
+.bt-cur{display:inline-block;width:.55em;height:1.1em;margin-left:2px;vertical-align:-3px;background:#00C896;animation:btb 1s steps(2,jump-none) infinite}
+/* map: a command line over the map, flat controls; nothing animated over the map layer */
+.mcmd{position:absolute;left:24px;top:18px;right:40%;z-index:4;pointer-events:none;font-size:13px;line-height:1.7;transition:opacity .2s}
+.net.focus .mcmd{opacity:0}
+.legend{font-size:11.5px;color:#6E7F7B}
+.cdn,.zoom,.back{background:#070A0B!important;border-color:rgba(213,221,218,.12)!important;box-shadow:none!important}
+/* lists: flat rows, bracket tags */
+.sbar{background:#050707!important;border-bottom-color:rgba(213,221,218,.08)}
+.sbl .sbt{font-size:13.5px;font-weight:400;color:#F4F7F6}
+.sbr span{font-size:10.5px;color:#4A5755}.sbr>div{border-left-color:rgba(213,221,218,.08)}
+.blk2>header{border-bottom:1px dashed rgba(213,221,218,.14)}
+.blk2 h3{font-size:13.5px!important;font-weight:400!important;letter-spacing:0!important}
+.blk2 h3::before{content:"## ";color:#4A5755}
+.blk2 header span{font-size:11.5px}
+.blk2.pz{background:none!important;border-color:rgba(255,90,79,.3)}
+.rw{border-bottom-color:rgba(213,221,218,.07)}
+.rw .num{font-weight:400}
+.thr{color:#4A5755}
+.bbg,.nwg{background:none!important;border:0!important;color:#8D9B98!important;padding:0!important;font-size:10.5px!important;font-weight:400!important;letter-spacing:0!important;text-transform:lowercase}
+.bbg::before,.nwg::before{content:"["}.bbg::after,.nwg::after{content:"]"}
+.note{font-size:11.5px;color:#4A5755}
+/* company card */
+.cn2,.panel{background:#070A0B!important;box-shadow:none!important;border-color:rgba(213,221,218,.14)!important}
+.cn2 h2,.cn2 h3,.panel h2,.panel h3{font-weight:500;letter-spacing:-.01em}
+.btn2{background:none!important;border-color:rgba(213,221,218,.16)}
+.sbl .sbt.xc,.sbl .sbt.xc span,.sbl .sbt.xc .xcm{padding:0!important;border:0!important;font-size:13.5px!important;letter-spacing:0!important;text-transform:none!important;color:#F4F7F6!important}
+.rsr.term .rdx>summary span::before{margin-right:.6em}
 </style>
 </head>
 <body>
@@ -1363,6 +1410,6 @@ header .home:active{transform:scale(.97)}
   <main id="view"></main>
   </div>
 </div>
-<script src="app.js?v=81"></script>
+<script src="app.js?v=82"></script>
 </body>
 </html>

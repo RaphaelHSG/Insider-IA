@@ -73,7 +73,7 @@ function render() {
     const v = $("#view"); S.view = b.dataset.v; render();
     v.classList.remove("enter"); void v.offsetWidth; v.classList.add("enter");
   }));
-  if (S.view !== "research") S.rsTyped = false;
+  if (S.lastView !== S.view) { S.typedFor = null; S.lastView = S.view; }
   closePanel(); ({ map: vMap, signals: vSignals, trades: vTrades, research: vResearch })[S.view]();
   if (typeof tickCountdown === "function") tickCountdown();
 }
@@ -149,11 +149,13 @@ function vMap() {
   S.topList = ranked.map((c) => c.ticker);
   const top = new Set(S.topList.slice(0, nTop)), cos = ranked;
   const placed = cos.filter((c) => c.last.hq), missing = cos.length - placed.length;
-  $("#view").innerHTML = `<div class="net" id="net"><div id="fullw"></div><canvas id="base"></canvas><div class="layer" id="layer"><svg id="msvg"><g id="world"></g><g id="links"></g><g id="leads"></g></svg><div id="dots"></div></div>
+  const mcmd = `map.render(companies=${cos.length}, alerts=${cos.filter((c) => c.best.ai.score >= 65).length})`;
+  $("#view").innerHTML = `<div class="net" id="net"><div class="mcmd"><div class="xc" data-ty="${esc(mcmd)}">${esc(mcmd)}<span class="xcm">  # last 60 days, top ${cos.length}</span></div></div><div id="fullw"></div><canvas id="base"></canvas><div class="layer" id="layer"><svg id="msvg"><g id="world"></g><g id="links"></g><g id="leads"></g></svg><div id="dots"></div></div>
     <button class="back" id="back" aria-label="Back to the whole map"><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M15 18l-6-6 6-6"/></svg>Back to map</button>
     <div class="legend"><span><i class="lga"></i>AI 65+, passes</span><span><i style="background:#ECF1EF"></i>55 to 64, close</span><span><i style="width:6px;height:6px;border:1.2px solid #8A9A96"></i>Next ${cos.length - top.size}</span><span><i class="lgi"></i>Same insider</span><span><i class="lgs"></i>Same sector</span><span>Size = amount bought</span>${missing ? `<span>${missing} not on the map (no address)</span>` : ""}</div>
     <div class="cdn" id="cdn" aria-live="off"><i></i><span>Next update</span><b class="mono">–</b></div>
     <div class="zoom"><button id="zi" aria-label="Zoom in">+</button><button id="zo" aria-label="Zoom out">−</button><button id="zf" aria-label="Fit">⤢</button></div></div>`;
+  typeCmds();
   loadStates().then((d) => {
     if (S.view !== "map" || !$("#world")) return;
     // relief: a soft cast shadow, a darker slab edge under the land, light falling from the north, a thin lit rim;
@@ -362,8 +364,8 @@ function paintBase(x, a, ox, oy, soft) {
   x.fillStyle = g; x.fill(P);
   x.save(); x.clip(P); x.globalAlpha = soft ? 0.5 : 1;
   for (const h of B.glow) {
-    const r = 24 + 46 * Math.sqrt(h.v / B.gmax), red = h.s >= 65, rg = x.createRadialGradient(h.x, h.y, 0, h.x, h.y, r), c = red ? "255,59,48" : "0,200,150";
-    rg.addColorStop(0, `rgba(${c},${red ? .45 : .34})`); rg.addColorStop(.4, `rgba(${c},${red ? .14 : .12})`); rg.addColorStop(1, `rgba(${c},0)`);
+    const r = 24 + 46 * Math.sqrt(h.v / B.gmax), red = h.s >= 65, rg = x.createRadialGradient(h.x, h.y, 0, h.x, h.y, r), c = red ? "255,59,48" : "213,221,218";
+    rg.addColorStop(0, `rgba(${c},${red ? .45 : .2})`); rg.addColorStop(.4, `rgba(${c},${red ? .14 : .07})`); rg.addColorStop(1, `rgba(${c},0)`);
     x.fillStyle = rg; x.beginPath(); x.arc(h.x, h.y, r, 0, 2 * Math.PI); x.fill();
   }
   x.restore(); x.globalAlpha = 1;
@@ -653,7 +655,7 @@ function radar(rows) {
       <circle class="h" r="${f1(n.s + 9)}"/>${t === "s" ? `<circle class="pr" r="${f1(n.s)}"/><circle class="pr p2" r="${f1(n.s)}"/>` : ""}${t === "s" ? `<circle class="ha" r="${f1(n.s + 4.5)}"/>` : ""}<circle class="o" r="${f1(n.s)}"/>${t === "s" ? `<circle class="co" r="${f1(Math.max(2.4, n.s * 0.42))}"/>` : ""}${lab && lbl.get(n).ld ? `<line class="ll" x1="${f1(lbl.get(n).ld[0])}" y1="${f1(lbl.get(n).ld[1])}" x2="${f1(lbl.get(n).ld[2])}" y2="${f1(lbl.get(n).ld[3])}"/>` : ""}${lab && lbl.get(n).al ? `<rect class="lp" x="${f1(lbl.get(n).box[0])}" y="${f1(lbl.get(n).box[1])}" width="${f1(lbl.get(n).box[2])}" height="${f1(lbl.get(n).box[3])}" rx="6"/>` : ""}${lab ? `<text x="${f1(lbl.get(n).al ? lbl.get(n).box[0] + lbl.get(n).box[2] / 2 : lbl.get(n).x)}" y="${f1(lbl.get(n).al ? lbl.get(n).box[1] + lbl.get(n).box[3] / 2 : lbl.get(n).y)}" text-anchor="${lbl.get(n).al ? "middle" : lbl.get(n).anchor}"${lbl.get(n).al ? ' dominant-baseline="central"' : ""}><tspan class="tk">${esc(n.r.c.ticker)}</tspan> <tspan class="sv">${v}</tspan></text>` : ""}</g>`;
   }).join("");
   return `<svg class="radar" viewBox="-40 -10 ${W + 80} ${H + 20}" role="img" aria-label="Signals radar">
-    <defs><radialGradient id="core"><stop offset="0" stop-color="${EM}" stop-opacity=".32"/><stop offset="1" stop-color="${EM}" stop-opacity="0"/></radialGradient></defs>
+    <defs><radialGradient id="core"><stop offset="0" stop-color="#D5DDDA" stop-opacity=".14"/><stop offset="1" stop-color="${EM}" stop-opacity="0"/></radialGradient></defs>
     <circle cx="${cx}" cy="${cy}" r="${R1}" class="disc"/>${rings}${sects}
     <g class="lks">${lk}</g><g class="sps">${spokes}</g>
     <circle cx="${cx}" cy="${cy}" r="${R0 * 1.9}" fill="url(#core)"/>
@@ -722,7 +724,7 @@ function vSignals() {
   const sect_ = (title_, sub, rs, empty, k = "") => `<section class="blk2 ${k}"><header><h3>${title_}</h3><span>${sub}</span><span class="ct">${rs.length}</span></header>
     ${rs.length ? `<div class="rows">${rs.map(row).join("")}</div>` : `<div class="empty"><i></i>${empty}</div>`}</section>`;
   $("#view").innerHTML = `<div class="page sig"><div class="sbar"><div class="sbi">
-      <div class="sbl"><span class="sbt">Last 30 days</span></div>
+      <div class="sbl"><span class="sbt xc" data-ty="signals.scan(days=30)">signals.scan(days=30)</span></div>
       <div class="sbr"><div><span>Scored, 30 days</span><b>${rows.length}</b></div><div class="${pass.length ? "hot" : ""}"><span>Pass 65+</span><b>${pass.length}</b></div>
         <div><span>Close, 55 to 64</span><b>${close.length}</b></div><div><span>Closest</span><b>${lead ? esc(lead.c.ticker) + " " + lead.best.ai.score : "–"}</b></div></div></div></div>
     <div class="wrap">
@@ -735,6 +737,7 @@ function vSignals() {
     ${rest.length ? `<section class="blk2 more" hidden>${`<div class="rows">${rest.map(row).join("")}</div>`}</section><button class="showall">Show the ${rest.length} below 55</button>` : ""}
     <p class="note">Scores come from Claude reading each Form 4 with the company's news and numbers. Results are tracked against the Russell 2000, net of costs: ${h21} of ~${(st.target_events || 3600).toLocaleString("en-US")} buys measured at 21 days so far, too early to trust the score blindly. Not financial advice.</p>
   </div></div>`;
+  typeCmds();
   const sa = $(".showall"); if (sa) sa.onclick = () => { $(".blk2.more").hidden = false; sa.remove(); bind(); };
   function bind() {
     $$("[data-co]").forEach((b) => {
@@ -749,6 +752,9 @@ function vSignals() {
 
 
 /* ---------- Research: six ways to rank the same insider buys, compared under a protocol fixed in advance ---------- */
+// Shown methods (Raphael, Dec 7 2026: keep rule, model, Agent 2, Agent 4). Agent 1 and Agent 3 are still computed in research.json
+// (frozen protocol) but hidden here; put their keys back in RM_SHOW to show them again.
+const RM_SHOW = ["rule", "model", "ai3", "debt"];
 const RM = [
   { k: "rule", n: "Simple rule", d: "No AI: cluster, stake, size, dip", c: "#E8835F" },
   { k: "model", n: "Statistical model", d: "Ridge regression, walk-forward", c: "#7FA7D9" },
@@ -756,13 +762,13 @@ const RM = [
   { k: "ai3", n: "Agent 2", d: "Claude, 3 readings: the live alerts", c: "#00C896" },
   { k: "both", n: "Agent 3", d: "Agent 2 and the simple rule agree", c: "#B79CF0" },
   { k: "debt", n: "Agent 4", d: "Hypothesis debt, shadow test", c: "#5FC9D8" },
-];
+].filter((m) => RM_SHOW.includes(m.k));
 // what each method is, in plain words (shown in the centred card when a method name is tapped)
 const RINFO = {
   rule: { t: "No AI", h: "A fixed checklist, scored in a second.", p: ["Points for a few classic signs: several insiders buying within 30 days, an insider raising their stake by 10% or more, a purchase of $100k or more, and a stock down 10% over the past month.", "It was set in advance from an older backtest and never changes."], f: ["4 inputs", "No AI", "Tested on past buys"] },
   model: { t: "Statistics, no AI", h: "A formula fitted on thousands of past buys.", p: ["It weighs seven numbers (size of the purchase, stake increase, cluster, recent fall, distance from the yearly high, trading volume) according to what worked before.", "Each period is scored only with what was known before it, so the past results are not flattered."], f: ["7 inputs", "Refitted every quarter", "Tested on past buys"] },
   ai1: { t: "Claude, one reading", h: "The AI reads the filing once.", p: ["Claude reads the purchase with the company's news, filings, numbers and the insider's track record, then gives a score from 0 to 100.", "Only its first reading counts here, to see whether one quick opinion is enough."], f: ["1 reading", "Same information as Agent 2", "Live buys only"] },
-  ai3: { t: "Claude, 3 readings", h: "The AI reads it three times and keeps the middle score.", p: ["Same reading as Agent 1, done three times when the first score is promising. The median of the three removes one-off swings.", "This is the method that sends your alerts at 65 and above."], f: ["3 readings", "Sends the alerts", "Live buys only"] },
+  ai3: { t: "Claude, 3 readings", h: "The AI reads it three times and keeps the middle score.", p: ["Claude reads the purchase with the company's news, filings, numbers and the insider's track record, three times when the first score is promising. The median of the three removes one-off swings.", "This is the method that sends your alerts at 65 and above."], f: ["3 readings", "Sends the alerts", "Live buys only"] },
   both: { t: "AI and rule together", h: "A signal only when Agent 2 and the simple rule agree.", p: ["It keeps only the buys that both the AI and the checklist like, so fewer signals but, in theory, stronger ones.", "It shows whether the AI adds something on top of the classic signs."], f: ["Agent 2 + Simple rule", "Fewest signals", "Live buys only"] },
   debt: { t: "Claude, hypothesis debt", h: "Which ending needs fewer made-up events?", p: ["Claude writes three short stories where the trade won and three where it lost. A second AI, which does not know which is which, counts what each story had to invent beyond the facts.", "The ending that needs fewer assumptions is the likelier one. It runs in the background and never sends an alert."], f: ["6 stories", "Blind checker", "No alerts"] },
 };
@@ -797,14 +803,14 @@ function preload() {
   "requestIdleCallback" in window ? requestIdleCallback(go, { timeout: 2500 }) : setTimeout(go, 1200);
 }
 // Research as a terminal: on entering the tab, each command line types itself, one after the other (once per visit)
-function rsType() {
-  const ls = $$(".rsr.term [data-ty]"); if (S.rsTyped || !ls.length) return;
-  S.rsTyped = true; const tok = (S.rsTok = (S.rsTok || 0) + 1);
+function typeCmds() {
+  const ls = $$("#view [data-ty]"), view = S.view; if (S.typedFor === view || !ls.length) return;
+  S.typedFor = view; const tok = (S.rsTok = (S.rsTok || 0) + 1);
   const parts = ls.map((el) => { const code = el.dataset.ty, cm = el.querySelector(".xcm"); el.textContent = ""; const tx = document.createElement("span"); el.append(tx); if (cm) { cm.style.opacity = "0"; el.append(cm); } return { el, tx, code, cm }; });
   let i = 0, n = 0;
   const cur = document.createElement("i"); cur.className = "bt-cur";
   const tick = () => {
-    if (tok !== S.rsTok || S.view !== "research") return;
+    if (tok !== S.rsTok || S.view !== view) return;
     const p = parts[i]; if (!p.tx.isConnected) return;
     n = Math.min(p.code.length, n + 2); p.tx.textContent = p.code.slice(0, n); p.tx.after(cur);
     if (n < p.code.length) return setTimeout(tick, 20);
@@ -1003,7 +1009,7 @@ async function vResearch() {
         <section class="blk2"><header><h3>Method</h3><span>Fixed on ${fdate(P.registered)} ${P.registered.slice(0, 4)}, before any live result. Fingerprint ${esc(R.protocol_sha)}.</span></header>
           <div class="rme">
             <p class="rq">${esc(P.question)}</p>
-            <details open><summary>The six methods</summary><ol>${RM.map((m) => `<li style="--c:${m.c}"><b>${m.n}.</b> ${esc((P.methods[m.k] || "").replace(/^\d\.\s*/, ""))}</li>`).join("")}</ol></details>
+            <details open><summary>The methods shown (Agent 1 and Agent 3 are still measured, hidden)</summary><ol>${RM.map((m) => `<li style="--c:${m.c}"><b>${m.n}.</b> ${esc((P.methods[m.k] || "").replace(/^\d\.\s*/, ""))}</li>`).join("")}</ol></details>
             <details><summary>Population, entry and exit</summary><p>${esc(P.population)}</p><p>${esc(P.entry_exit)}</p><p><b>Primary endpoint.</b> ${esc(P.primary_endpoint)}</p></details>
             <details><summary>Thresholds</summary>${Object.entries(P.thresholds).map(([k, v]) => `<p><b>${RTHR[k]}.</b> ${esc(v)}</p>`).join("")}</details>
             <details><summary>Samples</summary>${Object.entries(P.samples).map(([k, v]) => `<p><b>${k === "live" ? "Live" : "Past buys"}.</b> ${esc(v)}</p>`).join("")}</details>
@@ -1016,7 +1022,7 @@ async function vResearch() {
       <p class="note">Updated ${new Date(R.updated).toLocaleString("en-US", { month: "short", day: "numeric", hour: "numeric", minute: "2-digit" })}. Research only, not financial advice.</p>
     </div></div>`;
   $$("[data-mi]").forEach((b) => (b.onclick = (e) => { e.stopPropagation(); methodCard(b.dataset.mi); }));
-  rsType();
+  typeCmds();
   { const C = S.rsChart, svg = $(".rch2");
     if (C && svg) {
       const xh = $(".xh", svg), tip = $(".tip"), wrap = $(".cw"), xs = C.cv.map((q) => C.px(q[0]));
