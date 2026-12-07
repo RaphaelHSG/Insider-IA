@@ -756,8 +756,8 @@ function vSignals() {
 // (frozen protocol) but hidden here; put their keys back in RM_SHOW to show them again.
 const RM_SHOW = ["rule", "model", "ai3", "debt"];
 // Names (Raphael, Dec 7 2026: real names, versioned "agent 2.something"). Version = family . key number of the method
-// (Checklist 0.4 = 4 criteria, Ridge 1.7 = 7 inputs, Triad 2.3 = 3 readings, Occam 4.6 = 6 stories).
-const RNAME = { rule: "Checklist 0.4", model: "Ridge 1.7", ai1: "Agent 1", ai3: "Triad 2.3", both: "Agent 3", debt: "Occam 4.6" };
+// (Checklist 0.4 = 4 criteria, Ridge 1.7 = 7 inputs, Triad 2.3 = 3 readings, Page 4.6 = 6 stories).
+const RNAME = { rule: "Checklist 0.4", model: "Ridge 1.7", ai1: "Agent 1", ai3: "Triad 2.3", both: "Agent 3", debt: "Page 4.6" };
 const RM = [
   { k: "rule", n: RNAME.rule, d: "Simple rule, no AI", c: "#E8835F" },
   { k: "model", n: RNAME.model, d: "Statistical model, no AI", c: "#7FA7D9" },
@@ -779,7 +779,7 @@ const RINFO = {
     steps: [["Gather the file", "Form 4, company news, SEC filings, financials, buybacks, the insider's past trades."], ["Read it 3 times", "Claude scores the buy from 0 to 100, up to three times when the first score is promising."], ["Keep the median", "The middle score removes one-off swings. 65+ sends you an alert."]],
     ins: ["Form 4 purchase", "Company news", "SEC filings", "Financials", "Buybacks", "Insider's record"], buy: "Median score 65 or more: you get an alert.", why: "This is the method Meridian uses today.", f: ["3 readings", "Sends the alerts", "Live since Dec 2"] },
   both: { t: "AI and rule together", h: "A signal only when Triad and Checklist agree.", steps: [["Both must say yes", "Triad 65+ and Checklist 65+."]], ins: ["Triad score", "Checklist score"], buy: "Both 65 or more.", why: "Hidden for now, still measured.", f: ["Fewest signals"] },
-  debt: { t: "Claude · hypothesis debt · the new agent", h: "Which ending needs fewer made-up events?",
+  debt: { t: "Claude · hypothesis debt · the new agent", h: "Which ending needs fewer made-up events?", by: "Method by Raphael Page",
     steps: [["Hide the name", "The company is anonymised so the AI can't use what it remembers."], ["Write 6 stories", "Claude Opus writes 3 short stories where the trade wins and 3 where it loses."], ["Count the inventions", "A second AI, blind to which story is which, counts every fact each story had to invent."], ["Fewer inventions wins", "The ending with less 'debt' is the likelier one. That becomes a chance of winning, then a score."]],
     ins: ["Form 4 purchase", "Company file (anonymised)", "Market context", "Success rule: beat the Russell 2000 by 0.6% in 21 days"], buy: "Score 65 or more, recorded only: it never sends an alert.", why: "A new way to forecast: judge an outcome by how much fiction it needs, not by gut feeling.", f: ["6 stories", "Blind checker", "Shadow test"] },
 };
@@ -805,7 +805,7 @@ function methodCard(k) {
     <div class="mp-in">
       <div class="mp-c"><i>❯</i> man ${esc(nm.toLowerCase())}</div>
       <h2 class="mp-n">${esc(nm)}<span>${esc(ver || "")}</span></h2>
-      <div class="mp-t">${esc(I.t)}</div>
+      <div class="mp-t">${esc(I.t)}</div>${I.by ? `<div class="mp-by">— ${esc(I.by)}</div>` : ""}
       <p class="mp-h">${esc(I.h)}</p>
       ${sec("how_it_works()", `<ol class="mp-s">${I.steps.map(([a, b], i) => `<li><span class="mp-k">${String(i + 1).padStart(2, "0")}</span><div><b>${esc(a)}</b><p>${esc(b)}</p></div></li>`).join("")}</ol>`)}
       ${sec("inputs", `<div class="mp-i">${I.ins.map((x) => `<span>[${esc(x)}]</span>`).join("")}</div>`)}
@@ -1032,12 +1032,12 @@ async function vResearch() {
   const cmd = (code, cm) => `<div class="xc" data-ty="${esc(code)}">${esc(code)}${cm ? `<span class="xcm">  # ${esc(cm)}</span>` : ""}</div>`;
   // ---- the new agent first (Raphael: centre the page on it)
   const hz = rStats("debt"), hm = RM.find((m) => m.k === "debt"), hI = RINFO.debt;
-  const hero = hz && hm ? `<section class="tblk hero">${cmd("occam.status()", "the new agent, shadow test")}
+  const hero = hz && hm ? `<section class="tblk hero">${cmd("page.status()", "Raphael Page's method, shadow test")}
       <div class="hr-g"><div class="hr-a">
         <h2 class="hr-n">${esc(hm.n.split(" ")[0])}<span>${esc(hm.n.split(" ")[1] || "")}</span></h2>
         <p class="hr-h">${esc(hI.h)}</p>
         <ol class="hr-s">${hI.steps.map(([a]) => `<li>${esc(a)}</li>`).join("")}</ol>
-        <button class="hr-o" data-mi="debt">❯ man occam<span>how it works, in plain words</span></button></div>
+        <button class="hr-o" data-mi="debt">❯ man page<span>how it works, in plain words</span></button></div>
       <div class="hr-b">
         <div class="hr-k"><div><b>${rnum(hz.read)}</b><span>buys read</span></div><div><b>${rnum(hz.sig)}</b><span>at 65+</span></div><div><b>${(hz.c.n || 0) >= 30 ? "judged" : `${hz.c.n || 0}/30`}</b><span>${hz.due ? "first result " + fdate(hz.due) : "results"}</span></div></div>
         <div class="hr-l"><div class="hr-lh">latest readings</div>${hz.last.slice(0, 5).map((r) => `<div><span>${esc(r.t)}</span><i style="--w:${Math.max(2, Math.round(r.sc.debt))}%"></i><b>${Math.round(r.sc.debt)}</b></div>`).join("") || `<div class="dim">waiting for the first reading</div>`}</div>
