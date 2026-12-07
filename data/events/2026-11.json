@@ -11611,7 +11611,25 @@
 "score": 44,
 "prompt_version": "v1.1-2026-12-01"
 }
-]
+],
+"dette": {
+"p_gain": 0.3543,
+"score": 35,
+"ecart_dette": -4.0,
+"dispersion": 4.5826,
+"p_verbal": 0.42,
+"hypotheses_cles_perte": [
+"Début décembre, les traders craignaient qu'Eos puise dans son enregistrement sur étagère pour vendre plus d'actions.",
+"Des ventes régulières déclarées par Formulaire 144 ont renforcé cette crainte.",
+"Les craintes que la direction utilise son enregistrement d'étagère ouvert ont plafonné chaque rebond"
+],
+"hypotheses_cles_gain": [
+"The stock bounced sharply in the following period.",
+"Eos finished the window comfortably ahead of the benchmark.",
+"Over Thanksgiving week, short sellers took profits."
+],
+"version_methode": "dette-v1"
+}
 },
 {
 "accession": "4c2b712e1d7b39dd",
@@ -11886,7 +11904,25 @@
 "score": 54,
 "prompt_version": "v1.1-2026-12-01"
 }
-]
+],
+"dette": {
+"p_gain": 0.525,
+"score": 52,
+"ecart_dette": 0.6667,
+"dispersion": 4.1633,
+"p_verbal": 0.45,
+"hypotheses_cles_perte": [
+"En décembre, des vendeurs de moins-values fiscales ont vendu massivement le titre",
+"Le titre est passé sous son plus bas sur 52 semaines de 4,89 $",
+"Début décembre, des ventes de type fiscal de fin d'année ont frappé le titre."
+],
+"hypotheses_cles_gain": [
+"Début décembre, des commentaires sur les dépenses de défense ont ramené l'attention sur les fournisseurs de verre optique sans Chine.",
+"Les vendeurs à découvert ont commencé à se couvrir.",
+"Début décembre, l'attention est revenue sur le verre optique sans Chine et la demande de défense liée au NDAA"
+],
+"version_methode": "dette-v1"
+}
 },
 {
 "accession": "52097673d45f8495",
@@ -12119,7 +12155,25 @@
 "score": 57,
 "prompt_version": "v1.1-2026-12-01"
 }
-]
+],
+"dette": {
+"p_gain": 0.475,
+"score": 48,
+"ecart_dette": -0.6667,
+"dispersion": 4.9329,
+"p_verbal": 0.45,
+"hypotheses_cles_perte": [
+"En décembre, des discussions sont revenues sur une nouvelle hausse des taux de la Fed.",
+"Le titre est passé ex-dividende fin décembre.",
+"TRTX a fini la fenêtre derrière l'IWM."
+],
+"hypotheses_cles_gain": [
+"Les craintes sur les taux se sont apaisées",
+"Le dividende a rassuré les acheteurs de rendement",
+"TRTX a grimpé régulièrement vers l'objectif de 8 $"
+],
+"version_methode": "dette-v1"
+}
 },
 {
 "accession": "5d67f0dd38d88e05",
@@ -12377,7 +12431,25 @@
 "score": 58,
 "prompt_version": "v1.1-2026-12-01"
 }
-]
+],
+"dette": {
+"p_gain": 0.657,
+"score": 66,
+"ecart_dette": 4.3333,
+"dispersion": 6.1101,
+"p_verbal": 0.47,
+"hypotheses_cles_perte": [
+"Début décembre, les prix du tungstène ont reculé",
+"Un analyste a repris l'objectif de 20 $ de Morgan Stanley début décembre",
+"Les prix du tungstène se sont assouplis après la date de décision"
+],
+"hypotheses_cles_gain": [
+"Short sellers had pressed the cash-flow worry.",
+"Short sellers ran out of conviction.",
+"Value buyers returned to the stock in early December."
+],
+"version_methode": "dette-v1"
+}
 },
 {
 "accession": "691dd264f92fe8c0",
@@ -12654,7 +12726,25 @@
 "score": 60,
 "prompt_version": "v1.1-2026-12-01"
 }
-]
+],
+"dette": {
+"p_gain": 0.475,
+"score": 48,
+"ecart_dette": -0.6667,
+"dispersion": 1.5275,
+"p_verbal": 0.46,
+"hypotheses_cles_perte": [
+"Holders kept selling shares into strength after the decision date",
+"Eight insiders bought in a cluster",
+"By the twenty-first day RMIX had given back much of its gains"
+],
+"hypotheses_cles_gain": [
+"Eight insiders bought during the slide.",
+"No new prospectus filings appeared through December.",
+"No insider sales appeared through December."
+],
+"version_methode": "dette-v1"
+}
 },
 {
 "accession": "6ba51e6f89e7b42d",
@@ -12841,7 +12931,25 @@
 "score": 50,
 "prompt_version": "v1.1-2026-12-01"
 }
-]
+],
+"dette": {
+"p_gain": 0.5744,
+"score": 57,
+"ecart_dette": 2.0,
+"dispersion": 3.0,
+"p_verbal": 0.42,
+"hypotheses_cles_perte": [
+"Les petites capitalisations ont rebondi jusqu'en décembre, les investisseurs rachetant le Russell 2000 déprimé.",
+"Début décembre, les petites capitalisations ont rebondi fortement.",
+"Les petites capitalisations ont rebondi en décembre."
+],
+"hypotheses_cles_gain": [
+"CBK a progressé régulièrement vers ses plus hauts.",
+"À la 21e séance, CBK avait battu IWM de plus de la marge requise.",
+"Début décembre, les acheteurs sont revenus sur l'action."
+],
+"version_methode": "dette-v1"
+}
 },
 {
 "accession": "82aa9c8371063516",
@@ -13121,7 +13229,25 @@
 "score": 48,
 "prompt_version": "v1.1-2026-12-01"
 }
-]
+],
+"dette": {
+"p_gain": 0.5374,
+"score": 54,
+"ecart_dette": 1.0,
+"dispersion": 4.0,
+"p_verbal": 0.47,
+"hypotheses_cles_perte": [
+"NRGV a dérivé vers son plus bas sur 52 semaines.",
+"Le titre avait déjà rebondi nettement au-dessus du prix moyen d'achat de Piconi avant que l'on puisse agir",
+"L'entrée à l'ouverture suivante a capté peu du rebond"
+],
+"hypotheses_cles_gain": [
+"The feared clean-energy funding cuts never firmed up.",
+"By the twenty-first session Energy Vault's rebound outpaced the Russell 2000 ETF by more than the threshold.",
+"Le titre a une base courte, c'est-à-dire un faible niveau de prix après la baisse"
+],
+"version_methode": "dette-v1"
+}
 },
 {
 "accession": "83d3fe4b422c24b4",
@@ -13354,7 +13480,25 @@
 "score": 47,
 "prompt_version": "v1.1-2026-12-01"
 }
-]
+],
+"dette": {
+"p_gain": 0.4626,
+"score": 46,
+"ecart_dette": -1.0,
+"dispersion": 2.0,
+"p_verbal": 0.46,
+"hypotheses_cles_perte": [
+"Les petites capitalisations ont rebondi en fin d'année.",
+"Les petites capitalisations ont rebondi en décembre",
+"Le Russell 2000 a récupéré une bonne partie de sa baisse"
+],
+"hypotheses_cles_gain": [
+"Des investisseurs value ont acheté en repositionnement de fin d'année",
+"Fin décembre, l'action s'est rapprochée de son plus haut sur 52 semaines.",
+"Au 21e jour, DGICA s'était rapproché de son plus haut sur 52 semaines"
+],
+"version_methode": "dette-v1"
+}
 },
 {
 "accession": "86db80af77a08236",
@@ -13606,7 +13750,25 @@
 "score": 52,
 "prompt_version": "v1.1-2026-12-01"
 }
-]
+],
+"dette": {
+"p_gain": 0.5622,
+"score": 56,
+"ecart_dette": 1.6667,
+"dispersion": 1.5275,
+"p_verbal": 0.38,
+"hypotheses_cles_perte": [
+"Une fois les actions arrivées dans les comptes de courtage, beaucoup de destinataires les ont simplement vendues",
+"Une offre vendeuse constante a plafonné chaque rebond jusqu'à fin novembre",
+"Le prix du brut a baissé début décembre"
+],
+"hypotheses_cles_gain": [
+"La pression vendeuse a diminué plus vite que prévu",
+"Le rachat a probablement commencé à absorber l'offre",
+"Jusqu'en décembre, la société a utilisé discrètement son programme de rachat de 35 M$"
+],
+"version_methode": "dette-v1"
+}
 },
 {
 "accession": "8f1a668348147b11",
@@ -13851,7 +14013,25 @@
 "score": 50,
 "prompt_version": "v1.1-2026-12-01"
 }
-]
+],
+"dette": {
+"p_gain": 0.5,
+"score": 50,
+"ecart_dette": 0.0,
+"dispersion": 6.9282,
+"p_verbal": 0.39,
+"hypotheses_cles_perte": [
+"Tax-loss selling hit BDCs in December",
+"By the exit, NMFC trailed IWM",
+"L'IWM a progressé grâce aux espoirs de baisse de taux"
+],
+"hypotheses_cles_gain": [
+"By the exit, NMFC had beaten IWM by more than the cost threshold.",
+"The stock opened the next morning without fanfare.",
+"Income buyers settled on the plain facts through late November."
+],
+"version_methode": "dette-v1"
+}
 },
 {
 "accession": "99f3b8a76d0675ab",
@@ -14014,7 +14194,25 @@
 "score": 47,
 "prompt_version": "v1.1-2026-12-01"
 }
-]
+],
+"dette": {
+"p_gain": 0.5622,
+"score": 56,
+"ecart_dette": 1.6667,
+"dispersion": 3.7859,
+"p_verbal": 0.43,
+"hypotheses_cles_perte": [
+"Début décembre, les petites capitalisations se sont redressées et l'IWM a fortement monté",
+"Des ventes fiscales de fin d'année ont pesé sur les fonds fermés",
+"Les points sur le secteur avaient mis en garde contre ces ventes"
+],
+"hypotheses_cles_gain": [
+"Des spéculations disaient que Saba pourrait pousser pour une offre de rachat (tender offer)",
+"Les spéculations ont contribué à réduire la décote de LEO",
+"Début décembre, des investisseurs ont spéculé que la consolidation pousserait Saba à réclamer une offre publique de rachat ou une fusion"
+],
+"version_methode": "dette-v1"
+}
 },
 {
 "accession": "9a40783081c55623",
@@ -14258,7 +14456,25 @@
 "score": 56,
 "prompt_version": "v1.1-2026-12-01"
 }
-]
+],
+"dette": {
+"p_gain": 0.657,
+"score": 66,
+"ecart_dette": 4.3333,
+"dispersion": 1.5275,
+"p_verbal": 0.46,
+"hypotheses_cles_perte": [
+"En décembre, les small caps ont rebondi après leur repli d'automne et l'IWM a monté",
+"Des détenteurs avec une longue perte annuelle ont vendu pour raisons fiscales",
+"Tax-loss sellers kept pressuring the stock"
+],
+"hypotheses_cles_gain": [
+"Dans la première semaine, des investisseurs value ont vu l'achat comme un plancher",
+"ALG a regagné une partie de sa baisse post-résultats",
+"Des investisseurs value sont revenus sur le titre après l'entrée."
+],
+"version_methode": "dette-v1"
+}
 },
 {
 "accession": "a15043f6f5a62a04",
@@ -14517,7 +14733,25 @@
 "score": 50,
 "prompt_version": "v1.1-2026-12-01"
 }
-]
+],
+"dette": {
+"p_gain": 0.6225,
+"score": 62,
+"ecart_dette": 3.3333,
+"dispersion": 1.5275,
+"p_verbal": 0.42,
+"hypotheses_cles_perte": [
+"Les anciens actionnaires de First Reliance ont vendu une partie de leurs positions",
+"Cette offre de vente a plafonné chaque rebond",
+"Les anciens actionnaires de First Reliance vendaient leurs nouvelles actions Colony"
+],
+"hypotheses_cles_gain": [
+"À la sortie fin décembre, CBAN a battu IWM de plus que les coûts de transaction",
+"En décembre les investisseurs ont valorisé la plus grande empreinte de la banque fusionnée",
+"Le produit de la cession-bail a été perçu comme une flexibilité de capital accrue"
+],
+"version_methode": "dette-v1"
+}
 },
 {
 "accession": "a87a514136d8bf76",
@@ -14779,7 +15013,25 @@
 "score": 56,
 "prompt_version": "v1.1-2026-12-01"
 }
-]
+],
+"dette": {
+"p_gain": 0.5498,
+"score": 55,
+"ecart_dette": 1.3333,
+"dispersion": 1.5275,
+"p_verbal": 0.47,
+"hypotheses_cles_perte": [
+"Des ventes de moins-values fiscales de fin d'année ont pesé sur le titre",
+"Beaucoup s'attendaient à une nouvelle levée de capitaux propres pour financer d'autres acquisitions",
+"Cette attente a plafonné chaque rebond du titre"
+],
+"hypotheses_cles_gain": [
+"Le titre a remonté depuis les bas 30 dollars jusqu'à début décembre",
+"Au 21e jour de bourse SNDA a nettement battu IWM",
+"Les investisseurs se sont concentrés sur l'occupation, le NOI et les acquisitions plutôt que sur le raté et l'endettement."
+],
+"version_methode": "dette-v1"
+}
 },
 {
 "accession": "add38575134e2c1e",
@@ -15043,7 +15295,25 @@
 "score": 47,
 "prompt_version": "v1.1-2026-12-01"
 }
-]
+],
+"dette": {
+"p_gain": 0.475,
+"score": 48,
+"ecart_dette": -0.6667,
+"dispersion": 0.5774,
+"p_verbal": 0.44,
+"hypotheses_cles_perte": [
+"Les small caps ont fortement rebondi jusqu'en décembre",
+"Des inquiétudes existent sur les émissions répétées d'actions de la société",
+"Début décembre, des craintes sur les valorisations du crédit privé ont touché les BDC."
+],
+"hypotheses_cles_gain": [
+"Le PDG Kyle Brown a aussi acheté des actions en même temps",
+"The Russell 2000 kept sliding after the decision date",
+"In December income investors drifted back toward high-yield BDCs"
+],
+"version_methode": "dette-v1"
+}
 },
 {
 "accession": "b722b51c9af141b6",
@@ -15251,7 +15521,25 @@
 "score": 54,
 "prompt_version": "v1.1-2026-12-01"
 }
-]
+],
+"dette": {
+"p_gain": 0.5498,
+"score": 55,
+"ecart_dette": 1.3333,
+"dispersion": 1.5275,
+"p_verbal": 0.39,
+"hypotheses_cles_perte": [
+"Le rebond est venu de la renaissance des espoirs de baisse de taux",
+"Les investisseurs se sont rués sur des valeurs plus spéculatives",
+"Les petites capitalisations ont connu un rebond de soulagement en décembre"
+],
+"hypotheses_cles_gain": [
+"MPB finished ahead of IWM by more than the cost threshold.",
+"Début décembre, des investisseurs value ont remarqué la décote sur la valeur comptable et acheté MPB",
+"Value-minded buyers rotated toward cheap regional banks as the month went on"
+],
+"version_methode": "dette-v1"
+}
 },
 {
 "accession": "b913d12128a5b50a",
@@ -15489,7 +15777,25 @@
 "score": 51,
 "prompt_version": "v1.1-2026-12-01"
 }
-]
+],
+"dette": {
+"p_gain": 0.5,
+"score": 50,
+"ecart_dette": 0.0,
+"dispersion": 9.5394,
+"p_verbal": 0.42,
+"hypotheses_cles_perte": [
+"Year-end tax-related selling weighed on the stock in early December",
+"By day 21 the stock trailed IWM by more than the hurdle",
+"The director is a board member"
+],
+"hypotheses_cles_gain": [
+"In mid-December, reports of progress in settlement talks emerged",
+"En décembre sont apparus des rapports de discussions de règlement dans les affaires de volaille",
+"The stock rose sharply on heavy volume in mid-December"
+],
+"version_methode": "dette-v1"
+}
 },
 {
 "accession": "d0ef288523bd903e",
@@ -15743,7 +16049,25 @@
 "score": 57,
 "prompt_version": "v1.1-2026-12-01"
 }
-]
+],
+"dette": {
+"p_gain": 0.5,
+"score": 50,
+"ecart_dette": 0.0,
+"dispersion": 3.0,
+"p_verbal": 0.47,
+"hypotheses_cles_perte": [
+"Les questions des investisseurs à la conférence sont revenues sans cesse sur l'endettement",
+"Les investisseurs ont aussi questionné le flux de trésorerie disponible",
+"Les investisseurs ont interrogé davantage sur l'endettement et le flux de trésorerie libre négatif que sur l'objectif de revenus 2027"
+],
+"hypotheses_cles_gain": [
+"The investor meetings reassured holders worried about the debt load",
+"Short-covering amplified a rebound in the stock",
+"CTEV recovered meaningfully by the twenty-first day"
+],
+"version_methode": "dette-v1"
+}
 },
 {
 "accession": "d396f297783586e3",
@@ -15945,7 +16269,25 @@
 "score": 56,
 "prompt_version": "v1.1-2026-12-01"
 }
-]
+],
+"dette": {
+"p_gain": 0.5622,
+"score": 56,
+"ecart_dette": 1.6667,
+"dispersion": 4.7258,
+"p_verbal": 0.47,
+"hypotheses_cles_perte": [
+"Les taux spot Capesize ont reculé début décembre",
+"Les valeurs maritimes ont baissé sur de nouvelles craintes liées aux routes commerciales",
+"L'achat du PDG est son deuxième de l'année"
+],
+"hypotheses_cles_gain": [
+"Les taux Capesize se sont raffermis en décembre.",
+"Les flux de minerai de fer et de bauxite sont restés stables.",
+"Les cargaisons d'Afrique de l'Ouest, soulignées par la direction, ont contribué aux flux."
+],
+"version_methode": "dette-v1"
+}
 },
 {
 "accession": "ee251651f019338e",
@@ -16183,7 +16525,25 @@
 "score": 60,
 "prompt_version": "v1.1-2026-12-01"
 }
-]
+],
+"dette": {
+"p_gain": 0.5374,
+"score": 54,
+"ecart_dette": 1.0,
+"dispersion": 1.0,
+"p_verbal": 0.5,
+"hypotheses_cles_perte": [
+"Trois autres initiés ont aussi acheté depuis le déficit du T3",
+"En décembre, des ventes pour raisons fiscales ont pesé sur le titre",
+"En décembre, des ventes de type fiscal ont pesé sur le titre"
+],
+"hypotheses_cles_gain": [
+"Short covering occurred in early December and lifted the stock off its lows.",
+"Mid-month, management struck a steadier tone on rebuilding the sales team and reimbursement progress.",
+"Ces acheteurs ont été attirés par la série d'achats d'initiés et les recommandations Achat restantes"
+],
+"version_methode": "dette-v1"
+}
 },
 {
 "accession": "f8ea363bb056d5a7",
