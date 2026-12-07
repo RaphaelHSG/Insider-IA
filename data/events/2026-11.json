@@ -10149,7 +10149,25 @@
 "score": 55,
 "prompt_version": "v1.1-2026-12-01"
 }
-]
+],
+"dette": {
+"p_gain": 0.5374,
+"score": 54,
+"ecart_dette": 1.0,
+"dispersion": 8.544,
+"p_verbal": 0.45,
+"hypotheses_cles_perte": [
+"En décembre, les investisseurs se sont concentrés sur les coûts d'intégration, la dette et non sur les marges carburant",
+"Les investisseurs doutaient que les fortes marges carburant dureraient face à la baisse des volumes.",
+"Les petites capitalisations se sont redressées de leur repli d'automne sur la même période."
+],
+"hypotheses_cles_gain": [
+"En décembre, les investisseurs ont commencé à intégrer le volume de carburant supplémentaire de l'activité Great Lakes intégrée.",
+"Industry commentary on fuel margins was steady and supported the stock",
+"APC climbed back from its lows after entry"
+],
+"version_methode": "dette-v1"
+}
 },
 {
 "accession": "d4753796571349fa",
@@ -10377,7 +10395,25 @@
 "score": 40,
 "prompt_version": "v1.2-2026-12-01"
 }
-]
+],
+"dette": {
+"p_gain": 0.3543,
+"score": 35,
+"ecart_dette": -4.0,
+"dispersion": 7.8102,
+"p_verbal": 0.37,
+"hypotheses_cles_perte": [
+"Le S-1 signalait qu'une vague d'actions nouvellement enregistrées issues de la cotation d'octobre pourrait bientôt arriver sur le marché",
+"Fin novembre et en décembre, les détenteurs ont vendu à chaque rebond",
+"En décembre, des ventes liées à la fiscalité (tax-loss) se sont ajoutées"
+],
+"hypotheses_cles_gain": [
+"Après l'entrée, des chasseurs de bonnes affaires ont réexaminé le rapport du troisième trimestre",
+"Des vendeurs à découvert, qui avaient profité de l'effondrement post-cotation, ont commencé à racheter leurs positions",
+"Le titre a progressé de façon irrégulière jusqu'en décembre"
+],
+"version_methode": "dette-v1"
+}
 },
 {
 "accession": "d96b931acee275ec",
@@ -10586,7 +10622,25 @@
 "score": 52,
 "prompt_version": "v1.1-2026-12-01"
 }
-]
+],
+"dette": {
+"p_gain": 0.5987,
+"score": 60,
+"ecart_dette": 2.6667,
+"dispersion": 4.0415,
+"p_verbal": 0.4,
+"hypotheses_cles_perte": [
+"Les petites capitalisations ont rebondi en fin d'année",
+"Le brut est resté faible",
+"Des ventes fiscales de décembre ont touché les fonds fermés en baisse par rapport à leurs sommets"
+],
+"hypotheses_cles_gain": [
+"Le nouveau crédit renouvelable de 250 M$ avait déjà dissipé les inquiétudes de refinancement",
+"La valeur liquidative montrait des valeurs de portefeuille résistant mieux que le cours de l'action",
+"La décote s'est réduite avec le retour d'acheteurs en quête de revenu"
+],
+"version_methode": "dette-v1"
+}
 },
 {
 "accession": "e10a8ead6e551eeb",
@@ -10786,7 +10840,25 @@
 "score": 49,
 "prompt_version": "v1.1-2026-12-01"
 }
-]
+],
+"dette": {
+"p_gain": 0.525,
+"score": 52,
+"ecart_dette": 0.6667,
+"dispersion": 5.7735,
+"p_verbal": 0.43,
+"hypotheses_cles_perte": [
+"Small caps bounced sharply in the following weeks and IWM rallied.",
+"Rate fears cooled into year-end.",
+"Les petites capitalisations ont rebondi fortement dans les semaines suivantes"
+],
+"hypotheses_cles_gain": [
+"Début décembre, les discussions sur une assurance des dépôts plus généreuse ont maintenu les banques communautaires dans l'actualité.",
+"Les investisseurs ont fait une rotation vers des prêteurs bon marché et rentables.",
+"BHRB a récupéré une grande partie de son repli de novembre."
+],
+"version_methode": "dette-v1"
+}
 },
 {
 "accession": "ef36b55b3f6bb55b",
@@ -11048,7 +11120,25 @@
 "score": 44,
 "prompt_version": "v1.2-2026-12-01"
 }
-]
+],
+"dette": {
+"p_gain": 0.5498,
+"score": 55,
+"ecart_dette": 1.3333,
+"dispersion": 10.0664,
+"p_verbal": 0.4,
+"hypotheses_cles_perte": [
+"Jusqu'à début décembre, les communiqués antérieurs de l'entreprise n'ont pas apaisé les discussions sur une refonte du bilan.",
+"De nombreux détenteurs ont anticipé un échange dette contre capital.",
+"Tronox est retombée sous le prix d'achat des initiés."
+],
+"hypotheses_cles_gain": [
+"Début décembre, l'entreprise a dit être en discussions constructives avec ses prêteurs",
+"La mise à jour indiquait que les discussions avec les prêteurs étaient coopératives et non hostiles",
+"Au 21e jour, Tronox avait nettement surperformé le marché"
+],
+"version_methode": "dette-v1"
+}
 },
 {
 "accession": "f5fc0ce86cbb576a",
@@ -11310,7 +11400,25 @@
 "score": 53,
 "prompt_version": "v1.2-2026-12-01"
 }
-]
+],
+"dette": {
+"p_gain": 0.4502,
+"score": 45,
+"ecart_dette": -1.3333,
+"dispersion": 0.5774,
+"p_verbal": 0.4,
+"hypotheses_cles_perte": [
+"Les petites capitalisations ont rebondi en décembre",
+"UMH a ouvert légèrement au-dessus de 14,06 $ le jour suivant.",
+"Après l'ouverture, le titre n'a presque pas bougé."
+],
+"hypotheses_cles_gain": [
+"Erez a maintenu sa pression après l'entrée",
+"Certains traders voyaient la pression d'Erez comme un catalyseur possible plutôt qu'une menace",
+"Début décembre, la détente des rendements obligataires a ravivé l'intérêt pour les REIT de revenu"
+],
+"version_methode": "dette-v1"
+}
 },
 {
 "accession": "ff88c5a1ab98099e",
@@ -11574,7 +11682,25 @@
 "score": 58,
 "prompt_version": "v1.1-2026-12-01"
 }
-]
+],
+"dette": {
+"p_gain": 0.4502,
+"score": 45,
+"ecart_dette": -1.3333,
+"dispersion": 0.5774,
+"p_verbal": 0.46,
+"hypotheses_cles_perte": [
+"GNL a sous-performé l'IWM sur l'horizon.",
+"Six autres initiés ont acheté dans le mois",
+"L'achat du PDG a provoqué un bref rebond de l'action"
+],
+"hypotheses_cles_gain": [
+"Six autres initiés ont aussi acheté en même temps que le PDG",
+"Des progrès ont été réalisés en décembre sur les ventes de stations-service et lave-autos",
+"À la sortie GNL avait battu IWM de plus que le seuil"
+],
+"version_methode": "dette-v1"
+}
 },
 {
 "accession": "2abc84b22d16ea6e",
