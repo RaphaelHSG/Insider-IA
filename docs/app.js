@@ -71,6 +71,7 @@ function render() {
     const v = $("#view"); S.view = b.dataset.v; render();
     v.classList.remove("enter"); void v.offsetWidth; v.classList.add("enter");
   }));
+  if (S.view !== "research") S.rsTyped = false;
   closePanel(); ({ map: vMap, signals: vSignals, trades: vTrades, research: vResearch })[S.view]();
   if (typeof tickCountdown === "function") tickCountdown();
 }
@@ -793,6 +794,23 @@ function preload() {
   const go = () => { rsGet(); getPx("IWM"); tLoad().forEach((t) => getPx(t.t)); };
   "requestIdleCallback" in window ? requestIdleCallback(go, { timeout: 2500 }) : setTimeout(go, 1200);
 }
+// Research as a terminal: on entering the tab, each command line types itself, one after the other (once per visit)
+function rsType() {
+  const ls = $$(".rsr.term [data-ty]"); if (S.rsTyped || !ls.length) return;
+  S.rsTyped = true; const tok = (S.rsTok = (S.rsTok || 0) + 1);
+  const parts = ls.map((el) => { const code = el.dataset.ty, cm = el.querySelector(".xcm"); el.textContent = ""; const tx = document.createElement("span"); el.append(tx); if (cm) { cm.style.opacity = "0"; el.append(cm); } return { el, tx, code, cm }; });
+  let i = 0, n = 0;
+  const cur = document.createElement("i"); cur.className = "bt-cur";
+  const tick = () => {
+    if (tok !== S.rsTok || S.view !== "research") return;
+    const p = parts[i]; if (!p.tx.isConnected) return;
+    n = Math.min(p.code.length, n + 2); p.tx.textContent = p.code.slice(0, n); p.tx.after(cur);
+    if (n < p.code.length) return setTimeout(tick, 20);
+    if (p.cm) p.cm.style.opacity = "";
+    i++; n = 0; if (i < parts.length) setTimeout(tick, 140); else cur.remove();
+  };
+  setTimeout(tick, 120);
+}
 async function vResearch() {
   const R = await rsGet();
   if (S.view !== "research") return;
@@ -809,7 +827,7 @@ async function vResearch() {
   const btn = (g, v, l, sub) => `<button data-g="${g}" data-v="${v}" aria-pressed="${st[g] === v}">${l}${sub != null ? `<span>${sub}</span>` : ""}</button>`;
 
   // ---- verdict, in plain words
-  const cells = M.map((m) => ({ m, c: A.methods[m.k].thr[st.thr] }));
+  const cells = M.map((m) => ({ m, c: A.methods[m.k]?.thr?.[st.thr] || { n: 0 } }));
   const judged = cells.filter((x) => x.c.n >= 30);
   const winners = judged.filter((x) => x.c.sig).sort((a, b) => b.c.edge - a.c.edge);
   const aiWin = winners.find((x) => x.m.k.startsWith("ai") || x.m.k === "both" || x.m.k === "debt");
@@ -938,7 +956,7 @@ async function vResearch() {
 
   // ---- calibration: mean result by score band, per method
   const cal = M.filter((m) => m.k !== "both").map((m) => {
-    const B = A.methods[m.k].calib || [], mx = Math.max(0.02, ...B.map((b) => Math.abs(b.mean || 0))), rho = A.methods[m.k].rho;
+    const B = A.methods[m.k]?.calib || [], mx = Math.max(0.02, ...B.map((b) => Math.abs(b.mean || 0))), rho = A.methods[m.k]?.rho;
     return `<div class="cb"><h4><i style="background:${m.c}"></i>${m.n}</h4><div class="cbs">${B.map((b) => `<div class="cbb"><div class="cbt">${b.mean != null ? `<span class="${b.mean >= 0 ? "u" : "d"}" style="height:${(Math.abs(b.mean) / mx * 50).toFixed(1)}%;background:${m.c}"></span>` : ""}</div><b class="mono ${cls(b.mean)}">${b.mean != null ? pp(b.mean, 1) : "–"}</b><small>${b.band}<br>n ${b.n || 0}</small></div>`).join("")}</div>
       <p class="mono">Spearman ρ ${rho ? `${rho.rho.toFixed(2)} [${rho.ci[0].toFixed(2)}, ${rho.ci[1].toFixed(2)}] · n ${rho.n}` : "– (needs 10 results)"}</p></div>`;
   }).join("");
@@ -950,17 +968,31 @@ async function vResearch() {
     ${LR.length > 25 && !S.rsAll ? `<button class="showall rsa">Show all ${LR.length} buys</button>` : ""}</div>`;
 
   const bf = R.backfill || {};
-  $("#view").innerHTML = `<div class="page sig rsr"><div class="sbar"><div class="sbi">
-      <div class="sbl"><span class="sbt">Does the AI stand out?</span></div>
-      <div class="sbr"><div><span>Past buys</span><b>${(bf.events || 0).toLocaleString("en-US")}</b></div><div><span>Live buys</span><b>${live.net21.n_all}</b></div>
-        <div class="${liveKnown >= 30 ? "hot" : ""}"><span>Live results</span><b>${liveKnown}</b></div></div></div></div>
+  // terminal rows for the six methods: tap one to plot it
+  const bar = (n) => { const f = Math.min(10, Math.round((n / 30) * 10)); return "■".repeat(f) + "·".repeat(10 - f); };
+  let trk = 0;
+  const trow = (g) => { trk++; const n = g.c.n || 0, done = n >= 30, due = firstDue(g.m.k), sel = pick === g;
+    const st2 = !done ? "" : g.c.sig ? "beats average" : g.c.edge < 0 ? "below average" : "not proven";
+    return `<div class="tr2${sel ? " sel" : ""}${n ? "" : " off"}" data-sel="${g.m.k}" role="button" tabindex="0" aria-pressed="${sel}">
+      <span class="t-p">${sel ? "❯" : ""}</span><span class="t-k">${String(trk).padStart(2, "0")}</span>
+      <span class="t-n"><b>${esc(g.m.n)}</b><button class="mi" data-mi="${g.m.k}" aria-label="What is ${esc(g.m.n)}?">?</button><small>${esc(g.m.d)} · ${g.past ? "past buys" : "live"}</small></span>
+      <span class="t-t">${n.toLocaleString("en-US")}<small>${n ? Math.round((g.c.hit || 0) * 100) + "% won" : "trades"}</small></span>
+      <span class="t-b">${done ? "judged ✓" : `[${bar(n)}] ${n}/30`}<small>${done ? st2 : due ? "first result " + fdate(due) : "no result yet"}</small></span>
+      <span class="t-r">${n ? pp(g.c.mean) : "–"}<small>${sel ? "on the plot" : "per trade"}</small></span></div>`; };
+  const tlist = `<div class="tlist"><div class="tr2 th"><span></span><span></span><span>method</span><span>trades</span><span>results</span><span>per trade</span></div>
+    ${jd.map(trow).join("")}${jd.length && wt.length ? `<div class="tsep">-- under 30 trades: not judged yet --</div>` : ""}${wt.map(trow).join("")}</div>`;
+  const cmd = (code, cm) => `<div class="xc" data-ty="${esc(code)}">${esc(code)}${cm ? `<span class="xcm">  # ${esc(cm)}</span>` : ""}</div>`;
+  $("#view").innerHTML = `<div class="page sig rsr term">
     <div class="wrap">
-      <section class="rsh ${vC}"><span class="ey">${vE}</span><h2>${vH}</h2>${vS ? `<p>${vS}</p>` : ""}</section>
-      <section class="stg" style="--c:${pick.m.c}">
-        <div class="sgh"><div class="sgt"><span><i class="k1"></i><b>${pick.m.n}</b></span><span class="vs">vs</span><span><i class="k2"></i>Same money in the Russell 2000</span></div><span class="sgs">$1,000 per trade, held 21 days, after costs</span></div>
+      ${cmd(`research.compare(methods=${G.length}, protocol="v${P.version}")`, "fixed " + fdate(P.registered) + " " + P.registered.slice(0, 4) + ", before any live result")}
+      <div class="xo">${(bf.events || 0).toLocaleString("en-US")} past buys · ${live.net21.n_all} live buys · ${liveKnown} live results · fingerprint ${esc(String(R.protocol_sha || "").slice(0, 12))}</div>
+      <section class="tblk">${cmd("verdict()")}
+        <div class="xo dim">${esc(vE.toLowerCase())}</div><h2 class="tv">${vH}</h2>${vS ? `<div class="xo">${vS}</div>` : ""}</section>
+      <section class="tblk stg">${cmd(`plot("${pick.m.n}", vs="Russell 2000")`, "$1,000 per trade, held 21 days, after costs")}
+        <div class="tlg"><span><i class="k1"></i>${esc(pick.m.n)}</span><span><i class="k2"></i>same money in the Russell 2000</span></div>
         ${chart}${kpis}</section>
-      <section class="blk2 mz"><header><h3>Six methods</h3><span>Tap one to put it on the chart.</span><span class="ct">${G.length}</span></header>${tiles}</section>
-      <details class="rdx"><summary><span>Details</span></summary>
+      <section class="tblk">${cmd("methods.rank()", "tap one to plot it")}${tlist}</section>
+      <details class="rdx"><summary><span>details --stats --calibration --protocol</span></summary>
         <div class="rctl"><div class="seg">${btn("sample", "live", "Live")}${btn("sample", "history", "Past buys")}</div><div class="seg">${Object.entries(RTHR).map(([k, l]) => btn("thr", k, l)).join("")}</div><div class="seg">${btn("hz", "net21", "21 days")}${btn("hz", "net5", "5 days")}</div></div>
         <p class="rvd2 ${vc}"><b>${vh}</b> <span>${vt}</span></p>
         <section class="blk2"><header><h3>Statistics</h3><span>Edge = signals minus all buys. p-values one-sided, Holm-adjusted; ✓ = significant at 5%.</span></header>${forest}</section>
@@ -982,6 +1014,7 @@ async function vResearch() {
       <p class="note">Updated ${new Date(R.updated).toLocaleString("en-US", { month: "short", day: "numeric", hour: "numeric", minute: "2-digit" })}. Research only, not financial advice.</p>
     </div></div>`;
   $$("[data-mi]").forEach((b) => (b.onclick = (e) => { e.stopPropagation(); methodCard(b.dataset.mi); }));
+  rsType();
   { const C = S.rsChart, svg = $(".rch2");
     if (C && svg) {
       const xh = $(".xh", svg), tip = $(".tip"), wrap = $(".cw"), xs = C.cv.map((q) => C.px(q[0]));
