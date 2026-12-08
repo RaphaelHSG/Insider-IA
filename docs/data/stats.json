@@ -5,44 +5,44 @@
  "target_events": 3600,
  "horizons": {
   "5": {
-   "n": 100,
-   "mean_net_all": 0.00323,
-   "hit_rate_all": 0.37,
+   "n": 105,
+   "mean_net_all": 0.0003,
+   "hit_rate_all": 0.371,
    "ai": {
-    "spearman": 0.0614,
+    "spearman": -0.0022,
     "terciles": {
-     "top": -0.01699,
-     "bottom": 0.00568,
-     "spread": -0.02267,
-     "t": -0.81,
-     "n_per_tercile": 33
+     "top": -0.02419,
+     "bottom": 0.00598,
+     "spread": -0.03017,
+     "t": -1.12,
+     "n_per_tercile": 35
     }
    },
    "baseline": {
-    "spearman": 0.0147,
+    "spearman": -0.029,
     "terciles": {
-     "top": -0.0021,
-     "bottom": 0.03167,
-     "spread": -0.03377,
-     "t": -1.15,
-     "n_per_tercile": 33
+     "top": -0.0091,
+     "bottom": 0.02803,
+     "spread": -0.03714,
+     "t": -1.31,
+     "n_per_tercile": 35
     }
    },
    "by_score": {
     "<45": {
-     "n": 10,
-     "mean_net": 0.10212,
-     "hit_rate": 0.5
+     "n": 12,
+     "mean_net": 0.08692,
+     "hit_rate": 0.583
     },
     "45-54": {
-     "n": 36,
-     "mean_net": -0.02616,
-     "hit_rate": 0.25
+     "n": 37,
+     "mean_net": -0.02618,
+     "hit_rate": 0.243
     },
     "55-64": {
-     "n": 53,
-     "mean_net": 0.00677,
-     "hit_rate": 0.434
+     "n": 55,
+     "mean_net": 0.00133,
+     "hit_rate": 0.418
     },
     "65+": {
      "n": 1,
@@ -59,7 +59,7 @@
   }
  },
  "last_run": {
-  "started": "2026-12-08T14:17:06+00:00",
+  "started": "2026-12-08T14:37:55+00:00",
   "new_events": 0,
   "new_universe": 0,
   "ai_scored": 0,
@@ -71,8 +71,8 @@
    "failed": 0,
    "pending": 0
   },
-  "seconds": 1205
+  "seconds": 1190
  },
- "updated": "2026-12-08T14:37:11+00:00",
+ "updated": "2026-12-08T14:57:46+00:00",
  "excluded_counts": {}
 }
