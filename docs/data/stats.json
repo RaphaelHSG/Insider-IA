@@ -59,20 +59,20 @@
   }
  },
  "last_run": {
-  "started": "2026-12-08T00:21:44+00:00",
+  "started": "2026-12-08T10:16:02+00:00",
   "new_events": 0,
   "new_universe": 0,
   "ai_scored": 0,
   "dates": [],
   "errors": [],
-  "universe_size": 1123,
+  "universe_size": 1119,
   "dette": {
    "evaluated": 0,
    "failed": 0,
    "pending": 0
   },
-  "seconds": 1278
+  "seconds": 1201
  },
- "updated": "2026-12-08T00:43:02+00:00",
+ "updated": "2026-12-08T10:36:02+00:00",
  "excluded_counts": {}
 }
