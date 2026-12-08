@@ -116,7 +116,9 @@ jobs:
           start=$(gh api "repos/$R/actions/runs/$RUN" --jq .run_started_at)
           left=$(( $(date -d "$start" +%s) + 1200 - $(date +%s) ))
           [ "$left" -gt 0 ] && sleep "$left"
-          # only another queued collect counts (a queued push/deploy run must not break the chain)
-          q=$(gh api "repos/$R/actions/workflows/daily.yml/runs?status=queued&per_page=50" --jq '[.workflow_runs[] | select(.event=="workflow_dispatch" and .id != '"$RUN"')] | length')
+          # only another queued collect counts (a queued push/deploy run must not break the chain),
+          # and only a fresh one: a run stuck in "queued" for more than 40 min is a GitHub ghost (2026-12-07) and must not stop the chain
+          since=$(date -u -d '40 minutes ago' +%Y-%m-%dT%H:%M:%SZ)
+          q=$(gh api "repos/$R/actions/workflows/daily.yml/runs?status=queued&per_page=50" --jq '[.workflow_runs[] | select(.event=="workflow_dispatch" and .id != '"$RUN"' and .created_at > "'"$since"'")] | length')
           if [ "$q" -gt 0 ]; then echo "a run is already queued"; exit 0; fi
           gh api -X POST "repos/$R/actions/workflows/daily.yml/dispatches" -f ref=main -f 'inputs[days]=2'
