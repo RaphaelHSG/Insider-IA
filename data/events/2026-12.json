@@ -14618,5 +14618,895 @@
 ],
 "version_methode": "dette-v1"
 }
+},
+{
+"accession": "0bbc36fa9a00bfbe",
+"ticker": "USCB",
+"issuer": "USCB Financial Holdings Inc. Class A Common Stock",
+"filing_date": "2026-12-07",
+"owners": [
+{
+"name": "Feinglass Howard",
+"title": ""
+}
+],
+"trade_first": "2026-12-03",
+"trade_last": "2026-12-03",
+"n_tx": 1,
+"shares": 1000,
+"value": 18690.0,
+"avg_price": 18.69,
+"owned_after": 14814,
+"pct_own_increase": 7.24,
+"plan_10b5_1": null,
+"market_cap": 339407886,
+"sector": "Major Banks",
+"sector_broad": "Finance",
+"url": "https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=USCB&type=4&dateb=&owner=include&count=40",
+"collected_at": "2026-12-09T00:03:57+00:00",
+"in_universe": true,
+"n_insiders_30d": 2,
+"insiders_30d": [
+"Feinglass Howard",
+"Rodriguez Ramon M."
+],
+"value_30d_all_insiders": 64050,
+"ctx": {
+"price": {
+"last_date": "2026-12-07",
+"last_close": 18.44,
+"ret_5d": -0.0563,
+"ret_20d": -0.0567,
+"ret_60d": -0.1989,
+"ret_250d": 0.0297,
+"vol_60d_ann": 0.313,
+"pct_from_52w_high": -0.2098,
+"avg_dollar_volume_20d": 2001532
+},
+"filings": {
+"eightk_120d": [
+"2026-10-22"
+],
+"dilution_365d": [
+{
+"date": "2026-01-12",
+"form": "424B3"
+}
+],
+"periodic": [
+{
+"date": "2026-11-06",
+"form": "10-Q"
+},
+{
+"date": "2026-08-07",
+"form": "10-Q"
+}
+],
+"form144_90d": 0
+},
+"news": [
+{
+"date": "2026-11-25",
+"source": "Yahoo",
+"headline": "USCB Financial Holdings, Inc. Announces Securities Portfolio Repositioning",
+"summary": "MIAMI, Nov. 25, 2026 (GLOBE NEWSWIRE) -- USCB Financial Holdings, Inc. (the “Company”) (NASDAQ: USCB), the holding company for U.S. Century Bank (the “Bank”), announced today that it sold approximately $22.4 million of available-for-sale (“AFS”) securities as part of a targeted balance sheet reposit"
+}
+],
+"metrics": {
+"marketCapitalization": 336.395,
+"52WeekHigh": 23.8858,
+"52WeekLow": 17.57,
+"beta": 0.5579292,
+"totalDebt/totalEquityQuarterly": 0.1718,
+"netIncomeEmployeeTTM": 0.143,
+"bookValuePerShareQuarterly": 12.4214,
+"pbQuarterly": 1.7583,
+"peTTM": 11.4732,
+"epsTTM": 1.5821
+},
+"insider_history": {
+"company_past_buys": 20,
+"company": {
+"n": 21,
+"n_measured": 20,
+"avg_excess_63d": 0.0779,
+"share_beating_iwm": 0.75,
+"last": "2026-10-30"
+},
+"this_insider": {
+"n": 3,
+"n_measured": 3,
+"avg_excess_63d": 0.1166,
+"share_beating_iwm": 1.0,
+"last": "2024-02-28"
+}
+},
+"earnings": {
+"next_report": "2027-01-20",
+"days_to_next_report": 44
+},
+"market": {
+"iwm_ret_20d": -0.0081,
+"iwm_ret_60d": -0.0579
+},
+"buyback": {
+"found": false,
+"searched_days": 365
+}
+},
+"baseline": 44.4,
+"ai": {
+"score": 57,
+"type_achat": "opportuniste",
+"risque_dilution": "faible",
+"these": "A director-level insider with a perfect past record (3 of 3 buys beat IWM, +11.7% avg) added 7% to his stake after a 20% 60-day drop, well beyond IWM's -5.8%. A second insider also bought within 30 days, and company insiders have historically timed buys well. The drop looks partly tied to a small AFS loss-sale repositioning, which is usually earnings-accretive later. The dollar amount is small, and there is no catalyst inside 21 days, so the edge is modest.",
+"signaux_positifs": [
+"Insider's past buys all beat IWM (avg +11.7% over 63d)",
+"Company insider buys beat IWM 75% of the time",
+"Two insiders buying within 30 days",
+"Stock-specific drop: -19.9% over 60d vs IWM -5.8%, near 52-week low",
+"Cheap valuation: P/E ~11.5, low beta",
+"Securities repositioning likely boosts future margin"
+],
+"signaux_negatifs": [
+"Small purchase ($18.7k; cluster total only $64k)",
+"Insider role unknown",
+"No catalyst within the 21-day horizon (earnings in 44 days)",
+"Repositioning implies a realized loss in Q4",
+"424B3 filed earlier in 2026"
+],
+"catalyseur": "none known within horizon; Q4 earnings 2027-01-20",
+"model": "claude-opus-5-5",
+"prompt_version": "v1.3.1-2026-12-02",
+"tokens": {
+"in": 8376,
+"out": 2110
+},
+"readings": [
+57,
+57,
+58
+],
+"score_raw": 57
+},
+"scored_at": "2026-12-09T00:05:18+00:00",
+"dette": {
+"p_gain": 0.5374,
+"score": 54,
+"ecart_dette": 1.0,
+"dispersion": 5.5678,
+"p_verbal": 0.45,
+"hypotheses_cles_perte": [
+"Les petites capitalisations ont connu un rallye de fin d'année",
+"Le Russell 2000 a largement surperformé USCB",
+"Des acheteurs sont intervenus à l'ouverture le 8 décembre"
+],
+"hypotheses_cles_gain": [
+"Les investisseurs ont vu le repositionnement comme un événement ponctuel qui améliorerait les rendements futurs",
+"Un PER proche de 11 a attiré des acheteurs value",
+"USCB a rebondi plus vite que le Russell 2000 une fois la vente fiscale de fin d'année terminée"
+],
+"version_methode": "dette-v1"
+},
+"outcome": {}
+},
+{
+"accession": "2b0629753a0c6a2e",
+"ticker": "XRN",
+"issuer": "Chiron Real Estate Inc. Common Stock",
+"filing_date": "2026-12-07",
+"owners": [
+{
+"name": "HAWKINS PHILIP L",
+"title": ""
+}
+],
+"trade_first": "2026-12-03",
+"trade_last": "2026-12-03",
+"n_tx": 1,
+"shares": 3029,
+"value": 99403.0,
+"avg_price": 32.8171,
+"owned_after": 3029,
+"pct_own_increase": 999.0,
+"plan_10b5_1": null,
+"market_cap": 441975578,
+"sector": "Real Estate Investment Trusts",
+"sector_broad": "Real Estate",
+"url": "https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=XRN&type=4&dateb=&owner=include&count=40",
+"collected_at": "2026-12-09T00:03:57+00:00",
+"in_universe": true,
+"n_insiders_30d": 4,
+"insiders_30d": [
+"Decker Mark Okey Jr",
+"Fitzgerald Charles",
+"HAWKINS PHILIP L",
+"Whitlock Matthew Fitzsimmons"
+],
+"value_30d_all_insiders": 1533925,
+"ctx": {
+"price": {
+"last_date": "2026-12-07",
+"last_close": 33.31,
+"ret_5d": 0.0608,
+"ret_20d": 0.1679,
+"ret_60d": -0.0594,
+"ret_250d": 0.0904,
+"vol_60d_ann": 0.468,
+"pct_from_52w_high": -0.1039,
+"avg_dollar_volume_20d": 7328673
+},
+"filings": {
+"eightk_120d": [
+"2026-12-01",
+"2026-11-05",
+"2026-11-04",
+"2026-10-05",
+"2026-08-17"
+],
+"dilution_365d": [
+{
+"date": "2026-06-16",
+"form": "S-3"
+},
+{
+"date": "2026-03-12",
+"form": "424B5"
+},
+{
+"date": "2026-03-12",
+"form": "424B5"
+}
+],
+"periodic": [
+{
+"date": "2026-11-06",
+"form": "10-Q"
+},
+{
+"date": "2026-08-10",
+"form": "10-Q"
+}
+],
+"form144_90d": 0
+},
+"news": [
+{
+"date": "2026-12-07",
+"source": "Benzinga",
+"headline": "BMO Capital Upgrades Chiron Real Estate to Outperform, Announces $44 Price Target",
+"summary": "BMO Capital  analyst Juan Sanabria   upgrades Chiron Real Estate (NYSE:XRN) from Market Perform to Outperform and announces $44 price target."
+},
+{
+"date": "2026-12-06",
+"source": "SeekingAlpha",
+"headline": "'Twas The Hike Before Christmas",
+"summary": ""
+},
+{
+"date": "2026-12-02",
+"source": "Benzinga",
+"headline": "Baird Maintains Neutral on Chiron Real Estate, Lowers Price Target to $40",
+"summary": "Baird  analyst Wesley Golladay   maintains Chiron Real Estate (NYSE:XRN) with a Neutral and lowers the price target from $41 to $40."
+},
+{
+"date": "2026-12-02",
+"source": "Fintel",
+"headline": "Global Medical REIT Inc. Enters Into Agreement to Acquire the Harmony Portfolio for $365 Million",
+"summary": ""
+},
+{
+"date": "2026-12-01",
+"source": "SeekingAlpha",
+"headline": "Property Type Round-Up From REITWorld 2026",
+"summary": "The bull case for REITs: falling supply and high construction costs support 2027 rent growth, with healthcare, shopping centers and data centers favored."
+},
+{
+"date": "2026-11-30",
+"source": "Yahoo",
+"headline": "Chiron To Sell $1.2B Medical Office Portfolio As Part Of Rebrand",
+"summary": "The company, formerly known as Global Medical REIT, is using the sale to fund senior housing growth and expand its essential healthcare strategy."
+},
+{
+"date": "2026-11-30",
+"source": "Yahoo",
+"headline": "Chiron Real Estate Inc. Provides Update on Outpatient Medical Portfolio and Senior Housing Investment Activity",
+"summary": "BETHESDA, Md., November 30, 2026--Chiron Real Estate Inc. (NYSE: XRN) (the \"Company\" or \"Chiron\") today provided an update regarding the Company’s outpatient medical disposition process and senior housing investment activity."
+},
+{
+"date": "2026-11-30",
+"source": "Benzinga",
+"headline": "Lindblad, Summit Therapeutics, Western Digital And Other Big Stocks Moving Higher On Monday",
+"summary": "U.S. stocks rose as Lindblad surged on a $3.2B acquisition deal, while Summit Therapeutics jumped 66% on positive trial results."
+},
+{
+"date": "2026-11-30",
+"source": "Benzinga",
+"headline": "Chiron Real Estate Currently Party To Non-Binding LOI For Sale Of Its Outpatient Medical Business; Deal Values Assets To Be Contributed To New Company At ~$1.2B With Retained Minority Stake In NewCo O",
+"summary": "Outpatient Medical Disposition UpdateThe Company is currently party to a non-binding letter of intent with a third party with respect to a sale of its outpatient medical business. The contemplated transaction would"
+},
+{
+"date": "2026-11-26",
+"source": "Fintel",
+"headline": "Global Medical REIT Inc. Appoints Philip Hawkins to Board of Directors",
+"summary": ""
+},
+{
+"date": "2026-11-24",
+"source": "Yahoo",
+"headline": "Chiron Real Estate Appoints Philip L. Hawkins to Board of Directors",
+"summary": "BETHESDA, Md., November 24, 2026--Chiron Real Estate Inc. (NYSE: XRN) (the \"Company\" or \"Chiron\") announced today the appointment of Philip L. Hawkins to its Board of Directors (the \"Board\"), effective immediately. Mr. Hawkins will serve as a member of the Board’s Audit and Compensation Committees."
+},
+{
+"date": "2026-11-24",
+"source": "Yahoo",
+"headline": "Chiron Real Estate (XRN) Stock Is Up 4.6% Today Without Company News",
+"summary": "Chiron Real Estate shares rose 4.6% on Tuesday, Nov. 24, without company-specific news, as healthcare REITs gained and the S&P 500 fell."
+},
+{
+"date": "2026-11-11",
+"source": "SeekingAlpha",
+"headline": "Winners Of REIT Earnings Season",
+"summary": "REITs deliver one of their strongest earnings seasons on record: 78 (80%) raise FFO guidance while outperforming the S&P 500 for five straight weeks."
+},
+{
+"date": "2026-11-11",
+"source": "Benzinga",
+"headline": "Citizens Maintains Market Outperform on Chiron Real Estate, Lowers Price Target to $35",
+"summary": "Citizens  analyst Aaron Hecht   maintains Chiron Real Estate (NYSE:XRN) with a Market Outperform and lowers the price target from $42 to $35."
+},
+{
+"date": "2026-11-10",
+"source": "Yahoo",
+"headline": "Chiron Real Estate: 3 Key Takeaways for Long-Term Investors",
+"summary": "Chiron's plan may hinge on selling its outpatient medical buildings first, so the sale timeline matters as much as the senior housing bets."
+}
+],
+"metrics": {
+"marketCapitalization": 423.539,
+"52WeekHigh": 38.65,
+"52WeekLow": 25.13,
+"beta": 1.0851983,
+"currentRatioQuarterly": 0.5365,
+"totalDebt/totalEquityQuarterly": 1.0139,
+"netProfitMarginTTM": 36.8,
+"revenueGrowthTTMYoy": 7.98,
+"netIncomeEmployeeTTM": 1.9203,
+"cashPerSharePerShareQuarterly": 1.0154,
+"bookValuePerShareQuarterly": 49.2669,
+"pbQuarterly": 0.7051,
+"psTTM": 2.7057,
+"peTTM": 7.352,
+"epsTTM": 4.3572
+},
+"insider_history": {
+"company_past_buys": 7,
+"company": {
+"n": 15,
+"n_measured": 15,
+"avg_excess_63d": -0.0762,
+"share_beating_iwm": 0.47,
+"last": "2026-08-17"
+},
+"this_insider": {
+"n": 0
+}
+},
+"earnings": {
+"next_report": "2027-02-23",
+"days_to_next_report": 78
+},
+"market": {
+"iwm_ret_20d": -0.0081,
+"iwm_ret_60d": -0.0579
+},
+"buyback": {
+"found": false,
+"searched_days": 365
+}
+},
+"baseline": 66.7,
+"ai": {
+"score": 56,
+"type_achat": "routine",
+"risque_dilution": "moyen",
+"these": "A newly appointed director made a ~$99k initial purchase two weeks after joining the board. It is part of a 4-insider cluster worth ~$1.5M in 30 days, following the announced ~$1.2B outpatient medical sale LOI and the strategic pivot to senior housing. The stock already rallied ~17% in 20 days and sits at 0.7x book, with a BMO upgrade on the filing date. The cluster supports the thesis, but this buy looks like a new director's starter stake. Past insider buys here have lagged IWM on average.",
+"signaux_positifs": [
+"Cluster of 4 insiders buying ~$1.5M within 30 days",
+"Trades at ~0.7x book with P/E ~7.4",
+"BMO upgrade to Outperform with $44 target on filing date",
+"Portfolio sale LOI (~$1.2B) could unlock value and fund the senior housing pivot"
+],
+"signaux_negatifs": [
+"New director's first stake, typical post-appointment purchase, modest size",
+"Stock already up ~17% in 20 days, so the buy came after the rally, not a drop",
+"Outpatient sale is only a non-binding LOI, so execution risk remains",
+"S-3 shelf and 424B5 takedowns in 2026 imply ongoing equity issuance risk",
+"Company's past insider buys averaged -7.6% vs IWM over 63 days"
+],
+"catalyseur": "Possible definitive agreement on outpatient medical portfolio sale; next earnings 2027-02-23 (outside horizon)",
+"model": "claude-opus-5-5",
+"prompt_version": "v1.3.1-2026-12-02",
+"tokens": {
+"in": 13743,
+"out": 2084
+},
+"readings": [
+55,
+56,
+57
+],
+"score_raw": 56,
+"gate": [
+"routine buy"
+]
+},
+"scored_at": "2026-12-09T00:05:41+00:00",
+"dette": {
+"p_gain": 0.4134,
+"score": 41,
+"ecart_dette": -2.3333,
+"dispersion": 6.1101,
+"p_verbal": 0.45,
+"hypotheses_cles_perte": [
+"Les doutes sur la vente ont grandi",
+"Pendant la première semaine, des acheteurs du rebond ont pris leurs bénéfices.",
+"Les craintes de hausse de taux ont pesé sur les REITs endettés après l'entrée."
+],
+"hypotheses_cles_gain": [
+"De nouvelles informations sur le processus de cession ont été publiées.",
+"Des informations sur des progrès vers un accord de vente définitif ont été publiées.",
+"Une rotation de fin d'année vers les REITs de santé a eu lieu."
+],
+"version_methode": "dette-v1"
+},
+"outcome": {}
+},
+{
+"accession": "5948e53593dced84",
+"ticker": "USCB",
+"issuer": "USCB Financial Holdings Inc. Class A Common Stock",
+"filing_date": "2026-12-07",
+"owners": [
+{
+"name": "Rodriguez Ramon M.",
+"title": ""
+}
+],
+"trade_first": "2026-12-04",
+"trade_last": "2026-12-04",
+"n_tx": 1,
+"shares": 2400,
+"value": 45360.0,
+"avg_price": 18.9,
+"owned_after": 2400,
+"pct_own_increase": 999.0,
+"plan_10b5_1": null,
+"market_cap": 339407886,
+"sector": "Major Banks",
+"sector_broad": "Finance",
+"url": "https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=USCB&type=4&dateb=&owner=include&count=40",
+"collected_at": "2026-12-09T00:03:57+00:00",
+"in_universe": true,
+"n_insiders_30d": 2,
+"insiders_30d": [
+"Feinglass Howard",
+"Rodriguez Ramon M."
+],
+"value_30d_all_insiders": 64050,
+"ctx": {
+"price": {
+"last_date": "2026-12-07",
+"last_close": 18.44,
+"ret_5d": -0.0563,
+"ret_20d": -0.0567,
+"ret_60d": -0.1989,
+"ret_250d": 0.0297,
+"vol_60d_ann": 0.313,
+"pct_from_52w_high": -0.2098,
+"avg_dollar_volume_20d": 2001532
+},
+"filings": {
+"eightk_120d": [
+"2026-10-22"
+],
+"dilution_365d": [
+{
+"date": "2026-01-12",
+"form": "424B3"
+}
+],
+"periodic": [
+{
+"date": "2026-11-06",
+"form": "10-Q"
+},
+{
+"date": "2026-08-07",
+"form": "10-Q"
+}
+],
+"form144_90d": 0
+},
+"news": [
+{
+"date": "2026-11-25",
+"source": "Yahoo",
+"headline": "USCB Financial Holdings, Inc. Announces Securities Portfolio Repositioning",
+"summary": "MIAMI, Nov. 25, 2026 (GLOBE NEWSWIRE) -- USCB Financial Holdings, Inc. (the “Company”) (NASDAQ: USCB), the holding company for U.S. Century Bank (the “Bank”), announced today that it sold approximately $22.4 million of available-for-sale (“AFS”) securities as part of a targeted balance sheet reposit"
+}
+],
+"metrics": {
+"marketCapitalization": 336.395,
+"52WeekHigh": 23.8858,
+"52WeekLow": 17.57,
+"beta": 0.5579292,
+"totalDebt/totalEquityQuarterly": 0.1718,
+"netIncomeEmployeeTTM": 0.143,
+"bookValuePerShareQuarterly": 12.4214,
+"pbQuarterly": 1.7583,
+"peTTM": 11.4732,
+"epsTTM": 1.5821
+},
+"insider_history": {
+"company_past_buys": 20,
+"company": {
+"n": 21,
+"n_measured": 20,
+"avg_excess_63d": 0.0779,
+"share_beating_iwm": 0.75,
+"last": "2026-10-30"
+},
+"this_insider": {
+"n": 1,
+"n_measured": 0,
+"avg_excess_63d": null,
+"share_beating_iwm": null,
+"last": "2026-10-30"
+}
+},
+"earnings": {
+"next_report": "2027-01-20",
+"days_to_next_report": 44
+},
+"market": {
+"iwm_ret_20d": -0.0081,
+"iwm_ret_60d": -0.0579
+},
+"buyback": {
+"found": false,
+"searched_days": 365
+}
+},
+"baseline": 66.7,
+"ai": {
+"score": 56,
+"type_achat": "opportuniste",
+"risque_dilution": "faible",
+"these": "A director-level insider (role not stated) bought $45k at $18.90, building a fresh position, alongside a second insider buying within 30 days. The stock is down about 20% over 60 days against IWM's -6%, a stock-specific drop likely tied to the AFS loss-sale repositioning, which is a one-off that usually lifts future margins. Company insider buys have a good record (75% beat IWM, +7.8% average over 63 days). Dollar amounts are small, though, and there is no catalyst inside the 21-day window, so the edge is modest.",
+"signaux_positifs": [
+"Cluster of 2 insiders buying within 30 days",
+"Bought after a ~20% 60-day decline, far worse than IWM",
+"Company insider buys historically beat IWM 75% of the time, +7.8% average excess",
+"Securities repositioning is an earnings-accretive one-off, not a credit problem",
+"Reasonable valuation: P/E ~11.5, low beta, modest leverage"
+],
+"signaux_negatifs": [
+"Small dollar amounts ($45k; $64k total in the cluster)",
+"Buyer's role unknown; no CEO or CFO purchase identified",
+"No catalyst within the 21-day horizon; next earnings on 2027-01-20",
+"Stock still in a downtrend (-5.6% over 5 days)",
+"No buyback programme seen"
+],
+"catalyseur": "none known within 21 days; Q4 earnings on 2027-01-20, just after the horizon",
+"model": "claude-opus-5-5",
+"prompt_version": "v1.3.1-2026-12-02",
+"tokens": {
+"in": 8367,
+"out": 2347
+},
+"readings": [
+56,
+56,
+58
+],
+"score_raw": 56
+},
+"scored_at": "2026-12-09T00:04:56+00:00",
+"dette": {
+"p_gain": 0.4378,
+"score": 44,
+"ecart_dette": -1.6667,
+"dispersion": 5.6862,
+"p_verbal": 0.45,
+"hypotheses_cles_perte": [
+"Les investisseurs ont lu la perte réalisée comme le signe d'un nettoyage de bilan supplémentaire.",
+"Pendant quelques séances l'action est restée stable",
+"Les investisseurs pesaient le repositionnement du portefeuille pendant ces séances"
+],
+"hypotheses_cles_gain": [
+"La vente de titres a effrayé les actionnaires et provoqué la baisse",
+"Des analystes ont décrit le repositionnement comme un soutien aux marges futures",
+"Des analystes ont commencé à présenter le repositionnement du portefeuille de titres comme un soutien aux marges futures"
+],
+"version_methode": "dette-v1"
+},
+"outcome": {}
+},
+{
+"accession": "6183c40cfac56e92",
+"ticker": "TRIN",
+"issuer": "Trinity Capital Inc. Common Stock",
+"filing_date": "2026-12-07",
+"owners": [
+{
+"name": "Estes Ronald E.",
+"title": ""
+}
+],
+"trade_first": "2026-12-03",
+"trade_last": "2026-12-04",
+"n_tx": 2,
+"shares": 483,
+"value": 8268.89,
+"avg_price": 17.1199,
+"owned_after": 46177,
+"pct_own_increase": 1.06,
+"plan_10b5_1": null,
+"market_cap": 1668510473,
+"sector": "Finance: Consumer Services",
+"sector_broad": "Finance",
+"url": "https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=TRIN&type=4&dateb=&owner=include&count=40",
+"collected_at": "2026-12-09T00:03:57+00:00",
+"in_universe": true,
+"n_insiders_30d": 3,
+"insiders_30d": [
+"Brown Kyle Steven",
+"Brown Steve Louis",
+"Estes Ronald E."
+],
+"value_30d_all_insiders": 93416,
+"ctx": {
+"price": {
+"last_date": "2026-12-07",
+"last_close": 16.89,
+"ret_5d": -0.0304,
+"ret_20d": -0.042,
+"ret_60d": -0.0392,
+"ret_250d": 0.2803,
+"vol_60d_ann": 0.212,
+"pct_from_52w_high": -0.0715,
+"avg_dollar_volume_20d": 15618657
+},
+"filings": {
+"eightk_120d": [
+"2026-11-04",
+"2026-10-08",
+"2026-10-05"
+],
+"dilution_365d": [
+{
+"date": "2026-10-02",
+"form": "424B2"
+},
+{
+"date": "2026-05-21",
+"form": "424B2"
+},
+{
+"date": "2026-05-19",
+"form": "424B2"
+},
+{
+"date": "2026-05-07",
+"form": "424B2"
+}
+],
+"periodic": [
+{
+"date": "2026-11-04",
+"form": "10-Q"
+},
+{
+"date": "2026-08-05",
+"form": "10-Q"
+}
+],
+"form144_90d": 0
+},
+"news": [
+{
+"date": "2026-12-07",
+"source": "SeekingAlpha",
+"headline": "Forget The Hike, Watch The Dots: How The Market Has Sorted Income Stocks",
+"summary": ""
+},
+{
+"date": "2026-12-06",
+"source": "SeekingAlpha",
+"headline": "My 2 Biggest Investment Mistakes In 2026",
+"summary": "2026 has been a strong year for my income portfolio, but two tactical picks badly underperformed."
+},
+{
+"date": "2026-12-03",
+"source": "Yahoo",
+"headline": "Lunr Secures Up to $75 Million from Trinity Capital to Expand Financing for Emerging Consumer Brands",
+"summary": "MINNEAPOLIS, December 03, 2026--Lunr Capital secures up to $75 million from Trinity Capital to expand inventory financing for emerging consumer brands growing in national retail."
+},
+{
+"date": "2026-12-02",
+"source": "Yahoo",
+"headline": "Trinity Capital Expands Healthcare & Life Sciences Vertical with Appointment of Michael White as Managing Director",
+"summary": "Trinity Capital Inc. (NYSE: TRIN) (the \"Company\"), a leading alternative asset manager, today announced the appointment of Michael White as Managing Director of Originations in its Healthcare & Life Sciences group, based in San Diego, California. A venture lending veteran with more than 20 years of "
+},
+{
+"date": "2026-11-30",
+"source": "Yahoo",
+"headline": "These 3 Small-Cap Stocks Pay Big Dividends, and 2 Pay Every Month",
+"summary": "Yields above 10% tempt income hunters, but thin coverage and shrinking volumes can turn a fat payout into a trap. Three overlooked small caps offer big checks, and the safest one may surprise you."
+},
+{
+"date": "2026-11-29",
+"source": "SeekingAlpha",
+"headline": "Runway Growth Finance: Overall, HOLD. Risk Inclined, BUY.",
+"summary": ""
+},
+{
+"date": "2026-11-28",
+"source": "SeekingAlpha",
+"headline": "The Next Decade Belongs To Boring Cash Flow",
+"summary": "Vanguard and Goldman see 5.5%-6.5% annual returns ahead, favoring blue chips as dividends likely drive most returns."
+},
+{
+"date": "2026-11-27",
+"source": "SeekingAlpha",
+"headline": "Trinity Capital: Sell-Off Has Created A Better Entry, But Premium Still Too Wide Here",
+"summary": "Trinity Capital's Q3 investment income rose 30% year over year, while non-accruals and payment-in-kind income remained below 1%. But I rate TRIN stock as Hold."
+},
+{
+"date": "2026-11-26",
+"source": "SeekingAlpha",
+"headline": "Blackstone Secured Lending Is A Prime Tax-Loss Candidate This December",
+"summary": "The bear case on BXSL: its premium, rising non-accruals, shrinking portfolio and first dividend cut support harvesting the loss for TRIN or CSWC."
+},
+{
+"date": "2026-11-24",
+"source": "SeekingAlpha",
+"headline": "Why Retirement Income Portfolios Can't Ignore Private Credit",
+"summary": "The bull case for BDCs: structural benefits could strengthen retirement income, and market pessimism may offer conservative investors an attractive entry..."
+},
+{
+"date": "2026-11-21",
+"source": "SeekingAlpha",
+"headline": "10%+ Dividend Compounding Machines: My 2 Top Picks",
+"summary": "Many high-yield vehicles pay out by eroding NAV, which leads to dividend cuts. It's rare to find a 10%+ yield that comes with NAV growth."
+},
+{
+"date": "2026-11-19",
+"source": "Yahoo",
+"headline": "How to Build $9,450 a Month in Dividend Income Without Selling a Single Share",
+"summary": "A 12% yield sounds like the fastest route to a paycheck without selling shares. But one slower-paying approach can outgrow it, and inflation quietly punishes the flashy choice. Which six holdings make the math work?"
+},
+{
+"date": "2026-11-19",
+"source": "SeekingAlpha",
+"headline": "CION Investment: The Switch To Monthly Dividends Doesn't Hide Weakening Fundamentals",
+"summary": ""
+},
+{
+"date": "2026-11-17",
+"source": "Yahoo",
+"headline": "Trinity Capital Inc. Provides $100 Million in Debt Financing to Accelerate Phononic's Growth and Manufacturing Expansion for AI Data Centers",
+"summary": "Trinity Capital Inc. (NYSE: TRIN), a leading alternative asset manager, today announced the commitment of $100 million in debt financing to Phononic, a North Carolina-based company developing solid-state cooling solutions for AI data centers. The financing will support accelerated growth and manufac"
+},
+{
+"date": "2026-11-13",
+"source": "Yahoo",
+"headline": "The Roth IRA Mistake That Turns $5,275 a Month in Tax-Free Dividends Into a Tax Bill",
+"summary": "One routine request to your old brokerage can start a 60-day clock and push your Roth earnings toward the IRS. Before you move a dime, learn which transfer method keeps a six-fund income portfolio sheltered."
+}
+],
+"metrics": {
+"marketCapitalization": 1663.0756,
+"52WeekHigh": 18.895,
+"52WeekLow": 14.13,
+"beta": 0.7347666,
+"currentRatioQuarterly": 0.9241,
+"totalDebt/totalEquityQuarterly": 1.1565,
+"netProfitMarginTTM": 43.45,
+"revenueGrowthTTMYoy": 26.04,
+"netIncomeEmployeeTTM": 1.2243,
+"cashPerSharePerShareQuarterly": 0.2233,
+"bookValuePerShareQuarterly": 13.2674,
+"pbQuarterly": 1.0491,
+"psTTM": 5.2233,
+"peTTM": 12.0207,
+"epsTTM": 1.8835000000000002
+},
+"insider_history": {
+"company_past_buys": 31,
+"company": {
+"n": 44,
+"n_measured": 44,
+"avg_excess_63d": 0.0853,
+"share_beating_iwm": 0.77,
+"last": "2026-08-11"
+},
+"this_insider": {
+"n": 18,
+"n_measured": 18,
+"avg_excess_63d": 0.0359,
+"share_beating_iwm": 0.67,
+"last": "2026-03-17"
+}
+},
+"earnings": {
+"next_report": "2027-02-23",
+"days_to_next_report": 78
+},
+"market": {
+"iwm_ret_20d": -0.0081,
+"iwm_ret_60d": -0.0579
+},
+"buyback": {
+"found": false,
+"searched_days": 365
+}
+},
+"baseline": 44.4,
+"ai": {
+"score": 50,
+"type_achat": "routine",
+"risque_dilution": "moyen",
+"these": "Estes added a token $8k (about 1% of his holding) to TRIN, a BDC that issues stock regularly through an ATM and notes (several 424B2 filings this year). He has bought 18 times before with modest results, so this looks like routine or dividend-style accumulation rather than a conviction bet. There is a three-insider cluster with past company buys beating IWM 77% of the time, but the total is only about $93k, and the stock's mild drop roughly tracks BDC sector weakness. With no earnings within the 21-day window, little edge is expected.",
+"signaux_positifs": [
+"3 insiders bought within 30 days",
+"Company insider buys historically beat IWM (77%, +8.5% avg over 63d)",
+"Stock down ~4% over 20-60d and 7% off 52-week high, while Q3 income grew 30% with low non-accruals",
+"P/B near 1.05, around NAV"
+],
+"signaux_negatifs": [
+"Tiny purchase: $8.3k, a 1% holding increase",
+"Frequent buyer (18 prior buys), consistent with routine accumulation",
+"BDC with regular 424B2 issuance means ongoing dilution and supply",
+"Cluster total only ~$93k against a $1.7B market cap",
+"Sector sentiment on BDCs is weak (tax-loss selling, dividend-cut concerns at peers)"
+],
+"catalyseur": "none known; next earnings 2027-02-23, outside the horizon; possible December tax-loss selling followed by a January rebound",
+"model": "claude-opus-5-5",
+"prompt_version": "v1.3.1-2026-12-02",
+"tokens": {
+"in": 4620,
+"out": 521
+},
+"readings": [
+50
+],
+"score_raw": 50,
+"gate": [
+"routine buy"
+]
+},
+"scored_at": "2026-12-09T00:04:31+00:00",
+"dette": {
+"p_gain": 0.7109,
+"score": 71,
+"ecart_dette": 6.0,
+"dispersion": 4.5826,
+"p_verbal": 0.35,
+"hypotheses_cles_perte": [
+"In mid-December the Fed's dot plot pointed to fewer rate cuts.",
+"Income stocks drifted lower after the Fed's dot plot.",
+"BDCs faced tax-loss selling in December."
+],
+"hypotheses_cles_gain": [
+"Le titre a nettement devancé le marché des petites capitalisations",
+"In early January fresh money flowed into high-yield BDCs",
+"By exit Trinity comfortably outran the benchmark"
+],
+"version_methode": "dette-v1"
+},
+"outcome": {}
 }
 ]

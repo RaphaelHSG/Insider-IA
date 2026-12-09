@@ -618,6 +618,14 @@
 "src": "wikidata",
 "state": null
 },
+"USCB": {
+"city": "Doral",
+"country": null,
+"lat": 25.808,
+"lon": -80.353,
+"src": "wikidata",
+"state": null
+},
 "UVV": {
 "city": "Richmond",
 "country": "United States",
