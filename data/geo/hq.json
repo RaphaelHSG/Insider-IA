@@ -31,6 +31,14 @@
 "src": "wikidata",
 "state": null
 },
+"AMPX": {
+"city": "Fremont",
+"country": "United States",
+"lat": 37.501,
+"lon": -121.957,
+"state": "CA",
+"zip": "94538"
+},
 "ANAB": {
 "city": "San Diego",
 "country": "United States",
@@ -112,6 +120,14 @@
 "lon": -118.446,
 "state": "CA"
 },
+"CCB": {
+"city": "Everett",
+"country": "United States",
+"lat": 47.942,
+"lon": -122.234,
+"state": "WA",
+"zip": "98203"
+},
 "CHRN": {
 "city": "Menlo Park",
 "country": "United States",
@@ -143,6 +159,14 @@
 "lon": -77.063,
 "state": "PA",
 "zip": "16933"
+},
+"CZNC": {
+"city": "Wellsboro",
+"country": "United States",
+"lat": 41.735,
+"lon": -77.316,
+"state": "PA",
+"zip": "16901"
 },
 "DGICA": {
 "city": "Marietta",
@@ -240,6 +264,14 @@
 "lon": -77.23,
 "state": "VA",
 "zip": "22102"
+},
+"FSBC": {
+"city": "Rancho Cordova",
+"country": "United States",
+"lat": 38.604,
+"lon": -121.28,
+"state": "CA",
+"zip": "95670"
 },
 "FSBW": {
 "city": "Mountlake Terrace",
@@ -456,6 +488,14 @@
 "lat": 34.192,
 "lon": -118.819,
 "state": "CA"
+},
+"NRIM": {
+"city": "Anchorage",
+"country": "United States",
+"lat": 60.097,
+"lon": -155.87,
+"state": "AK",
+"zip": "99524"
 },
 "OIG": {
 "city": "Melbourne",
