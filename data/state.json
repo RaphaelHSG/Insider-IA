@@ -2,16 +2,6 @@
  "done_dates": [],
  "runs": [
   {
-   "started": "2026-12-07T09:34:46+00:00",
-   "new_events": 0,
-   "new_universe": 0,
-   "ai_scored": 0,
-   "dates": [],
-   "errors": [],
-   "universe_size": 1123,
-   "seconds": 1192
-  },
-  {
    "started": "2026-12-07T09:55:20+00:00",
    "new_events": 0,
    "new_universe": 0,
@@ -844,6 +834,21 @@
     "pending": 0
    },
    "seconds": 1186
+  },
+  {
+   "started": "2026-12-09T01:00:49+00:00",
+   "new_events": 0,
+   "new_universe": 0,
+   "ai_scored": 0,
+   "dates": [],
+   "errors": [],
+   "universe_size": 1118,
+   "dette": {
+    "evaluated": 0,
+    "failed": 0,
+    "pending": 0
+   },
+   "seconds": 1187
   }
  ]
 }
