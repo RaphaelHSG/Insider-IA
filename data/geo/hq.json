@@ -106,6 +106,14 @@
 "lon": -83.215,
 "state": "GA"
 },
+"CBIO": {
+"city": "Waltham",
+"country": "United States",
+"lat": 42.402,
+"lon": -71.253,
+"state": "MA",
+"zip": "02451"
+},
 "CBK": {
 "city": "Harrogate",
 "country": "United States",
@@ -135,6 +143,14 @@
 "lon": -122.182,
 "state": "CA",
 "zip": "94025"
+},
+"CNOB": {
+"city": "Englewood Cliffs",
+"country": "United States",
+"lat": 40.885,
+"lon": -73.945,
+"state": "NJ",
+"zip": "07632"
 },
 "CTEV": {
 "city": "McLean",
@@ -204,6 +220,22 @@
 "lon": -97.23,
 "state": "KS",
 "zip": "67207"
+},
+"ETD": {
+"city": "Danbury",
+"country": null,
+"lat": 41.402,
+"lon": -73.471,
+"src": "wikidata",
+"state": null
+},
+"FBIZ": {
+"city": "Madison",
+"country": "United States",
+"lat": 43.048,
+"lon": -89.506,
+"state": "WI",
+"zip": "53719"
 },
 "FBYD": {
 "city": "Orlando",
