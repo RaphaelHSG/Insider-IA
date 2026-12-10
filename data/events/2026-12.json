@@ -19082,5 +19082,197 @@
 "version_methode": "dette-v1"
 },
 "outcome": {}
+},
+{
+"accession": "6e7735061e52d02e",
+"ticker": "XFLT",
+"issuer": "XAI Floating Rate & Alternative Income Trust Common Shares of Beneficial Interest",
+"filing_date": "2026-12-08",
+"owners": [
+{
+"name": "Spence John Yogi",
+"title": ""
+}
+],
+"trade_first": "2026-12-07",
+"trade_last": "2026-12-07",
+"n_tx": 1,
+"shares": 1000,
+"value": 15800.0,
+"avg_price": 15.8,
+"owned_after": 116357,
+"pct_own_increase": 0.87,
+"plan_10b5_1": null,
+"market_cap": 560757491,
+"sector": "Investment Managers",
+"sector_broad": "Finance",
+"url": "https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=XFLT&type=4&dateb=&owner=include&count=40",
+"collected_at": "2026-12-10T00:02:39+00:00",
+"in_universe": true,
+"n_insiders_30d": 1,
+"insiders_30d": [
+"Spence John Yogi"
+],
+"value_30d_all_insiders": 15800,
+"ctx": {
+"price": {
+"last_date": "2026-12-08",
+"last_close": 15.81,
+"ret_5d": -0.036,
+"ret_20d": -0.0192,
+"ret_60d": -0.1495,
+"ret_250d": -0.1957,
+"vol_60d_ann": 0.23,
+"pct_from_52w_high": -0.2377,
+"avg_dollar_volume_20d": 1242787
+},
+"filings": {
+"eightk_120d": [
+"2026-08-10"
+],
+"dilution_365d": [],
+"periodic": [],
+"form144_90d": 0
+},
+"news": [
+{
+"date": "2026-12-04",
+"source": "Yahoo",
+"headline": "Flight Centre Travel Group And 2 Australian Founder Led Stocks To Own",
+"summary": "The Federal Reserve is expected to keep lifting interest rates, which puts pressure on highly leveraged businesses and short term stories. Founder led Australian companies can look different. Leaders with large personal stakes often think in decades, not quarters, and that mindset can matter more wh"
+},
+{
+"date": "2026-12-02",
+"source": "Yahoo",
+"headline": "XA Investments Launches Atlas Edge™ Evergreen Fund Platform, Serviced by U.S. Bank, for Interval and Tender Offer Funds",
+"summary": "CHICAGO, Dec. 02, 2026 (GLOBE NEWSWIRE) -- XA Investments LLC today announced the launch of the Atlas Edge™ evergreen fund platform, an innovative turnkey solution serviced by U.S. Bank and designed to help asset managers and fund sponsors launch and manage interval funds and tender offer funds. “Al"
+},
+{
+"date": "2026-12-01",
+"source": "Yahoo",
+"headline": "XAI Floating Rate & Alternative Income Trust Declares its Monthly Common Shares Distribution of $0.225 per Share",
+"summary": "CHICAGO, Dec. 01, 2026 (GLOBE NEWSWIRE) -- XAI Floating Rate & Alternative Income Trust (the “Trust”) has declared its regular monthly distribution of $0.225 per share on the Trust’s common shares (NYSE: XFLT), payable on December 31, 2026, to common shareholders of record as of December 15, 2026, a"
+},
+{
+"date": "2026-11-24",
+"source": "SeekingAlpha",
+"headline": "XFLT's Tender Offer Results",
+"summary": "XAI Floating Rate & Alternative Income Trust accepted 26.01% of tendered shares at $21.0602, 98% of NAV, in its tender for up to 12.5% of shares."
+},
+{
+"date": "2026-11-23",
+"source": "SeekingAlpha",
+"headline": "Weekly Closed-End Fund Roundup (November 15, 2026)",
+"summary": "CEFs fell 0.77% on average this week, widening average sector discounts to 9.38% as NAVs stayed flat."
+},
+{
+"date": "2026-11-17",
+"source": "SeekingAlpha",
+"headline": "Weekly Closed-End Fund Roundup (November 8, 2026)",
+"summary": "CEFs were mixed: Commodities rose 5.05% while MLPs fell 12.19%; OXLC cut its monthly distribution to $0.10 and shares fell 23.33%."
+},
+{
+"date": "2026-11-11",
+"source": "SeekingAlpha",
+"headline": "XFLT: Shareholders Are Desperate To Get Out (Rating Downgrade)",
+"summary": "XAI Floating Rate & Alternative Income Trust transitioned from a term to a perpetual closed-end fund in 2024. Read more on XFLT here."
+},
+{
+"date": "2026-11-10",
+"source": "SeekingAlpha",
+"headline": "Weekly Closed-End Fund Roundup (November 1, 2026)",
+"summary": "Closed-end fund prices rose 1.13% on average this week, with 21 of 26 sectors up; NAVs gained 0.23%, while MLPs led at 5.68%."
+}
+],
+"metrics": {
+"52WeekHigh": 19.63,
+"52WeekLow": 2.985,
+"beta": -1.5759711
+},
+"insider_history": {
+"company_past_buys": 12,
+"company": {
+"n": 16,
+"n_measured": 14,
+"avg_excess_63d": -0.0272,
+"share_beating_iwm": 0.29,
+"last": "2026-10-26"
+},
+"this_insider": {
+"n": 11,
+"n_measured": 9,
+"avg_excess_63d": -0.0198,
+"share_beating_iwm": 0.22,
+"last": "2026-10-26"
+}
+},
+"earnings": {
+"last_report": "2026-12-01",
+"days_since_last_report": 7
+},
+"market": {
+"iwm_ret_20d": -0.0425,
+"iwm_ret_60d": -0.0581
+},
+"buyback": {
+"found": false,
+"searched_days": 365
+}
+},
+"baseline": 0.0,
+"ai": {
+"score": 44,
+"type_achat": "routine",
+"risque_dilution": "faible",
+"these": "A small $15.8k buy (+0.87% of holdings) by a serial buyer in a closed-end credit fund, most likely a trustee or affiliate of the adviser. His 11 earlier buys lagged IWM 78% of the time. The stock is down 15% over 60 days, partly in line with a weak CEF and credit tape, and recent commentary describes holders rushing for the exit after the oversubscribed tender. A token, habitual buy in a low-beta income vehicle carries little edge over IWM in 21 days.",
+"signaux_positifs": [
+"Stock is about 24% below its 52-week high and fell more than IWM over 60 days",
+"A tender at 98% of NAV was about 4x oversubscribed, so the shares may trade at a wide discount to NAV",
+"No recent dilutive registration filings"
+],
+"signaux_negatifs": [
+"Tiny purchase relative to his existing holding (0.87%)",
+"Habitual buyer: 11 prior buys with average -2% excess return and a 22% hit rate",
+"Single insider, no cluster",
+"Heavy tender oversubscription shows strong selling pressure from holders",
+"Closed-end income fund with low expected volatility, so little scope to clearly beat IWM",
+"Weak sentiment in credit and CEFs (OXLC distribution cut, discounts widening)"
+],
+"catalyseur": "none known; ex-distribution date of Dec 15 ($0.225 monthly)",
+"model": "claude-opus-5-5",
+"prompt_version": "v1.3.1-2026-12-02",
+"tokens": {
+"in": 3578,
+"out": 728
+},
+"readings": [
+44
+],
+"score_raw": 44,
+"gate": [
+"under $50k bought in 30 days",
+"routine buy"
+]
+},
+"scored_at": "2026-12-10T00:02:56+00:00",
+"dette": {
+"p_gain": 0.4502,
+"score": 45,
+"ecart_dette": -1.3333,
+"dispersion": 1.5275,
+"p_verbal": 0.35,
+"hypotheses_cles_perte": [
+"La décote par rapport à la valeur liquidative s'est encore creusée",
+"Les actionnaires laissés de côté ont continué à vendre",
+"La décote du fonds s'est de nouveau élargie"
+],
+"hypotheses_cles_gain": [
+"Des chasseurs de bonnes affaires ont remarqué la décote inhabituellement large et ont acheté",
+"Le prix de XFLT a remonté progressivement après l'entrée",
+"Début janvier, XFLT avait récupéré suffisamment et a battu IWM de plus de 0,6 point"
+],
+"version_methode": "dette-v1"
+},
+"outcome": {}
 }
 ]

@@ -681,6 +681,14 @@
 "lon": -92.415,
 "state": "AR"
 },
+"XFLT": {
+"city": "Chicago",
+"country": "United States",
+"lat": 41.892,
+"lon": -87.636,
+"state": "IL",
+"zip": "60654"
+},
 "XRN": {
 "city": "Bethesda",
 "country": "United States",
