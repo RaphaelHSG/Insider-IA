@@ -19766,6 +19766,538 @@
 "outcome": {}
 },
 {
+"accession": "4b581b2a036c94c3",
+"ticker": "CTRN",
+"issuer": "Citi Trends Inc. Common Stock",
+"filing_date": "2026-12-08",
+"owners": [
+{
+"name": "Kvitko Michael S",
+"title": ""
+}
+],
+"trade_first": "2026-12-04",
+"trade_last": "2026-12-04",
+"n_tx": 1,
+"shares": 2000,
+"value": 75484.4,
+"avg_price": 37.7422,
+"owned_after": 8969,
+"pct_own_increase": 28.7,
+"plan_10b5_1": null,
+"market_cap": 313896785,
+"sector": "Clothing/Shoe/Accessory Stores",
+"sector_broad": "Consumer Discretionary",
+"url": "https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=CTRN&type=4&dateb=&owner=include&count=40",
+"collected_at": "2026-12-10T02:13:28+00:00",
+"in_universe": true,
+"n_insiders_30d": 2,
+"insiders_30d": [
+"Edwards Pamela J",
+"Kvitko Michael S"
+],
+"value_30d_all_insiders": 112384,
+"ctx": {
+"price": {
+"last_date": "2026-12-08",
+"last_close": 35.05,
+"ret_5d": -0.1133,
+"ret_20d": -0.2462,
+"ret_60d": -0.4178,
+"ret_250d": -0.2719,
+"vol_60d_ann": 0.724,
+"pct_from_52w_high": -0.5399,
+"avg_dollar_volume_20d": 11829928
+},
+"filings": {
+"eightk_120d": [
+"2026-12-01",
+"2026-11-30",
+"2026-09-11",
+"2026-08-25",
+"2026-08-10"
+],
+"dilution_365d": [
+{
+"date": "2026-08-25",
+"form": "S-3"
+}
+],
+"periodic": [
+{
+"date": "2026-09-09",
+"form": "10-Q"
+},
+{
+"date": "2026-06-10",
+"form": "10-Q"
+}
+],
+"form144_90d": 0
+},
+"news": [
+{
+"date": "2026-12-02",
+"source": "Yahoo",
+"headline": "Walmart Stock And Other Consumer Names Tied To Bigger Tax Credits",
+"summary": "Tax policy rarely feels exciting, yet talk of expanded child credits, richer ACA subsidies, and possible tax relief on lower incomes goes straight to one thing that moves markets: cash in consumers’ pockets. If households keep more of each paycheck, certain companies may see extra traffic and larger"
+},
+{
+"date": "2026-12-02",
+"source": "Benzinga",
+"headline": "These Analysts Slash Their Forecasts On Citi Trends After Downbeat Q3 Results",
+"summary": "Citi Trends missed Q3 estimates, widened its loss and lowered FY2026 sales outlook; shares slipped as analysts cut price targets."
+},
+{
+"date": "2026-12-02",
+"source": "Benzinga",
+"headline": "Craig-Hallum Maintains Buy on Citi Trends, Lowers Price Target to $87",
+"summary": "Craig-Hallum  analyst Jeremy Hamblin   maintains Citi Trends (NASDAQ:CTRN) with a Buy and lowers the price target from $101 to $87."
+},
+{
+"date": "2026-12-02",
+"source": "Benzinga",
+"headline": "DA Davidson Maintains Buy on Citi Trends, Lowers Price Target to $70",
+"summary": "DA Davidson  analyst Michael Baker   maintains Citi Trends (NASDAQ:CTRN) with a Buy and lowers the price target from $81 to $70."
+},
+{
+"date": "2026-12-01",
+"source": "Yahoo",
+"headline": "Citi Trends, Inc. Q3 2026 Earnings Call Summary",
+"summary": "Moby summary of Citi Trends, Inc.'s Q3 2026 earnings call"
+},
+{
+"date": "2026-12-01",
+"source": "Yahoo",
+"headline": "Citi Trends (CTRN) Q3 2026 Earnings Call Transcript",
+"summary": "Comp growth stayed strong despite a soft late October, with margins still climbing."
+},
+{
+"date": "2026-12-01",
+"source": "Yahoo",
+"headline": "Citi Trends Q3 Earnings Call Highlights",
+"summary": "Citi Trends (NASDAQ:CTRN) reported its ninth consecutive quarter of comparable-store sales growth and its first positive third-quarter adjusted EBITDA since 2022, as stronger merchandise margins and lower inventory shrink helped offset higher freight costs. Third-quarter sales rose 7.9% from a year"
+},
+{
+"date": "2026-12-01",
+"source": "Yahoo",
+"headline": "Citi Trends Inc (CTRN) (Q3 2026) Earnings Call Highlights: Ninth Straight Quarter of Comp ...",
+"summary": "AI-generated: Citi Trends Inc (CTRN) posts 7.9% sales growth, 110 basis points of gross margin expansion, and its first positive Q3 adjusted EBITDA since 2022 while guiding to $38--$40 million in full-year EBITDA."
+},
+{
+"date": "2026-12-01",
+"source": "Yahoo",
+"headline": "CITITRENDS Provides Update on Capital Allocation Strategy",
+"summary": "SAVANNAH, Ga., December 01, 2026--Citi Trends, Inc. (NASDAQ: CTRN) (\"CITITRENDS\" or the \"Company\"), a leading off-price value retailer of apparel, accessories and home trends primarily for Black families in the United States, today announced an update to its capital allocation strategy, including th"
+},
+{
+"date": "2026-12-01",
+"source": "Yahoo",
+"headline": "CITITRENDS Reports 7.3% Comparable Store Sales Growth in Q3 2026, Its Ninth Consecutive Quarter of Growth",
+"summary": "SAVANNAH, Ga., December 01, 2026--Citi Trends, Inc. (NASDAQ: CTRN), a leading off-price value retailer of apparel, accessories and home trends primarily for Black families in the United States, today reported results for the third quarter ended October 31, 2026. For purposes of comparison, unless ot"
+},
+{
+"date": "2026-12-01",
+"source": "Benzinga",
+"headline": "Citi Trends Trims Sales Outlook, Plans to Resume Stock Buybacks",
+"summary": "Citi Trends (CTRN) reports wider Q3 loss and trims top-end sales outlook while pivoting back to $40M in share repurchases."
+},
+{
+"date": "2026-12-01",
+"source": "Benzinga",
+"headline": "Citi Trends Says Taking Steps To Eliminate $100M Shelf Registration Statement; Intends to Resume Opportunistic Repurchases Under Existing $40M Share Buyback Authorization",
+"summary": "Issues update to its capital allocation strategy, including that it has taken steps to eliminate its $100 million shelf registration statement and its intention to resume opportunistically repurchasing shares under its"
+},
+{
+"date": "2026-12-01",
+"source": "Benzinga",
+"headline": "Citi Trends Q3 Adj. EPS $(0.52) Misses $(0.34) Estimate, Sales $212.647M Miss $215.764M Estimate",
+"summary": "Citi Trends (NASDAQ:CTRN) reported quarterly losses of $(0.52) per share which missed the analyst consensus estimate of $(0.34) by 57.58 percent. This is a 40.91 percent increase over losses of $(0.88) per share from"
+},
+{
+"date": "2026-12-01",
+"source": "Benzinga",
+"headline": "Citi Trends Lowers FY2026 Sales Guidance from $901.958M-$918.357M to $901.958M-$910.158M vs $909.457M Est",
+"summary": "Citi Trends (NASDAQ:CTRN) lowers FY2026 sales outlook from $901.958 million-$918.357 million to $901.958 million-$910.158 million vs $909.457 million estimate."
+},
+{
+"date": "2026-11-30",
+"source": "Yahoo",
+"headline": "CITITRENDS Appoints Kamau Witherspoon as President",
+"summary": "SAVANNAH, Ga., November 30, 2026--Citi Trends, Inc. (NASDAQ: CTRN) today announced the appointment of Kamau Witherspoon as President, effective November 30, 2026, reporting to Ken Seipel, Chairman and Chief Executive Officer."
+}
+],
+"metrics": {
+"marketCapitalization": 292.2976,
+"52WeekHigh": 77.91,
+"52WeekLow": 34.79,
+"beta": 1.7076524,
+"currentRatioQuarterly": 1.0601,
+"totalDebt/totalEquityQuarterly": 0,
+"netProfitMarginTTM": 0.89,
+"revenueGrowthTTMYoy": 10.59,
+"netIncomeEmployeeTTM": 0.0032,
+"cashPerSharePerShareQuarterly": 6.0211,
+"bookValuePerShareQuarterly": 14.3403,
+"pbQuarterly": 3.6242,
+"psTTM": 0.3301,
+"peTTM": 37.0889,
+"epsTTM": 0.8408
+},
+"insider_history": {
+"company_past_buys": 40,
+"company": {
+"n": 40,
+"n_measured": 40,
+"avg_excess_63d": -0.111,
+"share_beating_iwm": 0.3,
+"last": "2026-03-26"
+},
+"this_insider": {
+"n": 0
+}
+},
+"earnings": {
+"last_report": "2026-12-01",
+"days_since_last_report": 7
+},
+"market": {
+"iwm_ret_20d": -0.0425,
+"iwm_ret_60d": -0.0581
+},
+"buyback": {
+"found": true,
+"announced": "2026-12-01",
+"headline": "Citi Trends Trims Sales Outlook, Plans to Resume Stock Buybacks",
+"amount": 40000000.0,
+"pct_mcap": 0.1274,
+"mentions": 2
+}
+},
+"baseline": 77.8,
+"ai": {
+"score": 60,
+"type_achat": "opportuniste",
+"risque_dilution": "faible",
+"these": "A director-type insider (Kvitko) made his first buy in the company, about $75k, after the stock fell roughly 25% in 20 days and 42% in 60 days following a Q3 miss and trimmed guidance. A second insider also bought within 30 days. The company is pulling its $100M shelf and resuming a $40M buyback (about 13% of market cap) with no debt, which is a meaningful double signal. Offsetting this, the dollar amounts are modest, past insider buys at CTRN have badly lagged IWM, and the stock kept falling after the purchase.",
+"signaux_positifs": [
+"Cluster: 2 insiders buying within 30 days",
+"First-ever buy by this insider, a 28.7% increase in his holding",
+"Large buyback ($40M, ~12.7% of market cap) resumed Dec 1",
+"Company is eliminating its $100M shelf, removing dilution overhang",
+"No debt and ~$6/share cash",
+"Sharp drop of 54% from the 52-week high, while fundamentals show 9 straight quarters of positive comps and improving margins",
+"Analysts keep Buy ratings with targets far above price"
+],
+"signaux_negatifs": [
+"Small absolute purchase sizes ($112k total across insiders)",
+"Company insider buy history is poor: avg -11% vs IWM, only 30% beat",
+"Q3 miss, wider loss and lowered sales guidance: the drop has a fundamental cause",
+"Stock is still sliding after the purchase (35.05 vs 37.74 paid)",
+"High volatility and beta in a weak small-cap market",
+"Insider role unknown"
+],
+"catalyseur": "Execution of the $40M buyback; holiday sales update possible in early January",
+"model": "claude-opus-5-5",
+"prompt_version": "v1.3.1-2026-12-02",
+"tokens": {
+"in": 14946,
+"out": 2669
+},
+"readings": [
+60,
+60,
+61
+],
+"score_raw": 60
+},
+"scored_at": "2026-12-10T02:14:39+00:00",
+"dette": {
+"p_gain": 0.3894,
+"score": 39,
+"ecart_dette": -3.0,
+"dispersion": 1.0,
+"p_verbal": 0.42,
+"hypotheses_cles_perte": [
+"Les discussions sur la fréquentation des fêtes pour l'habillement discount sont devenues prudentes",
+"Le plus bas sur 52 semaines (34,79 $) a été enfoncé",
+"Les rachats éventuels ont été trop modestes pour compter"
+],
+"hypotheses_cles_gain": [
+"Les rachats ont commencé discrètement à la mi-décembre",
+"Les rachats ont soutenu un flottant étroit",
+"Début janvier, une mise à jour des ventes de fin d'année a été publiée"
+],
+"version_methode": "dette-v1"
+},
+"outcome": {}
+},
+{
+"accession": "5561a53f972f4326",
+"ticker": "CTRN",
+"issuer": "Citi Trends Inc. Common Stock",
+"filing_date": "2026-12-08",
+"owners": [
+{
+"name": "Edwards Pamela J",
+"title": ""
+}
+],
+"trade_first": "2026-12-04",
+"trade_last": "2026-12-04",
+"n_tx": 1,
+"shares": 1000,
+"value": 36900.0,
+"avg_price": 36.9,
+"owned_after": 4958,
+"pct_own_increase": 25.27,
+"plan_10b5_1": null,
+"market_cap": 313896785,
+"sector": "Clothing/Shoe/Accessory Stores",
+"sector_broad": "Consumer Discretionary",
+"url": "https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=CTRN&type=4&dateb=&owner=include&count=40",
+"collected_at": "2026-12-10T02:13:28+00:00",
+"in_universe": true,
+"n_insiders_30d": 2,
+"insiders_30d": [
+"Edwards Pamela J",
+"Kvitko Michael S"
+],
+"value_30d_all_insiders": 112384,
+"ctx": {
+"price": {
+"last_date": "2026-12-08",
+"last_close": 35.05,
+"ret_5d": -0.1133,
+"ret_20d": -0.2462,
+"ret_60d": -0.4178,
+"ret_250d": -0.2719,
+"vol_60d_ann": 0.724,
+"pct_from_52w_high": -0.5399,
+"avg_dollar_volume_20d": 11829928
+},
+"filings": {
+"eightk_120d": [
+"2026-12-01",
+"2026-11-30",
+"2026-09-11",
+"2026-08-25",
+"2026-08-10"
+],
+"dilution_365d": [
+{
+"date": "2026-08-25",
+"form": "S-3"
+}
+],
+"periodic": [
+{
+"date": "2026-09-09",
+"form": "10-Q"
+},
+{
+"date": "2026-06-10",
+"form": "10-Q"
+}
+],
+"form144_90d": 0
+},
+"news": [
+{
+"date": "2026-12-02",
+"source": "Yahoo",
+"headline": "Walmart Stock And Other Consumer Names Tied To Bigger Tax Credits",
+"summary": "Tax policy rarely feels exciting, yet talk of expanded child credits, richer ACA subsidies, and possible tax relief on lower incomes goes straight to one thing that moves markets: cash in consumers’ pockets. If households keep more of each paycheck, certain companies may see extra traffic and larger"
+},
+{
+"date": "2026-12-02",
+"source": "Benzinga",
+"headline": "These Analysts Slash Their Forecasts On Citi Trends After Downbeat Q3 Results",
+"summary": "Citi Trends missed Q3 estimates, widened its loss and lowered FY2026 sales outlook; shares slipped as analysts cut price targets."
+},
+{
+"date": "2026-12-02",
+"source": "Benzinga",
+"headline": "Craig-Hallum Maintains Buy on Citi Trends, Lowers Price Target to $87",
+"summary": "Craig-Hallum  analyst Jeremy Hamblin   maintains Citi Trends (NASDAQ:CTRN) with a Buy and lowers the price target from $101 to $87."
+},
+{
+"date": "2026-12-02",
+"source": "Benzinga",
+"headline": "DA Davidson Maintains Buy on Citi Trends, Lowers Price Target to $70",
+"summary": "DA Davidson  analyst Michael Baker   maintains Citi Trends (NASDAQ:CTRN) with a Buy and lowers the price target from $81 to $70."
+},
+{
+"date": "2026-12-01",
+"source": "Yahoo",
+"headline": "Citi Trends, Inc. Q3 2026 Earnings Call Summary",
+"summary": "Moby summary of Citi Trends, Inc.'s Q3 2026 earnings call"
+},
+{
+"date": "2026-12-01",
+"source": "Yahoo",
+"headline": "Citi Trends (CTRN) Q3 2026 Earnings Call Transcript",
+"summary": "Comp growth stayed strong despite a soft late October, with margins still climbing."
+},
+{
+"date": "2026-12-01",
+"source": "Yahoo",
+"headline": "Citi Trends Q3 Earnings Call Highlights",
+"summary": "Citi Trends (NASDAQ:CTRN) reported its ninth consecutive quarter of comparable-store sales growth and its first positive third-quarter adjusted EBITDA since 2022, as stronger merchandise margins and lower inventory shrink helped offset higher freight costs. Third-quarter sales rose 7.9% from a year"
+},
+{
+"date": "2026-12-01",
+"source": "Yahoo",
+"headline": "Citi Trends Inc (CTRN) (Q3 2026) Earnings Call Highlights: Ninth Straight Quarter of Comp ...",
+"summary": "AI-generated: Citi Trends Inc (CTRN) posts 7.9% sales growth, 110 basis points of gross margin expansion, and its first positive Q3 adjusted EBITDA since 2022 while guiding to $38--$40 million in full-year EBITDA."
+},
+{
+"date": "2026-12-01",
+"source": "Yahoo",
+"headline": "CITITRENDS Provides Update on Capital Allocation Strategy",
+"summary": "SAVANNAH, Ga., December 01, 2026--Citi Trends, Inc. (NASDAQ: CTRN) (\"CITITRENDS\" or the \"Company\"), a leading off-price value retailer of apparel, accessories and home trends primarily for Black families in the United States, today announced an update to its capital allocation strategy, including th"
+},
+{
+"date": "2026-12-01",
+"source": "Yahoo",
+"headline": "CITITRENDS Reports 7.3% Comparable Store Sales Growth in Q3 2026, Its Ninth Consecutive Quarter of Growth",
+"summary": "SAVANNAH, Ga., December 01, 2026--Citi Trends, Inc. (NASDAQ: CTRN), a leading off-price value retailer of apparel, accessories and home trends primarily for Black families in the United States, today reported results for the third quarter ended October 31, 2026. For purposes of comparison, unless ot"
+},
+{
+"date": "2026-12-01",
+"source": "Benzinga",
+"headline": "Citi Trends Trims Sales Outlook, Plans to Resume Stock Buybacks",
+"summary": "Citi Trends (CTRN) reports wider Q3 loss and trims top-end sales outlook while pivoting back to $40M in share repurchases."
+},
+{
+"date": "2026-12-01",
+"source": "Benzinga",
+"headline": "Citi Trends Says Taking Steps To Eliminate $100M Shelf Registration Statement; Intends to Resume Opportunistic Repurchases Under Existing $40M Share Buyback Authorization",
+"summary": "Issues update to its capital allocation strategy, including that it has taken steps to eliminate its $100 million shelf registration statement and its intention to resume opportunistically repurchasing shares under its"
+},
+{
+"date": "2026-12-01",
+"source": "Benzinga",
+"headline": "Citi Trends Q3 Adj. EPS $(0.52) Misses $(0.34) Estimate, Sales $212.647M Miss $215.764M Estimate",
+"summary": "Citi Trends (NASDAQ:CTRN) reported quarterly losses of $(0.52) per share which missed the analyst consensus estimate of $(0.34) by 57.58 percent. This is a 40.91 percent increase over losses of $(0.88) per share from"
+},
+{
+"date": "2026-12-01",
+"source": "Benzinga",
+"headline": "Citi Trends Lowers FY2026 Sales Guidance from $901.958M-$918.357M to $901.958M-$910.158M vs $909.457M Est",
+"summary": "Citi Trends (NASDAQ:CTRN) lowers FY2026 sales outlook from $901.958 million-$918.357 million to $901.958 million-$910.158 million vs $909.457 million estimate."
+},
+{
+"date": "2026-11-30",
+"source": "Yahoo",
+"headline": "CITITRENDS Appoints Kamau Witherspoon as President",
+"summary": "SAVANNAH, Ga., November 30, 2026--Citi Trends, Inc. (NASDAQ: CTRN) today announced the appointment of Kamau Witherspoon as President, effective November 30, 2026, reporting to Ken Seipel, Chairman and Chief Executive Officer."
+}
+],
+"metrics": {
+"marketCapitalization": 292.2976,
+"52WeekHigh": 77.91,
+"52WeekLow": 34.79,
+"beta": 1.7076524,
+"currentRatioQuarterly": 1.0601,
+"totalDebt/totalEquityQuarterly": 0,
+"netProfitMarginTTM": 0.89,
+"revenueGrowthTTMYoy": 10.59,
+"netIncomeEmployeeTTM": 0.0032,
+"cashPerSharePerShareQuarterly": 6.0211,
+"bookValuePerShareQuarterly": 14.3403,
+"pbQuarterly": 3.6242,
+"psTTM": 0.3301,
+"peTTM": 37.0889,
+"epsTTM": 0.8408
+},
+"insider_history": {
+"company_past_buys": 40,
+"company": {
+"n": 40,
+"n_measured": 40,
+"avg_excess_63d": -0.111,
+"share_beating_iwm": 0.3,
+"last": "2026-03-26"
+},
+"this_insider": {
+"n": 0
+}
+},
+"earnings": {
+"last_report": "2026-12-01",
+"days_since_last_report": 7
+},
+"market": {
+"iwm_ret_20d": -0.0425,
+"iwm_ret_60d": -0.0581
+},
+"buyback": {
+"found": true,
+"announced": "2026-12-01",
+"headline": "Citi Trends Trims Sales Outlook, Plans to Resume Stock Buybacks",
+"amount": 40000000.0,
+"pct_mcap": 0.1274,
+"mentions": 2
+}
+},
+"baseline": 77.8,
+"ai": {
+"score": 60,
+"type_achat": "opportuniste",
+"risque_dilution": "faible",
+"these": "A likely non-executive insider bought $37k, a 25% increase in her holding, after CTRN fell 42% in 60 days and 25% in 20 days on a Q3 miss and trimmed guidance. The fundamentals in the call were mixed rather than broken: a ninth straight quarter of positive comps, margin expansion and first positive Q3 EBITDA since 2022. The company is also withdrawing its $100M shelf and resuming a $40M buyback, about 13% of market cap, with no debt. The signal is held back by the small dollar size and a poor company-wide insider buy track record.",
+"signaux_positifs": [
+"Cluster: 2 insiders buying within 30 days, $112k total",
+"Purchase lifts the insider's holding by 25%",
+"$40M buyback (~13% of market cap) re-activated on 2026-12-01, a double signal with insider buying",
+"$100M shelf being eliminated, which removes the dilution overhang from the Aug S-3",
+"Stock-specific drop of 42% in 60 days vs IWM -6%; trading near 52-week low",
+"No debt; analysts keep Buy ratings with targets of $70-87 vs ~$35"
+],
+"signaux_negatifs": [
+"Small absolute amount ($37k); likely a director, not the CEO or CFO",
+"Past insider buys at CTRN averaged -11% vs IWM over 63 days, with only 30% beating it",
+"Q3 EPS miss, wider loss and lowered sales guidance; momentum strongly negative",
+"High volatility (72% annualised) and beta 1.7 in a falling small-cap market",
+"Buyback is described as opportunistic, so execution pace is unknown"
+],
+"catalyseur": "Buyback execution and a possible holiday sales update in early January; next earnings likely outside the 21-day horizon",
+"model": "claude-opus-5-5",
+"prompt_version": "v1.3.1-2026-12-02",
+"tokens": {
+"in": 14943,
+"out": 2863
+},
+"readings": [
+58,
+60,
+60
+],
+"score_raw": 60
+},
+"scored_at": "2026-12-10T02:14:11+00:00",
+"dette": {
+"p_gain": 0.5,
+"score": 50,
+"ecart_dette": 0.0,
+"dispersion": 8.7178,
+"p_verbal": 0.42,
+"hypotheses_cles_perte": [
+"Des ventes liées à la fiscalité (tax-loss selling) ont frappé les titres déjà en forte baisse sur l'année.",
+"Les rachats éventuels ont été trop discrets pour avoir un effet.",
+"Au 21e jour de bourse, le titre a sous-performé l'IWM"
+],
+"hypotheses_cles_gain": [
+"L'entreprise a probablement commencé à racheter des actions sur un marché peu liquide",
+"Début janvier, une mise à jour des ventes de fin d'année a été publiée",
+"La mise à jour a montré que la série de croissance des ventes comparables se poursuivait"
+],
+"version_methode": "dette-v1"
+},
+"outcome": {}
+},
+{
 "accession": "5c195508d1c66c23",
 "ticker": "CWBC",
 "issuer": "Community West Bancshares Common Stock",

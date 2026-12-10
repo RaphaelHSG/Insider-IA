@@ -160,6 +160,14 @@
 "src": "wikidata",
 "state": null
 },
+"CTRN": {
+"city": "Savannah",
+"country": null,
+"lat": 32.051,
+"lon": -81.104,
+"src": "wikidata",
+"state": null
+},
 "CWBC": {
 "city": "Goleta",
 "country": null,
