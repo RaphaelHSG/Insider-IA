@@ -442,6 +442,14 @@
 "state": "NJ",
 "zip": "07054"
 },
+"LKFN": {
+"city": "Warsaw",
+"country": "United States",
+"lat": 41.448,
+"lon": -86.06,
+"state": "IN",
+"zip": "46581"
+},
 "LPTH": {
 "city": "Orlando",
 "country": "United States",
@@ -713,6 +721,22 @@
 "lon": -77.565,
 "state": "VA",
 "zip": "23235"
+},
+"UWMC": {
+"city": "Pontiac",
+"country": null,
+"lat": 42.646,
+"lon": -83.293,
+"src": "wikidata",
+"state": null
+},
+"VRTS": {
+"city": "Hartford",
+"country": null,
+"lat": 41.763,
+"lon": -72.685,
+"src": "wikidata",
+"state": null
 },
 "WEST": {
 "city": "Little Rock",
