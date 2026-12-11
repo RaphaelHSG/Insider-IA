@@ -781,7 +781,7 @@ const RINFO = {
     steps: [["Gather the file", "Form 4, company news, SEC filings, financials, buybacks, the insider's past trades."], ["Read it 3 times", "Claude scores the buy from 0 to 100, up to three times when the first score is promising."], ["Keep the median", "The middle score removes one-off swings. 65+ sends you an alert."]],
     ins: ["Form 4 purchase", "Company news", "SEC filings", "Financials", "Buybacks", "Insider's record"], buy: "Median score 65 or more: you get an alert.", why: "This is the method Meridian uses today.", f: ["3 readings", "Sends the alerts", "Live since Dec 2"] },
   both: { t: "AI and rule together", h: "A signal only when Triad and Checklist agree.", steps: [["Both must say yes", "Triad 65+ and Checklist 65+."]], ins: ["Triad score", "Checklist score"], buy: "Both 65 or more.", why: "Hidden for now, still measured.", f: ["Fewest signals"] },
-  debt: { t: "Claude · hypothesis debt · the new agent", h: "Which ending needs fewer made-up events?", by: "Method by Raphael Page",
+  debt: { t: "Claude · hypothesis debt · the new agent", h: "Which ending needs fewer made-up events?",
     steps: [["Hide the name", "The company is anonymised so the AI can't use what it remembers."], ["Write 6 stories", "Claude Opus writes 3 short stories where the trade wins and 3 where it loses."], ["Count the inventions", "A second AI, blind to which story is which, counts every fact each story had to invent."], ["Fewer inventions wins", "The ending with less 'debt' is the likelier one. That becomes a chance of winning, then a score."]],
     ins: ["Form 4 purchase", "Company file (anonymised)", "Market context", "Success rule: beat the Russell 2000 by 0.6% in 21 days"], buy: "Score 65 or more, recorded only: it never sends an alert.", why: "A new way to forecast: judge an outcome by how much fiction it needs, not by gut feeling.", f: ["6 stories", "Blind checker", "Shadow test"] },
 };
@@ -1019,7 +1019,7 @@ async function vResearch() {
       <span class="pk-n">${esc(nm)}<sup>${esc(ver || "")}</sup></span>
       <span class="pk-t">${esc(I.t)}</span>
       <span class="pk-h">${esc(I.h)}</span>
-      ${g.m.k === "debt" ? `<span class="pk-by">— ${esc(I.by || "")}</span>` : ""}
+      ${I.by ? `<span class="pk-by">— ${esc(I.by || "")}</span>` : ""}
       <span class="pk-s">${stat}</span><span class="pk-go">open ›</span></button>`; };
   const order = ["debt", "ai3", "model", "rule"].map((k) => G.find((g) => g.m.k === k)).filter(Boolean);
   let body;
