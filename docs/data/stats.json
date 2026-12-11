@@ -5,27 +5,27 @@
  "target_events": 3600,
  "horizons": {
   "5": {
-   "n": 146,
-   "mean_net_all": 0.00014,
-   "hit_rate_all": 0.404,
+   "n": 147,
+   "mean_net_all": 0.00013,
+   "hit_rate_all": 0.401,
    "ai": {
-    "spearman": 0.0124,
+    "spearman": 0.0116,
     "terciles": {
-     "top": -0.01319,
-     "bottom": 0.00162,
-     "spread": -0.0148,
-     "t": -0.73,
-     "n_per_tercile": 48
+     "top": -0.01282,
+     "bottom": 0.00103,
+     "spread": -0.01385,
+     "t": -0.69,
+     "n_per_tercile": 49
     }
    },
    "baseline": {
-    "spearman": 0.0307,
+    "spearman": 0.0287,
     "terciles": {
-     "top": -0.00395,
-     "bottom": 0.0137,
-     "spread": -0.01764,
-     "t": -0.82,
-     "n_per_tercile": 48
+     "top": -0.00484,
+     "bottom": 0.01339,
+     "spread": -0.01822,
+     "t": -0.86,
+     "n_per_tercile": 49
     }
    },
    "by_score": {
@@ -35,9 +35,9 @@
      "hit_rate": 0.667
     },
     "45-54": {
-     "n": 52,
-     "mean_net": -0.02206,
-     "hit_rate": 0.288
+     "n": 53,
+     "mean_net": -0.02167,
+     "hit_rate": 0.283
     },
     "55-64": {
      "n": 74,
@@ -59,7 +59,7 @@
   }
  },
  "last_run": {
-  "started": "2026-12-11T14:16:38+00:00",
+  "started": "2026-12-11T14:37:10+00:00",
   "new_events": 0,
   "new_universe": 0,
   "ai_scored": 0,
@@ -71,8 +71,8 @@
    "failed": 0,
    "pending": 0
   },
-  "seconds": 1190
+  "seconds": 1194
  },
- "updated": "2026-12-11T14:36:29+00:00",
+ "updated": "2026-12-11T14:57:04+00:00",
  "excluded_counts": {}
 }
