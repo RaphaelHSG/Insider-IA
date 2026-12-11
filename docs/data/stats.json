@@ -59,7 +59,7 @@
   }
  },
  "last_run": {
-  "started": "2026-12-11T11:08:32+00:00",
+  "started": "2026-12-11T11:29:07+00:00",
   "new_events": 0,
   "new_universe": 0,
   "ai_scored": 0,
@@ -71,8 +71,8 @@
    "failed": 0,
    "pending": 0
   },
-  "seconds": 1195
+  "seconds": 1201
  },
- "updated": "2026-12-11T11:28:27+00:00",
+ "updated": "2026-12-11T11:49:08+00:00",
  "excluded_counts": {}
 }
