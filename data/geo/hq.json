@@ -15,6 +15,14 @@
 "state": "CA",
 "zip": "95134"
 },
+"ADIG": {
+"city": "Wilmington",
+"country": "United States",
+"lat": 39.738,
+"lon": -75.667,
+"state": "DE",
+"zip": "19808"
+},
 "ADTN": {
 "city": "Huntsville",
 "country": null,
@@ -45,6 +53,14 @@
 "lat": 32.897,
 "lon": -117.202,
 "state": "CA"
+},
+"ANNX": {
+"city": "Brisbane",
+"country": "United States",
+"lat": 37.689,
+"lon": -122.409,
+"state": "CA",
+"zip": "94005"
 },
 "APC": {
 "city": "The Woodlands",
@@ -84,6 +100,14 @@
 "lon": -77.056,
 "state": "VA"
 },
+"BLBD": {
+"city": "Macon",
+"country": "United States",
+"lat": 32.908,
+"lon": -83.735,
+"state": "GA",
+"zip": "31210"
+},
 "BUR": {
 "city": "New York City",
 "country": null,
@@ -98,6 +122,14 @@
 "lat": 41.16,
 "lon": -73.5,
 "state": "CT"
+},
+"BY": {
+"city": "Chicago",
+"country": null,
+"lat": 41.882,
+"lon": -87.628,
+"src": "wikidata",
+"state": null
 },
 "CBAN": {
 "city": "Fitzgerald",
@@ -191,6 +223,14 @@
 "lon": -77.316,
 "state": "PA",
 "zip": "16901"
+},
+"DEI": {
+"city": "Santa Monica",
+"country": "United States",
+"lat": 34.016,
+"lon": -118.492,
+"state": "CA",
+"zip": "90401"
 },
 "DGICA": {
 "city": "Marietta",
