@@ -100,6 +100,14 @@
 "lon": -77.056,
 "state": "VA"
 },
+"BKV": {
+"city": "Denver",
+"country": "United States",
+"lat": 39.752,
+"lon": -104.998,
+"state": "CO",
+"zip": "80202"
+},
 "BLBD": {
 "city": "Macon",
 "country": "United States",
@@ -184,6 +192,14 @@
 "state": "NJ",
 "zip": "07632"
 },
+"CSWC": {
+"city": "Dallas",
+"country": "United States",
+"lat": 32.865,
+"lon": -96.79,
+"state": "TX",
+"zip": "75225"
+},
 "CTEV": {
 "city": "McLean",
 "country": null,
@@ -238,6 +254,14 @@
 "lat": 40.071,
 "lon": -76.585,
 "state": "PA"
+},
+"DLX": {
+"city": "Minneapolis",
+"country": null,
+"lat": 44.982,
+"lon": -93.269,
+"src": "wikidata",
+"state": null
 },
 "ECVT": {
 "city": "Wayne",
@@ -428,6 +452,14 @@
 "src": "wikidata",
 "state": null
 },
+"IMKTA": {
+"city": "Black Mountain",
+"country": null,
+"lat": 35.619,
+"lon": -82.326,
+"src": "wikidata",
+"state": null
+},
 "INR": {
 "city": "Morgantown",
 "country": "United States",
@@ -435,6 +467,14 @@
 "lon": -79.903,
 "state": "WV",
 "zip": "26508"
+},
+"ISTR": {
+"city": "Baton Rouge",
+"country": "United States",
+"lat": 30.427,
+"lon": -91.028,
+"state": "LA",
+"zip": "70816"
 },
 "JMSB": {
 "city": "Reston",
@@ -622,6 +662,14 @@
 "lon": -73.864,
 "src": "wikidata",
 "state": null
+},
+"PRTA": {
+"city": "Dublin 2",
+"country": "L2",
+"lat": null,
+"lon": null,
+"state": "L2",
+"zip": "D02 V"
 },
 "PUSA": {
 "city": "Rock Hill",
