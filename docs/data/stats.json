@@ -59,22 +59,20 @@
   }
  },
  "last_run": {
-  "started": "2026-12-12T00:08:25+00:00",
-  "new_events": 15,
-  "new_universe": 15,
-  "ai_scored": 15,
-  "dates": [
-   "2026-12-10"
-  ],
+  "started": "2026-12-12T00:37:51+00:00",
+  "new_events": 0,
+  "new_universe": 0,
+  "ai_scored": 0,
+  "dates": [],
   "errors": [],
   "universe_size": 1122,
   "dette": {
-   "evaluated": 15,
+   "evaluated": 0,
    "failed": 0,
    "pending": 0
   },
-  "seconds": 1722
+  "seconds": 1192
  },
- "updated": "2026-12-12T00:37:06+00:00",
+ "updated": "2026-12-12T00:57:43+00:00",
  "excluded_counts": {}
 }
