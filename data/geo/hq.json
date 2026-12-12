@@ -661,6 +661,14 @@
 "state": "MD",
 "zip": "21601"
 },
+"SLRC": {
+"city": "New York",
+"country": "United States",
+"lat": 40.759,
+"lon": -73.968,
+"state": "NY",
+"zip": "10022"
+},
 "SMWB": {
 "city": "Givatayim",
 "country": "",
@@ -684,6 +692,14 @@
 "lon": -73.973,
 "state": "NY",
 "zip": "10017"
+},
+"TCPC": {
+"city": "Santa Monica",
+"country": "United States",
+"lat": 34.011,
+"lon": -118.472,
+"state": "CA",
+"zip": "90405"
 },
 "THFF": {
 "city": "Terre Haute",
@@ -751,6 +767,14 @@
 "country": null,
 "lat": 25.808,
 "lon": -80.353,
+"src": "wikidata",
+"state": null
+},
+"UTI": {
+"city": "Scottsdale",
+"country": null,
+"lat": 33.493,
+"lon": -111.926,
 "src": "wikidata",
 "state": null
 },
