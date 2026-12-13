@@ -30807,5 +30807,3398 @@
 "version_methode": "dette-v1"
 },
 "outcome": {}
+},
+{
+"accession": "31a3794ed0db4bb6",
+"ticker": "ETD",
+"issuer": "Ethan Allen Interiors Inc. Common Stock",
+"filing_date": "2026-12-11",
+"owners": [
+{
+"name": "Oblak Steve",
+"title": ""
+}
+],
+"trade_first": "2026-12-10",
+"trade_last": "2026-12-10",
+"n_tx": 1,
+"shares": 5000,
+"value": 70780.5,
+"avg_price": 14.1561,
+"owned_after": 42565,
+"pct_own_increase": 13.31,
+"plan_10b5_1": null,
+"market_cap": 355130221,
+"sector": "Home Furnishings",
+"sector_broad": "Consumer Discretionary",
+"url": "https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=ETD&type=4&dateb=&owner=include&count=40",
+"collected_at": "2026-12-13T00:18:43+00:00",
+"in_universe": true,
+"n_insiders_30d": 3,
+"insiders_30d": [
+"OReilly Lindsay",
+"Oblak Steve",
+"Treanor Adam"
+],
+"value_30d_all_insiders": 192910,
+"ctx": {
+"price": {
+"last_date": "2026-12-11",
+"last_close": 14.02,
+"ret_5d": -0.0244,
+"ret_20d": -0.198,
+"ret_60d": -0.3385,
+"ret_250d": -0.3115,
+"vol_60d_ann": 0.463,
+"pct_from_52w_high": -0.3685,
+"avg_dollar_volume_20d": 14057252
+},
+"filings": {
+"eightk_120d": [
+"2026-11-13",
+"2026-11-09",
+"2026-11-06",
+"2026-09-21"
+],
+"dilution_365d": [],
+"periodic": [
+{
+"date": "2026-11-09",
+"form": "10-Q"
+},
+{
+"date": "2026-09-03",
+"form": "10-K"
+}
+],
+"form144_90d": 0
+},
+"news": [
+{
+"date": "2026-12-03",
+"source": "Yahoo",
+"headline": "Bear of the Day: Ethan Allen Interiors Inc. (ETD)",
+"summary": "Ethan Allen Interiors Inc. shares continue to fall amid a soft housing market, weakening consumer demand and tariff-related cost pressures."
+},
+{
+"date": "2026-12-03",
+"source": "Yahoo",
+"headline": "Unity Software and Ethan Allen have been highlighted as Zacks Bull and Bear of the Day",
+"summary": "U's AI-powered advertising platform is fueling a major turnaround, while ETD struggles with falling sales, tariff pressures and declining earnings estimates."
+},
+{
+"date": "2026-11-19",
+"source": "Yahoo",
+"headline": "A New Couch Is a Big Purchase, and $90,000 Across These 3 Furniture Stocks Pays $4,160 a Year",
+"summary": "One furniture retailer just slashed its payout in half, and the other two are leaning on tariff refunds to cover theirs. Before you chase these yields, see which sofa sellers still look safe for income investors."
+},
+{
+"date": "2026-11-17",
+"source": "Yahoo",
+"headline": "Ingram Micro Holdings and Ethan Allen have been highlighted as Zacks Bull and Bear of the Day",
+"summary": "Ingram Micro Holdings and Ethan Allen have been highlighted as Zacks Bull and Bear of the Day"
+},
+{
+"date": "2026-11-17",
+"source": "Yahoo",
+"headline": "Bear of the Day: Ethan Allen (ETD)",
+"summary": "Housing remains in a deep freeze."
+},
+{
+"date": "2026-11-11",
+"source": "Yahoo",
+"headline": "2027 Proxy Season Lookahead – A Global Perspective, 6th Palm Beach CorpGov Forum",
+"summary": "CorpGov hosted the sixth annual Palm Beach CorpGov Forum on Nov. 4-5, 2026, at the Palm Beach Lake Pavilion and The Cove Club, both located waterfront with sweeping views of Palm Beach Island, along with a reception at Cucina Palm Beach. The panel called “2027 Proxy Season Lookahead – A Global Persp"
+},
+{
+"date": "2026-11-11",
+"source": "SeekingAlpha",
+"headline": "Ethan Allen Interiors: Leadership Overhaul Is Welcome After Weak Q1",
+"summary": "Ethan Allen Interiors Inc. reported very weak Q1 results. The revenue decline sharpened, and previous margin resilience didn't last. See why I rate ETD stock as Hold."
+}
+],
+"metrics": {
+"marketCapitalization": 353.3659,
+"52WeekHigh": 25.26,
+"52WeekLow": 13.83,
+"beta": 1.1556969,
+"currentRatioQuarterly": 1.7908,
+"totalDebt/totalEquityQuarterly": 0,
+"netProfitMarginTTM": 5.54,
+"revenueGrowthTTMYoy": -7.44,
+"netIncomeEmployeeTTM": 0.0102,
+"cashPerSharePerShareQuarterly": 3.6564,
+"bookValuePerShareQuarterly": 15.0895,
+"pbQuarterly": 1.3856,
+"psTTM": 0.6286,
+"peTTM": 11.3568,
+"epsTTM": 1.2179
+},
+"insider_history": {
+"company_past_buys": 1,
+"company": {
+"n": 1,
+"n_measured": 1,
+"avg_excess_63d": 0.1164,
+"share_beating_iwm": 1.0,
+"last": "2026-08-07"
+},
+"this_insider": {
+"n": 0
+}
+},
+"earnings": {
+"next_report": "2027-01-26",
+"days_to_next_report": 46
+},
+"market": {
+"iwm_ret_20d": -0.0546,
+"iwm_ret_60d": -0.0777
+},
+"buyback": {
+"found": false,
+"searched_days": 365
+}
+},
+"baseline": 77.8,
+"ai": {
+"score": 59,
+"type_achat": "opportuniste",
+"risque_dilution": "faible",
+"these": "Three insiders bought within 30 days (about $193k in total) after ETD fell 34% in 60 days, far worse than IWM's -7.8%. The balance sheet is clean: no debt, cash near $3.66 per share and the stock trades near book. The only prior insider buy in the company beat IWM by 12%. However, the drop has a clear fundamental cause (weak Q1, falling sales, tariff costs, a soft housing market, cuts to estimates), and the dollar amounts are modest relative to a $355M market cap, so the edge is moderate.",
+"signaux_positifs": [
+"Cluster of 3 distinct insiders buying within 30 days",
+"Purchase raises Oblak's stake by 13%",
+"No debt, sizeable cash and P/B about 1.4, so dilution risk is low",
+"Prior company insider buy beat IWM by 11.6% over 63 days",
+"Stock near its 52-week low after a stock-specific decline",
+"Leadership overhaul could bring a fresh-start narrative"
+],
+"signaux_negatifs": [
+"Decline is explained by weak fundamentals: revenue down 7.4% TTM, poor Q1, tariffs, housing freeze",
+"Repeated Zacks 'Bear of the Day' calls signal falling estimate revisions and negative momentum",
+"Small dollar amounts relative to the company's size",
+"Insider roles are unknown and this insider has no buy history",
+"Possible dividend-cut concern in the sector news (unconfirmed for ETD)"
+],
+"catalyseur": "none known within 21 days; next earnings expected 2027-01-26, outside the horizon",
+"model": "claude-opus-5-5",
+"prompt_version": "v1.3.1-2026-12-02",
+"tokens": {
+"in": 10629,
+"out": 2208
+},
+"readings": [
+58,
+59,
+60
+],
+"score_raw": 59
+},
+"scored_at": "2026-12-13T00:21:11+00:00",
+"dette": {
+"p_gain": 0.4875,
+"score": 49,
+"ecart_dette": -0.3333,
+"dispersion": 3.2146,
+"p_verbal": 0.45,
+"hypotheses_cles_perte": [
+"Le titre est tombé sous son plus bas sur 52 semaines",
+"Les données de ventes de meubles des fêtes sont restées faibles.",
+"Des ventes pour raisons fiscales ont pesé sur l'action en fin d'année."
+],
+"hypotheses_cles_gain": [
+"In early January investors began betting that the new leadership could steady results",
+"Des chasseurs de bonnes affaires ont remarqué le bilan sans dette.",
+"Début janvier, la nouvelle direction a mis en avant des réductions de coûts et un allègement des droits de douane."
+],
+"version_methode": "dette-v1"
+},
+"outcome": {}
+},
+{
+"accession": "38f8b53072f36dd7",
+"ticker": "AROW",
+"issuer": "Arrow Financial Corporation Common Stock",
+"filing_date": "2026-12-11",
+"owners": [
+{
+"name": "Wise Andrew J",
+"title": ""
+}
+],
+"trade_first": "2026-12-09",
+"trade_last": "2026-12-09",
+"n_tx": 1,
+"shares": 2362,
+"value": 84228.92,
+"avg_price": 35.66,
+"owned_after": 29766,
+"pct_own_increase": 8.62,
+"plan_10b5_1": null,
+"market_cap": 646875060,
+"sector": "Major Banks",
+"sector_broad": "Finance",
+"url": "https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=AROW&type=4&dateb=&owner=include&count=40",
+"collected_at": "2026-12-13T00:18:43+00:00",
+"in_universe": true,
+"n_insiders_30d": 2,
+"insiders_30d": [
+"White Daniel James",
+"Wise Andrew J"
+],
+"value_30d_all_insiders": 184066,
+"ctx": {
+"price": {
+"last_date": "2026-12-11",
+"last_close": 34.22,
+"ret_5d": -0.0497,
+"ret_20d": -0.1153,
+"ret_60d": -0.0954,
+"ret_250d": 0.0975,
+"vol_60d_ann": 0.191,
+"pct_from_52w_high": -0.1823,
+"avg_dollar_volume_20d": 4768032
+},
+"filings": {
+"eightk_120d": [
+"2026-10-29",
+"2026-09-14",
+"2026-09-10"
+],
+"dilution_365d": [
+{
+"date": "2026-06-02",
+"form": "S-8"
+},
+{
+"date": "2026-05-12",
+"form": "424B3"
+}
+],
+"periodic": [
+{
+"date": "2026-11-09",
+"form": "10-Q"
+},
+{
+"date": "2026-08-06",
+"form": "10-Q"
+}
+],
+"form144_90d": 0
+},
+"news": [
+{
+"date": "2026-11-11",
+"source": "Yahoo",
+"headline": "3 US Bank Stocks Built for Higher Interest Rates",
+"summary": "Inflation is still biting and the US 10-year Treasury yield sitting near 5% has turned the cost of money into the main character again, which means rate sensitive stocks are suddenly back under the spotlight. That shift can punish some areas of the market while opening doors for others, and missing "
+}
+],
+"metrics": {
+"marketCapitalization": 634.2712,
+"52WeekHigh": 42.7,
+"52WeekLow": 30.54,
+"beta": 0.7761629,
+"totalDebt/totalEquityQuarterly": 0.0643,
+"netProfitMarginTTM": 24.84848,
+"revenueGrowthTTMYoy": 26.24303,
+"netIncomeEmployeeTTM": 0.0764,
+"cashPerSharePerShareQuarterly": 2.33309,
+"bookValuePerShareQuarterly": 27.7901,
+"pbQuarterly": 1.3252,
+"psTTM": 3.02721,
+"peTTM": 14.363,
+"epsTTM": 2.6513
+},
+"insider_history": {
+"company_past_buys": 16,
+"company": {
+"n": 22,
+"n_measured": 22,
+"avg_excess_63d": 0.0083,
+"share_beating_iwm": 0.41,
+"last": "2025-12-30"
+},
+"this_insider": {
+"n": 3,
+"n_measured": 3,
+"avg_excess_63d": -0.1216,
+"share_beating_iwm": 0.0,
+"last": "2024-02-07"
+}
+},
+"earnings": {
+"next_report": "2027-01-27",
+"days_to_next_report": 47
+},
+"market": {
+"iwm_ret_20d": -0.0546,
+"iwm_ret_60d": -0.0777
+},
+"buyback": {
+"found": false,
+"searched_days": 365
+}
+},
+"baseline": 55.6,
+"ai": {
+"score": 52,
+"type_achat": "opportuniste",
+"risque_dilution": "faible",
+"these": "A director-level insider (role unknown) bought $84k, lifting his stake 8.6%, after AROW fell about 11.5% in 20 days. That drop is only modestly worse than IWM's -5.5%, so most of it looks like a market and rate-driven move rather than a stock-specific dislocation. A second insider also bought within 30 days, a mild cluster, but this insider's three past buys all lagged IWM (average -12%), and the company's buys overall have shown no edge. Valuation is reasonable (1.3x book, P/E 14), so a slight positive at most.",
+"signaux_positifs": [
+"Two insiders buying within 30 days (~$184k total)",
+"Purchase raises holding by 8.6%, not trivial",
+"Bought after a 11.5% 20-day drop, 18% below 52-week high",
+"Reasonable valuation: P/B 1.33, P/E 14, low beta",
+"No Form 144 sales, no meaningful dilution risk (only S-8 and old 424B3)"
+],
+"signaux_negatifs": [
+"This insider's 3 past buys all underperformed IWM (avg -12.2% over 63d)",
+"Company-level insider buys historically near zero edge (41% beat IWM)",
+"Much of the drop tracks a falling small-cap market and rate pressure (10Y near 5%)",
+"Modest dollar size for a $650M bank",
+"No buyback programme seen"
+],
+"catalyseur": "none known; next earnings 2027-01-27, outside the 21-day horizon",
+"model": "claude-opus-5-5",
+"prompt_version": "v1.3.1-2026-12-02",
+"tokens": {
+"in": 2836,
+"out": 521
+},
+"readings": [
+52
+],
+"score_raw": 52
+},
+"scored_at": "2026-12-13T00:20:37+00:00",
+"dette": {
+"p_gain": 0.4626,
+"score": 46,
+"ecart_dette": -1.0,
+"dispersion": 2.0,
+"p_verbal": 0.42,
+"hypotheses_cles_perte": [
+"Deposit-cost worries kept bank buyers cautious into early January.",
+"Les petites capitalisations ont rebondi vers la fin d'année",
+"Les investisseurs ont acheté des valeurs de croissance massacrées"
+],
+"hypotheses_cles_gain": [
+"Investors moved back into Arrow after the tax selling ended.",
+"Into early January, Arrow climbed back toward Wise's purchase price.",
+"Arrow climbed beyond Wise's purchase price."
+],
+"version_methode": "dette-v1"
+},
+"outcome": {}
+},
+{
+"accession": "4b95df7eafd3678b",
+"ticker": "QCRH",
+"issuer": "QCR Holdings Inc. Common Stock",
+"filing_date": "2026-12-11",
+"owners": [
+{
+"name": "Griesemer John F",
+"title": ""
+}
+],
+"trade_first": "2026-12-09",
+"trade_last": "2026-12-10",
+"n_tx": 3,
+"shares": 2000,
+"value": 181018.5,
+"avg_price": 90.5092,
+"owned_after": 25598,
+"pct_own_increase": 8.48,
+"plan_10b5_1": null,
+"market_cap": 1454227465,
+"sector": "Major Banks",
+"sector_broad": "Finance",
+"url": "https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=QCRH&type=4&dateb=&owner=include&count=40",
+"collected_at": "2026-12-13T00:18:43+00:00",
+"in_universe": true,
+"n_insiders_30d": 1,
+"insiders_30d": [
+"Griesemer John F"
+],
+"value_30d_all_insiders": 181018,
+"ctx": {
+"price": {
+"last_date": "2026-12-11",
+"last_close": 88.82,
+"ret_5d": -0.0426,
+"ret_20d": -0.1406,
+"ret_60d": -0.1182,
+"ret_250d": 0.0306,
+"vol_60d_ann": 0.21,
+"pct_from_52w_high": -0.1655,
+"avg_dollar_volume_20d": 10186431
+},
+"filings": {
+"eightk_120d": [
+"2026-11-23",
+"2026-11-02",
+"2026-10-20",
+"2026-10-20",
+"2026-08-24"
+],
+"dilution_365d": [
+{
+"date": "2026-05-22",
+"form": "S-3ASR"
+}
+],
+"periodic": [
+{
+"date": "2026-11-06",
+"form": "10-Q"
+},
+{
+"date": "2026-08-07",
+"form": "10-Q"
+}
+],
+"form144_90d": 0
+},
+"news": [
+{
+"date": "2026-12-02",
+"source": "Yahoo",
+"headline": "Top 3 Undervalued Stocks To Watch In December 2026",
+"summary": "Warren Buffett’s recent passing has investors revisiting the simple idea that strong cash generation matters more than short term market mood. With attention on his long record of paying fair prices for solid cash engines, mispriced businesses suddenly look more interesting. This article highlights "
+},
+{
+"date": "2026-11-24",
+"source": "Yahoo",
+"headline": "QCR Holdings (QCRH) Stock May Be 34% Undervalued On Excess Returns",
+"summary": "QCR Holdings has delivered a strong 3 year share price run, yet the real test for investors is whether that market performance lines up with the returns the bank earns on its capital. With the stock most recently closing at US$98.48, the key issue is how that price stacks up against what the busines"
+},
+{
+"date": "2026-11-23",
+"source": "Yahoo",
+"headline": "QCR Holdings, Inc. Announces a Cash Dividend of $0.15 Per Share",
+"summary": "MOLINE, Ill., Nov. 23, 2026 (GLOBE NEWSWIRE) -- QCR Holdings, Inc. (NASDAQ: QCRH) (the “Company”) today announced that on November 18, 2026, the Company’s Board of Directors declared a cash dividend of $0.15 per share payable on January 6, 2027, to stockholders of record on December 22, 2026. About "
+}
+],
+"metrics": {
+"marketCapitalization": 1447.3832,
+"52WeekHigh": 108.11,
+"52WeekLow": 79.55,
+"beta": 0.8080748,
+"totalDebt/totalEquityQuarterly": 0.3366,
+"netProfitMarginTTM": 33.39157,
+"revenueGrowthTTMYoy": 57.73007,
+"netIncomeEmployeeTTM": 0.1466,
+"cashPerSharePerShareQuarterly": 6.2316,
+"bookValuePerShareQuarterly": 70.6989,
+"pbQuarterly": 1.3844,
+"psTTM": 2.56811,
+"peTTM": 10.2121,
+"epsTTM": 8.5119
+},
+"insider_history": {
+"company_past_buys": 25,
+"company": {
+"n": 29,
+"n_measured": 29,
+"avg_excess_63d": 0.0333,
+"share_beating_iwm": 0.52,
+"last": "2026-06-10"
+},
+"this_insider": {
+"n": 1,
+"n_measured": 1,
+"avg_excess_63d": -0.0767,
+"share_beating_iwm": 0.0,
+"last": "2023-03-14"
+}
+},
+"earnings": {
+"next_report": "2027-01-25",
+"days_to_next_report": 45
+},
+"market": {
+"iwm_ret_20d": -0.0546,
+"iwm_ret_60d": -0.0777
+},
+"buyback": {
+"found": true,
+"announced": "2026-07-26",
+"headline": "How Investors May Respond To QCR Holdings (QCRH) Earnings Beat, Lower Charge-Offs, And Share Buybacks",
+"amount": 67920000.0,
+"pct_mcap": 0.0467,
+"mentions": 1
+}
+},
+"baseline": 33.3,
+"ai": {
+"score": 55,
+"type_achat": "opportuniste",
+"risque_dilution": "faible",
+"these": "Director-level insider John Griesemer bought $181k, raising his stake 8.5%, after QCRH fell 14% in 20 days against a 5.5% IWM decline. The drop has no clear fundamental cause in the filings: P/E is about 10, P/B about 1.38, and a ~4.7% buyback is in place. However, this is a single buyer of moderate size, his only prior buy underperformed, and the company's buy history is roughly a coin flip. Next earnings fall outside the 21-day window, so a modest positive edge at best.",
+"signaux_positifs": [
+"Stock-specific drop of ~14% in 20 days vs IWM -5.5%, with no negative news seen",
+"Cheap valuation: P/E ~10, P/B ~1.38, strong revenue growth",
+"Active buyback authorization of ~4.7% of market cap announced July 2026",
+"Meaningful 8.5% increase in personal holding"
+],
+"signaux_negatifs": [
+"Single insider, no cluster",
+"Insider's only prior buy lagged IWM by 7.7% over 63 days",
+"Company-wide insider buys beat IWM only 52% of the time",
+"S-3ASR shelf on file (May 2026), though bank dilution risk is low",
+"Weak small-cap market backdrop"
+],
+"catalyseur": "none known (Q4 earnings 2027-01-25, beyond the 21-day horizon)",
+"model": "claude-opus-5-5",
+"prompt_version": "v1.3.1-2026-12-02",
+"tokens": {
+"in": 9843,
+"out": 1529
+},
+"readings": [
+54,
+55,
+55
+],
+"score_raw": 55
+},
+"scored_at": "2026-12-13T00:23:06+00:00",
+"dette": {
+"p_gain": 0.6225,
+"score": 62,
+"ecart_dette": 3.3333,
+"dispersion": 2.5166,
+"p_verbal": 0.44,
+"hypotheses_cles_perte": [
+"Les investisseurs ont favorisé des valeurs plus spéculatives plutôt que la banque régionale bon marché.",
+"Le Russell 2000 a fortement rebondi jusqu'à la fin d'année",
+"Bargain hunters cited the low earnings multiple"
+],
+"hypotheses_cles_gain": [
+"John Griesemer est administrateur (director)",
+"Des chasseurs d'affaires ont commencé à acheter le titre à cause de sa valorisation et de la couverture",
+"La baisse du titre s'est arrêtée après la période de décembre"
+],
+"version_methode": "dette-v1"
+},
+"outcome": {}
+},
+{
+"accession": "59c08cf21302a889",
+"ticker": "USCB",
+"issuer": "USCB Financial Holdings Inc. Class A Common Stock",
+"filing_date": "2026-12-11",
+"owners": [
+{
+"name": "RODRIGUEZ RAMON A",
+"title": ""
+}
+],
+"trade_first": "2026-12-09",
+"trade_last": "2026-12-09",
+"n_tx": 1,
+"shares": 3000,
+"value": 54570.0,
+"avg_price": 18.19,
+"owned_after": 15000,
+"pct_own_increase": 25.0,
+"plan_10b5_1": null,
+"market_cap": 325894083,
+"sector": "Major Banks",
+"sector_broad": "Finance",
+"url": "https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=USCB&type=4&dateb=&owner=include&count=40",
+"collected_at": "2026-12-13T00:18:43+00:00",
+"in_universe": true,
+"n_insiders_30d": 3,
+"insiders_30d": [
+"Feinglass Howard",
+"RODRIGUEZ RAMON A",
+"Rodriguez Ramon M."
+],
+"value_30d_all_insiders": 118620,
+"ctx": {
+"price": {
+"last_date": "2026-12-11",
+"last_close": 17.41,
+"ret_5d": -0.0715,
+"ret_20d": -0.1298,
+"ret_60d": -0.2446,
+"ret_250d": -0.0775,
+"vol_60d_ann": 0.318,
+"pct_from_52w_high": -0.2539,
+"avg_dollar_volume_20d": 2118670
+},
+"filings": {
+"eightk_120d": [
+"2026-10-22"
+],
+"dilution_365d": [
+{
+"date": "2026-01-12",
+"form": "424B3"
+}
+],
+"periodic": [
+{
+"date": "2026-11-06",
+"form": "10-Q"
+},
+{
+"date": "2026-08-07",
+"form": "10-Q"
+}
+],
+"form144_90d": 0
+},
+"news": [
+{
+"date": "2026-11-25",
+"source": "Yahoo",
+"headline": "USCB Financial Holdings, Inc. Announces Securities Portfolio Repositioning",
+"summary": "MIAMI, Nov. 25, 2026 (GLOBE NEWSWIRE) -- USCB Financial Holdings, Inc. (the “Company”) (NASDAQ: USCB), the holding company for U.S. Century Bank (the “Bank”), announced today that it sold approximately $22.4 million of available-for-sale (“AFS”) securities as part of a targeted balance sheet reposit"
+}
+],
+"metrics": {
+"marketCapitalization": 335.9576,
+"52WeekHigh": 23.8858,
+"52WeekLow": 17.22,
+"beta": 0.58385503,
+"totalDebt/totalEquityQuarterly": 0.1718,
+"netIncomeEmployeeTTM": 0.143,
+"bookValuePerShareQuarterly": 12.4214,
+"pbQuarterly": 1.7583,
+"peTTM": 11.4583,
+"epsTTM": 1.5821
+},
+"insider_history": {
+"company_past_buys": 20,
+"company": {
+"n": 21,
+"n_measured": 20,
+"avg_excess_63d": 0.0779,
+"share_beating_iwm": 0.75,
+"last": "2026-10-30"
+},
+"this_insider": {
+"n": 5,
+"n_measured": 5,
+"avg_excess_63d": 0.1255,
+"share_beating_iwm": 0.8,
+"last": "2024-09-17"
+}
+},
+"earnings": {
+"next_report": "2027-01-20",
+"days_to_next_report": 40
+},
+"market": {
+"iwm_ret_20d": -0.0546,
+"iwm_ret_60d": -0.0777
+},
+"buyback": {
+"found": false,
+"searched_days": 365
+}
+},
+"baseline": 77.8,
+"ai": {
+"score": 60,
+"type_achat": "opportuniste",
+"risque_dilution": "faible",
+"these": "A director-level insider (Ramon A. Rodriguez) added 25% to his holding after USCB fell about 24% over 60 days, roughly three times IWM's drop, and now trades near its 52-week low. Two other insiders bought in the same 30 days. The company's insider buys have a good record (75% beat IWM, +7.8% average), and this insider's are better (+12.5%). The dollar amounts are modest at about $55k and $119k for the cluster. The AFS repositioning loss partly explains the drop, and the next earnings report falls outside the 21-day window, so the edge is moderate.",
+"signaux_positifs": [
+"Cluster of 3 insiders buying within 30 days",
+"25% increase in the insider's own holding",
+"This insider's past buys averaged +12.5% vs IWM, 4 of 5 winners",
+"Stock down 24% over 60 days vs IWM down 8%, near 52-week low",
+"Valuation reasonable at P/E ~11.5 and P/B ~1.76",
+"No recent dilution filings besides a January 424B3; no Form 144 sales"
+],
+"signaux_negatifs": [
+"Small dollar amounts ($54.6k; $118.6k for the cluster)",
+"Drop partly explained by the securities portfolio repositioning (realized AFS loss)",
+"Weak market backdrop with IWM falling",
+"Insider's role unknown",
+"No buyback programme found"
+],
+"catalyseur": "none known within 21 days (Q4 earnings 2027-01-20, outside horizon)",
+"model": "claude-opus-5-5",
+"prompt_version": "v1.3.1-2026-12-02",
+"tokens": {
+"in": 8445,
+"out": 1752
+},
+"readings": [
+58,
+60,
+60
+],
+"score_raw": 60
+},
+"scored_at": "2026-12-13T00:23:36+00:00",
+"dette": {
+"p_gain": 0.343,
+"score": 34,
+"ecart_dette": -4.3333,
+"dispersion": 2.5166,
+"p_verbal": 0.47,
+"hypotheses_cles_perte": [
+"Des ventes pour raisons fiscales (tax-loss selling) ont pesé sur le titre jusqu'à la mi-décembre",
+"Les échanges étaient faibles, chaque offre comptant",
+"Les petites capitalisations ont rebondi en fin d'année après une baisse automnale"
+],
+"hypotheses_cles_gain": [
+"Fin d'année, les investisseurs ont jugé le repositionnement comme une charge ponctuelle",
+"USCB a récupéré une grande partie de sa baisse de décembre",
+"Des analystes ont présenté le repositionnement comme un soutien aux marges futures"
+],
+"version_methode": "dette-v1"
+},
+"outcome": {}
+},
+{
+"accession": "612b3a2829b79ace",
+"ticker": "GAM",
+"issuer": "General American Investors Inc. Common Stock",
+"filing_date": "2026-12-11",
+"owners": [
+{
+"name": "Majmudar Anang K.",
+"title": ""
+}
+],
+"trade_first": "2026-12-11",
+"trade_last": "2026-12-11",
+"n_tx": 1,
+"shares": 1421,
+"value": 30622.55,
+"avg_price": 21.55,
+"owned_after": 13500,
+"pct_own_increase": 11.76,
+"plan_10b5_1": null,
+"market_cap": 1298519038,
+"sector": "Investment Managers",
+"sector_broad": "Finance",
+"url": "https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=GAM&type=4&dateb=&owner=include&count=40",
+"collected_at": "2026-12-13T00:18:43+00:00",
+"in_universe": true,
+"n_insiders_30d": 3,
+"insiders_30d": [
+"DAVIDSON SPENCER",
+"Majmudar Anang K.",
+"Stark Eugene S"
+],
+"value_30d_all_insiders": 578800,
+"ctx": {
+"price": {
+"last_date": "2026-12-11",
+"last_close": 53.86,
+"ret_5d": -0.0323,
+"ret_20d": -0.0731,
+"ret_60d": -0.0654,
+"ret_250d": 0.0377,
+"vol_60d_ann": 0.191,
+"pct_from_52w_high": -0.1057,
+"avg_dollar_volume_20d": 1616982
+},
+"filings": {
+"eightk_120d": [],
+"dilution_365d": [],
+"periodic": [],
+"form144_90d": 0
+},
+"news": [
+{
+"date": "2026-12-11",
+"source": "SeekingAlpha",
+"headline": "General American Investors: Lock In A 6.80% Yield With Over 1000% Asset Coverage",
+"summary": "The bull case for General American Investors preferred shares: GAM.PR.B yields 6.80%, with A1 credit and over 1,000% asset coverage."
+},
+{
+"date": "2026-12-11",
+"source": "SeekingAlpha",
+"headline": "Weekly Closed-End Fund Roundup (November 29, 2026)",
+"summary": "Closed-end funds rose in all 26 sectors, averaging 3.88% on price and 2.15% on NAV; BlackRock declared capital-gains specials for six funds."
+},
+{
+"date": "2026-12-02",
+"source": "Yahoo",
+"headline": "General American Investors Company Announces: Action Taken by the Board of Directors",
+"summary": "NEW YORK, December 02, 2026--The Board of Directors of General American Investors Company, Inc., a closed-end investment company whose common and preferred shares are listed on the New York Stock Exchange (NYSE symbols - GAM and GAM Pr B, respectively), renewed authorization for the repurchase of up"
+},
+{
+"date": "2026-11-24",
+"source": "Yahoo",
+"headline": "General American Investors (GAM) Stock Looks Cheap By Market Standards",
+"summary": "General American Investors Company has delivered a 95.0% share price gain over the past 5 years, yet the stock has pulled back over shorter time frames. That mix of long term strength and recent weakness puts a simple question on the table for investors who follow General American Investors Company:"
+},
+{
+"date": "2026-11-23",
+"source": "SeekingAlpha",
+"headline": "Weekly Closed-End Fund Roundup (November 15, 2026)",
+"summary": "CEFs fell 0.77% on average this week, widening average sector discounts to 9.38% as NAVs stayed flat."
+},
+{
+"date": "2026-11-21",
+"source": "SeekingAlpha",
+"headline": "10 Best CEFs This Month: Average Yield Of 11% (November 2026)",
+"summary": "The article presents a rigorously screened list of 10 top closed-end funds, or CEFs, for income investors, offering an average 11% yield and an 8.7% discount to NAV."
+},
+{
+"date": "2026-11-17",
+"source": "SeekingAlpha",
+"headline": "Weekly Closed-End Fund Roundup (November 8, 2026)",
+"summary": "CEFs were mixed: Commodities rose 5.05% while MLPs fell 12.19%; OXLC cut its monthly distribution to $0.10 and shares fell 23.33%."
+},
+{
+"date": "2026-11-15",
+"source": "Yahoo",
+"headline": "Elite Dividend Stocks To Watch In November 2026",
+"summary": "Rising refinancing costs in this new credit squeeze are punishing weaker borrowers, which puts consistent dividend payers on many watchlists. Investors worried about income shocks often look for companies that have kept payouts growing through thick and thin. That is where a small group of high yiel"
+}
+],
+"metrics": {
+"marketCapitalization": 1493.2437,
+"52WeekHigh": 68.5699,
+"52WeekLow": 53.094,
+"beta": 0.83449644
+},
+"insider_history": {
+"company_past_buys": 56,
+"company": {
+"n": 67,
+"n_measured": 61,
+"avg_excess_63d": 0.0087,
+"share_beating_iwm": 0.57,
+"last": "2026-09-24"
+},
+"this_insider": {
+"n": 17,
+"n_measured": 17,
+"avg_excess_63d": 0.0316,
+"share_beating_iwm": 0.71,
+"last": "2026-04-21"
+}
+},
+"earnings": {
+"next_report": "2027-02-08",
+"days_to_next_report": 59
+},
+"market": {
+"iwm_ret_20d": -0.0546,
+"iwm_ret_60d": -0.0777
+},
+"buyback": {
+"found": false,
+"searched_days": 365
+}
+},
+"baseline": 66.7,
+"ai": {
+"score": 43,
+"type_achat": "routine",
+"risque_dilution": "faible",
+"these": "GAM is a closed-end fund whose insiders buy often (67 past buys company-wide, 17 by this insider), so this $31k purchase is routine and small. The $21.55 price is far from the $53.86 common close and matches the GAM.PR.B preferred yield article, so this may be a preferred-share purchase that says little about the common. The board's routine renewal of the repurchase authorization and a three-insider cluster are mild positives. GAM's usual large year-end capital-gains distribution likely goes ex in December and could drag the price-only return within the window.",
+"signaux_positifs": [
+"3 insiders buying within 30 days, ~$579k combined",
+"This insider's past buys beat IWM 71% of the time, avg +3.2% excess over 63d",
+"Board renewed the repurchase authorization on Dec 2",
+"Stock about 10% off its 52-week high, near its 52-week low, and likely at a discount to NAV"
+],
+"signaux_negatifs": [
+"Small purchase ($31k), routine for a closed-end fund whose insiders buy frequently",
+"Price mismatch suggests a preferred-share buy, not the common",
+"Company-wide insider buys show almost no edge (avg +0.9% excess)",
+"Likely December capital-gains distribution ex-date within the horizon would lower the price",
+"Low-beta fund that tracks its portfolio NAV; the drop is in line with a falling market, not stock-specific"
+],
+"catalyseur": "Year-end capital-gains distribution (ex-date likely in December); next report 2027-02-08, outside the 21-day window",
+"model": "claude-opus-5-5",
+"prompt_version": "v1.3.1-2026-12-02",
+"tokens": {
+"in": 3474,
+"out": 1078
+},
+"readings": [
+43
+],
+"score_raw": 43,
+"gate": [
+"routine buy"
+]
+},
+"scored_at": "2026-12-13T00:21:33+00:00",
+"dette": {
+"p_gain": 0.6106,
+"score": 61,
+"ecart_dette": 3.0,
+"dispersion": 3.4641,
+"p_verbal": 0.38,
+"hypotheses_cles_perte": [
+"Les investisseurs sont revenus vers des valeurs à bêta plus élevé",
+"Une distribution de fin d'année a probablement réduit le cours à la date ex-dividende",
+"Le fonds se situait près de son plus bas sur 52 semaines."
+],
+"hypotheses_cles_gain": [
+"La décote de GAM par rapport à la valeur liquidative a commencé à se réduire.",
+"Le fonds a annoncé sa distribution habituelle de fin d'année, ce qui a attiré davantage l'attention sur le titre.",
+"Au 21e jour de bourse, l'action a battu IWM nettement."
+],
+"version_methode": "dette-v1"
+},
+"outcome": {}
+},
+{
+"accession": "642a4acc2a37556b",
+"ticker": "RRBI",
+"issuer": "Red River Bancshares Inc. Common Stock",
+"filing_date": "2026-12-11",
+"owners": [
+{
+"name": "Crowell Michael D.",
+"title": ""
+}
+],
+"trade_first": "2026-12-09",
+"trade_last": "2026-12-09",
+"n_tx": 1,
+"shares": 1000,
+"value": 95310.0,
+"avg_price": 95.31,
+"owned_after": 15330,
+"pct_own_increase": 6.98,
+"plan_10b5_1": null,
+"market_cap": 630757355,
+"sector": "Major Banks",
+"sector_broad": "Finance",
+"url": "https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=RRBI&type=4&dateb=&owner=include&count=40",
+"collected_at": "2026-12-13T00:18:43+00:00",
+"in_universe": true,
+"n_insiders_30d": 1,
+"insiders_30d": [
+"Crowell Michael D."
+],
+"value_30d_all_insiders": 95310,
+"ctx": {
+"price": {
+"last_date": "2026-12-11",
+"last_close": 93.34,
+"ret_5d": -0.0562,
+"ret_20d": -0.1014,
+"ret_60d": -0.0836,
+"ret_250d": 0.2712,
+"vol_60d_ann": 0.203,
+"pct_from_52w_high": -0.1317,
+"avg_dollar_volume_20d": 7126367
+},
+"filings": {
+"eightk_120d": [
+"2026-11-19",
+"2026-10-30",
+"2026-09-03",
+"2026-08-27"
+],
+"dilution_365d": [],
+"periodic": [
+{
+"date": "2026-11-06",
+"form": "10-Q"
+},
+{
+"date": "2026-08-07",
+"form": "10-Q"
+}
+],
+"form144_90d": 0
+},
+"news": [
+{
+"date": "2026-11-19",
+"source": "Yahoo",
+"headline": "Red River Bancshares, Inc. Announces Quarterly Cash Dividend",
+"summary": "ALEXANDRIA, La., Nov. 19, 2026 (GLOBE NEWSWIRE) -- Red River Bancshares, Inc. (Nasdaq: RRBI) (the “Company”) announced today that on November 19, 2026, its board of directors declared a quarterly cash dividend in an amount equal to $0.25 per share of common stock. The cash dividend is payable on Dec"
+}
+],
+"metrics": {
+"marketCapitalization": 614.5605,
+"52WeekHigh": 109.835,
+"52WeekLow": 69.5,
+"beta": 0.44981667,
+"totalDebt/totalEquityQuarterly": 0,
+"netProfitMarginTTM": 33.62867,
+"revenueGrowthTTMYoy": 29.77203,
+"netIncomeEmployeeTTM": 0.1252,
+"cashPerSharePerShareQuarterly": 5.93132,
+"bookValuePerShareQuarterly": 58.046,
+"pbQuarterly": 1.7205,
+"psTTM": 3.30944,
+"peTTM": 12.8806,
+"epsTTM": 7.215400000000001
+},
+"insider_history": {
+"company_past_buys": 27,
+"company": {
+"n": 27,
+"n_measured": 26,
+"avg_excess_63d": 0.0044,
+"share_beating_iwm": 0.54,
+"last": "2026-11-05"
+},
+"this_insider": {
+"n": 2,
+"n_measured": 2,
+"avg_excess_63d": 0.0458,
+"share_beating_iwm": 1.0,
+"last": "2024-06-14"
+}
+},
+"earnings": {
+"next_report": "2027-01-28",
+"days_to_next_report": 48
+},
+"market": {
+"iwm_ret_20d": -0.0546,
+"iwm_ret_60d": -0.0777
+},
+"buyback": {
+"found": true,
+"announced": "2025-12-18",
+"headline": "Red River Bancshares, Inc. Announces Renewal and Increase of Stock Repurchase Program",
+"amount": 10000000.0,
+"pct_mcap": 0.0159,
+"mentions": 2
+}
+},
+"baseline": 11.1,
+"ai": {
+"score": 53,
+"type_achat": "opportuniste",
+"risque_dilution": "faible",
+"these": "A single insider, likely a director, bought about $95k into a 10% one-month pullback, adding 7% to his stake. Much of that drop tracks IWM's own 5.5% decline over 20 days, so the stock-specific dislocation is modest. The bank looks fundamentally fine: P/E near 13, strong profitability, no dilution filings and a small buyback in place. The company's history of insider buys shows almost no edge, so this is only a slight positive.",
+"signaux_positifs": [
+"Insider's two past buys both beat IWM (avg +4.6% over 63 days)",
+"Meaningful 7% stake increase; $95k is not a token amount",
+"No dilution filings, no Form 144s, solid profitability and valuation",
+"Active buyback (~1.6% of market cap) adds a modest double signal"
+],
+"signaux_negatifs": [
+"Single insider, no cluster; role unknown",
+"Drawdown largely mirrors the falling Russell 2000",
+"Company-wide insider buy history shows near-zero excess return (27 buys, 54% hit rate)",
+"Low-beta bank with limited catalyst inside 21 days"
+],
+"catalyseur": "none known within horizon; Q4 earnings 2027-01-28 (outside 21-day window)",
+"model": "claude-opus-5-5",
+"prompt_version": "v1.3.1-2026-12-02",
+"tokens": {
+"in": 2925,
+"out": 451
+},
+"readings": [
+53
+],
+"score_raw": 53
+},
+"scored_at": "2026-12-13T00:23:11+00:00",
+"dette": {
+"p_gain": 0.5,
+"score": 50,
+"ecart_dette": 0.0,
+"dispersion": 3.6056,
+"p_verbal": 0.45,
+"hypotheses_cles_perte": [
+"Around the turn of the year, beaten-down small caps snapped back sharply",
+"IWM recovered much of its recent slide",
+"Le titre s'est brièvement raffermi avant le paiement du dividende de décembre"
+],
+"hypotheses_cles_gain": [
+"The board renewed its buyback authorization in mid-December, as it did the year before",
+"The company refreshed its repurchase authorization around the anniversary in December 2026.",
+"The board renewed its buyback again in December 2026."
+],
+"version_methode": "dette-v1"
+},
+"outcome": {}
+},
+{
+"accession": "68eb7c3c99eedcff",
+"ticker": "FRST",
+"issuer": "Primis Financial Corp. Common Stock",
+"filing_date": "2026-12-11",
+"owners": [
+{
+"name": "Diaz Deborah",
+"title": ""
+}
+],
+"trade_first": "2026-12-09",
+"trade_last": "2026-12-09",
+"n_tx": 1,
+"shares": 1888,
+"value": 25053.57,
+"avg_price": 13.2699,
+"owned_after": 25455,
+"pct_own_increase": 8.01,
+"plan_10b5_1": null,
+"market_cap": 324123871,
+"sector": "Major Banks",
+"sector_broad": "Finance",
+"url": "https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=FRST&type=4&dateb=&owner=include&count=40",
+"collected_at": "2026-12-13T00:18:43+00:00",
+"in_universe": true,
+"n_insiders_30d": 3,
+"insiders_30d": [
+"Diaz Deborah",
+"Saunders Jason Brock",
+"Weichert Margaret M"
+],
+"value_30d_all_insiders": 123986,
+"ctx": {
+"price": {
+"last_date": "2026-12-11",
+"last_close": 12.93,
+"ret_5d": -0.0408,
+"ret_20d": -0.1168,
+"ret_60d": -0.1776,
+"ret_250d": -0.0071,
+"vol_60d_ann": 0.206,
+"pct_from_52w_high": -0.219,
+"avg_dollar_volume_20d": 1941161
+},
+"filings": {
+"eightk_120d": [
+"2026-10-23",
+"2026-08-31"
+],
+"dilution_365d": [
+{
+"date": "2026-07-16",
+"form": "S-3/A"
+},
+{
+"date": "2026-06-25",
+"form": "S-3"
+}
+],
+"periodic": [
+{
+"date": "2026-11-09",
+"form": "10-Q"
+},
+{
+"date": "2026-08-07",
+"form": "10-Q"
+}
+],
+"form144_90d": 0
+},
+"news": [],
+"metrics": {
+"marketCapitalization": 320.652,
+"52WeekHigh": 16.8758,
+"52WeekLow": 12.44,
+"beta": 0.78139436,
+"totalDebt/totalEquityQuarterly": 0.1994,
+"netProfitMarginTTM": 3.47173,
+"revenueGrowthTTMYoy": 63.06354,
+"netIncomeEmployeeTTM": 0.0927,
+"cashPerSharePerShareQuarterly": 0.9708,
+"bookValuePerShareQuarterly": 17.5745,
+"pbQuarterly": 0.8694,
+"psTTM": 1.61872,
+"peTTM": 5.8353,
+"epsTTM": 2.2252
+},
+"insider_history": {
+"company_past_buys": 53,
+"company": {
+"n": 71,
+"n_measured": 71,
+"avg_excess_63d": -0.0497,
+"share_beating_iwm": 0.38,
+"last": "2026-09-10"
+},
+"this_insider": {
+"n": 6,
+"n_measured": 6,
+"avg_excess_63d": -0.1235,
+"share_beating_iwm": 0.17,
+"last": "2026-03-12"
+}
+},
+"earnings": {
+"next_report": "2027-01-27",
+"days_to_next_report": 47
+},
+"market": {
+"iwm_ret_20d": -0.0546,
+"iwm_ret_60d": -0.0777
+},
+"buyback": {
+"found": true,
+"announced": "2025-12-18",
+"headline": "Primis Financial Corp. Announces Reauthorization of Stock Repurchase Program",
+"amount": null,
+"pct_mcap": null,
+"mentions": 2
+}
+},
+"baseline": 55.6,
+"ai": {
+"score": 52,
+"type_achat": "routine",
+"risque_dilution": "moyen",
+"these": "A director-level insider (role not given) bought a small $25k, adding 8% to her stake, as part of a 3-insider cluster totalling about $124k after an 11.7% drop over 20 days. Roughly half of that drop is the falling small-cap market (IWM -5.5%). The stock looks cheap (0.87x book, PE about 6), but this company's insiders buy very often (71 past buys, only 38% beat IWM). This insider's six past buys averaged -12% versus IWM, so the signal is weak.",
+"signaux_positifs": [
+"Cluster of 3 insiders buying within 30 days",
+"Stock-specific underperformance versus IWM over 20 and 60 days",
+"Trades at 0.87x book and about 6x trailing earnings",
+"Buyback reauthorization announced December 2025",
+"No earnings report inside the 21-day window, so no event risk"
+],
+"signaux_negatifs": [
+"Small dollar amounts, both individually and for the cluster",
+"Insiders here buy habitually; company buys historically lost to IWM on average",
+"This insider's past buys beat IWM only 17% of the time, averaging -12%",
+"S-3 shelf registered in 2026 means possible dilution",
+"Buyback size unknown and possibly stale",
+"Much of the decline follows the weak small-cap market"
+],
+"catalyseur": "none known (next earnings 2027-01-27, outside the 21-day horizon)",
+"model": "claude-opus-5-5",
+"prompt_version": "v1.3.1-2026-12-02",
+"tokens": {
+"in": 2762,
+"out": 486
+},
+"readings": [
+52
+],
+"score_raw": 52,
+"gate": [
+"routine buy"
+]
+},
+"scored_at": "2026-12-13T00:21:23+00:00",
+"dette": {
+"p_gain": 0.4626,
+"score": 46,
+"ecart_dette": -1.0,
+"dispersion": 1.7321,
+"p_verbal": 0.4,
+"hypotheses_cles_perte": [
+"Au 21e jour, l'action a sous-performé l'ETF Russell 2000.",
+"Le programme de rachat est resté inactif après la date de décision.",
+"Les actionnaires ont continué à vendre pour des raisons fiscales."
+],
+"hypotheses_cles_gain": [
+"Des chasseurs de bonnes affaires ont remarqué le multiple de bénéfices à un chiffre",
+"Le programme de rachat d'actions réautorisé était encore actif et a attiré l'attention",
+"Début janvier, rotation vers les banques régionales dépréciées avant les résultats du quatrième trimestre"
+],
+"version_methode": "dette-v1"
+},
+"outcome": {}
+},
+{
+"accession": "7058598a504663cd",
+"ticker": "NCDL",
+"issuer": "Nuveen Churchill Direct Lending Corp. Common Stock",
+"filing_date": "2026-12-11",
+"owners": [
+{
+"name": "Miranda Kenneth M.",
+"title": ""
+}
+],
+"trade_first": "2026-12-10",
+"trade_last": "2026-12-10",
+"n_tx": 1,
+"shares": 800,
+"value": 8504.0,
+"avg_price": 10.63,
+"owned_after": 32300,
+"pct_own_increase": 2.54,
+"plan_10b5_1": null,
+"market_cap": 523990587,
+"sector": "",
+"sector_broad": "Other",
+"url": "https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=NCDL&type=4&dateb=&owner=include&count=40",
+"collected_at": "2026-12-13T00:18:43+00:00",
+"in_universe": true,
+"n_insiders_30d": 1,
+"insiders_30d": [
+"Miranda Kenneth M."
+],
+"value_30d_all_insiders": 25559,
+"ctx": {
+"price": {
+"last_date": "2026-12-11",
+"last_close": 10.77,
+"ret_5d": -0.0553,
+"ret_20d": -0.0834,
+"ret_60d": -0.0935,
+"ret_250d": -0.1505,
+"vol_60d_ann": 0.24,
+"pct_from_52w_high": -0.2262,
+"avg_dollar_volume_20d": 2712619
+},
+"filings": {
+"eightk_120d": [
+"2026-11-03"
+],
+"dilution_365d": [
+{
+"date": "2026-07-09",
+"form": "424B2"
+},
+{
+"date": "2026-07-08",
+"form": "424B2"
+}
+],
+"periodic": [
+{
+"date": "2026-11-03",
+"form": "10-Q"
+},
+{
+"date": "2026-08-06",
+"form": "10-Q"
+}
+],
+"form144_90d": 0
+},
+"news": [
+{
+"date": "2026-11-28",
+"source": "SeekingAlpha",
+"headline": "Nuveen Churchill Direct Lending: Cheap For A Reason, Don't Fall For The 32% NAV Discount",
+"summary": "Analyst rates Nuveen Churchill Direct Lending a Hold: avoid the stock until dividend sustainability is clearer, with 105.6% coverage after a 20% Q1 2026..."
+},
+{
+"date": "2026-11-26",
+"source": "SeekingAlpha",
+"headline": "Nuveen Churchill Direct Lending: Don't Fall For The Big Discount To NAV",
+"summary": "Analyst sees NCDL as a wait-and-watch investment: its dividend could be cut again, while higher portfolio-company debt costs may bring more non-accruals."
+}
+],
+"metrics": {
+"marketCapitalization": 528.9014,
+"52WeekHigh": 15,
+"52WeekLow": 10.31,
+"beta": 0.62630945,
+"currentRatioQuarterly": 1.175,
+"totalDebt/totalEquityQuarterly": 1.2144,
+"netProfitMarginTTM": 23.98,
+"revenueGrowthTTMYoy": -14.24,
+"cashPerSharePerShareQuarterly": 0.792,
+"bookValuePerShareQuarterly": 17.1338,
+"pbQuarterly": 0.656,
+"psTTM": 2.8698,
+"peTTM": 11.9685,
+"epsTTM": 0.8949
+},
+"insider_history": {
+"company_past_buys": 20,
+"company": {
+"n": 24,
+"n_measured": 23,
+"avg_excess_63d": -0.0777,
+"share_beating_iwm": 0.17,
+"last": "2026-09-15"
+},
+"this_insider": {
+"n": 4,
+"n_measured": 4,
+"avg_excess_63d": -0.1209,
+"share_beating_iwm": 0.0,
+"last": "2026-03-05"
+}
+},
+"earnings": {
+"next_report": "2027-02-24",
+"days_to_next_report": 75
+},
+"market": {
+"iwm_ret_20d": -0.0546,
+"iwm_ret_60d": -0.0777
+},
+"buyback": {
+"found": false,
+"searched_days": 365
+}
+},
+"baseline": 0.0,
+"ai": {
+"score": 36,
+"type_achat": "routine",
+"risque_dilution": "moyen",
+"these": "This is a tiny $8.5k buy by a director-type insider in a BDC trading at about 0.66x book after a dividend cut. It adds only 2.5% to his holding. His four past buys all lagged IWM, averaging -12% over 63 days, and company-wide insider buys beat IWM only 17% of the time. The stock's drop roughly tracks the weak small-cap market, and analysts flag a possible further dividend cut and rising non-accruals, so there is little edge here.",
+"signaux_positifs": [
+"Deep discount to NAV (~0.66x P/B)",
+"Repeat buyer, about $25.6k bought in the last 30 days",
+"Low beta, and the stock sits near its 52-week low"
+],
+"signaux_negatifs": [
+"Token size relative to market cap and to his holding",
+"This insider's past buys went 0 for 4 against IWM",
+"Company insider buys beat IWM only 17% of the time",
+"Dividend already cut 20%, with analysts warning of another cut",
+"424B2 filings in July 2026 point to debt or equity issuance activity",
+"Revenue down 14% year on year"
+],
+"catalyseur": "none known (next report 2027-02-24, outside the 21-day horizon)",
+"model": "claude-opus-5-5",
+"prompt_version": "v1.3.1-2026-12-02",
+"tokens": {
+"in": 2938,
+"out": 423
+},
+"readings": [
+36
+],
+"score_raw": 36,
+"gate": [
+"under $50k bought in 30 days",
+"routine buy"
+]
+},
+"scored_at": "2026-12-13T00:22:18+00:00",
+"dette": {
+"p_gain": 0.4013,
+"score": 40,
+"ecart_dette": -2.6667,
+"dispersion": 3.0551,
+"p_verbal": 0.37,
+"hypotheses_cles_perte": [
+"Les petites capitalisations ont rebondi vers le nouvel an et soutenu IWM.",
+"Au début de la nouvelle année, les petites capitalisations ont rebondi après leur creux d'automne",
+"La vente fiscale de fin d'année a poussé l'action à de nouveaux plus bas"
+],
+"hypotheses_cles_gain": [
+"Le conseil a déclaré un nouveau dividende",
+"Le dividende déclaré n'a pas été réduit",
+"Cela a apaisé les inquiétudes sur la pérennité du dividende"
+],
+"version_methode": "dette-v1"
+},
+"outcome": {}
+},
+{
+"accession": "7864d3b6afc0801f",
+"ticker": "PFLT",
+"issuer": "PennantPark Floating Rate Capital Ltd. Common Stock",
+"filing_date": "2026-12-11",
+"owners": [
+{
+"name": "Briones Jose A",
+"title": ""
+}
+],
+"trade_first": "2026-12-08",
+"trade_last": "2026-12-08",
+"n_tx": 1,
+"shares": 4000,
+"value": 24999.6,
+"avg_price": 6.2499,
+"owned_after": 371938,
+"pct_own_increase": 1.09,
+"plan_10b5_1": null,
+"market_cap": 610190060,
+"sector": "Finance: Consumer Services",
+"sector_broad": "Finance",
+"url": "https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=PFLT&type=4&dateb=&owner=include&count=40",
+"collected_at": "2026-12-13T00:18:43+00:00",
+"in_universe": true,
+"n_insiders_30d": 2,
+"insiders_30d": [
+"Briones Jose A",
+"PENN ARTHUR H"
+],
+"value_30d_all_insiders": 691224,
+"ctx": {
+"price": {
+"last_date": "2026-12-11",
+"last_close": 6.24,
+"ret_5d": -0.0473,
+"ret_20d": -0.0612,
+"ret_60d": -0.1137,
+"ret_250d": -0.2369,
+"vol_60d_ann": 0.272,
+"pct_from_52w_high": -0.2686,
+"avg_dollar_volume_20d": 6139442
+},
+"filings": {
+"eightk_120d": [
+"2026-12-02",
+"2026-11-23",
+"2026-11-03",
+"2026-10-06",
+"2026-10-02",
+"2026-09-02"
+],
+"dilution_365d": [
+{
+"date": "2026-05-28",
+"form": "424B2"
+},
+{
+"date": "2026-05-27",
+"form": "424B2"
+},
+{
+"date": "2026-02-27",
+"form": "424B2"
+},
+{
+"date": "2026-02-25",
+"form": "424B2"
+}
+],
+"periodic": [
+{
+"date": "2026-11-23",
+"form": "10-K"
+},
+{
+"date": "2026-08-10",
+"form": "10-Q"
+}
+],
+"form144_90d": 0
+},
+"news": [
+{
+"date": "2026-12-10",
+"source": "SeekingAlpha",
+"headline": "PennantPark Floating Rate: The Discount Is Pricing In The Loan Losses - Hold",
+"summary": ""
+},
+{
+"date": "2026-12-09",
+"source": "SeekingAlpha",
+"headline": "PennantPark Floating Rate Capital: A 15% Yield Built On Thin Ice",
+"summary": "The bear case on PennantPark Floating Rate Capital: its 15%+ yield, thin coverage, doubled non-accruals, and 2.6x JV leverage make another dividend cut likely."
+},
+{
+"date": "2026-12-02",
+"source": "Fintel",
+"headline": "PennantPark Floating Rate Capital Ltd. Announces Monthly Distribution of $0.0817 per Share",
+"summary": ""
+},
+{
+"date": "2026-11-25",
+"source": "Benzinga",
+"headline": "UBS Maintains Buy on PennantPark Floating Rate, Lowers Price Target to $8",
+"summary": "UBS  analyst Melissa Wedel   maintains PennantPark Floating Rate (NYSE:PFLT) with a Buy and lowers the price target from $8.5 to $8."
+},
+{
+"date": "2026-11-24",
+"source": "Yahoo",
+"headline": "PennantPark (PFLT) Q4 2026 Earnings Call Transcript",
+"summary": "Core income covered the dividend while the second JV nears its target."
+},
+{
+"date": "2026-11-24",
+"source": "Yahoo",
+"headline": "PennantPark Floating Rate Capital Q4 Earnings Call Highlights",
+"summary": "PennantPark Floating Rate Capital (NYSE:PFLT) reported fourth-quarter net investment income of $0.25 per share, covering its base dividend, while its net asset value declined about 1% from the prior quarter. Management said it plans to continue expanding its second joint venture and maintain or mode"
+},
+{
+"date": "2026-11-24",
+"source": "Yahoo",
+"headline": "PennantPark Floating Rate Capital Ltd. Q4 2026 Earnings Call Summary",
+"summary": "Moby summary of PennantPark Floating Rate Capital Ltd.'s Q4 2026 earnings call"
+},
+{
+"date": "2026-11-24",
+"source": "SeekingAlpha",
+"headline": "PennantPark Floating Rate Capital (PFLT) Q4 2026 Earnings Call Transcript",
+"summary": "PennantPark Floating Rate Capital (PFLT) Q4 2026 Earnings Call November 24, 2026 9:00 AM ESTCompany ParticipantsArthur Penn - Founder, Chairman &..."
+},
+{
+"date": "2026-11-23",
+"source": "Yahoo",
+"headline": "PennantPark (PFLT) Misses Q4 Earnings and Revenue Estimates",
+"summary": "PennantPark (PFLT) delivered earnings and revenue surprises of -7.41% and -2.96%, respectively, for the quarter ended September 2026. Do the numbers hold clues to what lies ahead for the stock?"
+},
+{
+"date": "2026-11-23",
+"source": "Yahoo",
+"headline": "PennantPark Floating Rate Capital Ltd. Announces Financial Results for the Fourth Quarter and Fiscal Year Ended September 30, 2026",
+"summary": "MIAMI, Nov. 23, 2026 (GLOBE NEWSWIRE) -- PennantPark Floating Rate Capital Ltd. (NYSE: PFLT), today announced its financial results for the fourth quarter and fiscal year ended September 30, 2026. HIGHLIGHTSQuarter ended September 30, 2026($ in millions, except per share amounts) Assets and Liabilit"
+},
+{
+"date": "2026-11-23",
+"source": "Benzinga",
+"headline": "PennantPark Floating Rate Q4 EPS $0.25 Misses $0.26 Estimate, Sales $64.544M Miss $66.103M Estimate",
+"summary": "PennantPark Floating Rate (NYSE:PFLT) reported quarterly earnings of $0.25 per share which missed the analyst consensus estimate of $0.26 by 3.85 percent. This is a 10.71 percent decrease over earnings of $0.28 per"
+},
+{
+"date": "2026-11-19",
+"source": "Yahoo",
+"headline": "The IRS Takes Up to 37% of These 5 Monthly Dividend Payers (Unless You Move Them)",
+"summary": "Monthly dividend checks feel like a paycheck, but in a brokerage account each one arrives with a tax bill attached. Five popular payers hide the biggest bite, and one account choice decides how much of your income you actually keep."
+},
+{
+"date": "2026-11-15",
+"source": "Yahoo",
+"headline": "The Roth IRA Portfolio That Pays $5,825 a Month Without Selling a Single Share",
+"summary": "One fund in this six-part income plan yields 15%, and that number is a warning, not a bargain. Before you copy the portfolio, find out which holding is quietly shrinking and why the slow payers carry the heaviest weights."
+},
+{
+"date": "2026-11-12",
+"source": "Yahoo",
+"headline": "Sound Point Meridian Capital, Inc. (SPMC) Lags Q2 Earnings and Revenue Estimates",
+"summary": "Sound Point Meridian Capital, Inc. (SPMC) delivered earnings and revenue surprises of -3.45% and -1.50%, respectively, for the quarter ended September 2026. Do the numbers hold clues to what lies ahead for the stock?"
+},
+{
+"date": "2026-11-11",
+"source": "Yahoo",
+"headline": "How Much Does a 59-Year-Old Need in a 401(k) Rollover to Collect $8,200 a Month for Life Without Buying an Annuity?",
+"summary": "A 59-year-old wants a lifetime paycheck without handing his savings to an insurer. Seven holdings could make it work, but two high yielders have already cut payouts, and one rollover misstep before 59½ could cost him."
+}
+],
+"metrics": {
+"marketCapitalization": 619.1197,
+"52WeekHigh": 9.75,
+"52WeekLow": 6.01,
+"beta": 0.84672976,
+"currentRatioQuarterly": 3.7296,
+"totalDebt/totalEquityQuarterly": 1.5043,
+"netProfitMarginTTM": 17.7,
+"revenueGrowthTTMYoy": 2.01,
+"cashPerSharePerShareQuarterly": 0.9959,
+"bookValuePerShareQuarterly": 10.1523,
+"pbQuarterly": 0.6806,
+"psTTM": 2.3216,
+"peTTM": 13.1194,
+"epsTTM": 0.4756
+},
+"insider_history": {
+"company_past_buys": 9,
+"company": {
+"n": 10,
+"n_measured": 10,
+"avg_excess_63d": -0.0809,
+"share_beating_iwm": 0.1,
+"last": "2026-05-12"
+},
+"this_insider": {
+"n": 8,
+"n_measured": 8,
+"avg_excess_63d": -0.076,
+"share_beating_iwm": 0.12,
+"last": "2026-05-12"
+}
+},
+"earnings": {
+"last_report": "2026-11-23",
+"days_since_last_report": 18,
+"next_report": "2027-02-08",
+"days_to_next_report": 59
+},
+"market": {
+"iwm_ret_20d": -0.0546,
+"iwm_ret_60d": -0.0777
+},
+"buyback": {
+"found": false,
+"searched_days": 365
+}
+},
+"baseline": 44.4,
+"ai": {
+"score": 46,
+"type_achat": "symbolique",
+"risque_dilution": "faible",
+"these": "A $25k buy that adds about 1% to this insider's stake is token. The cluster with chairman Arthur Penn (about $666k over 30 days) adds some weight. The stock trades near 0.6x book value after a Q4 miss and a falling NAV, but bear coverage flags doubled non-accruals and a likely dividend cut. This insider's past buys beat IWM only 12% of the time, so the edge looks minimal.",
+"signaux_positifs": [
+"Cluster: founder/chairman Arthur Penn also bought, about $666k combined in 30 days",
+"Deep discount to book (P/B about 0.68; price about $6.24 vs BV about $10.15)",
+"Stock down 27% from 52w high, near 52w low",
+"UBS keeps Buy with $8 target",
+"Below-NAV pricing makes equity issuance unlikely"
+],
+"signaux_negatifs": [
+"Tiny purchase ($25k, +1.09% of holding)",
+"Poor insider track record: company buys beat IWM only 10% of the time, avg -8% excess over 63 days",
+"Q4 miss, NII down 11% YoY, NAV declining",
+"Bear coverage cites doubled non-accruals, thin coverage and risk of a dividend cut",
+"Weak market backdrop; part of the drop tracks IWM's fall",
+"Recurring 424B2 filings (likely debt notes)"
+],
+"catalyseur": "none known; next earnings 2027-02-08, outside the 21-day window; monthly distribution announcements could reveal a dividend cut",
+"model": "claude-opus-5-5",
+"prompt_version": "v1.3.1-2026-12-02",
+"tokens": {
+"in": 4885,
+"out": 713
+},
+"readings": [
+46
+],
+"score_raw": 46,
+"gate": [
+"token buy"
+]
+},
+"scored_at": "2026-12-13T00:22:48+00:00",
+"dette": {
+"p_gain": 0.5987,
+"score": 60,
+"ecart_dette": 2.6667,
+"dispersion": 3.0551,
+"p_verbal": 0.38,
+"hypotheses_cles_perte": [
+"Shares fell below the 52-week low of $6.01",
+"PFLT fell below its prior low after December 11",
+"Small caps bounced into early January"
+],
+"hypotheses_cles_gain": [
+"PFLT a progressé régulièrement en janvier",
+"La distribution de janvier n'a pas subi la baisse redoutée",
+"PFLT est remonté vers le milieu des six dollars"
+],
+"version_methode": "dette-v1"
+},
+"outcome": {}
+},
+{
+"accession": "9076f43d30f38f19",
+"ticker": "BHRB",
+"issuer": "Burke & Herbert Financial Services Corp. Common Stock",
+"filing_date": "2026-12-11",
+"owners": [
+{
+"name": "Riojas Jose David",
+"title": ""
+}
+],
+"trade_first": "2026-12-11",
+"trade_last": "2026-12-11",
+"n_tx": 1,
+"shares": 1000,
+"value": 67250.0,
+"avg_price": 67.25,
+"owned_after": 13500,
+"pct_own_increase": 8.0,
+"plan_10b5_1": null,
+"market_cap": 1368121888,
+"sector": "Major Banks",
+"sector_broad": "Finance",
+"url": "https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=BHRB&type=4&dateb=&owner=include&count=40",
+"collected_at": "2026-12-13T00:18:43+00:00",
+"in_universe": true,
+"n_insiders_30d": 4,
+"insiders_30d": [
+"McLaughlin Shawn Patrick",
+"Poillon Diane",
+"Riojas Jose David",
+"WILSON DAVID"
+],
+"value_30d_all_insiders": 276285,
+"ctx": {
+"price": {
+"last_date": "2026-12-11",
+"last_close": 67.3,
+"ret_5d": -0.0209,
+"ret_20d": -0.0442,
+"ret_60d": -0.0371,
+"ret_250d": 0.0033,
+"vol_60d_ann": 0.178,
+"pct_from_52w_high": -0.0844,
+"avg_dollar_volume_20d": 11287666
+},
+"filings": {
+"eightk_120d": [
+"2026-10-23",
+"2026-10-22",
+"2026-09-28",
+"2026-09-18"
+],
+"dilution_365d": [
+{
+"date": "2026-09-28",
+"form": "424B5"
+},
+{
+"date": "2026-05-01",
+"form": "S-8"
+},
+{
+"date": "2026-02-06",
+"form": "424B3"
+}
+],
+"periodic": [
+{
+"date": "2026-11-06",
+"form": "10-Q"
+},
+{
+"date": "2026-08-07",
+"form": "10-Q"
+}
+],
+"form144_90d": 0
+},
+"news": [
+{
+"date": "2026-12-05",
+"source": "Yahoo",
+"headline": "Burke And Herbert Financial Services (BHRB) Stock May Be Priced About Right As 46% Return Holds",
+"summary": "Burke & Herbert Financial Services has delivered a solid multi year return, yet the real issue for anyone looking at the stock today is whether its current price is still backed by its earnings power. With the share price moving over time and sentiment shifting along the way, the question now is how"
+},
+{
+"date": "2026-12-03",
+"source": "Benzinga",
+"headline": "Stephens & Co. Initiates Coverage On Burke & Herbert Financial with Overweight Rating, Announces Price Target of $94",
+"summary": "Stephens &amp; Co.  analyst Russell Gunther   initiates coverage on Burke &amp; Herbert Financial (NASDAQ:BHRB) with a Overweight rating and announces Price Target of $94."
+},
+{
+"date": "2026-11-20",
+"source": "Yahoo",
+"headline": "Why Deposit Insurance Could Lift These 3 U.S. Community Bank Stocks",
+"summary": "Regulators are turning up the heat on big banks, private equity giants, AI heavy finance and asset managers, while talk of richer deposit insurance puts a fresh spotlight on community institutions. That mix could quietly reshape where everyday money feels safest and where returns might be more or le"
+},
+{
+"date": "2026-11-11",
+"source": "Yahoo",
+"headline": "3 Large Cap Financial Stocks Worth Watching As Rate Pressure Builds",
+"summary": "Hotter core inflation, louder Fed hawks, and a global bond selloff have yanked interest rates back into the spotlight, and with them the fortunes of big U.S. financial stocks. Rate moves can reshape earnings power, funding costs, and investor sentiment faster than most headlines. This piece highligh"
+}
+],
+"metrics": {
+"marketCapitalization": 1359.0347,
+"52WeekHigh": 75.085,
+"52WeekLow": 60.11,
+"beta": 0.25942445,
+"totalDebt/totalEquityQuarterly": 0.6757,
+"netProfitMarginTTM": 26.53351,
+"revenueGrowthTTMYoy": 34.63371,
+"netIncomeEmployeeTTM": 0.0984,
+"cashPerSharePerShareQuarterly": 1.22,
+"bookValuePerShareQuarterly": 57.134,
+"pbQuarterly": 1.2003,
+"psTTM": 3.026,
+"peTTM": 13.1356,
+"epsTTM": 6.1046
+},
+"insider_history": {
+"company_past_buys": 80,
+"company": {
+"n": 92,
+"n_measured": 90,
+"avg_excess_63d": 0.0339,
+"share_beating_iwm": 0.49,
+"last": "2026-10-30"
+},
+"this_insider": {
+"n": 14,
+"n_measured": 14,
+"avg_excess_63d": 0.0574,
+"share_beating_iwm": 0.5,
+"last": "2026-05-12"
+}
+},
+"earnings": {
+"next_report": "2027-01-20",
+"days_to_next_report": 40
+},
+"market": {
+"iwm_ret_20d": -0.0546,
+"iwm_ret_60d": -0.0777
+},
+"buyback": {
+"found": false,
+"searched_days": 365
+}
+},
+"baseline": 44.4,
+"ai": {
+"score": 54,
+"type_achat": "routine",
+"risque_dilution": "faible",
+"these": "A director-type insider added $67k, an 8% increase in holdings, alongside three other insiders buying about $276k combined over 30 days. Burke & Herbert insiders buy very frequently (92 past buys), and their record against IWM is roughly a coin flip, so the cluster carries less information than usual. The stock's recent ~4% dip is milder than IWM's ~5.5% fall, so this is not a stock-specific dislocation. Valuation looks reasonable (1.2x book, 13x P/E), and a fresh Overweight initiation with a $94 target adds mild support.",
+"signaux_positifs": [
+"4 insiders buying within 30 days",
+"Stephens initiated Overweight with $94 PT (about 40% upside)",
+"Modest valuation: P/B 1.2, P/E 13",
+"This insider's past buys averaged +5.7% excess over 63 days",
+"Low beta (0.26) gives a relative cushion if the small-cap selloff continues"
+],
+"signaux_negatifs": [
+"Habitual insider buying (92 past buys) dilutes the signal",
+"Small dollar amount for a $1.4B bank",
+"Company buys beat IWM only 49% of the time",
+"424B5 filed in Sept 2026 (likely debt or equity issuance)",
+"No stock-specific drop; the move tracks the market"
+],
+"catalyseur": "Q4 earnings on 2027-01-20, outside the 21-day horizon; none known within the window",
+"model": "claude-opus-5-5",
+"prompt_version": "v1.3.1-2026-12-02",
+"tokens": {
+"in": 3399,
+"out": 500
+},
+"readings": [
+54
+],
+"score_raw": 54,
+"gate": [
+"routine buy"
+]
+},
+"scored_at": "2026-12-13T00:20:43+00:00",
+"dette": {
+"p_gain": 0.5622,
+"score": 56,
+"ecart_dette": 1.6667,
+"dispersion": 5.6862,
+"p_verbal": 0.44,
+"hypotheses_cles_perte": [
+"Des inquiétudes sur le coût des dépôts ont pesé sur l'action",
+"Les valeurs de croissance massacrées ont mené le rallye",
+"IWM a fortement rebondi vers le nouvel an."
+],
+"hypotheses_cles_gain": [
+"Le window dressing de fin d'année a aidé les banques communautaires",
+"Les discussions sur une assurance des dépôts plus généreuse ont aidé les banques communautaires",
+"Ces analystes ont souligné la forte croissance du chiffre d'affaires de Burke & Herbert"
+],
+"version_methode": "dette-v1"
+},
+"outcome": {}
+},
+{
+"accession": "958abb231ab57345",
+"ticker": "MPB",
+"issuer": "Mid Penn Bancorp Common Stock",
+"filing_date": "2026-12-11",
+"owners": [
+{
+"name": "Abel Robert A",
+"title": ""
+}
+],
+"trade_first": "2026-12-09",
+"trade_last": "2026-12-09",
+"n_tx": 1,
+"shares": 1000,
+"value": 32000,
+"avg_price": 32.0,
+"owned_after": 28865,
+"pct_own_increase": 3.59,
+"plan_10b5_1": null,
+"market_cap": 787408129,
+"sector": "Major Banks",
+"sector_broad": "Finance",
+"url": "https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=MPB&type=4&dateb=&owner=include&count=40",
+"collected_at": "2026-12-13T00:18:43+00:00",
+"in_universe": true,
+"n_insiders_30d": 3,
+"insiders_30d": [
+"Abel Robert A",
+"NORCROSS PHILIP A",
+"Noone John E"
+],
+"value_30d_all_insiders": 800002,
+"ctx": {
+"price": {
+"last_date": "2026-12-11",
+"last_close": 30.62,
+"ret_5d": -0.0584,
+"ret_20d": -0.1326,
+"ret_60d": -0.1623,
+"ret_250d": -0.0185,
+"vol_60d_ann": 0.22,
+"pct_from_52w_high": -0.1978,
+"avg_dollar_volume_20d": 6175584
+},
+"filings": {
+"eightk_120d": [
+"2026-11-05",
+"2026-11-02",
+"2026-11-02",
+"2026-10-27",
+"2026-10-21",
+"2026-09-01"
+],
+"dilution_365d": [
+{
+"date": "2025-12-19",
+"form": "424B3"
+}
+],
+"periodic": [
+{
+"date": "2026-11-05",
+"form": "10-Q"
+},
+{
+"date": "2026-08-06",
+"form": "10-Q"
+}
+],
+"form144_90d": 0
+},
+"news": [
+{
+"date": "2026-12-03",
+"source": "Yahoo",
+"headline": "5 Dividend Stocks With High Insider Buying",
+"summary": "Dividend stocks are back in the spotlight as investors look for income opportunities in a market defined by changing interest rates, volatility, and shifting return expectations. A CNBC report identified dividend stocks as one of the areas that investors are now looking at as the tech sector continu"
+},
+{
+"date": "2026-11-16",
+"source": "Yahoo",
+"headline": "What Raymond James Sees in Mid Penn Bancorp (MPB)",
+"summary": "We just published a list of the Buy Alert: 10 Stocks Analysts Upgraded on Thursday and Mid Penn Bancorp (NASDAQ:MPB) ranked 8th on this list. Wall Street’s third-quarter earnings season is nearly over, and the profit numbers are large. With about 88% of S&P 500 companies reported as of November 10, "
+},
+{
+"date": "2026-11-12",
+"source": "Benzinga",
+"headline": "This AMD Analyst Turns Bullish; Here Are Top 5 Upgrades For Thursday",
+"summary": "Analysts upgraded AMD, Reliance, enGene, Mid Penn Bancorp and Republic Services, raising price targets for RS and MPB."
+},
+{
+"date": "2026-11-12",
+"source": "Benzinga",
+"headline": "Raymond James Upgrades Mid Penn Bancorp to Strong Buy, Raises Price Target to $42",
+"summary": "Raymond James  analyst Steve Moss   upgrades Mid Penn Bancorp (NASDAQ:MPB) from Outperform to Strong Buy and raises the price target from $39 to $42."
+}
+],
+"metrics": {
+"marketCapitalization": 776.0037,
+"52WeekHigh": 39.15,
+"52WeekLow": 30.09,
+"beta": 0.540008,
+"totalDebt/totalEquityQuarterly": 0.0784,
+"netProfitMarginTTM": 24.10626,
+"revenueGrowthTTMYoy": 43.16993,
+"netIncomeEmployeeTTM": 0.1014,
+"cashPerSharePerShareQuarterly": 3.16694,
+"bookValuePerShareQuarterly": 35.6177,
+"pbQuarterly": 0.9936,
+"psTTM": 2.10616,
+"peTTM": 10.8579,
+"epsTTM": 2.8815999999999997
+},
+"insider_history": {
+"company_past_buys": 59,
+"company": {
+"n": 179,
+"n_measured": 172,
+"avg_excess_63d": -0.0271,
+"share_beating_iwm": 0.41,
+"last": "2026-10-02"
+},
+"this_insider": {
+"n": 19,
+"n_measured": 18,
+"avg_excess_63d": -0.0165,
+"share_beating_iwm": 0.44,
+"last": "2026-10-02"
+}
+},
+"earnings": {
+"next_report": "2027-01-19",
+"days_to_next_report": 39
+},
+"market": {
+"iwm_ret_20d": -0.0546,
+"iwm_ret_60d": -0.0777
+},
+"buyback": {
+"found": true,
+"announced": "2026-04-22",
+"headline": "Mid Penn Bancorp, Inc. Reauthorizes and Expands Treasury Stock Repurchase Program",
+"amount": 50000000.0,
+"pct_mcap": 0.0635,
+"mentions": 4
+}
+},
+"baseline": 55.6,
+"ai": {
+"score": 56,
+"type_achat": "routine",
+"risque_dilution": "faible",
+"these": "A small $32k add (+3.6% of holdings) by a frequent insider buyer whose 19 past buys have slightly lagged IWM. It sits inside a three-insider cluster worth about $800k, bought after a ~13% 20-day drop, roughly 8 points worse than IWM, with no adverse news visible. Valuation is undemanding (about 1.0x book, ~11x P/E), Raymond James recently upgraded the stock to Strong Buy with a $42 target, and a buyback worth 6.35% of market cap is in place. Even so, the company's long record of insider buying with negative average excess return dilutes the signal, so the edge is only modest.",
+"signaux_positifs": [
+"Cluster of 3 insiders buying about $800k in 30 days",
+"Stock-specific drop: -13.3% over 20d vs IWM -5.5%, near the 52-week low",
+"Trades at ~0.99x book and ~10.9x TTM earnings, revenue growth +43% YoY",
+"Raymond James upgrade to Strong Buy, price target $42 (Nov 12)",
+"Buyback of $50M (~6.35% of market cap), reauthorized April 2026",
+"No Form 144s; only dilution filing is a year-old 424B3, likely merger-related"
+],
+"signaux_negatifs": [
+"The current filer's buy is tiny ($32k, +3.6% of holdings)",
+"Very frequent insider buying at this company (179 past buys) with negative average 63-day excess return and only 41% beating IWM",
+"This insider's 18 measured past buys averaged -1.65% vs IWM",
+"Low-beta bank stock, so short-horizon upside versus IWM is limited",
+"Recent weakness may reflect sector or rate moves not visible in the data"
+],
+"catalyseur": "none known within 21 days; Q4 earnings due 2027-01-19, just after the horizon",
+"model": "claude-opus-5-5",
+"prompt_version": "v1.3.1-2026-12-02",
+"tokens": {
+"in": 10134,
+"out": 2504
+},
+"readings": [
+55,
+56,
+56
+],
+"score_raw": 56,
+"gate": [
+"routine buy"
+]
+},
+"scored_at": "2026-12-13T00:22:13+00:00",
+"dette": {
+"p_gain": 0.475,
+"score": 48,
+"ecart_dette": -0.6667,
+"dispersion": 4.5092,
+"p_verbal": 0.44,
+"hypotheses_cles_perte": [
+"Les petites capitalisations ont rebondi fortement dans les dernières semaines de décembre",
+"La position a été ouverte le lundi suivant autour de 30,5 dollars",
+"Les petites capitalisations ont rebondi jusqu'aux fêtes, menées par IWM"
+],
+"hypotheses_cles_gain": [
+"The $50 million buyback absorbed supply near the lows.",
+"Mid Penn climbed steadily after entry.",
+"After entry, selling ran out of steam near the low."
+],
+"version_methode": "dette-v1"
+},
+"outcome": {}
+},
+{
+"accession": "997024be9e173cdd",
+"ticker": "METC",
+"issuer": "Ramaco Resources Inc. Class A Common Stock",
+"filing_date": "2026-12-11",
+"owners": [
+{
+"name": "Jenkins Evan H",
+"title": ""
+}
+],
+"trade_first": "2026-12-10",
+"trade_last": "2026-12-10",
+"n_tx": 1,
+"shares": 8972,
+"value": 49974.04,
+"avg_price": 5.57,
+"owned_after": 32296,
+"pct_own_increase": 38.47,
+"plan_10b5_1": null,
+"market_cap": 354715162,
+"sector": "Coal Mining",
+"sector_broad": "Energy",
+"url": "https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=METC&type=4&dateb=&owner=include&count=40",
+"collected_at": "2026-12-13T00:18:43+00:00",
+"in_universe": true,
+"n_insiders_30d": 1,
+"insiders_30d": [
+"Jenkins Evan H"
+],
+"value_30d_all_insiders": 49974,
+"ctx": {
+"price": {
+"last_date": "2026-12-11",
+"last_close": 5.55,
+"ret_5d": -0.1301,
+"ret_20d": -0.2238,
+"ret_60d": -0.4343,
+"ret_250d": -0.6442,
+"vol_60d_ann": 0.903,
+"pct_from_52w_high": -0.7998,
+"avg_dollar_volume_20d": 12991255
+},
+"filings": {
+"eightk_120d": [
+"2026-12-03",
+"2026-12-02",
+"2026-11-03",
+"2026-09-28",
+"2026-09-14",
+"2026-09-10",
+"2026-09-04",
+"2026-08-20"
+],
+"dilution_365d": [
+{
+"date": "2026-07-02",
+"form": "S-8"
+}
+],
+"periodic": [
+{
+"date": "2026-11-03",
+"form": "10-Q"
+},
+{
+"date": "2026-08-05",
+"form": "10-Q"
+}
+],
+"form144_90d": 0
+},
+"news": [
+{
+"date": "2026-12-11",
+"source": "Benzinga",
+"headline": "Jefferies Maintains Buy on Ramaco Resources, Lowers Price Target to $9",
+"summary": "Jefferies  analyst Chris LaFemina   maintains Ramaco Resources (NASDAQ:METC) with a Buy and lowers the price target from $10 to $9."
+},
+{
+"date": "2026-12-05",
+"source": "Yahoo",
+"headline": "5 Best Rare Earth Stocks To Buy for 2027",
+"summary": "China still dominates the world’s rare earth supply, so why have many rare earth stocks been cut roughly in half or worse? As of December 3, six rare earth and critical minerals names sat about 46% to 85% below their 52-week highs. The brutal truth is that a country can urgently need an industry lon"
+},
+{
+"date": "2026-12-04",
+"source": "Benzinga",
+"headline": "Shares of rare earth element and critical metal-related companies are trading lower after reports suggesting that the Pentagon will allow waivers for Chinese imports even after more restrictive Trump ",
+"summary": ""
+},
+{
+"date": "2026-12-04",
+"source": "Benzinga",
+"headline": "'Pentagon to Allow Chinese Critical Minerals Despite Trump Ban' - Bloomberg Exclusive",
+"summary": "https://www.bloomberg.com/news/articles/2026-12-04/pentagon-to-allow-chinese-critical-minerals-despite-trump-ban"
+},
+{
+"date": "2026-12-03",
+"source": "Benzinga",
+"headline": "Goldman Sachs Maintains Neutral on Ramaco Resources, Raises Price Target to $8",
+"summary": "Goldman Sachs  analyst Brian Lee   maintains Ramaco Resources (NASDAQ:METC) with a Neutral and raises the price target from $7 to $8."
+},
+{
+"date": "2026-12-03",
+"source": "Yahoo",
+"headline": "Critical Minerals Executive Ashley Zumwalt-Forbes Joins Board of Directors of Ramaco Resources, Inc.",
+"summary": "Ramaco Resources, Inc. (NASDAQ: METC, METCB, \"Ramaco\" or the \"Company\"), is proud to announce that Ashley E. Zumwalt-Forbes has been appointed as an independent member of its Board of Directors, effective December 1, 2026. She will also serve as Chair of the Technology Committee and as a member of t"
+},
+{
+"date": "2026-12-02",
+"source": "Yahoo",
+"headline": "Ramaco Resources, Inc. Announces 2027 Guidance",
+"summary": "Ramaco Resources, Inc. (NASDAQ: METC, METCB, \"Ramaco\" or the \"Company\") is a leading operator and developer of high-quality, low-cost metallurgical coal in Central Appalachia and is exploring a coal, rare earth, and other critical minerals project in Wyoming. Today it announced 2027 guidance followi"
+},
+{
+"date": "2026-12-01",
+"source": "Yahoo",
+"headline": "What Ramaco Resources Doubters Saw Before A 66% Fall",
+"summary": "Ramaco Resources has spent 2026 in the spotlight, from its CEO taking the helm of the IEA’s Coal Industry Advisory Board to fresh updates on Brook Mine financing and refinery plans. For Ramaco Resources shareholders, the loss from the start of the year was 66.3%, including dividends. If you had been"
+},
+{
+"date": "2026-11-27",
+"source": "Benzinga",
+"headline": "Trading Halt: Halt status updated at 2:40:00 PM ET: Quotation Resumption: News and Resumption Times",
+"summary": ""
+},
+{
+"date": "2026-11-24",
+"source": "Yahoo",
+"headline": "MP Materials Exec Makes First Stock Purchase Amid Insider Buying Spree",
+"summary": "MP Materials executives snap up millions in company shares following a recent return to quarterly profitability and easing U.S.-China trade tensions."
+},
+{
+"date": "2026-11-24",
+"source": "Yahoo",
+"headline": "Rare-Earth Stock Moves Hint at China’s Fading Dominance",
+"summary": "China might be losing its influence over U.S. rare-earth markets. That’s a good thing."
+},
+{
+"date": "2026-11-19",
+"source": "Benzinga",
+"headline": "Why Palo Alto Shares Are Trading Higher By Over 9%; Here Are 20 Stocks Moving Premarket",
+"summary": "Palo Alto Networks surged 9.1% after beating Q1 estimates and issuing strong Q2 guidance; several stocks rose while others fell premarket."
+},
+{
+"date": "2026-11-16",
+"source": "Benzinga",
+"headline": "Shares of critical metal companies are trading lower after cooler-than-expected Chinese industrial production data signaled slowed output that impacts global prices. A global tech selloff has pressure",
+"summary": ""
+},
+{
+"date": "2026-11-13",
+"source": "Yahoo",
+"headline": "How Much Time Does Peabody's Cash Buy?",
+"summary": "For questions about this article or underlying research, email help@trefis.com."
+},
+{
+"date": "2026-11-12",
+"source": "Yahoo",
+"headline": "Ramaco Resources Fell 67% While Sales Rose",
+"summary": "If you had hesitated on Ramaco Resources because the rare earths build out felt too early or the coal exposure looked uncomfortable, that caution spared real pain. For Ramaco Resources shareholders, the loss over the past year was 67.0%, including dividends. Recent news about continued losses and on"
+}
+],
+"metrics": {
+"marketCapitalization": 325.7743,
+"52WeekHigh": 28.67,
+"52WeekLow": 5.19,
+"beta": 1.307814,
+"currentRatioQuarterly": 3.9507,
+"totalDebt/totalEquityQuarterly": 1.2907,
+"netProfitMarginTTM": -12.24,
+"revenueGrowthTTMYoy": -6.04,
+"netIncomeEmployeeTTM": -0.0741,
+"cashPerSharePerShareQuarterly": 3.658,
+"bookValuePerShareQuarterly": 5.6997,
+"pbQuarterly": 1.328,
+"psTTM": 0.5983,
+"epsTTM": -1.0256
+},
+"insider_history": {
+"company_past_buys": 1,
+"company": {
+"n": 1,
+"n_measured": 1,
+"avg_excess_63d": -0.1859,
+"share_beating_iwm": 0.0,
+"last": "2024-05-30"
+},
+"this_insider": {
+"n": 1,
+"n_measured": 1,
+"avg_excess_63d": -0.1859,
+"share_beating_iwm": 0.0,
+"last": "2024-05-30"
+}
+},
+"earnings": {
+"next_report": "2027-02-23",
+"days_to_next_report": 74
+},
+"market": {
+"iwm_ret_20d": -0.0546,
+"iwm_ret_60d": -0.0777
+},
+"buyback": {
+"found": true,
+"announced": "2026-01-12",
+"headline": "Ramaco Resources, Inc. (METC) Signals Confidence With $100 Million Stock Buyback",
+"amount": 100000000.0,
+"pct_mcap": 0.2819,
+"mentions": 5
+}
+},
+"baseline": 33.3,
+"ai": {
+"score": 52,
+"type_achat": "opportuniste",
+"risque_dilution": "moyen",
+"these": "Evan Jenkins, likely a director, bought about $50k after an 80% drawdown, raising his stake 38%. That is meaningful for him but small in absolute terms, and he was the only insider buying. His only prior buy, in 2024, lagged IWM by 19%. The stock is falling hard on rare-earth sector news and losses, so momentum and sector sentiment are against it, though cash per share of about $3.66 and a large buyback authorisation give some floor.",
+"signaux_positifs": [
+"Purchase raises his holding by about 38%",
+"Bought after an 80% drop from the 52-week high and a 22% fall in 20 days",
+"Large $100M buyback announced in January 2026, about 28% of market cap",
+"Cash per share of about $3.66 against a $5.55 price; current ratio near 4",
+"Jefferies maintains Buy with a $9 target"
+],
+"signaux_negatifs": [
+"Small absolute amount (about $50k), single insider, no cluster",
+"His prior buy lagged IWM by 19% over 63 days",
+"Losses (net margin -12%) and debt-to-equity of 1.29",
+"Sector headwind: Pentagon waivers for Chinese critical minerals hurt the rare-earth story",
+"Very high volatility (90% annualised) and a strong downtrend",
+"Brook Mine refinery plans may require financing, a dilution risk; only an S-8 filed in the past year"
+],
+"catalyseur": "none known within 21 days; next earnings 2027-02-23",
+"model": "claude-opus-5-5",
+"prompt_version": "v1.3.1-2026-12-02",
+"tokens": {
+"in": 4727,
+"out": 519
+},
+"readings": [
+52
+],
+"score_raw": 52,
+"gate": [
+"under $50k bought in 30 days"
+]
+},
+"scored_at": "2026-12-13T00:21:47+00:00",
+"dette": {
+"p_gain": 0.475,
+"score": 48,
+"ecart_dette": -0.6667,
+"dispersion": 3.2146,
+"p_verbal": 0.43,
+"hypotheses_cles_perte": [
+"Des vendeurs pour raisons fiscales ont continué à se défaire du titre.",
+"Le titre est retombé vers son plus bas sur 52 semaines.",
+"L'action est passée sous son plus bas de 52 semaines de 5,19 $"
+],
+"hypotheses_cles_gain": [
+"In early January renewed attention came to the Wyoming rare-earth project",
+"Buyback attention helped the stock in early January",
+"The stock climbed back above the insider's price in early January"
+],
+"version_methode": "dette-v1"
+},
+"outcome": {}
+},
+{
+"accession": "9b4f246cf10f794a",
+"ticker": "LEO",
+"issuer": "BNY Mellon Strategic Municipals Inc. Common Stock",
+"filing_date": "2026-12-11",
+"owners": [
+{
+"name": "Saba Capital Management, L.P.",
+"title": ""
+}
+],
+"trade_first": "2026-12-10",
+"trade_last": "2026-12-10",
+"n_tx": 1,
+"shares": 28748,
+"value": 163863.6,
+"avg_price": 5.7,
+"owned_after": 7323642,
+"pct_own_increase": 0.39,
+"plan_10b5_1": null,
+"market_cap": 355057868,
+"sector": "Trusts Except Educational Religious and Charitable",
+"sector_broad": "Finance",
+"url": "https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=LEO&type=4&dateb=&owner=include&count=40",
+"collected_at": "2026-12-13T00:18:43+00:00",
+"in_universe": true,
+"n_insiders_30d": 2,
+"insiders_30d": [
+"BANK OF AMERICA CORP /DE/",
+"Saba Capital Management, L.P."
+],
+"value_30d_all_insiders": 4389696,
+"ctx": {
+"price": {
+"last_date": "2026-12-11",
+"last_close": 5.66,
+"ret_5d": -0.0105,
+"ret_20d": -0.0274,
+"ret_60d": -0.0188,
+"ret_250d": -0.0494,
+"vol_60d_ann": 0.2,
+"pct_from_52w_high": -0.1037,
+"avg_dollar_volume_20d": 1373282
+},
+"filings": {
+"eightk_120d": [],
+"dilution_365d": [],
+"periodic": [],
+"form144_90d": 0
+},
+"news": [
+{
+"date": "2026-12-11",
+"source": "SeekingAlpha",
+"headline": "Weekly Closed-End Fund Roundup (November 29, 2026)",
+"summary": "Closed-end funds rose in all 26 sectors, averaging 3.88% on price and 2.15% on NAV; BlackRock declared capital-gains specials for six funds."
+},
+{
+"date": "2026-11-23",
+"source": "SeekingAlpha",
+"headline": "Weekly Closed-End Fund Roundup (November 15, 2026)",
+"summary": "CEFs fell 0.77% on average this week, widening average sector discounts to 9.38% as NAVs stayed flat."
+},
+{
+"date": "2026-11-17",
+"source": "SeekingAlpha",
+"headline": "Weekly Closed-End Fund Roundup (November 8, 2026)",
+"summary": "CEFs were mixed: Commodities rose 5.05% while MLPs fell 12.19%; OXLC cut its monthly distribution to $0.10 and shares fell 23.33%."
+}
+],
+"metrics": {
+"marketCapitalization": 348.5711,
+"52WeekHigh": 6.55,
+"52WeekLow": 5.41,
+"beta": 0.60767233,
+"currentRatioQuarterly": 0.8645,
+"totalDebt/totalEquityQuarterly": 0.519,
+"netProfitMarginTTM": 18.25,
+"revenueGrowthTTMYoy": -5.23,
+"cashPerSharePerShareQuarterly": 0.0015,
+"bookValuePerShareQuarterly": 6.7742,
+"pbQuarterly": 0.9329,
+"psTTM": 12.1836,
+"peTTM": 27.5333,
+"epsTTM": 0.2042
+},
+"insider_history": {
+"company_past_buys": 5,
+"company": {
+"n": 6,
+"n_measured": 0,
+"avg_excess_63d": null,
+"share_beating_iwm": null,
+"last": "2026-10-27"
+},
+"this_insider": {
+"n": 5,
+"n_measured": 0,
+"avg_excess_63d": null,
+"share_beating_iwm": null,
+"last": "2026-10-27"
+}
+},
+"earnings": {},
+"market": {
+"iwm_ret_20d": -0.0546,
+"iwm_ret_60d": -0.0777
+},
+"buyback": {
+"found": false,
+"searched_days": 365
+}
+},
+"baseline": 66.7,
+"ai": {
+"score": 46,
+"type_achat": "fonds_10pct",
+"risque_dilution": "faible",
+"these": "Saba Capital, an activist closed-end fund investor and 10% owner, added about $164k to a 7.3M-share stake in a municipal bond CEF trading near a 7% discount to NAV. The purchase raises its holding by only 0.39% and looks like routine accumulation in a discount-arbitrage strategy, not an informed bet on near-term price moves. A low-beta muni fund's 21-day return versus IWM depends mostly on small-cap market direction, not on this buy. No activist catalyst such as a tender offer or proxy fight shows up in the data.",
+"signaux_positifs": [
+"Activist Saba keeps accumulating, which raises the odds of eventual discount-narrowing pressure (tender, liquidation or a vote)",
+"Trades at about 0.93x book/NAV, a discount of roughly 7%",
+"Low beta (0.6) may help relative performance if IWM keeps falling, as it has over 20 and 60 days",
+"Bank of America also shows up as an insider buyer in the 30-day window"
+],
+"signaux_negatifs": [
+"10%-owner fund buying, a recurring pattern with 5 prior buys and no measured track record",
+"Tiny size relative to the existing stake (0.39% increase)",
+"Muni CEF with low volatility, so little room for stock-specific outperformance in 21 days",
+"Bank of America's insider status is likely institutional or technical, not an informed cluster",
+"No catalyst or activist filing visible"
+],
+"catalyseur": "none known",
+"model": "claude-opus-5-5",
+"prompt_version": "v1.3.1-2026-12-02",
+"tokens": {
+"in": 2927,
+"out": 652
+},
+"readings": [
+46
+],
+"score_raw": 46,
+"gate": [
+"10% holder or fund"
+]
+},
+"scored_at": "2026-12-13T00:21:41+00:00",
+"dette": {
+"p_gain": 0.5374,
+"score": 54,
+"ecart_dette": 1.0,
+"dispersion": 2.0,
+"p_verbal": 0.44,
+"hypotheses_cles_perte": [
+"Small caps bounced hard into the new year as buyers returned.",
+"IWM pulled well ahead of LEO over the period.",
+"Une vente fiscale de fin décembre a touché les fonds fermés municipaux"
+],
+"hypotheses_cles_gain": [
+"Les investisseurs ont remarqué la part croissante de Saba et ont parié sur une pression de l'activiste sur le conseil",
+"À la mi-janvier, la décote s'était resserrée",
+"En janvier, les obligations municipales ont attiré de nouveaux flux entrants."
+],
+"version_methode": "dette-v1"
+},
+"outcome": {}
+},
+{
+"accession": "c681ec9cf6a4902f",
+"ticker": "TCPC",
+"issuer": "BlackRock TCP Capital Corp. Common Stock",
+"filing_date": "2026-12-11",
+"owners": [
+{
+"name": "Saba Capital Management, L.P.",
+"title": ""
+}
+],
+"trade_first": "2026-12-10",
+"trade_last": "2026-12-10",
+"n_tx": 1,
+"shares": 370465,
+"value": 1463336.75,
+"avg_price": 3.95,
+"owned_after": 9299601,
+"pct_own_increase": 4.15,
+"plan_10b5_1": null,
+"market_cap": 327640336,
+"sector": "Finance/Investors Services",
+"sector_broad": "Finance",
+"url": "https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=TCPC&type=4&dateb=&owner=include&count=40",
+"collected_at": "2026-12-13T00:18:43+00:00",
+"in_universe": true,
+"n_insiders_30d": 1,
+"insiders_30d": [
+"Saba Capital Management, L.P."
+],
+"value_30d_all_insiders": 2827383,
+"ctx": {
+"price": {
+"last_date": "2026-12-11",
+"last_close": 3.98,
+"ret_5d": -0.0293,
+"ret_20d": -0.0316,
+"ret_60d": -0.005,
+"ret_250d": -0.2126,
+"vol_60d_ann": 0.27,
+"pct_from_52w_high": -0.2231,
+"avg_dollar_volume_20d": 3232339
+},
+"filings": {
+"eightk_120d": [
+"2026-11-05",
+"2026-09-25",
+"2026-09-04"
+],
+"dilution_365d": [],
+"periodic": [
+{
+"date": "2026-11-05",
+"form": "10-Q"
+},
+{
+"date": "2026-08-06",
+"form": "10-Q"
+}
+],
+"form144_90d": 0
+},
+"news": [
+{
+"date": "2026-12-08",
+"source": "Yahoo",
+"headline": "4 Dividend Stocks Yielding Over 6% That Turn a Roth IRA Into a Tax-Free Cash Machine",
+"summary": "Four high-yield BDCs hand the IRS a surprisingly large cut every single year, and the bill grows with your bracket. One account type decides how much of that income you actually keep, and the 20-year math is hard to ignore."
+},
+{
+"date": "2026-11-24",
+"source": "SeekingAlpha",
+"headline": "Why Retirement Income Portfolios Can't Ignore Private Credit",
+"summary": "The bull case for BDCs: structural benefits could strengthen retirement income, and market pessimism may offer conservative investors an attractive entry..."
+},
+{
+"date": "2026-11-11",
+"source": "Yahoo",
+"headline": "Fitch cuts BlackRock TCP to ’BB-’ on asset quality woes and strategic uncertainty",
+"summary": "Investing.com -- Fitch Ratings downgraded BlackRock TCP Capital Corp's (NASDAQ:TCPC) debt ratings to ‘BB-’ from ‘BB’ on Wednesday, maintaining a negative outlook as credit deterioration and franchise contraction cloud the business development company’s operational trajectory. The rating agency highl"
+}
+],
+"metrics": {
+"marketCapitalization": 333.93304,
+"52WeekHigh": 6.23,
+"52WeekLow": 3.08,
+"beta": 1.0826435,
+"currentRatioQuarterly": 13.9398,
+"totalDebt/totalEquityQuarterly": 0.693,
+"netProfitMarginTTM": -128.77,
+"revenueGrowthTTMYoy": -29.26,
+"cashPerSharePerShareQuarterly": 3.017,
+"bookValuePerShareQuarterly": 5.6135,
+"pbQuarterly": 0.7126,
+"psTTM": 2.1543,
+"epsTTM": -2.3629
+},
+"insider_history": {
+"company_past_buys": 12,
+"company": {
+"n": 18,
+"n_measured": 18,
+"avg_excess_63d": -0.0992,
+"share_beating_iwm": 0.11,
+"last": "2026-03-17"
+},
+"this_insider": {
+"n": 0
+}
+},
+"earnings": {
+"next_report": "2027-02-25",
+"days_to_next_report": 76
+},
+"market": {
+"iwm_ret_20d": -0.0546,
+"iwm_ret_60d": -0.0777
+},
+"buyback": {
+"found": false,
+"searched_days": 365
+}
+},
+"baseline": 22.2,
+"ai": {
+"score": 42,
+"type_achat": "fonds_10pct",
+"risque_dilution": "faible",
+"these": "Saba Capital is an activist closed-end/BDC arbitrage fund accumulating a discounted BDC (P/B ~0.71). This is a 10%-owner fund averaging into a 4% position increase, not a management buy with private information. Fundamentals are deteriorating: a Fitch downgrade with negative outlook, negative TTM earnings and falling revenue. Past company insider buys have badly lagged IWM (11% beat rate), so the edge over 21 days is slight at best.",
+"signaux_positifs": [
+"Large dollar amount (~$1.46M, ~$2.8M over 30 days) from a known activist that may push for value-unlocking actions",
+"Deep discount to book (P/B ~0.71)",
+"Stock has held up versus a falling IWM over 20 and 60 days",
+"No recent dilutive registrations"
+],
+"signaux_negatifs": [
+"Buyer is a 10% owner fund, likely averaging down or running a discount-arbitrage strategy",
+"Fitch cut to BB- with negative outlook on asset quality",
+"Negative TTM EPS and revenue down ~29% YoY, so NAV erosion risk",
+"Company insider buys historically lost to IWM (avg -9.9% over 63 days, 11% beat rate)",
+"Only 4% increase relative to existing holding"
+],
+"catalyseur": "none known (possible Saba activism; next earnings 2027-02-25, outside horizon)",
+"model": "claude-opus-5-5",
+"prompt_version": "v1.3.1-2026-12-02",
+"tokens": {
+"in": 3048,
+"out": 500
+},
+"readings": [
+42
+],
+"score_raw": 42,
+"gate": [
+"10% holder or fund"
+]
+},
+"scored_at": "2026-12-13T00:23:17+00:00",
+"dette": {
+"p_gain": 0.525,
+"score": 52,
+"ecart_dette": 0.6667,
+"dispersion": 3.0551,
+"p_verbal": 0.4,
+"hypotheses_cles_perte": [
+"Cet achat est le deuxième bloc de Saba en un mois.",
+"L'action cotait près de ses plus bas niveaux au moment de l'achat.",
+"Les petites capitalisations ont rebondi jusqu'au début de la nouvelle année."
+],
+"hypotheses_cles_gain": [
+"Dans les jours suivants, les traders ont interprété l'achat de Saba comme un signe d'offre de rachat, de liquidation ou de changement de direction",
+"Des acheteurs de BDC en quête de décote, attirés par la couverture sur les hauts rendements, sont intervenus",
+"TCPC a battu l'IWM sur la période"
+],
+"version_methode": "dette-v1"
+},
+"outcome": {}
+},
+{
+"accession": "cec15398f8ae6cf5",
+"ticker": "DGICA",
+"issuer": "Donegal Group Inc. Class A Common Stock",
+"filing_date": "2026-12-11",
+"owners": [
+{
+"name": "DONEGAL MUTUAL INSURANCE CO",
+"title": ""
+}
+],
+"trade_first": "2026-12-09",
+"trade_last": "2026-12-09",
+"n_tx": 1,
+"shares": 10000,
+"value": 176935.0,
+"avg_price": 17.6935,
+"owned_after": 14586941,
+"pct_own_increase": 0.07,
+"plan_10b5_1": null,
+"market_cap": 640248689,
+"sector": "Property-Casualty Insurers",
+"sector_broad": "Finance",
+"url": "https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=DGICA&type=4&dateb=&owner=include&count=40",
+"collected_at": "2026-12-13T00:18:43+00:00",
+"in_universe": true,
+"n_insiders_30d": 1,
+"insiders_30d": [
+"DONEGAL MUTUAL INSURANCE CO"
+],
+"value_30d_all_insiders": 2818860,
+"ctx": {
+"price": {
+"last_date": "2026-12-11",
+"last_close": 17.1,
+"ret_5d": -0.042,
+"ret_20d": -0.0981,
+"ret_60d": -0.0844,
+"ret_250d": -0.1246,
+"vol_60d_ann": 0.199,
+"pct_from_52w_high": -0.1492,
+"avg_dollar_volume_20d": 2251104
+},
+"filings": {
+"eightk_120d": [
+"2026-10-29",
+"2026-10-15",
+"2026-10-06"
+],
+"dilution_365d": [],
+"periodic": [
+{
+"date": "2026-11-05",
+"form": "10-Q"
+},
+{
+"date": "2026-08-04",
+"form": "10-Q"
+}
+],
+"form144_90d": 2
+},
+"news": [
+{
+"date": "2026-12-10",
+"source": "SeekingAlpha",
+"headline": "15 Ideal 'Safer' December DiviDog Buys From 30 With Positive Annual Returns",
+"summary": ""
+},
+{
+"date": "2026-12-07",
+"source": "Yahoo",
+"headline": "Is Donegal Group (DGICA) Stock Undervalued Right Now?",
+"summary": "Here at Zacks, our focus is on the proven Zacks Rank system, which emphasizes earnings estimates and estimate revisions to find great stocks. Nevertheless, we are always paying attention to the latest value, growth, and momentum trends to underscore strong picks."
+},
+{
+"date": "2026-12-03",
+"source": "Yahoo",
+"headline": "After Plunging 7.2% in 4 Weeks, Here's Why the Trend Might Reverse for Donegal (DGICA)",
+"summary": "The heavy selling pressure might have exhausted for Donegal (DGICA) as it is technically in oversold territory now. In addition to this technical measure, strong agreement among Wall Street analysts in revising earnings estimates higher indicates that the stock is ripe for a trend reversal."
+},
+{
+"date": "2026-11-24",
+"source": "SeekingAlpha",
+"headline": "15 Attractive Dividend Buys You Might Hold 'Forever' From November's Russell 3000 Index",
+"summary": "A YCharts screen identifies 24 Russell 3000 AMHFS stocks with yields above 4%; the group averaged 10.11%, led by International Seaways."
+},
+{
+"date": "2026-11-19",
+"source": "Yahoo",
+"headline": "Should Value Investors Buy Donegal Group (DGICA) Stock?",
+"summary": "Here at Zacks, our focus is on the proven Zacks Rank system, which emphasizes earnings estimates and estimate revisions to find great stocks. Nevertheless, we are always paying attention to the latest value, growth, and momentum trends to underscore strong picks."
+},
+{
+"date": "2026-11-11",
+"source": "SeekingAlpha",
+"headline": "Buy 18 Ideal 'Safer' November Dividend Dogs Of 10-Year Tenured 81",
+"summary": "Read the list of five low-priced, high-yield tenured dividend dogs stock picks as potential outperformers, with 53.49% net gain potential versus 36.69% for the top ten."
+},
+{
+"date": "2026-11-11",
+"source": "SeekingAlpha",
+"headline": "Donegal: Might Have Fell For A Value Trap (Rating Downgrade)",
+"summary": "Donegal is a Hold: Q3 margins contract and commercial lines exceed a 100% combined ratio; lagging growth and profits make it a value trap. Click for more on DGICA stock."
+}
+],
+"metrics": {
+"marketCapitalization": 732.1292,
+"52WeekHigh": 21.06,
+"52WeekLow": 16.11,
+"beta": -0.01904193,
+"currentRatioQuarterly": 0.0424,
+"totalDebt/totalEquityQuarterly": 0.0529,
+"netProfitMarginTTM": 7.24,
+"revenueGrowthTTMYoy": -3.33,
+"netIncomeEmployeeTTM": 0.0832,
+"cashPerSharePerShareQuarterly": 0.71434,
+"bookValuePerShareQuarterly": 17.6961,
+"pbQuarterly": 0.9948,
+"psTTM": 0.7667,
+"peTTM": 10.5856,
+"epsTTM": 1.8436
+},
+"insider_history": {
+"company_past_buys": 117,
+"company": {
+"n": 119,
+"n_measured": 117,
+"avg_excess_63d": 0.0153,
+"share_beating_iwm": 0.56,
+"last": "2026-11-09"
+},
+"this_insider": {
+"n": 116,
+"n_measured": 114,
+"avg_excess_63d": 0.0144,
+"share_beating_iwm": 0.55,
+"last": "2026-11-09"
+}
+},
+"earnings": {
+"next_report": "2027-02-17",
+"days_to_next_report": 68
+},
+"market": {
+"iwm_ret_20d": -0.0546,
+"iwm_ret_60d": -0.0777
+},
+"buyback": {
+"found": false,
+"searched_days": 365
+}
+},
+"baseline": 22.2,
+"ai": {
+"score": 50,
+"type_achat": "routine",
+"risque_dilution": "faible",
+"these": "Donegal Mutual, the controlling parent and a 10%+ owner, buys DGICA shares in small open-market lots on a near-continuous basis: 116 past buys, averaging only +1.4% excess return over 63 days. This 10,000-share lot adds 0.07% to a 14.6M-share stake and is routine support buying, not an informative signal. The stock trades at about book value after a Q3 margin squeeze. Much of its recent drop tracks the weak small-cap market, so there is no clear edge versus IWM.",
+"signaux_positifs": [
+"Trades at ~1.0x book and ~10.6x P/E with a high dividend yield",
+"Stock down ~10% over 20 days and near its 52-week low; Zacks notes upward estimate revisions",
+"Parent's long buying history has slightly beaten IWM (56% hit rate)",
+"No dilution filings in the past year"
+],
+"signaux_negatifs": [
+"Routine buying by the controlling mutual parent, a 10% owner, with negligible stake increase",
+"Very frequent repeat buyer, so this purchase carries little new information",
+"Q3 margin contraction and a commercial-lines combined ratio above 100% (value-trap downgrade)",
+"Revenue down 3% TTM; part of the drop mirrors IWM's -5.5% over 20 days",
+"Two Form 144 filings in the last 90 days suggest other insiders selling"
+],
+"catalyseur": "none known (next earnings 2027-02-17, outside the 21-day horizon)",
+"model": "claude-opus-5-5",
+"prompt_version": "v1.3.1-2026-12-02",
+"tokens": {
+"in": 3635,
+"out": 523
+},
+"readings": [
+50
+],
+"score_raw": 50,
+"gate": [
+"routine buy"
+]
+},
+"scored_at": "2026-12-13T00:20:48+00:00",
+"dette": {
+"p_gain": 0.5744,
+"score": 57,
+"ecart_dette": 2.0,
+"dispersion": 3.6056,
+"p_verbal": 0.45,
+"hypotheses_cles_perte": [
+"Les petites capitalisations ont connu un rebond de fin d'année qui a fait monter le Russell 2000",
+"En janvier, on parlait de tempêtes hivernales touchant le titre",
+"Les petites capitalisations ont rebondi avant les fêtes et début janvier"
+],
+"hypotheses_cles_gain": [
+"Les acheteurs sont revenus sur les assureurs bon marché début janvier",
+"À la mi-janvier, le titre avait récupéré une grande partie de sa baisse de novembre",
+"Le titre a nettement surperformé l'IWM sur la période"
+],
+"version_methode": "dette-v1"
+},
+"outcome": {}
+},
+{
+"accession": "ec6d64698d89931e",
+"ticker": "FRST",
+"issuer": "Primis Financial Corp. Common Stock",
+"filing_date": "2026-12-11",
+"owners": [
+{
+"name": "Weichert Margaret M",
+"title": ""
+}
+],
+"trade_first": "2026-12-11",
+"trade_last": "2026-12-11",
+"n_tx": 3,
+"shares": 1600,
+"value": 20680.0,
+"avg_price": 12.925,
+"owned_after": 3124,
+"pct_own_increase": 104.99,
+"plan_10b5_1": null,
+"market_cap": 324123871,
+"sector": "Major Banks",
+"sector_broad": "Finance",
+"url": "https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=FRST&type=4&dateb=&owner=include&count=40",
+"collected_at": "2026-12-13T00:18:43+00:00",
+"in_universe": true,
+"n_insiders_30d": 3,
+"insiders_30d": [
+"Diaz Deborah",
+"Saunders Jason Brock",
+"Weichert Margaret M"
+],
+"value_30d_all_insiders": 123986,
+"ctx": {
+"price": {
+"last_date": "2026-12-11",
+"last_close": 12.93,
+"ret_5d": -0.0408,
+"ret_20d": -0.1168,
+"ret_60d": -0.1776,
+"ret_250d": -0.0071,
+"vol_60d_ann": 0.206,
+"pct_from_52w_high": -0.219,
+"avg_dollar_volume_20d": 1941161
+},
+"filings": {
+"eightk_120d": [
+"2026-10-23",
+"2026-08-31"
+],
+"dilution_365d": [
+{
+"date": "2026-07-16",
+"form": "S-3/A"
+},
+{
+"date": "2026-06-25",
+"form": "S-3"
+}
+],
+"periodic": [
+{
+"date": "2026-11-09",
+"form": "10-Q"
+},
+{
+"date": "2026-08-07",
+"form": "10-Q"
+}
+],
+"form144_90d": 0
+},
+"news": [],
+"metrics": {
+"marketCapitalization": 320.652,
+"52WeekHigh": 16.8758,
+"52WeekLow": 12.44,
+"beta": 0.78139436,
+"totalDebt/totalEquityQuarterly": 0.1994,
+"netProfitMarginTTM": 3.47173,
+"revenueGrowthTTMYoy": 63.06354,
+"netIncomeEmployeeTTM": 0.0927,
+"cashPerSharePerShareQuarterly": 0.9708,
+"bookValuePerShareQuarterly": 17.5745,
+"pbQuarterly": 0.8694,
+"psTTM": 1.61872,
+"peTTM": 5.8353,
+"epsTTM": 2.2252
+},
+"insider_history": {
+"company_past_buys": 53,
+"company": {
+"n": 71,
+"n_measured": 71,
+"avg_excess_63d": -0.0497,
+"share_beating_iwm": 0.38,
+"last": "2026-09-10"
+},
+"this_insider": {
+"n": 3,
+"n_measured": 3,
+"avg_excess_63d": -0.038,
+"share_beating_iwm": 0.0,
+"last": "2026-09-03"
+}
+},
+"earnings": {
+"next_report": "2027-01-27",
+"days_to_next_report": 47
+},
+"market": {
+"iwm_ret_20d": -0.0546,
+"iwm_ret_60d": -0.0777
+},
+"buyback": {
+"found": true,
+"announced": "2025-12-18",
+"headline": "Primis Financial Corp. Announces Reauthorization of Stock Repurchase Program",
+"amount": null,
+"pct_mcap": null,
+"mentions": 2
+}
+},
+"baseline": 77.8,
+"ai": {
+"score": 52,
+"type_achat": "routine",
+"risque_dilution": "faible",
+"these": "Director-type insider Weichert doubled a tiny holding with about $21k, part of a 3-insider cluster totaling about $124k after FRST fell 12% in 20 days, well ahead of IWM's 5% drop. The bank trades at 0.87x book and about 6x earnings, so the setup looks cheap. However, the amounts are small, insiders here buy frequently, and past buys have lagged IWM (38% beat rate company-wide, 0% for this insider). The edge looks marginal.",
+"signaux_positifs": [
+"Cluster of 3 insiders within 30 days",
+"Stock-specific drop of -11.7% over 20d vs IWM -5.5%; trades near 52-week low",
+"Valuation of 0.87x book and about 5.8x P/E",
+"Buyback reauthorized in Dec 2025",
+"Insider holding roughly doubled"
+],
+"signaux_negatifs": [
+"Small dollar amounts ($21k for this buy, $124k for the cluster)",
+"Frequent insider buying (71 past buys) with poor track record, average -5% vs IWM",
+"This insider's prior 3 buys all lagged IWM",
+"S-3 shelf filed mid-2026 (likely a routine bank shelf, but it allows issuance)",
+"No news to explain the drop; the reason is unknown"
+],
+"catalyseur": "none known (Q4 earnings 2027-01-27, outside the 21-day window)",
+"model": "claude-opus-5-5",
+"prompt_version": "v1.3.1-2026-12-02",
+"tokens": {
+"in": 2761,
+"out": 505
+},
+"readings": [
+52
+],
+"score_raw": 52,
+"gate": [
+"routine buy"
+]
+},
+"scored_at": "2026-12-13T00:21:17+00:00",
+"dette": {
+"p_gain": 0.4875,
+"score": 49,
+"ecart_dette": -0.3333,
+"dispersion": 4.0415,
+"p_verbal": 0.42,
+"hypotheses_cles_perte": [
+"Le titre a franchi à la baisse son plus bas sur 52 semaines fin décembre",
+"Début janvier, le titre était revenu vers le prix d'entrée",
+"Début janvier, le titre était nettement en retard sur l'indice"
+],
+"hypotheses_cles_gain": [
+"En fin d'année, les banques régionales ont rebondi grâce aux investisseurs chassant les financières bon marché.",
+"Primis a progressé régulièrement en fin d'année.",
+"Around the turn of the year, investors went back into cheap regional lenders."
+],
+"version_methode": "dette-v1"
+},
+"outcome": {}
+},
+{
+"accession": "ecabdc7f320058de",
+"ticker": "OIG",
+"issuer": "Orion180 Insurance Group Inc. Class A common stock",
+"filing_date": "2026-12-11",
+"owners": [
+{
+"name": "DEUTSCH ROBERT V",
+"title": ""
+}
+],
+"trade_first": "2026-12-09",
+"trade_last": "2026-12-09",
+"n_tx": 1,
+"shares": 10000,
+"value": 100500.0,
+"avg_price": 10.05,
+"owned_after": 35002,
+"pct_own_increase": 40.0,
+"plan_10b5_1": null,
+"market_cap": 947491616,
+"sector": "Specialty Insurers",
+"sector_broad": "Finance",
+"url": "https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=OIG&type=4&dateb=&owner=include&count=40",
+"collected_at": "2026-12-13T00:18:43+00:00",
+"in_universe": true,
+"n_insiders_30d": 2,
+"insiders_30d": [
+"DEUTSCH ROBERT V",
+"Gregg Kenneth"
+],
+"value_30d_all_insiders": 1666517,
+"ctx": {
+"price": {
+"last_date": "2026-12-11",
+"last_close": 9.89,
+"ret_5d": -0.0342,
+"ret_20d": -0.0757,
+"ret_60d": null,
+"ret_250d": null,
+"vol_60d_ann": 0.67,
+"pct_from_52w_high": -0.1518,
+"avg_dollar_volume_20d": 1767098
+},
+"filings": {
+"eightk_120d": [
+"2026-11-10",
+"2026-09-21"
+],
+"dilution_365d": [
+{
+"date": "2026-09-21",
+"form": "S-8"
+},
+{
+"date": "2026-09-21",
+"form": "424B4"
+},
+{
+"date": "2026-09-09",
+"form": "S-1/A"
+},
+{
+"date": "2026-08-20",
+"form": "S-1"
+}
+],
+"periodic": [
+{
+"date": "2026-11-10",
+"form": "10-Q"
+}
+],
+"form144_90d": 0
+},
+"news": [
+{
+"date": "2026-12-11",
+"source": "Yahoo",
+"headline": "Insurance Brokers Poised for Continued Organic Revenue Growth in 2027, UBS Says",
+"summary": "US insurance brokers are likely to see stable to modestly accelerating organic revenue growth next y"
+},
+{
+"date": "2026-12-08",
+"source": "Yahoo",
+"headline": "Orion180® Named to Inc.’s 2026 Best in Business List",
+"summary": "The Annual Awards Recognize Industry-Leading Companies For Outstanding Achievements And Meaningful ImpactMELBOURNE, Fla., Dec. 08, 2026 (GLOBE NEWSWIRE) -- Orion180 Insurance Group Inc. (“Orion180”) (NASDAQ: OIG), a leading provider of flexible, customer-centric homeowners and flood insurance soluti"
+},
+{
+"date": "2026-11-23",
+"source": "Yahoo",
+"headline": "Top 3 Growth Stocks To Watch In November 2026",
+"summary": "Germany’s latest economic readings point to firm private sector activity, with exports and services both on the upswing. That kind of steady demand can be a powerful tailwind for businesses that already appear positioned for strong profit growth and have solid balance sheets. This article highlights"
+},
+{
+"date": "2026-11-22",
+"source": "Yahoo",
+"headline": "3 Growth Stocks To Watch With Earnings Growth Up To 81%",
+"summary": "Inflation is squeezing household budgets, yet many listed businesses are still growing their profits at a healthy clip. When prices keep climbing, companies that can lift earnings without stretching their finances too far can look especially interesting. This article highlights three such high poten"
+},
+{
+"date": "2026-11-18",
+"source": "Yahoo",
+"headline": "Orion180’s CEO Just Bought $1 Million of Stock Below Its IPO Price: “We’re Built to Compete”",
+"summary": "Key TakeawaysOrion180 founder and CEO Ken Gregg bought $1 million of stock on Nov. 12 at an average $10."
+},
+{
+"date": "2026-11-12",
+"source": "Yahoo",
+"headline": "Orion180 (OIG) Q3 2026 Earnings Call Transcript",
+"summary": "Managed premiums jumped 72% in its first quarter as a public company"
+},
+{
+"date": "2026-11-11",
+"source": "Yahoo",
+"headline": "Orion180 Insurance Group Q3 Earnings Call Highlights",
+"summary": "Orion180 Insurance Group (NASDAQ:OIG) reported a 58% increase in third-quarter revenue and a 32% rise in net income, as the specialty property insurer expanded premiums written and improved its underwriting results in its first earnings report as a public company. Revenue rose to $53.9 million from"
+}
+],
+"metrics": {
+"marketCapitalization": 979.68555,
+"52WeekHigh": 12.06,
+"52WeekLow": 7.78,
+"beta": -5.4252696,
+"currentRatioQuarterly": 0.2236,
+"totalDebt/totalEquityQuarterly": 1.0692,
+"netProfitMarginTTM": 21.85,
+"revenueGrowthTTMYoy": 341.87,
+"netIncomeEmployeeTTM": -186533.6,
+"cashPerSharePerShareQuarterly": 1.6729,
+"bookValuePerShareQuarterly": 0.5285,
+"pbQuarterly": 18.2395,
+"psTTM": 10.0938,
+"peTTM": 46.1942,
+"epsTTM": 0.2142
+},
+"insider_history": {
+"company_past_buys": 1,
+"company": {
+"n": 1,
+"n_measured": 0,
+"avg_excess_63d": null,
+"share_beating_iwm": null,
+"last": "2026-10-26"
+},
+"this_insider": {
+"n": 0
+}
+},
+"earnings": {},
+"market": {
+"iwm_ret_20d": -0.0546,
+"iwm_ret_60d": -0.0777
+},
+"buyback": {
+"found": false,
+"searched_days": 365
+}
+},
+"baseline": 88.9,
+"ai": {
+"score": 57,
+"type_achat": "opportuniste",
+"risque_dilution": "faible",
+"these": "A director, likely independent given no title, bought $100k at $10.05 near the September 2026 IPO price, a 40% increase in his stake. The CEO bought $1M in November at about $10, so this is a small cluster defending the IPO level after strong Q3 growth. The stock is down only slightly more than IWM, there is no pending registration, and the next earnings and the lockup expiry likely fall outside the 21-day window. The signal is moderately positive, but the dollar amount is modest and valuation is stretched (P/B ~18).",
+"signaux_positifs": [
+"Cluster: CEO bought $1M in Nov and a director bought $100k in Dec, $1.67M in total over 30 days",
+"40% increase in the director's holding",
+"Buying at or near the IPO price after Q3 revenue +58% and managed premiums +72%",
+"No Form 144 sales, and the IPO dilution is already done with no new S-1/S-3 pending"
+],
+"signaux_negatifs": [
+"Small absolute amount for the director ($100k)",
+"Recent IPO with no 60-day history; the stock has not lost much relative to IWM (-7.6% vs -5.5%)",
+"Rich valuation: P/B ~18, P/E ~46, P/S ~10",
+"Florida homeowners/flood insurer exposed to catastrophe risk; high volatility (67% annualized)",
+"Post-IPO lockup expiry (around March 2027) is an overhang"
+],
+"catalyseur": "none known within 21 days; next earnings likely around March 2027",
+"model": "claude-opus-5-5",
+"prompt_version": "v1.3.1-2026-12-02",
+"tokens": {
+"in": 10860,
+"out": 2310
+},
+"readings": [
+57,
+57,
+58
+],
+"score_raw": 57
+},
+"scored_at": "2026-12-13T00:22:41+00:00",
+"dette": {
+"p_gain": 0.6106,
+"score": 61,
+"ecart_dette": 3.0,
+"dispersion": 0.0,
+"p_verbal": 0.45,
+"hypotheses_cles_perte": [
+"Les investisseurs se sont inquiétés des coûts de réassurance",
+"OIG a fini la fenêtre en sous-performant IWM",
+"Des vendeurs pour pertes fiscales de fin d'année, ayant acheté l'IPO plus cher, ont continué à faire pression sur le titre"
+],
+"hypotheses_cles_gain": [
+"OIG est remontée au-dessus du niveau d'achat des deux initiés.",
+"Au 21e jour, OIG avait surperformé son indice de référence.",
+"In early January renewed attention came to the 58% third-quarter revenue jump"
+],
+"version_methode": "dette-v1"
+},
+"outcome": {}
 }
 ]

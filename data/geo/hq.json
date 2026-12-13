@@ -70,6 +70,14 @@
 "src": "wikidata",
 "state": null
 },
+"AROW": {
+"city": "Glens Falls",
+"country": null,
+"lat": 43.312,
+"lon": -73.648,
+"src": "wikidata",
+"state": null
+},
 "BCML": {
 "city": "Walnut Creek",
 "country": "United States",
@@ -537,6 +545,14 @@
 "lon": -81.189,
 "state": "FL"
 },
+"METC": {
+"city": "Lexington",
+"country": "United States",
+"lat": 38.047,
+"lon": -84.496,
+"state": "KY",
+"zip": "40507"
+},
 "MNTN": {
 "city": "Austin",
 "country": "United States",
@@ -580,6 +596,14 @@
 "lon": -71.244,
 "state": "MA",
 "zip": "02492"
+},
+"NCDL": {
+"city": "New York",
+"country": "United States",
+"lat": 40.758,
+"lon": -73.972,
+"state": "NY",
+"zip": "10152"
 },
 "NGS": {
 "city": "Midland",
@@ -679,6 +703,14 @@
 "state": "SC",
 "zip": "29730"
 },
+"QCRH": {
+"city": "Moline",
+"country": "United States",
+"lat": 41.481,
+"lon": -90.487,
+"state": "IL",
+"zip": "61265"
+},
 "RDW": {
 "city": "Q16568",
 "country": null,
@@ -693,6 +725,14 @@
 "lat": 36.154,
 "lon": -95.993,
 "state": "OK"
+},
+"RRBI": {
+"city": "Alexandria",
+"country": "United States",
+"lat": 31.274,
+"lon": -92.467,
+"state": "LA",
+"zip": "71301"
 },
 "SFST": {
 "city": "Greenville",
