@@ -30809,6 +30809,258 @@
 "outcome": {}
 },
 {
+"accession": "153814ff62e43558",
+"ticker": "AMPX",
+"issuer": "Amprius Technologies Inc. Common Stock",
+"filing_date": "2026-12-11",
+"owners": [
+{
+"name": "DIXON DONALD R",
+"title": ""
+}
+],
+"trade_first": "2026-12-04",
+"trade_last": "2026-12-04",
+"n_tx": 1,
+"shares": 50000,
+"value": 373995.0,
+"avg_price": 7.4799,
+"owned_after": 409380,
+"pct_own_increase": 13.91,
+"plan_10b5_1": null,
+"market_cap": 1098360661,
+"sector": "Industrial Machinery/Components",
+"sector_broad": "Miscellaneous",
+"url": "https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=AMPX&type=4&dateb=&owner=include&count=40",
+"collected_at": "2026-12-13T00:50:57+00:00",
+"in_universe": true,
+"n_insiders_30d": 1,
+"insiders_30d": [
+"DIXON DONALD R"
+],
+"value_30d_all_insiders": 747990,
+"ctx": {
+"price": {
+"last_date": "2026-12-11",
+"last_close": 7.27,
+"ret_5d": -0.0082,
+"ret_20d": -0.1293,
+"ret_60d": -0.2379,
+"ret_250d": -0.3336,
+"vol_60d_ann": 0.909,
+"pct_from_52w_high": -0.6827,
+"avg_dollar_volume_20d": 39565465
+},
+"filings": {
+"eightk_120d": [
+"2026-11-10",
+"2026-09-28",
+"2026-08-13"
+],
+"dilution_365d": [
+{
+"date": "2026-10-09",
+"form": "S-3ASR"
+},
+{
+"date": "2026-03-06",
+"form": "S-8"
+}
+],
+"periodic": [
+{
+"date": "2026-11-12",
+"form": "10-Q"
+},
+{
+"date": "2026-08-06",
+"form": "10-Q"
+}
+],
+"form144_90d": 6
+},
+"news": [
+{
+"date": "2026-12-09",
+"source": "Yahoo",
+"headline": "Amprius Stock Has The Bull Case Changed After Domestic Battery Supply Deal",
+"summary": "Group14 Technologies recently announced a multi-year agreement to supply its SCC55 silicon carbon anode material to Amprius Technologies for extreme performance, NDAA compliant battery cells aimed at defense and aerospace customers. The deal gives Amprius Technologies a domestic source of a critical"
+},
+{
+"date": "2026-12-08",
+"source": "Yahoo",
+"headline": "Group14 and Amprius Scale U.S. Battery Supply Chain to Power Next-Gen Defense and Drone Applications",
+"summary": "Group14 Technologies, the world's leading manufacturer of advanced silicon battery materials, and Amprius Technologies, Inc., a leader in next-generation silicon-anode lithium-ion batteries, today announced a multi-year commercial supply agreement to power extreme-performance battery cells. By integ"
+},
+{
+"date": "2026-12-04",
+"source": "Benzinga",
+"headline": "12 Industrials Stocks Moving In Friday's After-Market Session",
+"summary": "Gainers\n\nNew Horizon Aircraft (NASDAQ:HOVR) stock moved upwards by 4.7% to $1.46 during Friday&#39;s after-market session. The company&#39;s market cap stands at $99.3 million. \nJulong Holding (NASDAQ:JLHL) stock moved"
+},
+{
+"date": "2026-12-03",
+"source": "Yahoo",
+"headline": "Here is Why Billionaires are Piling on Amprius Technologies (AMPX)",
+"summary": "We just published a list of the 10 Best Battery Stocks to Buy According to Billionaires, and Amprius Technologies Inc. (NYSE:AMPX) ranked 6th on this list. Batteries were thought of as an EV story, but in 2026 they have become more of a power story. They have seen evolving sources of demand such as "
+},
+{
+"date": "2026-12-01",
+"source": "Yahoo",
+"headline": "Amprius Technologies (AMPX) Stock Looks Fully Priced After Its 87% Run",
+"summary": "Amprius Technologies has seen sharp swings in its share price in recent years, which puts a spotlight on a simple question for you as an investor. Is the current US$7.81 stock price meaningfully backed by the revenue the business is generating and aiming for, or has the market moved ahead of its sal"
+},
+{
+"date": "2026-12-01",
+"source": "Yahoo",
+"headline": "Amprius Sets December 2026 Events Schedule",
+"summary": "FREMONT, Calif., December 01, 2026--Amprius Technologies, Inc. (\"Amprius\" or the \"Company\") (NYSE: AMPX), a leader in silicon anode lithium-ion batteries, today announced its schedule for December appearances and activities."
+},
+{
+"date": "2026-11-30",
+"source": "Yahoo",
+"headline": "How Amprius Technologies (AMPX) Is Winning Defense and LEV Contracts?",
+"summary": "Brown Capital Management, an investment management company, released its third-quarter 2026 investor letter for “The Brown Capital Management Small Company Strategy.” The letter can be downloaded here. During the quarter, the strategy returned 8.72%, outperforming the Russell 2000® Growth Index’s -9"
+},
+{
+"date": "2026-11-27",
+"source": "Yahoo",
+"headline": "Amprius Technologies Fell While Sales Rose",
+"summary": "Amprius Technologies has spent the past year swinging between upbeat contracts and uncomfortable questions, from record quarterly revenue and raised 2026 guidance to a sharp selloff after a short seller challenged its disclosures. Investors who held Amprius Technologies over the past year are down 4"
+},
+{
+"date": "2026-11-23",
+"source": "Benzinga",
+"headline": "XCHG Limited Announces Its First European Assembly Plant In Spain To Diversify Its Global Supply Chain And Accelerate R&D In Grid-Independent Charging Technology",
+"summary": ""
+},
+{
+"date": "2026-11-20",
+"source": "Benzinga",
+"headline": "Shares of solar, wind and clean energy stocks are trading lower following reports suggesting President Trump may cancel an additional $12 billion of funding for clean energy projects.",
+"summary": ""
+},
+{
+"date": "2026-11-16",
+"source": "Benzinga",
+"headline": "Zeo Energy Signs Memorandum Of Understanding With Creekstone Energy",
+"summary": ""
+},
+{
+"date": "2026-11-13",
+"source": "Yahoo",
+"headline": "Are Business Services Stocks Lagging  Amprius Technologies, Inc. (AMPX) This Year?",
+"summary": "Here is how Amprius Technologies (AMPX) and Deluxe (DLX) have performed compared to their sector so far this year."
+},
+{
+"date": "2026-11-13",
+"source": "Yahoo",
+"headline": "Is Amprius Technologies (AMPX) Too Pricey For Its Sales Growth?",
+"summary": "Amprius Technologies has seen its share price move in different directions over recent periods, yet the real question for investors is whether the current US$8.35 price is reasonable when set against its sales. With the business drawing attention through both its long term return profile and fresh c"
+},
+{
+"date": "2026-11-13",
+"source": "Yahoo",
+"headline": "Ameriprise Financial CFO Outlines Adviser Growth Strategy as Talent Competition Heats Up",
+"summary": "Ameriprise Financial (NYSE:AMP) plans to maintain a disciplined approach to recruiting financial advisers as competition for talent remains intense, Chief Financial Officer Walter Berman said during a company news event. Berman said the company’s primary focus is on growing existing adviser practic"
+},
+{
+"date": "2026-11-13",
+"source": "Yahoo",
+"headline": "Amprius Technologies (AMPX) Lifted Its 2026 Outlook, Is It A Bargain?",
+"summary": "Amprius Technologies (AMPX) just paired a fresh revenue outlook of US$145 million for 2026 with third quarter results that showed higher sales and a smaller loss than a year earlier. The guidance update came after a choppy spell for Amprius Technologies’ stock, with a 7 day share price return of 11."
+}
+],
+"metrics": {
+"marketCapitalization": 1066.0991,
+"52WeekHigh": 24.225,
+"52WeekLow": 5.1514,
+"beta": 2.344419,
+"currentRatioQuarterly": 4.2119,
+"totalDebt/totalEquityQuarterly": 0,
+"netProfitMarginTTM": -28.43,
+"revenueGrowthTTMYoy": 117.35,
+"netIncomeEmployeeTTM": -0.3721,
+"cashPerSharePerShareQuarterly": 0.4139,
+"bookValuePerShareQuarterly": 0.8504,
+"pbQuarterly": 11.3402,
+"psTTM": 8.398,
+"epsTTM": -0.2673
+},
+"insider_history": {
+"company_past_buys": 0
+},
+"earnings": {
+"next_report": "2027-03-02",
+"days_to_next_report": 81
+},
+"market": {
+"iwm_ret_20d": -0.0546,
+"iwm_ret_60d": -0.0777
+},
+"buyback": {
+"found": false,
+"searched_days": 365
+}
+},
+"baseline": 55.6,
+"ai": {
+"score": 57,
+"type_achat": "opportuniste",
+"risque_dilution": "moyen",
+"these": "Director Donald Dixon made his first open-market buys in the company: about $748k across two purchases in 30 days, including this $374k buy that lifts his stake 14%. He bought after a roughly 68% fall from the 52-week high and a short-seller selloff, while revenue is growing about 117% and 2026 guidance was raised. The signal is weakened by a fresh S-3ASR shelf that could fund an ATM, six Form 144 sale notices in 90 days, modest cash per share and very high volatility. This is a single insider, not a cluster.",
+"signaux_positifs": [
+"First-ever open-market purchases by this insider in the company",
+"Repeat buying within 30 days, about $748k total",
+"Stake raised about 14%, a meaningful size for a director",
+"Bought after a sharp drop (-24% over 60d, -68% from 52w high), well beyond IWM's -8%",
+"Raised 2026 revenue guidance to $145M and a new Group14 defense supply deal",
+"No debt, current ratio of 4.2"
+],
+"signaux_negatifs": [
+"S-3ASR automatic shelf filed in Oct 2026 points to possible ATM or secondary dilution",
+"6 Form 144 filings in 90 days show other insiders selling",
+"Short-seller allegations about disclosures still hang over the stock",
+"Still loss-making with low cash per share (~$0.41) at a high P/S (~8.4)",
+"Very high volatility (91% annualised, beta 2.3) in a weak small-cap tape",
+"Single insider, role unconfirmed (likely a director), no cluster"
+],
+"catalyseur": "none known within 21 days (next earnings ~2027-03-02); December investor events and defense contract news are possible",
+"model": "claude-opus-5-5",
+"prompt_version": "v1.3.1-2026-12-02",
+"tokens": {
+"in": 14289,
+"out": 2772
+},
+"readings": [
+55,
+57,
+57
+],
+"score_raw": 57
+},
+"scored_at": "2026-12-13T00:51:33+00:00",
+"dette": {
+"p_gain": 0.5498,
+"score": 55,
+"ecart_dette": 1.3333,
+"dispersion": 2.3094,
+"p_verbal": 0.45,
+"hypotheses_cles_perte": [
+"Tax-related selling hit the stock in mid-December",
+"À la mi-décembre, des vendeurs pour raisons fiscales vendaient le titre",
+"Les autres initiés étaient vendeurs, pas acheteurs"
+],
+"hypotheses_cles_gain": [
+"After the holidays, renewed interest in drone and defense batteries emerged.",
+"The appearances and renewed interest pulled momentum traders back into the stock.",
+"By the 21st session the stock had climbed back above Dixon's purchase price of about $7.48."
+],
+"version_methode": "dette-v1"
+},
+"outcome": {}
+},
+{
 "accession": "31a3794ed0db4bb6",
 "ticker": "ETD",
 "issuer": "Ethan Allen Interiors Inc. Common Stock",
