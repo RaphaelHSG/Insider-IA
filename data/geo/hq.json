@@ -545,6 +545,14 @@
 "lon": -81.189,
 "state": "FL"
 },
+"MCB": {
+"city": "New York",
+"country": "United States",
+"lat": 40.745,
+"lon": -73.978,
+"state": "NY",
+"zip": "10016"
+},
 "METC": {
 "city": "Lexington",
 "country": "United States",
@@ -605,6 +613,22 @@
 "state": "NY",
 "zip": "10152"
 },
+"NCV": {
+"city": "Greenfield",
+"country": "United States",
+"lat": 42.627,
+"lon": -72.602,
+"state": "MA",
+"zip": "01301"
+},
+"NCZ": {
+"city": "Greenfield",
+"country": "United States",
+"lat": 42.627,
+"lon": -72.602,
+"state": "MA",
+"zip": "01301"
+},
 "NGS": {
 "city": "Midland",
 "country": "United States",
@@ -649,6 +673,22 @@
 "state": "AK",
 "zip": "99524"
 },
+"NWBI": {
+"city": "Warren",
+"country": null,
+"lat": 41.844,
+"lon": -79.142,
+"src": "wikidata",
+"state": null
+},
+"NWFL": {
+"city": "Honesdale",
+"country": "United States",
+"lat": 41.616,
+"lon": -75.258,
+"state": "PA",
+"zip": "18431"
+},
 "OIG": {
 "city": "Melbourne",
 "country": "United States",
@@ -678,6 +718,14 @@
 "lon": -74.006,
 "src": "wikidata",
 "state": null
+},
+"PKBK": {
+"city": "Washington Township",
+"country": "United States",
+"lat": 39.757,
+"lon": -75.122,
+"state": "NJ",
+"zip": "08080"
 },
 "PLUG": {
 "city": "Slingerlands",
@@ -781,6 +829,14 @@
 "state": "NY",
 "zip": "10017"
 },
+"TCBX": {
+"city": "Humble",
+"country": "United States",
+"lat": 30.014,
+"lon": -95.283,
+"state": "TX",
+"zip": "77338"
+},
 "TCPC": {
 "city": "Santa Monica",
 "country": "United States",
@@ -847,6 +903,14 @@
 "country": null,
 "lat": 34.744,
 "lon": -92.288,
+"src": "wikidata",
+"state": null
+},
+"UPST": {
+"city": "San Mateo",
+"country": null,
+"lat": 37.554,
+"lon": -122.313,
 "src": "wikidata",
 "state": null
 },
