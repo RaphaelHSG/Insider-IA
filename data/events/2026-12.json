@@ -34676,6 +34676,401 @@
 "outcome": {}
 },
 {
+"accession": "01f98ab5bdb623b3",
+"ticker": "CWBC",
+"issuer": "Community West Bancshares Common Stock",
+"filing_date": "2026-12-14",
+"owners": [
+{
+"name": "BARTLEIN ROBERT",
+"title": ""
+}
+],
+"trade_first": "2026-12-14",
+"trade_last": "2026-12-14",
+"n_tx": 1,
+"shares": 2000,
+"value": 43800.0,
+"avg_price": 21.9,
+"owned_after": 456696,
+"pct_own_increase": 0.44,
+"plan_10b5_1": null,
+"market_cap": 588899070,
+"sector": "Major Banks",
+"sector_broad": "Finance",
+"url": "https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=CWBC&type=4&dateb=&owner=include&count=40",
+"collected_at": "2026-12-16T00:39:53+00:00",
+"in_universe": true,
+"n_insiders_30d": 5,
+"insiders_30d": [
+"BARTLEIN ROBERT",
+"CAGLE DAWN M",
+"GILL JAGROOP",
+"LIVINGSTON SHANNON R",
+"STOVESAND KIRK"
+],
+"value_30d_all_insiders": 792057,
+"ctx": {
+"price": {
+"last_date": "2026-12-14",
+"last_close": 21.7,
+"ret_5d": -0.0565,
+"ret_20d": -0.1467,
+"ret_60d": -0.1631,
+"ret_250d": -0.086,
+"vol_60d_ann": 0.219,
+"pct_from_52w_high": -0.2183,
+"avg_dollar_volume_20d": 6548688
+},
+"filings": {
+"eightk_120d": [
+"2026-10-22"
+],
+"dilution_365d": [
+{
+"date": "2026-02-24",
+"form": "424B3"
+}
+],
+"periodic": [
+{
+"date": "2026-11-06",
+"form": "10-Q"
+},
+{
+"date": "2026-08-10",
+"form": "10-Q"
+}
+],
+"form144_90d": 1
+},
+"news": [
+{
+"date": "2026-12-07",
+"source": "Yahoo",
+"headline": "Community West Bancshares (CWBC): Can Merger Benefits Drive Cheap-Stock Growth?",
+"summary": "In 10 Best Cheap Stocks with High Growth Potential, Community West Bancshares (NASDAQ:CWBC) ranks eighth. Finding a cheap stock is easy but finding one whose business can grow enough to make today’s valuation look like a bargain takes a lot more work. For investors willing to research smaller compan"
+},
+{
+"date": "2026-11-20",
+"source": "Yahoo",
+"headline": "Why Deposit Insurance Could Lift These 3 U.S. Community Bank Stocks",
+"summary": "Regulators are turning up the heat on big banks, private equity giants, AI heavy finance and asset managers, while talk of richer deposit insurance puts a fresh spotlight on community institutions. That mix could quietly reshape where everyday money feels safest and where returns might be more or le"
+}
+],
+"metrics": {
+"marketCapitalization": 588.0849,
+"52WeekHigh": 28.17,
+"52WeekLow": 21.68,
+"beta": 0.964711,
+"totalDebt/totalEquityQuarterly": 0.1244,
+"netProfitMarginTTM": 21.2064,
+"revenueGrowthTTMYoy": 18.42733,
+"netIncomeEmployeeTTM": 0.1022,
+"cashPerSharePerShareQuarterly": 0.2096,
+"bookValuePerShareQuarterly": 22.1925,
+"pbQuarterly": 1.1732,
+"psTTM": 2.5452,
+"peTTM": 17.5968,
+"epsTTM": 1.581
+},
+"insider_history": {
+"company_past_buys": 46,
+"company": {
+"n": 77,
+"n_measured": 77,
+"avg_excess_63d": 0.0079,
+"share_beating_iwm": 0.53,
+"last": "2026-09-01"
+},
+"this_insider": {
+"n": 8,
+"n_measured": 8,
+"avg_excess_63d": 0.0283,
+"share_beating_iwm": 0.62,
+"last": "2025-04-28"
+}
+},
+"earnings": {
+"next_report": "2027-01-20",
+"days_to_next_report": 37
+},
+"market": {
+"iwm_ret_20d": -0.0599,
+"iwm_ret_60d": -0.0816
+},
+"buyback": {
+"found": false,
+"searched_days": 365
+}
+},
+"baseline": 55.6,
+"ai": {
+"score": 57,
+"type_achat": "routine",
+"risque_dilution": "faible",
+"these": "Five insiders bought about $792k in 30 days as CWBC fell to its 52-week low, around 0.98x book. The drop is roughly 9 points worse than IWM over 20 days, and the filings show no fundamental reason for it. Bartlein's own buy is small ($44k, +0.44% of his holding), and insider buying at this bank is frequent with only a modest past edge, so the signal is mild. Cheap valuation plus the cluster justify a slight tilt above neutral.",
+"signaux_positifs": [
+"Cluster of 5 insiders buying within 30 days, about $792k total",
+"Stock at 52-week low, roughly 1x book value, P/E about 17.6",
+"Stock-specific underperformance (-14.7% vs IWM -6% over 20 days) with no negative news",
+"This insider's past buys beat IWM 62% of the time, average +2.8% over 63 days",
+"Low leverage, profitable, revenue growth about 18%"
+],
+"signaux_negatifs": [
+"Individual purchase is tiny relative to his holding (0.44%)",
+"Company has a heavy routine insider-buying history (77 buys) with near-zero average edge",
+"A Form 144 was filed in the last 90 days, so some insider selling too",
+"A 424B3 in Feb 2026 (likely merger-related) means the share count has grown",
+"Weak small-cap market backdrop"
+],
+"catalyseur": "none known within 21 days (next earnings 2027-01-20, outside the horizon)",
+"model": "claude-opus-5-5",
+"prompt_version": "v1.3.1-2026-12-02",
+"tokens": {
+"in": 9120,
+"out": 2235
+},
+"readings": [
+57,
+57,
+58
+],
+"score_raw": 57,
+"gate": [
+"routine buy"
+]
+},
+"scored_at": "2026-12-16T00:41:53+00:00",
+"dette": {
+"p_gain": 0.4378,
+"score": 44,
+"ecart_dette": -1.6667,
+"dispersion": 1.1547,
+"p_verbal": 0.47,
+"hypotheses_cles_perte": [
+"Dans la seconde moitié de décembre, des vendeurs motivés par des raisons fiscales ont pesé sur le titre",
+"Chaque rebond s'est estompé sur des volumes faibles de vacances",
+"Les petites capitalisations ont rebondi en fin d'année, laissant CWBC derrière"
+],
+"hypotheses_cles_gain": [
+"CWBC a rebondi plus vite que l'indice des petites capitalisations.",
+"Pendant les fêtes, des investisseurs value ont acheté régulièrement l'action, attirés par les achats d'initiés",
+"CWBC est remontée vers le haut de la fourchette des bas 20 $"
+],
+"version_methode": "dette-v1"
+},
+"outcome": {}
+},
+{
+"accession": "10058d7f0633fc1b",
+"ticker": "BBDC",
+"issuer": "Barings BDC Inc. Common Stock",
+"filing_date": "2026-12-14",
+"owners": [
+{
+"name": "Mulhern Mark F",
+"title": ""
+}
+],
+"trade_first": "2026-12-11",
+"trade_last": "2026-12-11",
+"n_tx": 1,
+"shares": 31606,
+"value": 248107.1,
+"avg_price": 7.85,
+"owned_after": 46461,
+"pct_own_increase": 212.76,
+"plan_10b5_1": null,
+"market_cap": 846031623,
+"sector": "Diversified Financial Services",
+"sector_broad": "Finance",
+"url": "https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=BBDC&type=4&dateb=&owner=include&count=40",
+"collected_at": "2026-12-16T00:39:53+00:00",
+"in_universe": true,
+"n_insiders_30d": 1,
+"insiders_30d": [
+"Mulhern Mark F"
+],
+"value_30d_all_insiders": 248107,
+"ctx": {
+"price": {
+"last_date": "2026-12-14",
+"last_close": 8.06,
+"ret_5d": 0.0,
+"ret_20d": -0.032,
+"ret_60d": -0.0486,
+"ret_250d": 0.0158,
+"vol_60d_ann": 0.187,
+"pct_from_52w_high": -0.0948,
+"avg_dollar_volume_20d": 5823584
+},
+"filings": {
+"eightk_120d": [
+"2026-11-23",
+"2026-11-05"
+],
+"dilution_365d": [],
+"periodic": [
+{
+"date": "2026-11-05",
+"form": "10-Q"
+},
+{
+"date": "2026-08-05",
+"form": "10-Q"
+}
+],
+"form144_90d": 0
+},
+"news": [
+{
+"date": "2026-12-12",
+"source": "SeekingAlpha",
+"headline": "Buy 6 December Dividend Power Dogs While They Last",
+"summary": "We find six IDEAL safer dogs: PHI, SLRC, NAVI, BBDC, FLNG and EFC, combining dividend coverage with attractive prices."
+},
+{
+"date": "2026-12-09",
+"source": "Yahoo",
+"headline": "After Plunging 9.4% in 4 Weeks, Here's Why the Trend Might Reverse for Barings BDC (BBDC)",
+"summary": "Barings BDC (BBDC) has become technically an oversold stock now, which implies exhaustion of the heavy selling pressure on it. This, combined with strong agreement among Wall Street analysts in revising earnings estimates higher, indicates a potential trend reversal for the stock in the near term."
+},
+{
+"date": "2026-11-24",
+"source": "SeekingAlpha",
+"headline": "Hunting For Bargains In 'Fixed' Income: A Look At BBDC And FSCO",
+"summary": "There is a bull case for discounted BDCs and senior loan funds. They present double-digit yields and income that rise with rates that look like bargains."
+},
+{
+"date": "2026-11-24",
+"source": "SeekingAlpha",
+"headline": "Barings BDC: 100% Coverage Ratio Vs. 24% NAV Discount",
+"summary": "Barings BDC is a 24%-discounted income play; 100% dividend coverage leaves no cushion, though a reset could support revaluation."
+},
+{
+"date": "2026-11-24",
+"source": "SeekingAlpha",
+"headline": "Why Retirement Income Portfolios Can't Ignore Private Credit",
+"summary": "The bull case for BDCs: structural benefits could strengthen retirement income, and market pessimism may offer conservative investors an attractive entry..."
+},
+{
+"date": "2026-11-21",
+"source": "SeekingAlpha",
+"headline": "Barings BDC Showed Weakness, Which I Didn't Expect (Rating Downgrade)",
+"summary": "Barings BDC (BBDC) stock is downgraded to a hold after Q3 revealed weaker NII, modest NAV erosion, and rising non-accruals."
+},
+{
+"date": "2026-11-20",
+"source": "Yahoo",
+"headline": "The Roth Conversion Mistake That Turns $5,425 a Month Tax-Free Into a Five-Figure Tax Bill",
+"summary": "Building a tax-free Roth paycheck is the easy part. One timing decision can hand the IRS a six-figure bill and trigger a Medicare surcharge two years later. Learn which holdings pay the income and how to avoid the trap."
+},
+{
+"date": "2026-11-19",
+"source": "Benzinga",
+"headline": "Alpha Buying: Ares Is Buying What Wall Street Is Afraid Of",
+"summary": "Most of you know Ares through a dividend check. You own Ares Capital (ARCC), collect the income, and occasionally flinch when somebody on television announces that private credit is about to destroy civilization.Fewer"
+}
+],
+"metrics": {
+"marketCapitalization": 845.5082,
+"52WeekHigh": 9.535,
+"52WeekLow": 7.82,
+"beta": 0.76199204,
+"currentRatioQuarterly": 2.829,
+"totalDebt/totalEquityQuarterly": 1.2638,
+"netProfitMarginTTM": 34.18,
+"revenueGrowthTTMYoy": -8.46,
+"cashPerSharePerShareQuarterly": 0.4889,
+"bookValuePerShareQuarterly": 10.919,
+"pbQuarterly": 0.7895,
+"psTTM": 3.2768,
+"peTTM": 9.5873,
+"epsTTM": 0.8414999999999999
+},
+"insider_history": {
+"company_past_buys": 19,
+"company": {
+"n": 23,
+"n_measured": 23,
+"avg_excess_63d": 0.0705,
+"share_beating_iwm": 0.61,
+"last": "2026-06-05"
+},
+"this_insider": {
+"n": 0
+}
+},
+"earnings": {
+"next_report": "2027-02-17",
+"days_to_next_report": 65
+},
+"market": {
+"iwm_ret_20d": -0.0599,
+"iwm_ret_60d": -0.0816
+},
+"buyback": {
+"found": false,
+"searched_days": 365
+}
+},
+"baseline": 44.4,
+"ai": {
+"score": 57,
+"type_achat": "opportuniste",
+"risque_dilution": "faible",
+"these": "Mark Mulhern, likely an independent director (no title given), made his first open-market buy: about $248k, tripling his stake, with the stock near its 52-week low and about 21-24% below NAV. Past insider buys at BBDC have beaten IWM on average (+7% over 63 days, 61% hit rate). The edge is muted because this is a single non-executive buyer in a low-volatility BDC. The fall is partly explained by a weak Q3 (lower NII, NAV erosion, rising non-accruals), and the stock has actually held up better than a falling IWM.",
+"signaux_positifs": [
+"First-ever buy by this insider, tripling his holding (+213%)",
+"Bought near the 52-week low at a ~0.79x P/B discount to NAV",
+"Company insider buys historically beat IWM (avg +7% excess, 61% win rate)",
+"No dilutive registrations in the past year, no Form 144 sales",
+"Possible relief from year-end tax-loss selling into January"
+],
+"signaux_negatifs": [
+"Single insider, likely a director rather than CEO/CFO; no cluster",
+"Weak Q3: lower NII, modest NAV erosion, rising non-accruals, dividend coverage only ~100%",
+"Low-beta BDC unlikely to move enough in 21 days to show a large edge",
+"Sector-wide private credit sentiment headwinds",
+"No buyback programme seen"
+],
+"catalyseur": "none known (next earnings 2027-02-17, outside the 21-day horizon)",
+"model": "claude-opus-5-5",
+"prompt_version": "v1.3.1-2026-12-02",
+"tokens": {
+"in": 10899,
+"out": 2351
+},
+"readings": [
+57,
+57,
+57
+],
+"score_raw": 57
+},
+"scored_at": "2026-12-16T00:41:23+00:00",
+"dette": {
+"p_gain": 0.5744,
+"score": 57,
+"ecart_dette": 2.0,
+"dispersion": 2.0,
+"p_verbal": 0.47,
+"hypotheses_cles_perte": [
+"Les craintes sur le crédit privé sont revenues pendant les fêtes.",
+"Les petites capitalisations, malmenées à l'automne, ont rebondi largement en fin d'année et début janvier.",
+"Le rebond a fait fortement monter IWM."
+],
+"hypotheses_cles_gain": [
+"BBDC a progressé jusqu'au début de la nouvelle année.",
+"BBDC a nettement surperformé IWM à la 21e séance.",
+"Des acheteurs ont commencé à réduire la forte décote sur la valeur d'actif net à l'approche des résultats."
+],
+"version_methode": "dette-v1"
+},
+"outcome": {}
+},
+{
 "accession": "219b1ed7c80155a7",
 "ticker": "TCPC",
 "issuer": "BlackRock TCP Capital Corp. Common Stock",
@@ -34854,6 +35249,443 @@
 "outcome": {}
 },
 {
+"accession": "21e6652a8ee5da08",
+"ticker": "GAM",
+"issuer": "General American Investors Inc. Common Stock",
+"filing_date": "2026-12-14",
+"owners": [
+{
+"name": "DAVIDSON SPENCER",
+"title": ""
+}
+],
+"trade_first": "2026-12-11",
+"trade_last": "2026-12-11",
+"n_tx": 1,
+"shares": 1380,
+"value": 29739.0,
+"avg_price": 21.55,
+"owned_after": 200767,
+"pct_own_increase": 0.69,
+"plan_10b5_1": null,
+"market_cap": 1278619281,
+"sector": "Investment Managers",
+"sector_broad": "Finance",
+"url": "https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=GAM&type=4&dateb=&owner=include&count=40",
+"collected_at": "2026-12-16T00:39:53+00:00",
+"in_universe": true,
+"n_insiders_30d": 3,
+"insiders_30d": [
+"DAVIDSON SPENCER",
+"Majmudar Anang K.",
+"Stark Eugene S"
+],
+"value_30d_all_insiders": 498589,
+"ctx": {
+"price": {
+"last_date": "2026-12-14",
+"last_close": 53.34,
+"ret_5d": -0.0333,
+"ret_20d": -0.0792,
+"ret_60d": -0.0733,
+"ret_250d": 0.0286,
+"vol_60d_ann": 0.192,
+"pct_from_52w_high": -0.1143,
+"avg_dollar_volume_20d": 1519559
+},
+"filings": {
+"eightk_120d": [],
+"dilution_365d": [],
+"periodic": [],
+"form144_90d": 0
+},
+"news": [
+{
+"date": "2026-12-13",
+"source": "SeekingAlpha",
+"headline": "CET: 16% Discount, TTM Yield Of 6.3%, And An Excellent Performance Record",
+"summary": "Central Securities Corporation is attractive for long-term capital growth, with a concentrated portfolio, no leverage, and a 0.41% expense ratio."
+},
+{
+"date": "2026-12-12",
+"source": "SeekingAlpha",
+"headline": "A SWAN Strategy For The Uncertain Times, 7% Income, Potentially Half The Stress",
+"summary": "The bull case for a SWAN strategy: one option targets 7% income with market-like growth; another could pair market-beating growth with half the drawdowns."
+},
+{
+"date": "2026-12-11",
+"source": "SeekingAlpha",
+"headline": "General American Investors: Lock In A 6.80% Yield With Over 1000% Asset Coverage",
+"summary": "The bull case for General American Investors preferred shares: GAM.PR.B yields 6.80%, with A1 credit and over 1,000% asset coverage."
+},
+{
+"date": "2026-12-11",
+"source": "SeekingAlpha",
+"headline": "Weekly Closed-End Fund Roundup (November 29, 2026)",
+"summary": "Closed-end funds rose in all 26 sectors, averaging 3.88% on price and 2.15% on NAV; BlackRock declared capital-gains specials for six funds."
+},
+{
+"date": "2026-12-02",
+"source": "Yahoo",
+"headline": "General American Investors Company Announces: Action Taken by the Board of Directors",
+"summary": "NEW YORK, December 02, 2026--The Board of Directors of General American Investors Company, Inc., a closed-end investment company whose common and preferred shares are listed on the New York Stock Exchange (NYSE symbols - GAM and GAM Pr B, respectively), renewed authorization for the repurchase of up"
+},
+{
+"date": "2026-11-24",
+"source": "Yahoo",
+"headline": "General American Investors (GAM) Stock Looks Cheap By Market Standards",
+"summary": "General American Investors Company has delivered a 95.0% share price gain over the past 5 years, yet the stock has pulled back over shorter time frames. That mix of long term strength and recent weakness puts a simple question on the table for investors who follow General American Investors Company:"
+},
+{
+"date": "2026-11-23",
+"source": "SeekingAlpha",
+"headline": "Weekly Closed-End Fund Roundup (November 15, 2026)",
+"summary": "CEFs fell 0.77% on average this week, widening average sector discounts to 9.38% as NAVs stayed flat."
+},
+{
+"date": "2026-11-21",
+"source": "SeekingAlpha",
+"headline": "10 Best CEFs This Month: Average Yield Of 11% (November 2026)",
+"summary": "The article presents a rigorously screened list of 10 top closed-end funds, or CEFs, for income investors, offering an average 11% yield and an 8.7% discount to NAV."
+},
+{
+"date": "2026-11-17",
+"source": "SeekingAlpha",
+"headline": "Weekly Closed-End Fund Roundup (November 8, 2026)",
+"summary": "CEFs were mixed: Commodities rose 5.05% while MLPs fell 12.19%; OXLC cut its monthly distribution to $0.10 and shares fell 23.33%."
+},
+{
+"date": "2026-11-15",
+"source": "Yahoo",
+"headline": "Elite Dividend Stocks To Watch In November 2026",
+"summary": "Rising refinancing costs in this new credit squeeze are punishing weaker borrowers, which puts consistent dividend payers on many watchlists. Investors worried about income shocks often look for companies that have kept payouts growing through thick and thin. That is where a small group of high yiel"
+}
+],
+"metrics": {
+"marketCapitalization": 1498.0955,
+"52WeekHigh": 68.5699,
+"52WeekLow": 53.094,
+"beta": 0.834134
+},
+"insider_history": {
+"company_past_buys": 58,
+"company": {
+"n": 69,
+"n_measured": 62,
+"avg_excess_63d": 0.0089,
+"share_beating_iwm": 0.58,
+"last": "2026-11-13"
+},
+"this_insider": {
+"n": 13,
+"n_measured": 12,
+"avg_excess_63d": -0.0208,
+"share_beating_iwm": 0.25,
+"last": "2026-09-24"
+}
+},
+"earnings": {
+"next_report": "2027-02-08",
+"days_to_next_report": 56
+},
+"market": {
+"iwm_ret_20d": -0.0599,
+"iwm_ret_60d": -0.0816
+},
+"buyback": {
+"found": false,
+"searched_days": 365
+}
+},
+"baseline": 44.4,
+"ai": {
+"score": 46,
+"type_achat": "routine",
+"risque_dilution": "faible",
+"these": "GAM is a closed-end fund whose insiders, including long-time executive Spencer Davidson, buy shares routinely. This purchase is small, about $30k and a 0.7% increase in holdings. The three-insider cluster looks habitual, not opportunistic. The recent ~8% drop roughly tracks IWM and a widening CEF discount rather than anything stock-specific. Davidson's past buys mostly lagged IWM, so the edge is minimal.",
+"signaux_positifs": [
+"Three insiders bought within 30 days (~$499k combined)",
+"Board renewed the share repurchase authorization on Dec 2",
+"Trading near 52-week low, ~11% below high, possibly at a wide discount to NAV",
+"No dilution filings; low volatility, beta ~0.83"
+],
+"signaux_negatifs": [
+"Tiny purchase relative to existing 200k-share stake",
+"This insider's past buys beat IWM only 25% of the time (avg -2.1% excess)",
+"Insider buying at this fund is frequent and routine (69 past buys)",
+"Reported trade price ($21.55) does not match market price (~$53), so data quality is uncertain",
+"Year-end capital gains distribution may lower the share price within the horizon",
+"Drop mirrors the broad market decline rather than a stock-specific dislocation"
+],
+"catalyseur": "Possible year-end distribution; renewed buyback; next report 2027-02-08 (outside the horizon)",
+"model": "claude-opus-5-5",
+"prompt_version": "v1.3.1-2026-12-02",
+"tokens": {
+"in": 3720,
+"out": 818
+},
+"readings": [
+46
+],
+"score_raw": 46,
+"gate": [
+"routine buy"
+]
+},
+"scored_at": "2026-12-16T00:42:07+00:00",
+"dette": {
+"p_gain": 0.4626,
+"score": 46,
+"ecart_dette": -1.0,
+"dispersion": 2.0,
+"p_verbal": 0.38,
+"hypotheses_cles_perte": [
+"The fund paid its customary year-end distribution in late December.",
+"Les petites capitalisations ont connu un fort rebond jusqu'au nouvel an.",
+"Le Russell 2000 a connu un fort rallye de soulagement jusqu'en janvier."
+],
+"hypotheses_cles_gain": [
+"GAM's discount to net asset value narrowed in late December as bargain hunters moved in",
+"GAM kept rising into early January",
+"By the 21st trading day GAM had beaten IWM by more than the cost threshold"
+],
+"version_methode": "dette-v1"
+},
+"outcome": {}
+},
+{
+"accession": "232bdf9acc377f04",
+"ticker": "GRNT",
+"issuer": "Granite Ridge Resources Inc. Common Stock",
+"filing_date": "2026-12-14",
+"owners": [
+{
+"name": "Miller Matthew Reade",
+"title": ""
+}
+],
+"trade_first": "2026-12-11",
+"trade_last": "2026-12-11",
+"n_tx": 1,
+"shares": 10358,
+"value": 48993.34,
+"avg_price": 4.73,
+"owned_after": 2587501,
+"pct_own_increase": 0.4,
+"plan_10b5_1": null,
+"market_cap": 640613575,
+"sector": "Oil & Gas Production",
+"sector_broad": "Energy",
+"url": "https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=GRNT&type=4&dateb=&owner=include&count=40",
+"collected_at": "2026-12-16T00:39:53+00:00",
+"in_universe": true,
+"n_insiders_30d": 4,
+"insiders_30d": [
+"Kettler Ronald Kyle",
+"MCCARTNEY JOHN",
+"Miller Matthew Reade",
+"Perry Griffin"
+],
+"value_30d_all_insiders": 216543,
+"ctx": {
+"price": {
+"last_date": "2026-12-14",
+"last_close": 4.85,
+"ret_5d": -0.0951,
+"ret_20d": -0.215,
+"ret_60d": 0.0093,
+"ret_250d": 0.0634,
+"vol_60d_ann": 0.607,
+"pct_from_52w_high": -0.238,
+"avg_dollar_volume_20d": 7902572
+},
+"filings": {
+"eightk_120d": [
+"2026-11-19",
+"2026-11-05",
+"2026-09-09",
+"2026-08-19"
+],
+"dilution_365d": [
+{
+"date": "2026-05-29",
+"form": "S-8"
+}
+],
+"periodic": [
+{
+"date": "2026-11-05",
+"form": "10-Q"
+},
+{
+"date": "2026-08-06",
+"form": "10-Q"
+}
+],
+"form144_90d": 0
+},
+"news": [
+{
+"date": "2026-12-07",
+"source": "Yahoo",
+"headline": "Granite Ridge Resources, Inc. (GRNT) Forms 'Hammer Chart Pattern': Time for Bottom Fishing?",
+"summary": "Granite Ridge Resources, Inc. (GRNT) appears to have found support after losing some value lately, as indicated by the formation of a hammer chart. In addition to this technical chart pattern, strong agreement among Wall Street analysts in revising earnings estimates higher enhances the stock's pote"
+},
+{
+"date": "2026-12-04",
+"source": "Yahoo",
+"headline": "5 Value Stocks to Buy as the December Rally Faces Hurdles",
+"summary": "OPRT, RNW, LKNCY, GRNT and RYZ screen as high-earnings-yield value picks as a possible Fed rate hike could complicate the December rally."
+},
+{
+"date": "2026-12-01",
+"source": "Yahoo",
+"headline": "Earnings Estimates Rising for Granite Ridge Resources, Inc. (GRNT): Will It Gain?",
+"summary": "Granite Ridge Resources, Inc. (GRNT) shares have started gaining and might continue moving higher in the near term, as indicated by solid earnings estimate revisions."
+},
+{
+"date": "2026-12-01",
+"source": "Yahoo",
+"headline": "Is Granite Ridge Resources, Inc. (GRNT) Stock Outpacing Its Oils-Energy Peers This Year?",
+"summary": "Here is how Granite Ridge Resources, Inc. (GRNT) and Helmerich & Payne (HP) have performed compared to their sector so far this year."
+},
+{
+"date": "2026-11-30",
+"source": "Yahoo",
+"headline": "Wall Street Analysts Believe Granite Ridge Resources, Inc. (GRNT) Could Rally 54.59%: Here's is How to Trade",
+"summary": "The mean of analysts' price targets for Granite Ridge Resources, Inc. (GRNT) points to a 54.6% upside in the stock. While this highly sought-after metric has not proven reasonably effective, strong agreement among analysts in raising earnings estimates does indicate an upside in the stock."
+},
+{
+"date": "2026-11-20",
+"source": "Yahoo",
+"headline": "Is the Options Market Predicting a Spike in Granite Ridge Resources Stock?",
+"summary": "Investors need to pay close attention to GRNT stock based on the movements in the options market lately."
+},
+{
+"date": "2026-11-19",
+"source": "Yahoo",
+"headline": "Granite Ridge Resources, Inc. Announces Planned Grey Rock Share Distribution",
+"summary": "DALLAS, November 19, 2026--Granite Ridge Resources, Inc. (\"Granite Ridge\" or the \"Company\") (NYSE: GRNT) today announced that affiliates of Grey Rock Investment Partners (\"Grey Rock\") intend to distribute 14,000,000 shares of Granite Ridge common stock on or about November 24, 2026, to the limited p"
+},
+{
+"date": "2026-11-19",
+"source": "Benzinga",
+"headline": "Granite Ridge Says Grey Rock Affiliates Plan Distribution Of 14M Shares To Fund Limited Partners",
+"summary": "Granite Ridge Resources, Inc. (&#34;Granite Ridge&#34; or the &#34;Company&#34;) (NYSE:GRNT) today announced that affiliates of Grey Rock Investment Partners (&#34;Grey Rock&#34;) intend to distribute 14,000,000 shares"
+},
+{
+"date": "2026-11-16",
+"source": "Yahoo",
+"headline": "Granite Ridge Resources, Inc. (GRNT) Now Trades Above Golden Cross: Time to Buy?",
+"summary": "Should investors be excited or worried when a stock's 50-day simple moving average crosses above the 200-day simple moving average?"
+}
+],
+"metrics": {
+"marketCapitalization": 629.3979,
+"52WeekHigh": 6.535,
+"52WeekLow": 4.18,
+"beta": 0.2279172,
+"currentRatioQuarterly": 0.9023,
+"totalDebt/totalEquityQuarterly": 0.8516,
+"netProfitMarginTTM": -9.31,
+"revenueGrowthTTMYoy": 24.18,
+"netIncomeEmployeeTTM": -8.6915,
+"cashPerSharePerShareQuarterly": 0.3248,
+"bookValuePerShareQuarterly": 4.0875,
+"pbQuarterly": 1.0614,
+"psTTM": 1.1235,
+"epsTTM": -0.39969999999999994
+},
+"insider_history": {
+"company_past_buys": 95,
+"company": {
+"n": 122,
+"n_measured": 122,
+"avg_excess_63d": -0.0247,
+"share_beating_iwm": 0.3,
+"last": "2026-09-14"
+},
+"this_insider": {
+"n": 29,
+"n_measured": 29,
+"avg_excess_63d": -0.0209,
+"share_beating_iwm": 0.31,
+"last": "2026-09-14"
+}
+},
+"earnings": {
+"next_report": "2027-03-03",
+"days_to_next_report": 79
+},
+"market": {
+"iwm_ret_20d": -0.0599,
+"iwm_ret_60d": -0.0816
+},
+"buyback": {
+"found": true,
+"announced": "2026-11-09",
+"headline": "Granite Ridge Resources Inc (GRNT) (Q3 2026) Earnings Call Highlights: Record EBITDAX, Buyback ...",
+"amount": 107300000.0,
+"pct_mcap": 0.1675,
+"mentions": 2
+}
+},
+"baseline": 55.6,
+"ai": {
+"score": 51,
+"type_achat": "routine",
+"risque_dilution": "faible",
+"these": "A small ($49k, +0.4% of holding) buy by a serial insider, likely Grey Rock-affiliated, with 29 prior buys that on average lagged IWM. The stock's 21.5% 20-day drop is largely explained by Grey Rock distributing 14M shares to its LPs, an overhang that may keep LP selling going. A four-insider cluster and a large reported buyback offer some support, but this company's long record of insider buys underperforming keeps the edge near neutral.",
+"signaux_positifs": [
+"Four insiders bought within 30 days ($217k total)",
+"Buyback announced Nov 2026, reportedly ~$107M (~17% of market cap)",
+"Stock down 21.5% in 20 days versus IWM -6%",
+"Rising earnings estimates and a high earnings yield"
+],
+"signaux_negatifs": [
+"Small purchase relative to the 2.59M-share holding",
+"Serial buyer: 29 past buys, only 31% beat IWM",
+"Company-wide 122 insider buys averaged -2.5% excess return",
+"Drop explained by the 14M-share Grey Rock LP distribution, a possible ongoing sell overhang",
+"Negative TTM net margin and current ratio below 1"
+],
+"catalyseur": "none known (next earnings 2027-03-03, outside the 21-day horizon)",
+"model": "claude-opus-5-5",
+"prompt_version": "v1.3.1-2026-12-02",
+"tokens": {
+"in": 4179,
+"out": 705
+},
+"readings": [
+51
+],
+"score_raw": 51,
+"gate": [
+"routine buy"
+]
+},
+"scored_at": "2026-12-16T00:42:41+00:00",
+"dette": {
+"p_gain": 0.6341,
+"score": 63,
+"ecart_dette": 3.6667,
+"dispersion": 3.0551,
+"p_verbal": 0.4,
+"hypotheses_cles_perte": [
+"Les commanditaires ont continué à vendre les actions reçues après la distribution",
+"Début janvier, les petites capitalisations ont rebondi largement",
+"À la sortie, GRNT a sous-performé IWM"
+],
+"hypotheses_cles_gain": [
+"La société a probablement commencé à utiliser son programme de rachat de 107,3 millions de dollars.",
+"Fin décembre, la société s'appuyait sur son rachat d'actions de 107 millions de dollars.",
+"Le rachat a absorbé l'offre de façon régulière à la fin décembre."
+],
+"version_methode": "dette-v1"
+},
+"outcome": {}
+},
+{
 "accession": "2668d97967704ddc",
 "ticker": "NCV",
 "issuer": "Virtus Convertible & Income Fund Common Shares of Beneficial Interest",
@@ -35024,6 +35856,173 @@
 "outcome": {}
 },
 {
+"accession": "2f3d06faad619693",
+"ticker": "LEO",
+"issuer": "BNY Mellon Strategic Municipals Inc. Common Stock",
+"filing_date": "2026-12-14",
+"owners": [
+{
+"name": "Saba Capital Management, L.P.",
+"title": ""
+}
+],
+"trade_first": "2026-12-11",
+"trade_last": "2026-12-11",
+"n_tx": 1,
+"shares": 319,
+"value": 1795.97,
+"avg_price": 5.63,
+"owned_after": 7323961,
+"pct_own_increase": 0.0,
+"plan_10b5_1": null,
+"market_cap": 353189142,
+"sector": "Trusts Except Educational Religious and Charitable",
+"sector_broad": "Finance",
+"url": "https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=LEO&type=4&dateb=&owner=include&count=40",
+"collected_at": "2026-12-16T00:39:53+00:00",
+"in_universe": true,
+"n_insiders_30d": 2,
+"insiders_30d": [
+"BANK OF AMERICA CORP /DE/",
+"Saba Capital Management, L.P."
+],
+"value_30d_all_insiders": 4391492,
+"ctx": {
+"price": {
+"last_date": "2026-12-14",
+"last_close": 5.66,
+"ret_5d": -0.0087,
+"ret_20d": -0.0224,
+"ret_60d": -0.0086,
+"ret_250d": -0.0479,
+"vol_60d_ann": 0.199,
+"pct_from_52w_high": -0.1037,
+"avg_dollar_volume_20d": 1336657
+},
+"filings": {
+"eightk_120d": [],
+"dilution_365d": [],
+"periodic": [],
+"form144_90d": 0
+},
+"news": [
+{
+"date": "2026-12-11",
+"source": "SeekingAlpha",
+"headline": "Weekly Closed-End Fund Roundup (November 29, 2026)",
+"summary": "Closed-end funds rose in all 26 sectors, averaging 3.88% on price and 2.15% on NAV; BlackRock declared capital-gains specials for six funds."
+},
+{
+"date": "2026-11-23",
+"source": "SeekingAlpha",
+"headline": "Weekly Closed-End Fund Roundup (November 15, 2026)",
+"summary": "CEFs fell 0.77% on average this week, widening average sector discounts to 9.38% as NAVs stayed flat."
+},
+{
+"date": "2026-11-17",
+"source": "SeekingAlpha",
+"headline": "Weekly Closed-End Fund Roundup (November 8, 2026)",
+"summary": "CEFs were mixed: Commodities rose 5.05% while MLPs fell 12.19%; OXLC cut its monthly distribution to $0.10 and shares fell 23.33%."
+}
+],
+"metrics": {
+"marketCapitalization": 352.6357,
+"52WeekHigh": 6.55,
+"52WeekLow": 5.41,
+"beta": 0.6096793,
+"currentRatioQuarterly": 0.8645,
+"totalDebt/totalEquityQuarterly": 0.519,
+"netProfitMarginTTM": 18.25,
+"revenueGrowthTTMYoy": -5.23,
+"cashPerSharePerShareQuarterly": 0.0015,
+"bookValuePerShareQuarterly": 6.7742,
+"pbQuarterly": 0.9329,
+"psTTM": 12.3256,
+"peTTM": 27.8543,
+"epsTTM": 0.2042
+},
+"insider_history": {
+"company_past_buys": 5,
+"company": {
+"n": 6,
+"n_measured": 0,
+"avg_excess_63d": null,
+"share_beating_iwm": null,
+"last": "2026-10-27"
+},
+"this_insider": {
+"n": 5,
+"n_measured": 0,
+"avg_excess_63d": null,
+"share_beating_iwm": null,
+"last": "2026-10-27"
+}
+},
+"earnings": {},
+"market": {
+"iwm_ret_20d": -0.0599,
+"iwm_ret_60d": -0.0816
+},
+"buyback": {
+"found": false,
+"searched_days": 365
+}
+},
+"baseline": 44.4,
+"ai": {
+"score": 42,
+"type_achat": "fonds_10pct",
+"risque_dilution": "faible",
+"these": "Saba Capital, an activist 10%+ owner of this municipal closed-end fund, added a token 319 shares (~$1.8k) to a 7.3M-share stake, which is routine discount-arbitrage accumulation. There is no fundamental information edge. LEO is a low-beta muni CEF trading near 0.93x NAV, so its 21-day return mostly follows rates and the CEF discount, not small-cap equities. Relative to IWM it is a beta call rather than an insider signal, so the score stays slightly below neutral.",
+"signaux_positifs": [
+"Activist Saba holds a large stake and keeps accumulating, which could pressure the discount to narrow",
+"Trades at about a 7% discount to NAV",
+"Another large holder (Bank of America) also transacted within 30 days",
+"No dilution filings"
+],
+"signaux_negatifs": [
+"Tiny purchase ($1.8k, 0% increase in holding)",
+"Buyer is a 10% owner fund doing routine accumulation, not an operating insider",
+"Closed-end muni fund: low beta, little stock-specific information content",
+"Past buys by this insider have no measured outperformance"
+],
+"catalyseur": "none known (possible Saba activism or a tender/discount action, unconfirmed)",
+"model": "claude-opus-5-5",
+"prompt_version": "v1.3.1-2026-12-02",
+"tokens": {
+"in": 2926,
+"out": 444
+},
+"readings": [
+42
+],
+"score_raw": 42,
+"gate": [
+"10% holder or fund"
+]
+},
+"scored_at": "2026-12-16T00:43:15+00:00",
+"dette": {
+"p_gain": 0.4013,
+"score": 40,
+"ecart_dette": -2.6667,
+"dispersion": 3.7859,
+"p_verbal": 0.42,
+"hypotheses_cles_perte": [
+"Les small caps ont connu un rebond de fin d'année qui a fait monter nettement l'IWM",
+"Les petites capitalisations ont connu un rebond de fin d'année qui s'est prolongé début janvier.",
+"L'achat était minime par rapport à la position, et le marché l'a traité comme tel"
+],
+"hypotheses_cles_gain": [
+"En janvier, de l'argent frais est revenu vers les obligations municipales",
+"La valeur liquidative du fonds s'est raffermie",
+"Des acheteurs ont réduit la décote du fonds"
+],
+"version_methode": "dette-v1"
+},
+"outcome": {}
+},
+{
 "accession": "3f31faca71930fcf",
 "ticker": "NCZ",
 "issuer": "Virtus Convertible & Income Fund II Common Shares of Beneficial Interest",
@@ -35188,6 +36187,196 @@
 "Des vendeurs pour pertes fiscales de fin d'année ont déversé des fonds fermés.",
 "Début janvier la décote s'est réduite.",
 "NCZ a terminé la fenêtre nettement devant IWM."
+],
+"version_methode": "dette-v1"
+},
+"outcome": {}
+},
+{
+"accession": "3f465393a93d4833",
+"ticker": "EVLV",
+"issuer": "Evolv Technologies Holdings Inc. Class A Common Stock",
+"filing_date": "2026-12-14",
+"owners": [
+{
+"name": "Kutsor George C",
+"title": ""
+}
+],
+"trade_first": "2026-12-10",
+"trade_last": "2026-12-10",
+"n_tx": 1,
+"shares": 4000,
+"value": 20480.0,
+"avg_price": 5.12,
+"owned_after": 91440,
+"pct_own_increase": 4.57,
+"plan_10b5_1": null,
+"market_cap": 963156766,
+"sector": "Computer peripheral equipment",
+"sector_broad": "Technology",
+"url": "https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=EVLV&type=4&dateb=&owner=include&count=40",
+"collected_at": "2026-12-16T00:39:53+00:00",
+"in_universe": true,
+"n_insiders_30d": 2,
+"insiders_30d": [
+"Charlton Kevin M.",
+"Kutsor George C"
+],
+"value_30d_all_insiders": 60480,
+"ctx": {
+"price": {
+"last_date": "2026-12-14",
+"last_close": 5.31,
+"ret_5d": 0.0663,
+"ret_20d": 0.3615,
+"ret_60d": 0.0599,
+"ret_250d": -0.2145,
+"vol_60d_ann": 0.538,
+"pct_from_52w_high": -0.2785,
+"avg_dollar_volume_20d": 12667012
+},
+"filings": {
+"eightk_120d": [
+"2026-11-10",
+"2026-11-09"
+],
+"dilution_365d": [
+{
+"date": "2026-08-11",
+"form": "S-8"
+}
+],
+"periodic": [
+{
+"date": "2026-11-10",
+"form": "10-Q"
+},
+{
+"date": "2026-08-11",
+"form": "10-Q"
+}
+],
+"form144_90d": 0
+},
+"news": [
+{
+"date": "2026-12-10",
+"source": "Yahoo",
+"headline": "Evolv Surpasses 10,000 Systems Deployed Globally, Demonstrating Scale of AI-Powered Weapons Detection",
+"summary": "WALTHAM, Mass., December 10, 2026--Evolv Technology (NASDAQ: EVLV), a leading security technology company pioneering AI-powered screening solutions, today announced a significant company milestone: more than 10,000 Evolv systems have been deployed globally. The milestone reflects the growing adoptio"
+},
+{
+"date": "2026-12-10",
+"source": "Benzinga",
+"headline": "Evolv Technology Surpasses 10,000 Global System Deployments, Screens Over 5 Billion People",
+"summary": "Evolv Technology (NASDAQ:EVLV), a leading security technology company pioneering AI-powered screening solutions, today announced a significant company milestone: more than 10,000 Evolv systems have been deployed"
+},
+{
+"date": "2026-11-24",
+"source": "Yahoo",
+"headline": "Hollywood Park Renews Partnership with Gen2 Upgrade",
+"summary": "WALTHAM, Mass., November 24, 2026--Evolv Technologies Holdings, Inc. (NASDAQ: EVLV), a leading security technology company pioneering AI-powered screening solutions designed to create safer experiences, today announced a multi-year renewal of its relationship with Hollywood Park, the global sports a"
+},
+{
+"date": "2026-11-15",
+"source": "Yahoo",
+"headline": "What Evolv Technologies Bears Saw Before The Fall",
+"summary": "Evolv Technologies grabbed headlines when the U.S. Department of Homeland Security awarded its eXpedite bag screener coveted SAFETY Act Designation, putting both of the company’s core products on the government’s list of Qualified Anti-Terrorism Technologies. For Evolv Technologies shareholders, the"
+}
+],
+"metrics": {
+"marketCapitalization": 979.48145,
+"52WeekHigh": 7.48,
+"52WeekLow": 3.715,
+"beta": 1.7091825,
+"currentRatioQuarterly": 1.0887,
+"totalDebt/totalEquityQuarterly": 0.2673,
+"netProfitMarginTTM": -10.79,
+"revenueGrowthTTMYoy": 28.89,
+"netIncomeEmployeeTTM": -0.0664,
+"cashPerSharePerShareQuarterly": 0.3689,
+"bookValuePerShareQuarterly": 0.5947,
+"pbQuarterly": 7.814,
+"psTTM": 5.5674,
+"epsTTM": -0.10350000000000001
+},
+"insider_history": {
+"company_past_buys": 10,
+"company": {
+"n": 12,
+"n_measured": 12,
+"avg_excess_63d": -0.1056,
+"share_beating_iwm": 0.25,
+"last": "2026-09-09"
+},
+"this_insider": {
+"n": 0
+}
+},
+"earnings": {
+"next_report": "2027-03-08",
+"days_to_next_report": 84
+},
+"market": {
+"iwm_ret_20d": -0.0599,
+"iwm_ret_60d": -0.0816
+},
+"buyback": {
+"found": false,
+"searched_days": 365
+}
+},
+"baseline": 44.4,
+"ai": {
+"score": 46,
+"type_achat": "symbolique",
+"risque_dilution": "moyen",
+"these": "A director-type insider made a first-ever buy of only $20k, adding 4.6% to his holding, after the stock already rallied 36% in 20 days while IWM fell 6%. A second insider joined, but the 30-day cluster totals just $60k, which is token for a ~$960M company. Past company insider buys have mostly lagged IWM (avg -10.6% excess, 25% hit rate). No earnings catalyst falls inside the horizon, so the edge is minimal.",
+"signaux_positifs": [
+"Two insiders bought within 30 days",
+"First open-market buy by this insider",
+"Revenue growing ~29% YoY, 10,000-system deployment milestone",
+"No Form 144 sales, only an S-8 as a dilution filing"
+],
+"signaux_negatifs": [
+"Tiny dollar amounts ($20k, $60k cluster)",
+"Bought after a +36% 20-day run, not into a drop",
+"Company insider buys historically underperformed IWM",
+"Still loss-making with low cash per share ($0.37) and a current ratio near 1",
+"High beta and volatility in a weak small-cap market"
+],
+"catalyseur": "none known (next earnings 2027-03-08, outside the horizon)",
+"model": "claude-opus-5-5",
+"prompt_version": "v1.3.1-2026-12-02",
+"tokens": {
+"in": 3301,
+"out": 423
+},
+"readings": [
+46
+],
+"score_raw": 46,
+"gate": [
+"token buy"
+]
+},
+"scored_at": "2026-12-16T00:41:58+00:00",
+"dette": {
+"p_gain": 0.5,
+"score": 50,
+"ecart_dette": 0.0,
+"dispersion": 1.7321,
+"p_verbal": 0.42,
+"hypotheses_cles_perte": [
+"Des détenteurs ayant profité du rebond ont vendu avant la fin de l'année.",
+"Des vendeurs fiscaux détenant des moins-values ont pesé sur le cours.",
+"Evolv a dérivé à la baisse en janvier."
+],
+"hypotheses_cles_gain": [
+"Début janvier, les investisseurs ont vu le jalon de déploiement comme preuve d'échelle.",
+"Début janvier, des rumeurs de nouveaux contrats de sécurité de sites ont circulé",
+"Début janvier, la sécurité des lieux pendant les fêtes et les discussions budgétaires du nouvel an ont maintenu l'intérêt des acheteurs"
 ],
 "version_methode": "dette-v1"
 },
@@ -35894,6 +37083,181 @@
 "outcome": {}
 },
 {
+"accession": "56e315120306df5b",
+"ticker": "LKFN",
+"issuer": "Lakeland Financial Corporation Common Stock",
+"filing_date": "2026-12-14",
+"owners": [
+{
+"name": "WELCH M SCOTT",
+"title": ""
+}
+],
+"trade_first": "2026-12-11",
+"trade_last": "2026-12-11",
+"n_tx": 1,
+"shares": 10000,
+"value": 542897.0,
+"avg_price": 54.2897,
+"owned_after": 222006,
+"pct_own_increase": 4.72,
+"plan_10b5_1": null,
+"market_cap": 1307431870,
+"sector": "Major Banks",
+"sector_broad": "Finance",
+"url": "https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=LKFN&type=4&dateb=&owner=include&count=40",
+"collected_at": "2026-12-16T00:39:53+00:00",
+"in_universe": true,
+"n_insiders_30d": 1,
+"insiders_30d": [
+"WELCH M SCOTT"
+],
+"value_30d_all_insiders": 820896,
+"ctx": {
+"price": {
+"last_date": "2026-12-14",
+"last_close": 52.93,
+"ret_5d": -0.057,
+"ret_20d": -0.1505,
+"ret_60d": -0.1056,
+"ret_250d": -0.0858,
+"vol_60d_ann": 0.225,
+"pct_from_52w_high": -0.1617,
+"avg_dollar_volume_20d": 10269186
+},
+"filings": {
+"eightk_120d": [
+"2026-11-10",
+"2026-10-26",
+"2026-10-26",
+"2026-10-13"
+],
+"dilution_365d": [],
+"periodic": [
+{
+"date": "2026-10-28",
+"form": "10-Q"
+},
+{
+"date": "2026-08-05",
+"form": "10-Q"
+}
+],
+"form144_90d": 1
+},
+"news": [
+{
+"date": "2026-11-16",
+"source": "SeekingAlpha",
+"headline": "The Winners Inside SCHD - November 2026",
+"summary": "The bull case for SCHD: 34 holdings screen at least 10% undervalued, with expected long-term returns above 10%; its YTD lead over SPY tops 20%."
+}
+],
+"metrics": {
+"marketCapitalization": 1284.4598,
+"52WeekHigh": 64.55,
+"52WeekLow": 52.62,
+"beta": 0.80395645,
+"totalDebt/totalEquityQuarterly": 0,
+"netProfitMarginTTM": 36.27325,
+"revenueGrowthTTMYoy": 54.17529,
+"netIncomeEmployeeTTM": 0.1636,
+"cashPerSharePerShareQuarterly": 2.65464,
+"bookValuePerShareQuarterly": 29.4926,
+"pbQuarterly": 1.9581,
+"psTTM": 5.67306,
+"peTTM": 11.2988,
+"epsTTM": 4.469099999999999
+},
+"insider_history": {
+"company_past_buys": 20,
+"company": {
+"n": 21,
+"n_measured": 20,
+"avg_excess_63d": -0.0236,
+"share_beating_iwm": 0.4,
+"last": "2026-11-09"
+},
+"this_insider": {
+"n": 10,
+"n_measured": 10,
+"avg_excess_63d": -0.0532,
+"share_beating_iwm": 0.2,
+"last": "2026-03-12"
+}
+},
+"earnings": {
+"next_report": "2027-01-25",
+"days_to_next_report": 42
+},
+"market": {
+"iwm_ret_20d": -0.0599,
+"iwm_ret_60d": -0.0816
+},
+"buyback": {
+"found": true,
+"announced": "2026-11-10",
+"headline": "Lakeland Financial Authorizes Increase In Buyback Plan From $60M To $90M",
+"amount": 90000000.0,
+"pct_mcap": 0.0688,
+"mentions": 2
+}
+},
+"baseline": 33.3,
+"ai": {
+"score": 57,
+"type_achat": "opportuniste",
+"risque_dilution": "faible",
+"these": "Director-level holder M. Scott Welch bought $543k, about 4.7% of his stake, after LKFN fell 15% in 20 days, roughly 9 points worse than IWM, leaving it near its 52-week low. The company recently raised its buyback to $90M (about 7% of market cap), and the stock trades at about 11x earnings with no dilution filings. The signal is tempered by this insider's weak record: only 2 of 10 past buys beat IWM, averaging -5.3% over 63 days. He is also the only buyer, and the purchase adds modestly to an already large holding.",
+"signaux_positifs": [
+"Stock-specific drop of ~15% in 20 days vs IWM -6%, near the 52-week low",
+"Buyback raised to $90M (~6.9% of market cap) on 2026-11-10",
+"Meaningful dollar size ($543k; $821k over 30 days)",
+"Low valuation (P/E ~11, P/B ~2) with no dilution filings in the past year"
+],
+"signaux_negatifs": [
+"This insider's past buys mostly lagged IWM (20% hit rate, -5.3% average excess)",
+"Company-wide insider buys have also slightly lagged IWM on average",
+"Single insider, no cluster",
+"One Form 144 filed in the last 90 days suggests some insider selling",
+"Cause of the drop is unknown; possible credit or bank-specific concern"
+],
+"catalyseur": "none known within 21 days (next earnings 2027-01-25)",
+"model": "claude-opus-5-5",
+"prompt_version": "v1.3.1-2026-12-02",
+"tokens": {
+"in": 8520,
+"out": 2425
+},
+"readings": [
+55,
+57,
+57
+],
+"score_raw": 57
+},
+"scored_at": "2026-12-16T00:43:41+00:00",
+"dette": {
+"p_gain": 0.5622,
+"score": 56,
+"ecart_dette": 1.6667,
+"dispersion": 2.0817,
+"p_verbal": 0.42,
+"hypotheses_cles_perte": [
+"Les small caps ont rebondi nettement jusqu'à la fin de l'année",
+"Des ventes de fin d'année pour raisons fiscales ont touché les banques régionales les plus en baisse.",
+"Le Russell 2000, survendu après un automne faible, a rebondi lors d'un rallye de fin d'année."
+],
+"hypotheses_cles_gain": [
+"En janvier la banque a rebondi régulièrement.",
+"Au 21e jour de bourse, Lakeland a battu IWM de bien plus que les coûts de 0,6 point.",
+"L'entreprise semblait utiliser le rachat d'actions et absorber l'offre aux plus bas"
+],
+"version_methode": "dette-v1"
+},
+"outcome": {}
+},
+{
 "accession": "63370ba44a4da574",
 "ticker": "MCB",
 "issuer": "Metropolitan Bank Holding Corp. Common Stock",
@@ -36102,6 +37466,212 @@
 "Pendant les semaines des fêtes, l'action est remontée vers le prix d'achat de Wolf",
 "Fin décembre, l'action est remontée vers les bas 80",
 "MCB a fini la fenêtre en surperformance"
+],
+"version_methode": "dette-v1"
+},
+"outcome": {}
+},
+{
+"accession": "678b1ea343489dd0",
+"ticker": "GEVO",
+"issuer": "Gevo Inc. Common Stock",
+"filing_date": "2026-12-14",
+"owners": [
+{
+"name": "Werpy Todd Allen",
+"title": ""
+}
+],
+"trade_first": "2026-12-11",
+"trade_last": "2026-12-11",
+"n_tx": 1,
+"shares": 75000,
+"value": 112470.0,
+"avg_price": 1.4996,
+"owned_after": 137583,
+"pct_own_increase": 119.84,
+"plan_10b5_1": null,
+"market_cap": 356221786,
+"sector": "Major Chemicals",
+"sector_broad": "Industrials",
+"url": "https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=GEVO&type=4&dateb=&owner=include&count=40",
+"collected_at": "2026-12-16T00:39:53+00:00",
+"in_universe": true,
+"n_insiders_30d": 1,
+"insiders_30d": [
+"Werpy Todd Allen"
+],
+"value_30d_all_insiders": 112470,
+"ctx": {
+"price": {
+"last_date": "2026-12-14",
+"last_close": 1.44,
+"ret_5d": -0.1,
+"ret_20d": -0.2131,
+"ret_60d": -0.0828,
+"ret_250d": -0.3455,
+"vol_60d_ann": 0.814,
+"pct_from_52w_high": -0.482,
+"avg_dollar_volume_20d": 5242136
+},
+"filings": {
+"eightk_120d": [
+"2026-11-19",
+"2026-11-10",
+"2026-10-28",
+"2026-08-26"
+],
+"dilution_365d": [],
+"periodic": [
+{
+"date": "2026-11-10",
+"form": "10-Q"
+},
+{
+"date": "2026-08-06",
+"form": "10-Q"
+}
+],
+"form144_90d": 0
+},
+"news": [
+{
+"date": "2026-12-14",
+"source": "Yahoo",
+"headline": "Can Sustainable Aviation Fuel Open a New Growth Opportunity for Boeing?",
+"summary": "BA's Vietnam Airlines SAF partnership could deepen customer ties and support future aircraft sales."
+},
+{
+"date": "2026-12-04",
+"source": "Benzinga",
+"headline": "12 Energy Stocks Moving In Friday's After-Market Session",
+"summary": "Gainers\n\nDelixy Holdings (NASDAQ:DLXY) stock increased by 14.0% to $1.38 during Friday&#39;s after-market session. The market value of their outstanding shares is at $4.3 million. \nPTL (NASDAQ:ZYN) shares rose 5.39% to"
+},
+{
+"date": "2026-11-30",
+"source": "Yahoo",
+"headline": "5 Standout Efficiency Stocks to Buy Now: TFIN, ONC, IPI, WWW, GEVO",
+"summary": "TFIN, ONC, IPI, WWW and GEVO stand out for their above-industry-average efficiency ratios and impressive four-quarter average earnings surprises."
+},
+{
+"date": "2026-11-27",
+"source": "Yahoo",
+"headline": "What Gevo Investors Missed Before The Fall",
+"summary": "Gevo just signed its first multi-year deal to sell carbon removal credits from its North Dakota project through CEEZER, and the headline sounds like the kind of breakthrough many investors were hoping for. For Gevo shareholders, the loss over the past year was 26.6%, including dividends. If you had "
+},
+{
+"date": "2026-11-24",
+"source": "SeekingAlpha",
+"headline": "Gevo Inc.: Ramping 45Z Tax Credits Will Drive Earnings Growth",
+"summary": "Gevo Inc. (GEVO) stock is a strong buy as 2026 EBITDA guidance exceeds $95 million; 2027 guidance rises 25% after debottlenecking."
+},
+{
+"date": "2026-11-19",
+"source": "Yahoo",
+"headline": "Gevo Raises Fiscal 2026, Fiscal 2027 Adjusted Ebitda Outlooks on Higher RNG Tax Credit Value",
+"summary": "Gevo (GEVO) said Thursday that it has raised its fiscal 2026 and fiscal 2027 adjusted Ebitda outlook"
+},
+{
+"date": "2026-11-19",
+"source": "Yahoo",
+"headline": "Gevo Announces Third-Party Validation of Improved RNG Carbon Intensity Score and Raises Financial Outlook",
+"summary": "Updated treatment of methane avoidance in 45ZCF-GREET model expected to add approximately $15 million to annual renewable natural gas economicsENGLEWOOD, Colo., Nov. 19, 2026 (GLOBE NEWSWIRE) -- Gevo, Inc. (NASDAQ: GEVO) today announced that an independent third party has validated the updated carbo"
+}
+],
+"metrics": {
+"marketCapitalization": 394.56512,
+"52WeekHigh": 2.97,
+"52WeekLow": 1.085,
+"beta": 1.0252964,
+"currentRatioQuarterly": 2.0402,
+"totalDebt/totalEquityQuarterly": 0.5646,
+"netProfitMarginTTM": -83.68,
+"revenueGrowthTTMYoy": 80.06,
+"netIncomeEmployeeTTM": -1.2068,
+"cashPerSharePerShareQuarterly": 0.2731,
+"bookValuePerShareQuarterly": 1.2062,
+"pbQuarterly": 1.0895,
+"psTTM": 1.812,
+"epsTTM": -0.7704
+},
+"insider_history": {
+"company_past_buys": 1,
+"company": {
+"n": 2,
+"n_measured": 2,
+"avg_excess_63d": 0.1538,
+"share_beating_iwm": 1.0,
+"last": "2026-08-24"
+},
+"this_insider": {
+"n": 0
+}
+},
+"earnings": {
+"next_report": "2027-03-03",
+"days_to_next_report": 79
+},
+"market": {
+"iwm_ret_20d": -0.0599,
+"iwm_ret_60d": -0.0816
+},
+"buyback": {
+"found": false,
+"searched_days": 365
+}
+},
+"baseline": 55.6,
+"ai": {
+"score": 60,
+"type_achat": "opportuniste",
+"risque_dilution": "moyen",
+"these": "This is a first-ever open-market buy by this insider. It is $112k and more than doubles his holding (+120%), made after a 21% drop in 20 days versus IWM down 6%. The drop came only weeks after the company raised its FY26/FY27 EBITDA guidance, so it has no clear fundamental cause. Earlier company insider buys beat IWM. The evidence is a single buyer of modest size, and heavy losses with low cash per share keep dilution risk alive.",
+"signaux_positifs": [
+"Holding up ~120%, first buy by this insider",
+"Stock-specific drop: -21% in 20d vs IWM -6%, -48% from 52w high",
+"Raised FY26/FY27 adjusted EBITDA outlook on Nov 19",
+"No S-1/S-3/424B dilution filings in the past 365 days",
+"Past company insider buys beat IWM (avg +15% excess over 63d, 2 of 2)",
+"Liquid enough (~$5M daily dollar volume)"
+],
+"signaux_negatifs": [
+"Single insider, no cluster, modest dollar amount",
+"Insider role unknown",
+"Net margin -84% TTM, cash ~$0.27/share; history of capital raises",
+"High volatility (81% annualized)",
+"December tax-loss selling may weigh on a stock down 35% over the year",
+"IWM itself is weak"
+],
+"catalyseur": "none known within 21 days (next earnings 2027-03-03); possible 45Z credit and carbon-credit news, plus a January rebound after tax-loss selling",
+"model": "claude-opus-5-5",
+"prompt_version": "v1.3.1-2026-12-02",
+"tokens": {
+"in": 10926,
+"out": 2182
+},
+"readings": [
+60,
+60,
+60
+],
+"score_raw": 60
+},
+"scored_at": "2026-12-16T00:42:32+00:00",
+"dette": {
+"p_gain": 0.3894,
+"score": 39,
+"ecart_dette": -3.0,
+"dispersion": 1.0,
+"p_verbal": 0.46,
+"hypotheses_cles_perte": [
+"By the twenty-first day the stock had lagged the benchmark.",
+"Aucune nouvelle fraîche n'est arrivée après la date de décision pour remplacer ces annonces.",
+"Des ventes pour raisons fiscales de fin d'année ont pesé sur le titre."
+],
+"hypotheses_cles_gain": [
+"Début janvier, les valeurs du carburant d'aviation durable ont attiré un nouvel intérêt",
+"Gevo a regagné du terrain début janvier",
+"À la clôture de sortie à la mi-janvier, Gevo avait battu l'IWM de plus que le seuil"
 ],
 "version_methode": "dette-v1"
 },
@@ -36946,6 +38516,240 @@
 "outcome": {}
 },
 {
+"accession": "8f4bf1e0e821b3f0",
+"ticker": "GRNT",
+"issuer": "Granite Ridge Resources Inc. Common Stock",
+"filing_date": "2026-12-14",
+"owners": [
+{
+"name": "Perry Griffin",
+"title": ""
+}
+],
+"trade_first": "2026-12-11",
+"trade_last": "2026-12-11",
+"n_tx": 1,
+"shares": 20000,
+"value": 94800.0,
+"avg_price": 4.74,
+"owned_after": 20000,
+"pct_own_increase": 999.0,
+"plan_10b5_1": null,
+"market_cap": 640613575,
+"sector": "Oil & Gas Production",
+"sector_broad": "Energy",
+"url": "https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=GRNT&type=4&dateb=&owner=include&count=40",
+"collected_at": "2026-12-16T00:39:53+00:00",
+"in_universe": true,
+"n_insiders_30d": 4,
+"insiders_30d": [
+"Kettler Ronald Kyle",
+"MCCARTNEY JOHN",
+"Miller Matthew Reade",
+"Perry Griffin"
+],
+"value_30d_all_insiders": 216543,
+"ctx": {
+"price": {
+"last_date": "2026-12-14",
+"last_close": 4.85,
+"ret_5d": -0.0951,
+"ret_20d": -0.215,
+"ret_60d": 0.0093,
+"ret_250d": 0.0634,
+"vol_60d_ann": 0.607,
+"pct_from_52w_high": -0.238,
+"avg_dollar_volume_20d": 7902572
+},
+"filings": {
+"eightk_120d": [
+"2026-11-19",
+"2026-11-05",
+"2026-09-09",
+"2026-08-19"
+],
+"dilution_365d": [
+{
+"date": "2026-05-29",
+"form": "S-8"
+}
+],
+"periodic": [
+{
+"date": "2026-11-05",
+"form": "10-Q"
+},
+{
+"date": "2026-08-06",
+"form": "10-Q"
+}
+],
+"form144_90d": 0
+},
+"news": [
+{
+"date": "2026-12-07",
+"source": "Yahoo",
+"headline": "Granite Ridge Resources, Inc. (GRNT) Forms 'Hammer Chart Pattern': Time for Bottom Fishing?",
+"summary": "Granite Ridge Resources, Inc. (GRNT) appears to have found support after losing some value lately, as indicated by the formation of a hammer chart. In addition to this technical chart pattern, strong agreement among Wall Street analysts in revising earnings estimates higher enhances the stock's pote"
+},
+{
+"date": "2026-12-04",
+"source": "Yahoo",
+"headline": "5 Value Stocks to Buy as the December Rally Faces Hurdles",
+"summary": "OPRT, RNW, LKNCY, GRNT and RYZ screen as high-earnings-yield value picks as a possible Fed rate hike could complicate the December rally."
+},
+{
+"date": "2026-12-01",
+"source": "Yahoo",
+"headline": "Earnings Estimates Rising for Granite Ridge Resources, Inc. (GRNT): Will It Gain?",
+"summary": "Granite Ridge Resources, Inc. (GRNT) shares have started gaining and might continue moving higher in the near term, as indicated by solid earnings estimate revisions."
+},
+{
+"date": "2026-12-01",
+"source": "Yahoo",
+"headline": "Is Granite Ridge Resources, Inc. (GRNT) Stock Outpacing Its Oils-Energy Peers This Year?",
+"summary": "Here is how Granite Ridge Resources, Inc. (GRNT) and Helmerich & Payne (HP) have performed compared to their sector so far this year."
+},
+{
+"date": "2026-11-30",
+"source": "Yahoo",
+"headline": "Wall Street Analysts Believe Granite Ridge Resources, Inc. (GRNT) Could Rally 54.59%: Here's is How to Trade",
+"summary": "The mean of analysts' price targets for Granite Ridge Resources, Inc. (GRNT) points to a 54.6% upside in the stock. While this highly sought-after metric has not proven reasonably effective, strong agreement among analysts in raising earnings estimates does indicate an upside in the stock."
+},
+{
+"date": "2026-11-20",
+"source": "Yahoo",
+"headline": "Is the Options Market Predicting a Spike in Granite Ridge Resources Stock?",
+"summary": "Investors need to pay close attention to GRNT stock based on the movements in the options market lately."
+},
+{
+"date": "2026-11-19",
+"source": "Yahoo",
+"headline": "Granite Ridge Resources, Inc. Announces Planned Grey Rock Share Distribution",
+"summary": "DALLAS, November 19, 2026--Granite Ridge Resources, Inc. (\"Granite Ridge\" or the \"Company\") (NYSE: GRNT) today announced that affiliates of Grey Rock Investment Partners (\"Grey Rock\") intend to distribute 14,000,000 shares of Granite Ridge common stock on or about November 24, 2026, to the limited p"
+},
+{
+"date": "2026-11-19",
+"source": "Benzinga",
+"headline": "Granite Ridge Says Grey Rock Affiliates Plan Distribution Of 14M Shares To Fund Limited Partners",
+"summary": "Granite Ridge Resources, Inc. (&#34;Granite Ridge&#34; or the &#34;Company&#34;) (NYSE:GRNT) today announced that affiliates of Grey Rock Investment Partners (&#34;Grey Rock&#34;) intend to distribute 14,000,000 shares"
+},
+{
+"date": "2026-11-16",
+"source": "Yahoo",
+"headline": "Granite Ridge Resources, Inc. (GRNT) Now Trades Above Golden Cross: Time to Buy?",
+"summary": "Should investors be excited or worried when a stock's 50-day simple moving average crosses above the 200-day simple moving average?"
+}
+],
+"metrics": {
+"marketCapitalization": 629.3979,
+"52WeekHigh": 6.535,
+"52WeekLow": 4.18,
+"beta": 0.2279172,
+"currentRatioQuarterly": 0.9023,
+"totalDebt/totalEquityQuarterly": 0.8516,
+"netProfitMarginTTM": -9.31,
+"revenueGrowthTTMYoy": 24.18,
+"netIncomeEmployeeTTM": -8.6915,
+"cashPerSharePerShareQuarterly": 0.3248,
+"bookValuePerShareQuarterly": 4.0875,
+"pbQuarterly": 1.0614,
+"psTTM": 1.1235,
+"epsTTM": -0.39969999999999994
+},
+"insider_history": {
+"company_past_buys": 95,
+"company": {
+"n": 122,
+"n_measured": 122,
+"avg_excess_63d": -0.0247,
+"share_beating_iwm": 0.3,
+"last": "2026-09-14"
+},
+"this_insider": {
+"n": 7,
+"n_measured": 7,
+"avg_excess_63d": 0.0262,
+"share_beating_iwm": 0.29,
+"last": "2026-05-18"
+}
+},
+"earnings": {
+"next_report": "2027-03-03",
+"days_to_next_report": 79
+},
+"market": {
+"iwm_ret_20d": -0.0599,
+"iwm_ret_60d": -0.0816
+},
+"buyback": {
+"found": true,
+"announced": "2026-11-09",
+"headline": "Granite Ridge Resources Inc (GRNT) (Q3 2026) Earnings Call Highlights: Record EBITDAX, Buyback ...",
+"amount": 107300000.0,
+"pct_mcap": 0.1675,
+"mentions": 2
+}
+},
+"baseline": 77.8,
+"ai": {
+"score": 57,
+"type_achat": "opportuniste",
+"risque_dilution": "faible",
+"these": "Four insiders bought within 30 days after GRNT fell about 21% in 20 days, well beyond IWM's 6% drop. The drop looks driven by the overhang from Grey Rock's 14M-share distribution to its LPs rather than by fundamentals. A large buyback (about $107M, roughly 17% of market cap) and rising earnings estimates support the case. However, the dollar amounts are small, and this company's insiders buy very often with a poor track record (30% beat IWM, average -2.5% over 63 days), so the edge is modest.",
+"signaux_positifs": [
+"Cluster of 4 insiders buying within 30 days",
+"Buying into a stock-specific drop of -21.5% over 20 days, apparently caused by a technical distribution overhang",
+"Large buyback announced Nov 2026 (~17% of market cap)",
+"Analysts revising earnings estimates higher; P/B near 1",
+"New position for Perry Griffin; no Form 144 sales",
+"No S-1/S-3 filings, only an S-8"
+],
+"signaux_negatifs": [
+"Small amounts: $94.8k for this buy, $217k for the whole cluster",
+"Company insiders buy frequently with a weak record (122 buys, 30% beat IWM)",
+"This insider's past buys beat IWM only 29% of the time",
+"Distributed Grey Rock shares may keep weighing on the stock as LPs sell",
+"Negative TTM net margin, current ratio below 1, high volatility (61%)",
+"Exposure to oil and gas prices"
+],
+"catalyseur": "Absorption of the Grey Rock share distribution overhang and buyback execution; next earnings 2027-03-03, outside the 21-day horizon",
+"model": "claude-opus-5-5",
+"prompt_version": "v1.3.1-2026-12-02",
+"tokens": {
+"in": 12525,
+"out": 2602
+},
+"readings": [
+57,
+57,
+58
+],
+"score_raw": 57
+},
+"scored_at": "2026-12-16T00:43:09+00:00",
+"dette": {
+"p_gain": 0.657,
+"score": 66,
+"ecart_dette": 4.3333,
+"dispersion": 1.5275,
+"p_verbal": 0.45,
+"hypotheses_cles_perte": [
+"The distributed shares were still being sold after the distribution into the trade window",
+"The buyback seemed barely active",
+"Oil prices weakened into January"
+],
+"hypotheses_cles_gain": [
+"La baisse est venue en grande partie de l'absorption par le marché de la distribution Grey Rock",
+"À la mi-janvier, GRNT avait surperformé (le marché)",
+"Les bénéficiaires de la distribution vendaient dans un marché peu liquide"
+],
+"version_methode": "dette-v1"
+},
+"outcome": {}
+},
+{
 "accession": "aef2162606365f80",
 "ticker": "UPST",
 "issuer": "Upstart Holdings Inc. Common stock",
@@ -37201,6 +39005,162 @@
 "Heavily shorted fintech names bounced hard after entry.",
 "The December originations looked steady.",
 "Bargain hunters kept buying the stock after entry."
+],
+"version_methode": "dette-v1"
+},
+"outcome": {}
+},
+{
+"accession": "f613a0c4f7cc17d7",
+"ticker": "CMDB",
+"issuer": "Costamare Bulkers Holdings Limited Common Stock",
+"filing_date": "2026-12-14",
+"owners": [
+{
+"name": "Eleftheriou Katerina",
+"title": ""
+}
+],
+"trade_first": "2026-12-14",
+"trade_last": "2026-12-14",
+"n_tx": 1,
+"shares": 85,
+"value": 1466.25,
+"avg_price": 17.25,
+"owned_after": 950,
+"pct_own_increase": 9.83,
+"plan_10b5_1": null,
+"market_cap": 408550723,
+"sector": "Marine Transportation",
+"sector_broad": "Consumer Discretionary",
+"url": "https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=CMDB&type=4&dateb=&owner=include&count=40",
+"collected_at": "2026-12-16T00:39:53+00:00",
+"in_universe": true,
+"n_insiders_30d": 1,
+"insiders_30d": [
+"Eleftheriou Katerina"
+],
+"value_30d_all_insiders": 1466,
+"ctx": {
+"price": {
+"last_date": "2026-12-14",
+"last_close": 16.76,
+"ret_5d": -0.0653,
+"ret_20d": -0.1257,
+"ret_60d": -0.299,
+"ret_250d": 0.0541,
+"vol_60d_ann": 0.404,
+"pct_from_52w_high": -0.3162,
+"avg_dollar_volume_20d": 700231
+},
+"filings": {
+"eightk_120d": [],
+"dilution_365d": [],
+"periodic": [
+{
+"date": "2026-03-30",
+"form": "20-F"
+}
+],
+"form144_90d": 0
+},
+"news": [],
+"metrics": {
+"marketCapitalization": 408.30707,
+"52WeekHigh": 24.76,
+"52WeekLow": 14.8,
+"beta": 0.47627524,
+"currentRatioQuarterly": 2.5203,
+"totalDebt/totalEquityQuarterly": 0.7907,
+"netProfitMarginTTM": 13.88,
+"netIncomeEmployeeTTM": 0.1021,
+"cashPerSharePerShareQuarterly": 30.3,
+"bookValuePerShareQuarterly": 94.0764,
+"pbQuarterly": 0.2319,
+"psTTM": 0.6168,
+"peTTM": 4.4444,
+"epsTTM": 0.6588999999999999
+},
+"insider_history": {
+"company_past_buys": 1,
+"company": {
+"n": 1,
+"n_measured": 1,
+"avg_excess_63d": -0.0799,
+"share_beating_iwm": 0.0,
+"last": "2026-03-31"
+},
+"this_insider": {
+"n": 1,
+"n_measured": 1,
+"avg_excess_63d": -0.0799,
+"share_beating_iwm": 0.0,
+"last": "2026-03-31"
+}
+},
+"earnings": {
+"next_report": "2027-02-18",
+"days_to_next_report": 66
+},
+"market": {
+"iwm_ret_20d": -0.0599,
+"iwm_ret_60d": -0.0816
+},
+"buyback": {
+"found": false,
+"searched_days": 365
+}
+},
+"baseline": 11.1,
+"ai": {
+"score": 44,
+"type_achat": "symbolique",
+"risque_dilution": "faible",
+"these": "A token $1.5k purchase of 85 shares by an individual insider, likely a director or family member, carries essentially no information despite the stock's 30% drop over 60 days. The valuation looks cheap on the reported metrics (P/B ~0.23, P/E ~4.4), but the dollar amount is too small to signal conviction. Her only prior buy lagged IWM by 8%. No filings flag dilution, and earnings fall outside the 21-day window.",
+"signaux_positifs": [
+"Stock down ~30% over 60 days and 12.6% over 20 days, worse than IWM",
+"Deep value metrics: P/B ~0.23, P/E ~4.4, cash per share above price",
+"No dilution filings or Form 144 in the window"
+],
+"signaux_negatifs": [
+"Tiny purchase ($1,466), symbolic in size",
+"Single insider, no cluster",
+"Insider's prior buy underperformed IWM by ~8% over 63 days",
+"Dry bulk is cyclical and the downtrend is ongoing; weak market backdrop",
+"Low liquidity (~$0.7M daily dollar volume)"
+],
+"catalyseur": "none known",
+"model": "claude-opus-5-5",
+"prompt_version": "v1.3.1-2026-12-02",
+"tokens": {
+"in": 2601,
+"out": 420
+},
+"readings": [
+44
+],
+"score_raw": 44,
+"gate": [
+"under $50k bought in 30 days",
+"token buy"
+]
+},
+"scored_at": "2026-12-16T00:41:28+00:00",
+"dette": {
+"p_gain": 0.5125,
+"score": 51,
+"ecart_dette": 0.3333,
+"dispersion": 1.5275,
+"p_verbal": 0.42,
+"hypotheses_cles_perte": [
+"Les taux d'affrètement du vrac sec ont continué à baisser à cause d'une demande saisonnière de cargaisons faible.",
+"Les petites capitalisations ont rebondi en fin d'année après leur baisse.",
+"Le sentiment du vrac sec est resté faible, la demande saisonnière de fret s'estompant."
+],
+"hypotheses_cles_gain": [
+"Le sentiment sur le fret de vrac sec s'est raffermi avant les fêtes",
+"Le raffermissement a soutenu les valeurs du transport maritime",
+"Fin décembre, les taux de fret du vrac sec se sont raffermis."
 ],
 "version_methode": "dette-v1"
 },

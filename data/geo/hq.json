@@ -78,6 +78,14 @@
 "src": "wikidata",
 "state": null
 },
+"BBDC": {
+"city": "Charlotte",
+"country": "United States",
+"lat": 35.227,
+"lon": -80.844,
+"state": "NC",
+"zip": "28202"
+},
 "BCML": {
 "city": "Walnut Creek",
 "country": "United States",
@@ -191,6 +199,14 @@
 "lon": -122.182,
 "state": "CA",
 "zip": "94025"
+},
+"CMDB": {
+"city": "Monaco",
+"country": "O9",
+"lat": null,
+"lon": null,
+"state": "O9",
+"zip": "MC 98"
 },
 "CNOB": {
 "city": "Englewood Cliffs",
@@ -309,6 +325,14 @@
 "src": "wikidata",
 "state": null
 },
+"EVLV": {
+"city": "Waltham",
+"country": "United States",
+"lat": 42.402,
+"lon": -71.253,
+"state": "MA",
+"zip": "02451"
+},
 "FBIZ": {
 "city": "Madison",
 "country": "United States",
@@ -407,6 +431,14 @@
 "lon": -73.991,
 "state": "NY",
 "zip": "10036"
+},
+"GEVO": {
+"city": "Douglas County",
+"country": null,
+"lat": 39.35,
+"lon": -104.93,
+"src": "wikidata",
+"state": null
 },
 "GNL": {
 "city": "New York",
