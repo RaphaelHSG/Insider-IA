@@ -140,6 +140,14 @@
 "src": "wikidata",
 "state": null
 },
+"BV": {
+"city": "Blue Bell",
+"country": "United States",
+"lat": 40.157,
+"lon": -75.279,
+"state": "PA",
+"zip": "19422"
+},
 "BWFG": {
 "city": "New Canaan",
 "country": "United States",
@@ -192,6 +200,14 @@
 "state": "WA",
 "zip": "98203"
 },
+"CHMG": {
+"city": "Elmira",
+"country": "United States",
+"lat": 42.087,
+"lon": -76.817,
+"state": "NY",
+"zip": "14902"
+},
 "CHRN": {
 "city": "Menlo Park",
 "country": "United States",
@@ -199,6 +215,14 @@
 "lon": -122.182,
 "state": "CA",
 "zip": "94025"
+},
+"CLFD": {
+"city": "United States",
+"country": null,
+"lat": 39.828,
+"lon": -98.579,
+"src": "wikidata",
+"state": null
 },
 "CMDB": {
 "city": "Monaco",
@@ -215,6 +239,14 @@
 "lon": -73.945,
 "state": "NJ",
 "zip": "07632"
+},
+"COFS": {
+"city": "Sparta",
+"country": "United States",
+"lat": 43.154,
+"lon": -85.705,
+"state": "MI",
+"zip": "49345"
 },
 "CSWC": {
 "city": "Dallas",
@@ -263,6 +295,14 @@
 "lon": -77.316,
 "state": "PA",
 "zip": "16901"
+},
+"DAKT": {
+"city": "Brookings",
+"country": null,
+"lat": 44.306,
+"lon": -96.788,
+"src": "wikidata",
+"state": null
 },
 "DEI": {
 "city": "Santa Monica",
@@ -462,6 +502,14 @@
 "lon": -96.797,
 "state": "TX"
 },
+"HBCP": {
+"city": "Lafayette",
+"country": "United States",
+"lat": 30.155,
+"lon": -92.028,
+"state": "LA",
+"zip": "70508"
+},
 "HOS": {
 "city": "Covington",
 "country": null,
@@ -491,6 +539,14 @@
 "lon": -85.668,
 "src": "wikidata",
 "state": null
+},
+"ILPT": {
+"city": "Newton",
+"country": "United States",
+"lat": 42.354,
+"lon": -71.188,
+"state": "MA",
+"zip": "02458"
 },
 "IMKTA": {
 "city": "Black Mountain",
@@ -547,6 +603,14 @@
 "lon": -95.366,
 "state": "TX"
 },
+"LADR": {
+"city": "New York",
+"country": "United States",
+"lat": 40.759,
+"lon": -73.968,
+"state": "NY",
+"zip": "10022"
+},
 "LEO": {
 "city": "New York",
 "country": "United States",
@@ -576,6 +640,22 @@
 "lat": 28.58,
 "lon": -81.189,
 "state": "FL"
+},
+"MAMA": {
+"city": "East Rutherford",
+"country": "United States",
+"lat": 40.817,
+"lon": -74.085,
+"state": "NJ",
+"zip": "07073"
+},
+"MBWM": {
+"city": "Grand Rapids",
+"country": "United States",
+"lat": 42.982,
+"lon": -85.711,
+"state": "MI",
+"zip": "49504"
 },
 "MCB": {
 "city": "New York",
@@ -683,6 +763,14 @@
 "lon": -73.985,
 "state": "NY"
 },
+"NPB": {
+"city": "Grand Rapids",
+"country": "United States",
+"lat": 42.933,
+"lon": -85.536,
+"state": "MI",
+"zip": "49546"
+},
 "NPCE": {
 "city": "Mountain View",
 "country": "United States",
@@ -766,6 +854,14 @@
 "lon": -73.864,
 "src": "wikidata",
 "state": null
+},
+"PROK": {
+"city": "Winston-Salem",
+"country": "United States",
+"lat": null,
+"lon": null,
+"state": "NC",
+"zip": ""
 },
 "PRTA": {
 "city": "Dublin 2",
@@ -876,6 +972,14 @@
 "lon": -118.472,
 "state": "CA",
 "zip": "90405"
+},
+"TFIN": {
+"city": "Dallas",
+"country": "United States",
+"lat": 32.919,
+"lon": -96.775,
+"state": "TX",
+"zip": "75251"
 },
 "THFF": {
 "city": "Terre Haute",
