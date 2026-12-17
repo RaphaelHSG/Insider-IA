@@ -2,21 +2,6 @@
  "done_dates": [],
  "runs": [
   {
-   "started": "2026-12-17T01:02:36+00:00",
-   "new_events": 0,
-   "new_universe": 0,
-   "ai_scored": 0,
-   "dates": [],
-   "errors": [],
-   "universe_size": 1122,
-   "dette": {
-    "evaluated": 0,
-    "failed": 0,
-    "pending": 0
-   },
-   "seconds": 1205
-  },
-  {
    "started": "2026-12-17T01:23:26+00:00",
    "new_events": 0,
    "new_universe": 0,
@@ -906,6 +891,22 @@
   },
   {
    "started": "2026-12-17T21:18:59+00:00",
+   "new_events": 0,
+   "new_universe": 0,
+   "ai_scored": 0,
+   "dates": [],
+   "errors": [
+    "collecte: Nasdaq screener unavailable"
+   ],
+   "dette": {
+    "evaluated": 0,
+    "failed": 0,
+    "pending": 0
+   },
+   "seconds": 229
+  },
+  {
+   "started": "2026-12-17T21:39:06+00:00",
    "new_events": 0,
    "new_universe": 0,
    "ai_scored": 0,
