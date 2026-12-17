@@ -39709,7 +39709,25 @@
 ]
 },
 "scored_at": "2026-12-17T00:31:02+00:00",
-"outcome": {}
+"outcome": {},
+"dette": {
+"p_gain": 0.5,
+"score": 50,
+"ecart_dette": 0.0,
+"dispersion": 3.6056,
+"p_verbal": 0.45,
+"hypotheses_cles_perte": [
+"Jusqu'à fin décembre, des vendeurs pour pertes fiscales ont continué à peser sur le secteur des BDC.",
+"Des inquiétudes sur les non-accruals de pairs comme BXSL pesaient sur le crédit privé.",
+"En janvier, les petites capitalisations ont rebondi largement."
+],
+"hypotheses_cles_gain": [
+"Le rendement à deux chiffres a attiré des acheteurs de revenu",
+"L'accord de financement Lunr a attiré des acheteurs de revenu",
+"Début janvier, de l'argent frais s'est tourné vers les valeurs à haut rendement pénalisées en décembre"
+],
+"version_methode": "dette-v1"
+}
 },
 {
 "accession": "0c34480ca95e57c5",
@@ -40764,7 +40782,25 @@
 "score_raw": 63
 },
 "scored_at": "2026-12-17T00:30:28+00:00",
-"outcome": {}
+"outcome": {},
+"dette": {
+"p_gain": 0.4502,
+"score": 45,
+"ecart_dette": -1.3333,
+"dispersion": 3.0551,
+"p_verbal": 0.5,
+"hypotheses_cles_perte": [
+"Les investisseurs craignaient que cette opération pèse sur l'activité d'affacturage de Triumph.",
+"Les petites capitalisations ont rebondi début janvier.",
+"Un petit rebond a eu lieu à l'ouverture suivant le dépôt."
+],
+"hypotheses_cles_gain": [
+"In January freight-tech commentary turned less grim",
+"Triumph recovered ground faster than the market",
+"Les vendeurs à découvert ont commencé à se couvrir après la baisse."
+],
+"version_methode": "dette-v1"
+}
 },
 {
 "accession": "28c25509e84ccb9d",
@@ -42994,7 +43030,25 @@
 ]
 },
 "scored_at": "2026-12-17T00:29:40+00:00",
-"outcome": {}
+"outcome": {},
+"dette": {
+"p_gain": 0.6106,
+"score": 61,
+"ecart_dette": 3.0,
+"dispersion": 1.0,
+"p_verbal": 0.45,
+"hypotheses_cles_perte": [
+"Pendant les fêtes, les acheteurs se sont tournés vers des petites capitalisations qui avaient plus baissé.",
+"Début janvier, les investisseurs s'interrogeaient sur l'impact des coûts d'intégration de la fusion sur les résultats du quatrième trimestre.",
+"Pendant les fêtes, les petites capitalisations ont rebondi plus largement après leur baisse d'automne."
+],
+"hypotheses_cles_gain": [
+"Ce multiple faible a attiré des fonds value jusqu'en début d'année",
+"Début janvier, le titre est remonté vers le prix d'achat de Sparks",
+"Le titre a terminé la fenêtre en avance sur l'indice"
+],
+"version_methode": "dette-v1"
+}
 },
 {
 "accession": "8bc443598d8cee1f",
@@ -43247,7 +43301,25 @@
 "score_raw": 57
 },
 "scored_at": "2026-12-17T00:30:53+00:00",
-"outcome": {}
+"outcome": {},
+"dette": {
+"p_gain": 0.5622,
+"score": 56,
+"ecart_dette": 1.6667,
+"dispersion": 13.5769,
+"p_verbal": 0.5,
+"hypotheses_cles_perte": [
+"Un discours sur la vente de BDC pour pertes fiscales en décembre a pesé sur TRIN pendant les fêtes.",
+"En janvier, les petites capitalisations ont fortement rebondi après leur creux d'automne et IWM a regagné du terrain.",
+"Fin décembre, des ventes pour raisons fiscales ont pesé sur les valeurs de revenu"
+],
+"hypotheses_cles_gain": [
+"Trinity a retrouvé sa zone d'avant la baisse",
+"Des nouvelles discrètes d'engagements de prêts ont aidé le titre",
+"Le Russell 2000 a rebondi moins que Trinity"
+],
+"version_methode": "dette-v1"
+}
 },
 {
 "accession": "94d42a0efe53492f",
@@ -44290,7 +44362,25 @@
 ]
 },
 "scored_at": "2026-12-17T00:30:02+00:00",
-"outcome": {}
+"outcome": {},
+"dette": {
+"p_gain": 0.7006,
+"score": 70,
+"ecart_dette": 5.6667,
+"dispersion": 5.6862,
+"p_verbal": 0.42,
+"hypotheses_cles_perte": [
+"L'offre de nouvelles actions a pesé sur le cours après la décision",
+"Fin décembre, des participants à l'offre ont revendu leurs actions rapidement",
+"Des vendeurs pour raisons fiscales ont vendu massivement le titre"
+],
+"hypotheses_cles_gain": [
+"Début janvier, de l'argent frais est entré dans les biotechs cliniques.",
+"PROK est remontée au-dessus du prix d'entrée des initiés (1,18 dollar).",
+"PROK a fini la période nettement devant le marché."
+],
+"version_methode": "dette-v1"
+}
 },
 {
 "accession": "c4f85b7af740ada4",
@@ -44695,7 +44785,25 @@
 ]
 },
 "scored_at": "2026-12-17T00:29:53+00:00",
-"outcome": {}
+"outcome": {},
+"dette": {
+"p_gain": 0.4134,
+"score": 41,
+"ecart_dette": -2.3333,
+"dispersion": 0.5774,
+"p_verbal": 0.45,
+"hypotheses_cles_perte": [
+"Des participants à l'offre ont vendu leurs actions rapidement à chaque petit rebond",
+"Offering buyers wanting quick profits kept selling into every small rally.",
+"L'achat n'était pas un achat sur le marché ouvert mais a eu lieu dans l'offre de ProKidney"
+],
+"hypotheses_cles_gain": [
+"L'action a dépassé 1,18 $ en janvier",
+"L'action a terminé la fenêtre bien au-dessus de IWM",
+"Healthcare-conference season in early January brought renewed attention to late-stage biotech"
+],
+"version_methode": "dette-v1"
+}
 },
 {
 "accession": "dd57d459c6c9904d",
@@ -45250,6 +45358,24 @@
 ]
 },
 "scored_at": "2026-12-17T00:29:45+00:00",
-"outcome": {}
+"outcome": {},
+"dette": {
+"p_gain": 0.343,
+"score": 34,
+"ecart_dette": -4.3333,
+"dispersion": 2.8868,
+"p_verbal": 0.42,
+"hypotheses_cles_perte": [
+"Le titre est resté stable pendant quelques séances après l'entrée",
+"Fin décembre, des ventes fiscales de fin d'année ont touché les banques régionales décotées",
+"NPB est passé sous son plus bas à 52 semaines fin décembre"
+],
+"hypotheses_cles_gain": [
+"The company worked through its repurchase authorization after entry.",
+"In early January regional banks rallied ahead of fourth-quarter reports.",
+"Northpointe climbed back toward the mid-teens in the window."
+],
+"version_methode": "dette-v1"
+}
 }
 ]
