@@ -59,21 +59,21 @@
   }
  },
  "last_run": {
-  "started": "2026-12-18T09:39:58+00:00",
+  "started": "2026-12-18T10:00:13+00:00",
   "new_events": 0,
   "new_universe": 0,
   "ai_scored": 0,
   "dates": [],
   "errors": [
-   "collecte: Nasdaq screener unavailable"
+   "collecte: Nasdaq screener unavailable (no saved universe)"
   ],
   "dette": {
    "evaluated": 0,
    "failed": 0,
    "pending": 0
   },
-  "seconds": 234
+  "seconds": 180
  },
- "updated": "2026-12-18T09:43:52+00:00",
+ "updated": "2026-12-18T10:03:13+00:00",
  "excluded_counts": {}
 }
