@@ -45677,7 +45677,25 @@
 "score_raw": 62
 },
 "scored_at": "2026-12-18T10:50:26+00:00",
-"outcome": {}
+"outcome": {},
+"dette": {
+"p_gain": 0.6106,
+"score": 61,
+"ecart_dette": 3.0,
+"dispersion": 1.0,
+"p_verbal": 0.47,
+"hypotheses_cles_perte": [
+"Soft freight data appeared in early January",
+"A rival factoring lender made cautious comments in early January",
+"L'entrée à l'ouverture suivante était déjà soutenue par cette nouvelle"
+],
+"hypotheses_cles_gain": [
+"Début janvier, des chasseurs de bonnes affaires sont revenus sur le titre",
+"Des rumeurs disaient que le marché du fret touchait le fond",
+"Un intérêt renouvelé pour la plateforme Triumph Intelligence est apparu"
+],
+"version_methode": "dette-v1"
+}
 },
 {
 "accession": "0f74026981b97df6",
@@ -46056,7 +46074,25 @@
 "score_raw": 55
 },
 "scored_at": "2026-12-18T10:49:28+00:00",
-"outcome": {}
+"outcome": {},
+"dette": {
+"p_gain": 0.5744,
+"score": 57,
+"ecart_dette": 2.0,
+"dispersion": 3.0,
+"p_verbal": 0.3,
+"hypotheses_cles_perte": [
+"Traders read the purchase as a family holding reshuffle rather than a fresh bet.",
+"In January small caps bounced off their autumn slide.",
+"La comparaison de rendement avec IWM ne tenait pas compte du dividende (prix seulement)."
+],
+"hypotheses_cles_gain": [
+"L'achat d'initié a attiré des investisseurs value vers les banques",
+"Début janvier, les investisseurs sont revenus vers les banques régionales avant les résultats du quatrième trimestre",
+"Republic a progressé régulièrement début janvier"
+],
+"version_methode": "dette-v1"
+}
 },
 {
 "accession": "1df2ac3cb4d66881",
@@ -46253,7 +46289,25 @@
 ]
 },
 "scored_at": "2026-12-18T10:48:44+00:00",
-"outcome": {}
+"outcome": {},
+"dette": {
+"p_gain": 0.657,
+"score": 66,
+"ecart_dette": 4.3333,
+"dispersion": 1.1547,
+"p_verbal": 0.43,
+"hypotheses_cles_perte": [
+"Fin décembre, des détenteurs avec une forte baisse sur soixante jours ont vendu pour raisons fiscales",
+"Le dividende spécial n'attirait plus l'intérêt fin décembre",
+"Début janvier, de nouveaux commentaires sur le processus fédéral de règlement des différends ont ravivé les craintes sur les revenus hors réseau"
+],
+"hypotheses_cles_gain": [
+"Au 21e jour de bourse, le titre avait regagné une part significative de la baisse de l'automne.",
+"Début janvier, l'action est remontée vers le milieu des 160 $",
+"L'entreprise a peut-être utilisé discrètement son programme de rachat"
+],
+"version_methode": "dette-v1"
+}
 },
 {
 "accession": "2adf7282d6435646",
@@ -46414,7 +46468,25 @@
 ]
 },
 "scored_at": "2026-12-18T10:49:33+00:00",
-"outcome": {}
+"outcome": {},
+"dette": {
+"p_gain": 0.475,
+"score": 48,
+"ecart_dette": -0.6667,
+"dispersion": 7.5719,
+"p_verbal": 0.38,
+"hypotheses_cles_perte": [
+"En janvier, les petites capitalisations ont rebondi.",
+"Les BDC sont restées largement à l'écart du rebond de janvier.",
+"Les acheteurs ont perçu l'achat de Saba comme un activiste qui s'accumule discrètement"
+],
+"hypotheses_cles_gain": [
+"Début janvier, des acheteurs value sont revenus sur les valeurs de revenu dépréciées",
+"La présence continue de Saba a alimenté des rumeurs d'activisme pour réduire la décote",
+"Aucun nouveau dépôt ni mauvaise nouvelle avant le rapport de février"
+],
+"version_methode": "dette-v1"
+}
 },
 {
 "accession": "3b2d5f30caf68611",
@@ -46836,7 +46908,25 @@
 "score_raw": 50
 },
 "scored_at": "2026-12-18T10:48:58+00:00",
-"outcome": {}
+"outcome": {},
+"dette": {
+"p_gain": 0.4626,
+"score": 46,
+"ecart_dette": -1.0,
+"dispersion": 3.6056,
+"p_verbal": 0.42,
+"hypotheses_cles_perte": [
+"Thomas Chubb, présenté comme CEO, a aussi acheté",
+"Les détenteurs de titres de rendement s'interrogent sur le dividende réduit",
+"Oxford a publié une mise à jour début janvier"
+],
+"hypotheses_cles_gain": [
+"In early January management gave an upbeat update on Tommy Bahama holiday sales",
+"In early January management gave an upbeat update on Project Catalyst cost savings",
+"Le dividende a été divisé par deux"
+],
+"version_methode": "dette-v1"
+}
 },
 {
 "accession": "4252dab7a8920bda",
@@ -48022,7 +48112,25 @@
 "score_raw": 60
 },
 "scored_at": "2026-12-18T10:50:00+00:00",
-"outcome": {}
+"outcome": {},
+"dette": {
+"p_gain": 0.5866,
+"score": 59,
+"ecart_dette": 2.3333,
+"dispersion": 3.0551,
+"p_verbal": 0.47,
+"hypotheses_cles_perte": [
+"Au 21e jour, l'action a sous-performé l'indice",
+"Début janvier, les petites capitalisations se sont redressées après leur recul de l'automne.",
+"Les données du fret sont restées faibles jusqu'en début d'année"
+],
+"hypotheses_cles_gain": [
+"L'intérêt pour le réseau de paiements de fret de Triumph, aidé par le partenariat Transfix, a fait monter le titre début janvier",
+"Au 21e jour de bourse, TFIN a battu IWM de plus de [seuil]",
+"Fin décembre, le changement de propriétaire d'OTR Solutions a continué à alimenter l'actualité du financement du transport routier"
+],
+"version_methode": "dette-v1"
+}
 },
 {
 "accession": "8d3fb3022198657e",
@@ -48548,7 +48656,25 @@
 "score_raw": 59
 },
 "scored_at": "2026-12-18T10:51:27+00:00",
-"outcome": {}
+"outcome": {},
+"dette": {
+"p_gain": 0.69,
+"score": 69,
+"ecart_dette": 5.3333,
+"dispersion": 5.8595,
+"p_verbal": 0.45,
+"hypotheses_cles_perte": [
+"Les petites capitalisations ont rebondi à l'approche du nouvel an.",
+"Le rebond a favorisé les valeurs à bêta élevé.",
+"Les investisseurs restaient méfiants après le repositionnement du portefeuille de titres de novembre"
+],
+"hypotheses_cles_gain": [
+"Des investisseurs value sont apparus et ont lu le cluster d'initiés comme un signal",
+"Début janvier, des analystes ont probablement anticipé de meilleures marges",
+"Le titre a grimpé régulièrement début janvier"
+],
+"version_methode": "dette-v1"
+}
 },
 {
 "accession": "a8e1a383e5d9bf31",
@@ -49147,7 +49273,25 @@
 ]
 },
 "scored_at": "2026-12-18T10:50:33+00:00",
-"outcome": {}
+"outcome": {},
+"dette": {
+"p_gain": 0.6106,
+"score": 61,
+"ecart_dette": 3.0,
+"dispersion": 4.0,
+"p_verbal": 0.41,
+"hypotheses_cles_perte": [
+"The Fed's latest hike kept pressure on rate-sensitive REITs",
+"Some holders saw the expanded borrowing capacity as more leverage rather than strength",
+"In early January Erez Asset Management continued its 'wrong jockey' campaign"
+],
+"hypotheses_cles_gain": [
+"Erez a continué sa pression publique sur la direction après la date de décision",
+"The Fed delivered a surprise rate hike",
+"Into January UMH drifted steadily higher"
+],
+"version_methode": "dette-v1"
+}
 },
 {
 "accession": "c830c8e74bdf4647",
@@ -49406,7 +49550,25 @@
 ]
 },
 "scored_at": "2026-12-18T10:50:40+00:00",
-"outcome": {}
+"outcome": {},
+"dette": {
+"p_gain": 0.4378,
+"score": 44,
+"ecart_dette": -1.6667,
+"dispersion": 9.2916,
+"p_verbal": 0.41,
+"hypotheses_cles_perte": [
+"Income investors questioned whether the expanded credit facility meant higher borrowing costs",
+"In January, beaten-down small caps bounced sharply",
+"IWM recovered part of its autumn losses"
+],
+"hypotheses_cles_gain": [
+"Income buyers returned to manufactured-housing REITs in January",
+"After the holidays, buyers returned to beaten-down income REITs.",
+"Erez kept pressing its case for change at UMH."
+],
+"version_methode": "dette-v1"
+}
 },
 {
 "accession": "ce7f9fb431d93fc3",
@@ -49850,7 +50012,25 @@
 ]
 },
 "scored_at": "2026-12-18T10:48:50+00:00",
-"outcome": {}
+"outcome": {},
+"dette": {
+"p_gain": 0.5374,
+"score": 54,
+"ecart_dette": 1.0,
+"dispersion": 7.9373,
+"p_verbal": 0.42,
+"hypotheses_cles_perte": [
+"Les investisseurs attendaient une baisse du dividende plutôt que d'acheter",
+"Début janvier, la direction a donné une mise à jour sur les fêtes",
+"In early January, updates from cautious apparel peers pulled the group lower"
+],
+"hypotheses_cles_gain": [
+"Le conseil a maintenu le dividende",
+"Oxford a terminé la fenêtre nettement devant le Russell 2000",
+"Des vendeurs pour perte fiscale ont fini de liquider le titre fin décembre"
+],
+"version_methode": "dette-v1"
+}
 },
 {
 "accession": "d725877e00809c78",
@@ -50961,7 +51141,25 @@
 "score_raw": 58
 },
 "scored_at": "2026-12-18T10:51:01+00:00",
-"outcome": {}
+"outcome": {},
+"dette": {
+"p_gain": 0.5622,
+"score": 56,
+"ecart_dette": 1.6667,
+"dispersion": 2.8868,
+"p_verbal": 0.45,
+"hypotheses_cles_perte": [
+"Des ventes de fin d'année pour raisons fiscales ont frappé les petites banques peu liquides",
+"Les banques régionales ont sous-performé en janvier.",
+"Les investisseurs s'inquiétaient du coût des dépôts."
+],
+"hypotheses_cles_gain": [
+"Début janvier, les investisseurs ont vu le repositionnement comme un coût ponctuel ouvrant la voie à de meilleures marges",
+"Les achats d'initiés groupés ont attiré des acheteurs spécialisés dans les banques avant le rapport",
+"Au 21e jour de bourse, USCB avait rebondi depuis ses plus bas"
+],
+"version_methode": "dette-v1"
+}
 },
 {
 "accession": "f3852b1872f5f5a1",
@@ -51214,7 +51412,25 @@
 ]
 },
 "scored_at": "2026-12-18T10:51:35+00:00",
-"outcome": {}
+"outcome": {},
+"dette": {
+"p_gain": 0.4626,
+"score": 46,
+"ecart_dette": -1.0,
+"dispersion": 2.0,
+"p_verbal": 0.4,
+"hypotheses_cles_perte": [
+"Des investisseurs en revenu se sont interrogés sur la capacité d'un REIT plus petit, centré sur le senior housing, à soutenir son dividende.",
+"Les investisseurs de revenu se sont interrogés sur le dividende d'un REIT de résidences seniors pur une fois les loyers de bureaux médicaux disparus",
+"Des spéculations sont apparues sur une réduction du dividende et sur l'usage du produit de la vente"
+],
+"hypotheses_cles_gain": [
+"Other analysts issued more constructive notes after the upgrade",
+"Analyst notes praised the slimmer balance sheet",
+"The shares pushed past their old 52-week high in January"
+],
+"version_methode": "dette-v1"
+}
 },
 {
 "accession": "f80f1759aeca3d89",

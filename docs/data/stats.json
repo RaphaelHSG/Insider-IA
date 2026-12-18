@@ -59,23 +59,21 @@
   }
  },
  "last_run": {
-  "started": "2026-12-18T10:19:57+00:00",
-  "new_events": 33,
-  "new_universe": 32,
-  "ai_scored": 32,
-  "dates": [
-   "2026-12-16"
-  ],
+  "started": "2026-12-18T10:57:30+00:00",
+  "new_events": 0,
+  "new_universe": 0,
+  "ai_scored": 0,
+  "dates": [],
   "errors": [],
   "universe_size": 1122,
   "dette": {
-   "evaluated": 20,
+   "evaluated": 12,
    "failed": 0,
-   "pending": 12
+   "pending": 0
   },
-  "seconds": 2204
+  "seconds": 1437
  },
- "updated": "2026-12-18T10:56:42+00:00",
+ "updated": "2026-12-18T11:21:28+00:00",
  "excluded_counts": {
   "penny stock (<1$)": 1
  }
