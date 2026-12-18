@@ -1641,7 +1641,7 @@ function btName() {
 async function bootData() {
   const st = S.st, lr = st?.last_run, cos = Object.values(S.co || {});
   const ai = S.ev.find((e) => e.ai)?.ai;
-  $("#btsub").innerHTML = `insider-buying agent · <b>${esc(ai?.model || "claude")}</b> · <b>${lr ? lr.universe_size.toLocaleString("en-US") : "–"}</b> US small caps · updated <b>${st?.updated ? new Date(st.updated).toLocaleTimeString("en-GB", { hour: "2-digit", minute: "2-digit" }) : "–"}</b>`;
+  $("#btsub").innerHTML = `insider-buying agent · <b>${esc(ai?.model || "claude")}</b> · <b>${lr?.universe_size ? lr.universe_size.toLocaleString("en-US") : "–"}</b> US small caps · updated <b>${st?.updated ? new Date(st.updated).toLocaleTimeString("en-GB", { hour: "2-digit", minute: "2-digit" }) : "–"}</b>`;
   const top = cos.filter((c) => c.top?.ai).sort((a, b) => b.top.ai.score - a.top.ai.score);
   const hot = top.filter((c) => c.top.ai.score >= 65).length, close = top.filter((c) => c.top.ai.score >= 55 && c.top.ai.score < 65).length;
   const tr = tLoad(), open = tr.filter((x) => !x.sold), nxt = open.map((x) => [x.t, sellDay(x.date)]).sort((a, b) => (a[1] > b[1] ? 1 : -1))[0];
