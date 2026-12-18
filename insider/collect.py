@@ -2,7 +2,9 @@
 SEC EDGAR blocks GitHub's network, so: universe from Nasdaq's stock screener, Form 4 data from Finnhub (which
 republishes SEC Form 4 filings)."""
 import hashlib
+import json
 import time
+from pathlib import Path
 from datetime import date, timedelta
 
 import requests
@@ -10,21 +12,33 @@ import requests
 from .net import finnhub, UA
 
 MCAP_MIN, MCAP_MAX = 300e6, 2e9
+UNI_CACHE = Path(__file__).resolve().parent.parent / "data" / "universe.json"
+UNI_MAX_AGE_DAYS = 14
+# api.nasdaq.com hangs on requests that do not look like a browser
+NASDAQ_HEADERS = {
+    "User-Agent": "Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0 Safari/537.36",
+    "Accept": "application/json, text/plain, */*",
+    "Accept-Language": "en-US,en;q=0.9",
+    "Origin": "https://www.nasdaq.com",
+    "Referer": "https://www.nasdaq.com/",
+}
 
 
 def universe(log=print):
-    """US-listed common stocks with market cap 300M-2B USD (Nasdaq screener: NYSE, Nasdaq, NYSE American)."""
+    """US-listed common stocks with market cap 300M-2B USD (Nasdaq screener: NYSE, Nasdaq, NYSE American).
+    The last good list is kept in data/universe.json and reused (up to 14 days) when the screener is down."""
+    rows = None
     for attempt in range(3):
         try:
             r = requests.get("https://api.nasdaq.com/api/screener/stocks?tableonly=true&download=true",
-                             headers={"User-Agent": UA, "Accept": "application/json"}, timeout=60)
+                             headers=NASDAQ_HEADERS, timeout=(10, 45))
             rows = r.json()["data"]["rows"]
             break
         except Exception as e:
             log("nasdaq screener retry", e)
             time.sleep(10)
-    else:
-        raise RuntimeError("Nasdaq screener unavailable")
+    if rows is None:
+        return _cached_universe(log)
     out = {}
     for x in rows:
         sym = (x.get("symbol") or "").strip()
@@ -42,7 +56,21 @@ def universe(log=print):
         out[sym] = {"market_cap": round(mc), "name": name, "sector": x.get("sector"), "industry": x.get("industry"),
                     "last": x.get("lastsale")}
     log(f"universe: {len(out)} US small caps (300M-2B$) out of {len(rows)} listed")
+    if len(out) > 500:
+        UNI_CACHE.write_text(json.dumps({"date": date.today().isoformat(), "tickers": out}, separators=(",", ":")))
     return out
+
+
+def _cached_universe(log=print):
+    try:
+        c = json.loads(UNI_CACHE.read_text())
+        age = (date.today() - date.fromisoformat(c["date"])).days
+    except Exception:
+        raise RuntimeError("Nasdaq screener unavailable (no saved universe)")
+    if age > UNI_MAX_AGE_DAYS:
+        raise RuntimeError(f"Nasdaq screener unavailable (saved universe is {age} days old)")
+    log(f"Nasdaq screener unavailable: using the saved universe from {c['date']} ({len(c['tickers'])} tickers)")
+    return c["tickers"]
 
 
 def _key(t, name, fdate):
