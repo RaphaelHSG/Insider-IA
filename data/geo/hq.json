@@ -1,4 +1,12 @@
 {
+"ABSI": {
+"city": "Vancouver",
+"country": "United States",
+"lat": 45.603,
+"lon": -122.51,
+"state": "WA",
+"zip": "98683"
+},
 "ABTC": {
 "city": "Miami",
 "country": "United States",
@@ -78,6 +86,14 @@
 "src": "wikidata",
 "state": null
 },
+"ATEC": {
+"city": "Carlsbad",
+"country": "United States",
+"lat": null,
+"lon": null,
+"state": "CA",
+"zip": ""
+},
 "BBDC": {
 "city": "Charlotte",
 "country": "United States",
@@ -132,11 +148,27 @@
 "state": "GA",
 "zip": "31210"
 },
+"BRSL": {
+"city": "London",
+"country": "",
+"lat": null,
+"lon": null,
+"state": "",
+"zip": "EC2M "
+},
 "BUR": {
 "city": "New York City",
 "country": null,
 "lat": 40.713,
 "lon": -74.006,
+"src": "wikidata",
+"state": null
+},
+"BUSE": {
+"city": "Champaign",
+"country": null,
+"lat": 40.116,
+"lon": -88.244,
 "src": "wikidata",
 "state": null
 },
@@ -464,6 +496,14 @@
 "src": "wikidata",
 "state": null
 },
+"GABC": {
+"city": "Jasper",
+"country": "United States",
+"lat": 38.419,
+"lon": -86.933,
+"state": "IN",
+"zip": "47546"
+},
 "GAM": {
 "city": "New York",
 "country": "United States",
@@ -571,6 +611,14 @@
 "lon": -91.028,
 "state": "LA",
 "zip": "70816"
+},
+"ITIC": {
+"city": "Chapel Hill",
+"country": "United States",
+"lat": 35.967,
+"lon": -79.052,
+"state": "NC",
+"zip": "27514"
 },
 "JMSB": {
 "city": "Reston",
@@ -702,6 +750,14 @@
 "lon": -122.196,
 "state": "CA"
 },
+"MYE": {
+"city": "Akron",
+"country": "United States",
+"lat": 41.043,
+"lon": -81.524,
+"state": "OH",
+"zip": "44301"
+},
 "NANO": {
 "city": "Thornton",
 "country": "United States",
@@ -793,6 +849,14 @@
 "state": "AK",
 "zip": "99524"
 },
+"NUTX": {
+"city": "Houston",
+"country": "United States",
+"lat": 29.748,
+"lon": -95.469,
+"state": "TX",
+"zip": "77056"
+},
 "NWBI": {
 "city": "Warren",
 "country": null,
@@ -815,6 +879,14 @@
 "lat": 28.079,
 "lon": -80.622,
 "state": "FL"
+},
+"OXM": {
+"city": "Atlanta",
+"country": null,
+"lat": 33.754,
+"lon": -84.39,
+"src": "wikidata",
+"state": null
 },
 "PCT": {
 "city": "Orlando",
@@ -886,6 +958,14 @@
 "lon": -90.487,
 "state": "IL",
 "zip": "61265"
+},
+"RBCAA": {
+"city": "Louisville",
+"country": null,
+"lat": 38.256,
+"lon": -85.751,
+"src": "wikidata",
+"state": null
 },
 "RDW": {
 "city": "Q16568",
