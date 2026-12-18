@@ -24,19 +24,42 @@ NASDAQ_HEADERS = {
 }
 
 
-def universe(log=print):
-    """US-listed common stocks with market cap 300M-2B USD (Nasdaq screener: NYSE, Nasdaq, NYSE American).
-    The last good list is kept in data/universe.json and reused (up to 14 days) when the screener is down."""
-    rows = None
-    for attempt in range(3):
+# Copy of the same Nasdaq screener rows, refreshed daily on GitHub (api.nasdaq.com times out from GitHub Actions
+# since 2026-12-17; raw.githubusercontent.com is always reachable from there)
+MIRROR = "https://raw.githubusercontent.com/rreichel3/US-Stock-Symbols/main/{x}/{x}_full_tickers.json"
+
+
+def _nasdaq_rows(log):
+    for attempt in range(2):
         try:
             r = requests.get("https://api.nasdaq.com/api/screener/stocks?tableonly=true&download=true",
-                             headers=NASDAQ_HEADERS, timeout=(10, 45))
-            rows = r.json()["data"]["rows"]
-            break
+                             headers=NASDAQ_HEADERS, timeout=(10, 30))
+            return r.json()["data"]["rows"]
         except Exception as e:
             log("nasdaq screener retry", e)
-            time.sleep(10)
+            time.sleep(5)
+    return None
+
+
+def _mirror_rows(log):
+    try:
+        rows = []
+        for x in ("nasdaq", "nyse", "amex"):
+            r = requests.get(MIRROR.format(x=x), headers={"User-Agent": UA}, timeout=60)
+            r.raise_for_status()
+            rows += r.json()
+        log(f"Nasdaq screener unavailable: using the GitHub mirror ({len(rows)} listed)")
+        return rows if len(rows) > 3000 else None
+    except Exception as e:
+        log("screener mirror failed", e)
+        return None
+
+
+def universe(log=print):
+    """US-listed common stocks with market cap 300M-2B USD (Nasdaq screener: NYSE, Nasdaq, NYSE American).
+    Falls back to a GitHub mirror of the screener, then to the last good list kept in data/universe.json
+    (up to 14 days old)."""
+    rows = _nasdaq_rows(log) or _mirror_rows(log)
     if rows is None:
         return _cached_universe(log)
     out = {}
