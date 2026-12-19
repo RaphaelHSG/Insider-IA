@@ -488,6 +488,14 @@
 "lon": -122.303,
 "state": "WA"
 },
+"FSCO": {
+"city": "Philadelphia",
+"country": "United States",
+"lat": 39.959,
+"lon": -75.199,
+"state": "PA",
+"zip": "19104"
+},
 "FUN": {
 "city": "Charlotte",
 "country": null,
@@ -1013,6 +1021,14 @@
 "state": "NY",
 "zip": "10022"
 },
+"SMBK": {
+"city": "Knoxville",
+"country": "United States",
+"lat": 35.915,
+"lon": -84.0,
+"state": "TN",
+"zip": "37919"
+},
 "SMWB": {
 "city": "Givatayim",
 "country": "",
@@ -1098,6 +1114,14 @@
 "lon": -122.402,
 "state": "CA"
 },
+"TY": {
+"city": "Boston",
+"country": "United States",
+"lat": 42.348,
+"lon": -71.039,
+"state": "MA",
+"zip": "02210"
+},
 "UMAC": {
 "city": "Orlando",
 "country": "United States",
@@ -1127,6 +1151,14 @@
 "country": null,
 "lat": 37.554,
 "lon": -122.313,
+"src": "wikidata",
+"state": null
+},
+"USAR": {
+"city": "Stillwater",
+"country": null,
+"lat": 36.113,
+"lon": -97.059,
 "src": "wikidata",
 "state": null
 },
