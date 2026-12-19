@@ -55666,6 +55666,201 @@
 "outcome": {}
 },
 {
+"accession": "e159f551591c8ea1",
+"ticker": "ACNB",
+"issuer": "ACNB Corporation Common Stock",
+"filing_date": "2026-12-17",
+"owners": [
+{
+"name": "ELSNER FRANK III",
+"title": ""
+}
+],
+"trade_first": "2026-12-15",
+"trade_last": "2026-12-15",
+"n_tx": 1,
+"shares": 4,
+"value": 234.88,
+"avg_price": 58.72,
+"owned_after": 29478,
+"pct_own_increase": 0.01,
+"plan_10b5_1": null,
+"market_cap": 597154505,
+"sector": "Major Banks",
+"sector_broad": "Finance",
+"url": "https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=ACNB&type=4&dateb=&owner=include&count=40",
+"collected_at": "2026-12-19T00:53:55+00:00",
+"in_universe": true,
+"n_insiders_30d": 1,
+"insiders_30d": [
+"ELSNER FRANK III"
+],
+"value_30d_all_insiders": 235,
+"ctx": {
+"price": {
+"last_date": "2026-12-17",
+"last_close": 59.75,
+"ret_5d": -0.0344,
+"ret_20d": -0.0833,
+"ret_60d": -0.0318,
+"ret_250d": 0.1873,
+"vol_60d_ann": 0.177,
+"pct_from_52w_high": -0.0983,
+"avg_dollar_volume_20d": 8233675
+},
+"filings": {
+"eightk_120d": [
+"2026-12-08",
+"2026-11-18",
+"2026-11-16",
+"2026-10-28",
+"2026-10-22",
+"2026-09-25"
+],
+"dilution_365d": [
+{
+"date": "2026-05-08",
+"form": "S-8"
+}
+],
+"periodic": [
+{
+"date": "2026-11-05",
+"form": "10-Q"
+},
+{
+"date": "2026-08-06",
+"form": "10-Q"
+}
+],
+"form144_90d": 0
+},
+"news": [
+{
+"date": "2026-12-11",
+"source": "SeekingAlpha",
+"headline": "Dividend Champion, Contender, And Challenger Highlights: Week Of December 13",
+"summary": "Weekly dividend roundup for Dividend Champions, Contenders and Challengers covers dividend changes, upcoming ex-dividend dates and pay dates for December..."
+},
+{
+"date": "2026-11-27",
+"source": "SeekingAlpha",
+"headline": "Dividend Champion, Contender, And Challenger Highlights: Week November 29",
+"summary": "Dividend Champions, Contenders and Challengers: this week's roundup lists companies that changed payouts and upcoming ex-dividend dates and pay dates."
+},
+{
+"date": "2026-11-24",
+"source": "SeekingAlpha",
+"headline": "ACNB Corporation's Rise Isn't Over Yet",
+"summary": "Analyst keeps ACNB at a soft Buy with an 11.3x forward P/E below peers and improving asset quality."
+}
+],
+"metrics": {
+"marketCapitalization": 613.92566,
+"52WeekHigh": 68.85,
+"52WeekLow": 44.62,
+"beta": 0.9543076,
+"totalDebt/totalEquityQuarterly": 0.1104,
+"netProfitMarginTTM": 33.21526,
+"revenueGrowthTTMYoy": 19.07855,
+"netIncomeEmployeeTTM": 0.1107,
+"cashPerSharePerShareQuarterly": 2.67393,
+"bookValuePerShareQuarterly": 41.3678,
+"pbQuarterly": 1.5068,
+"psTTM": 2.94326,
+"peTTM": 11.0719,
+"epsTTM": 5.3986
+},
+"insider_history": {
+"company_past_buys": 24,
+"company": {
+"n": 33,
+"n_measured": 33,
+"avg_excess_63d": 0.042,
+"share_beating_iwm": 0.67,
+"last": "2026-09-17"
+},
+"this_insider": {
+"n": 14,
+"n_measured": 14,
+"avg_excess_63d": 0.0221,
+"share_beating_iwm": 0.57,
+"last": "2026-09-17"
+}
+},
+"earnings": {
+"next_report": "2027-01-20",
+"days_to_next_report": 34
+},
+"market": {
+"iwm_ret_20d": -0.0153,
+"iwm_ret_60d": -0.0565
+},
+"buyback": {
+"found": true,
+"announced": "2026-04-29",
+"headline": "Acnb Corporation announces second quarter of 2026 regular and special cash dividends and new share repurchase authorization",
+"amount": 3130000.0,
+"pct_mcap": 0.0052,
+"mentions": 4
+}
+},
+"baseline": 0.0,
+"ai": {
+"score": 46,
+"type_achat": "symbolique",
+"risque_dilution": "faible",
+"these": "This is a 4-share, $235 purchase by a director who buys regularly, which looks like a dividend-reinvestment-style or routine token buy with no informational content. The stock fell 8% over 20 days against a 1.5% IWM drop, a stock-specific dip, but a buy this size says nothing about conviction. The valuation is reasonable (11x P/E, 1.5x book) and company insider history is mildly positive, yet this trade carries no edge.",
+"signaux_positifs": [
+"Stock down 8.3% in 20 days vs IWM -1.5%",
+"Company insider buys historically beat IWM 67% of the time",
+"Low valuation: P/E ~11, P/B ~1.5, revenue growth 19%",
+"Small buyback authorisation in place"
+],
+"signaux_negatifs": [
+"Token size: 4 shares, $235, 0.01% increase in holding",
+"Frequent repeat buyer (14 past buys), likely routine or DRIP-like",
+"Single insider, no cluster",
+"Buyback tiny at ~0.5% of market cap"
+],
+"catalyseur": "Q4 earnings on 2027-01-20, just outside the 21-day horizon",
+"model": "claude-opus-5-5",
+"prompt_version": "v1.3.1-2026-12-02",
+"tokens": {
+"in": 3104,
+"out": 412
+},
+"readings": [
+46
+],
+"score_raw": 46,
+"gate": [
+"under $50k bought in 30 days",
+"token buy"
+]
+},
+"scored_at": "2026-12-19T00:54:44+00:00",
+"dette": {
+"p_gain": 0.657,
+"score": 66,
+"ecart_dette": 4.3333,
+"dispersion": 3.0551,
+"p_verbal": 0.42,
+"hypotheses_cles_perte": [
+"Les petites capitalisations ont rebondi au début de la nouvelle année",
+"Les investisseurs ont poursuivi des valeurs plus volatiles",
+"En janvier, l'argent est revenu vers les petites capitalisations plus risquées."
+],
+"hypotheses_cles_gain": [
+"Des acheteurs axés sur les dividendes ont stabilisé le titre pendant les fêtes.",
+"L'achat est un complément de routine plutôt qu'un signal fort.",
+"Pendant les semaines de fêtes, les volumes étaient faibles."
+],
+"version_methode": "dette-v1"
+},
+"outcome": {}
+},
+{
 "accession": "e54a350cbfeb185f",
 "ticker": "EQBK",
 "issuer": "Equity Bancshares Inc. Class A Common Stock",
@@ -55863,6 +56058,271 @@
 "Le rapport a rassuré sur les coûts d'intégration.",
 "Les anciens détenteurs de Lincoln ont fini de vendre les actions reçues",
 "Les ventes consécutives à la clôture de la fusion se sont épuisées d'ici la fin de l'année."
+],
+"version_methode": "dette-v1"
+},
+"outcome": {}
+},
+{
+"accession": "e7659bbe04c41da1",
+"ticker": "ABSI",
+"issuer": "Absci Corporation Common Stock",
+"filing_date": "2026-12-17",
+"owners": [
+{
+"name": "Pangalos Menelas N",
+"title": ""
+}
+],
+"trade_first": "2026-12-16",
+"trade_last": "2026-12-16",
+"n_tx": 1,
+"shares": 20949,
+"value": 150832.8,
+"avg_price": 7.2,
+"owned_after": 263357,
+"pct_own_increase": 8.64,
+"plan_10b5_1": null,
+"market_cap": 1184172528,
+"sector": "Biotechnology: Commercial Physical & Biological Resarch",
+"sector_broad": "Health Care",
+"url": "https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=ABSI&type=4&dateb=&owner=include&count=40",
+"collected_at": "2026-12-19T00:53:55+00:00",
+"in_universe": true,
+"n_insiders_30d": 2,
+"insiders_30d": [
+"Pangalos Menelas N",
+"VAN HOUTEN FRANS"
+],
+"value_30d_all_insiders": 507333,
+"ctx": {
+"price": {
+"last_date": "2026-12-17",
+"last_close": 8.88,
+"ret_5d": -0.1638,
+"ret_20d": 0.0856,
+"ret_60d": -0.0888,
+"ret_250d": 1.6041,
+"vol_60d_ann": 1.402,
+"pct_from_52w_high": -0.2661,
+"avg_dollar_volume_20d": 84479745
+},
+"filings": {
+"eightk_120d": [
+"2026-12-15",
+"2026-11-12"
+],
+"dilution_365d": [
+{
+"date": "2026-11-12",
+"form": "S-3ASR"
+},
+{
+"date": "2026-06-24",
+"form": "424B5"
+},
+{
+"date": "2026-03-24",
+"form": "S-8"
+}
+],
+"periodic": [
+{
+"date": "2026-11-12",
+"form": "10-Q"
+},
+{
+"date": "2026-08-11",
+"form": "10-Q"
+}
+],
+"form144_90d": 0
+},
+"news": [
+{
+"date": "2026-12-17",
+"source": "Yahoo",
+"headline": "Cathie Wood Sells $1.4M in Nvidia Stock; Trims Meta, Palantir, and Amazon",
+"summary": "On Wednesday, Cathie Wood’s ARK Invest sold shares of Nvidia (NVDA), Meta Platforms (META), Palantir Technologies (PLTR) and Amazon.com (AMZN). The largest transaction of the day was on the buying side. According to ARK’s daily-trade disclosure, the fund bought 1,121,299 shares of biotech company Ab"
+},
+{
+"date": "2026-12-17",
+"source": "Yahoo",
+"headline": "AI in Antibody Discovery Market Forecast to Grow from $0.62 Billion (2026) to $1.88 Billion by 2031, Profiling AbCellera, Absci, Generate:Biomedicines & 15 Other Key Players",
+"summary": "Software platforms held 38.31% of the market in 2025, while discovery services and generative protein language models grow fastest as pharma shifts discovery risk to platform partners.Dublin, Dec. 17, 2026 (GLOBE NEWSWIRE) -- \"AI In Antibody Discovery - Market Share Analysis, Industry Trends & Stati"
+},
+{
+"date": "2026-12-17",
+"source": "Yahoo",
+"headline": "Cathie Wood Just Bought $9 Million of Absci Across 2 ARK Funds",
+"summary": "Key TakeawaysCathie Wood’s ARK Invest bought 1. 12 million shares of Absci across two ETFs on Dec."
+},
+{
+"date": "2026-12-17",
+"source": "Yahoo",
+"headline": "Absci Corp. (ABSI) Makes a Major Comeback. Here’s What Happened",
+"summary": "Absci Corp. (NASDAQ:ABSI) is one of the 10 Stocks Racking Up Double-Digit Gains. Absci grew its share price by 14.81 percent on Wednesday to close at $7.87 apiece, on what appeared to be bargain-hunting following a sharp fall incurred from four straight days of decline. On Monday, the stock dropped "
+},
+{
+"date": "2026-12-17",
+"source": "Yahoo",
+"headline": "Cathie Wood’s ARK Invest Loads Up On ABSI Stock For A Second Day, Offloads NVDA, AMZN, META, PLTR, SHOP",
+"summary": "On Wednesday, ARK Investment Management purchased 1,121,299 shares in Absci worth approximately $8.8 million across two exchange-traded funds."
+},
+{
+"date": "2026-12-17",
+"source": "Yahoo",
+"headline": "Absci (ABSI) Stock Could Be Pricey As Hair Loss Trial News Lands",
+"summary": "Absci has seen its share price move sharply in recent years. After a fresh bout of volatility, the key issue for investors is whether the current market value lines up with what its balance sheet supports. With book value under the microscope, the question is how much of the recent story is already "
+},
+{
+"date": "2026-12-16",
+"source": "Yahoo",
+"headline": "Cathie Wood Bought $50 Million of Absci the Day It Lost Over a Third of Its Value. I’d Wait",
+"summary": "Key TakeawaysCathie Wood’s ARK bought 7. 26 million shares of Absci on Dec."
+},
+{
+"date": "2026-12-16",
+"source": "Yahoo",
+"headline": "Absci dips on ‘noisy’ hair loss data; Capricor CEO resigns",
+"summary": "An AI-designed drug demonstrated “proof-of-concept” in pattern baldness, but left investors skeptical. Elsewhere, a narrower-than-expected Novartis approval left the door open for competitors."
+},
+{
+"date": "2026-12-16",
+"source": "Benzinga",
+"headline": "HC Wainwright & Co. Reiterates Buy on Absci, Maintains $16 Price Target",
+"summary": "HC Wainwright &amp; Co.  analyst Swayampakula Ramakanth   reiterates Absci (NASDAQ:ABSI) with a Buy and maintains $16 price target."
+},
+{
+"date": "2026-12-16",
+"source": "Yahoo",
+"headline": "Veradermics (MANE) Could Be 23% Undervalued Following Rival Trial Results",
+"summary": "Veradermics (MANE) moved sharply after rival Absci reported mixed test results for its pattern hair loss treatment, a disclosure that sent Absci’s stock lower while redirecting investor attention toward Veradermics’ late stage VDPHL01 program. Veradermics’ surge on the Absci update comes on top of s"
+},
+{
+"date": "2026-12-16",
+"source": "SeekingAlpha",
+"headline": "Absci: Despite Stock Price Decline, Maintaining 'Buy' On Q2 Inflection Point",
+"summary": "The bull case for Absci: interim ABS-201 data showed a 52.3 hairs/cmÂ² placebo-adjusted gain at 26 weeks; full data are due in Q2 2027."
+},
+{
+"date": "2026-12-16",
+"source": "Yahoo",
+"headline": "ABSI Stock Rebounds Overnight After Record Selloff: Cathie Wood’s ARK Invest Bet Nearly $50M On Absci While Offloading Tech Shares",
+"summary": "On Tuesday, ARK Investment Management purchased 7,264,230 shares in Absci across two exchange-traded funds."
+},
+{
+"date": "2026-12-15",
+"source": "Yahoo",
+"headline": "Absci Plummets, Helping The Best-Performing IPO Of 2026 To Surge — Again",
+"summary": "Absci stock plummeted Tuesday on mixed test results in pattern hair-loss treatment, sending rival Veradermics shooting higher."
+},
+{
+"date": "2026-12-15",
+"source": "SeekingAlpha",
+"headline": "Absci Corporation (ABSI) Discusses Interim HEADLINE Trial Data for ABS-201 in Pattern Hair Loss - Slideshow",
+"summary": "2026-12-15. The following slide deck was published by Absci Corporation in conjunction with this event."
+},
+{
+"date": "2026-12-15",
+"source": "ChartMill",
+"headline": "Most-Active US Stocks for Dec. 15, 2026: Wide Price Moves Across Small Caps, NVIDIA and Oracle",
+"summary": "Most-active US stocks for Dec. 15, 2026 included BZAI, CDT, ZBAO, NVDA, HUBC, ABSI, ORCL, COOT, PPCB and AUUD, with several small caps trading far above average volume."
+}
+],
+"metrics": {
+"marketCapitalization": 1544.3477,
+"52WeekHigh": 12.5449,
+"52WeekLow": 2.24,
+"beta": 2.2944481,
+"currentRatioQuarterly": 9.6439,
+"totalDebt/totalEquityQuarterly": 0.0003,
+"netProfitMarginTTM": -8451.31,
+"revenueGrowthTTMYoy": -47.18,
+"netIncomeEmployeeTTM": -0.8976,
+"cashPerSharePerShareQuarterly": 1.0078,
+"bookValuePerShareQuarterly": 1.2686,
+"pbQuarterly": 8.4521,
+"psTTM": 1038.566,
+"epsTTM": -0.7943
+},
+"insider_history": {
+"company_past_buys": 8,
+"company": {
+"n": 9,
+"n_measured": 9,
+"avg_excess_63d": 0.4244,
+"share_beating_iwm": 0.67,
+"last": "2026-07-06"
+},
+"this_insider": {
+"n": 3,
+"n_measured": 3,
+"avg_excess_63d": 0.7009,
+"share_beating_iwm": 1.0,
+"last": "2026-05-13"
+}
+},
+"earnings": {},
+"market": {
+"iwm_ret_20d": -0.0153,
+"iwm_ret_60d": -0.0565
+},
+"buyback": {
+"found": false,
+"searched_days": 365
+}
+},
+"baseline": 66.7,
+"ai": {
+"score": 59,
+"type_achat": "opportuniste",
+"risque_dilution": "moyen",
+"these": "Director-level insider Pangalos bought about $151k at $7.20 the day after mixed interim ABS-201 hair-loss data cut the stock by more than a third. A second insider, Van Houten, also bought, bringing the 30-day cluster to about $507k, while ARK bought heavily over two days. This insider's three past buys all beat IWM by a wide margin. However, the stock has already bounced to $8.88, about 23% above his entry. An active S-3ASR shelf, roughly $1/share of cash and a heavy burn leave dilution risk on any rebound. That supports a modest positive tilt rather than a high-conviction call.",
+"signaux_positifs": [
+"Purchase made into a sharp, event-driven selloff on 'noisy' but proof-of-concept data",
+"Cluster of two insiders buying within 30 days, about $507k total",
+"This insider's 3 prior buys all beat IWM (avg +70% excess over 63d); company buys beat IWM 67% of the time",
+"ARK bought about $59M across two days, adding institutional demand",
+"HC Wainwright reiterated Buy with a $16 target; balance sheet has almost no debt and a current ratio of about 9.6"
+],
+"signaux_negatifs": [
+"Stock already up about 23% from the insider's $7.20 price before entry, so part of the rebound is gone",
+"S-3ASR filed Nov 2026 plus a 424B5 raise in June 2026; an ATM or follow-on into strength is plausible",
+"Cash of about $1/share against a $1.2B market cap; pre-revenue with heavy losses",
+"Very high volatility (140% annualised, beta 2.3)",
+"Purchase is modest in size (8.6% increase in holding, $151k)"
+],
+"catalyseur": "none known within 21 days; full ABS-201 HEADLINE data due Q2 2027",
+"model": "claude-opus-5-5",
+"prompt_version": "v1.3.1-2026-12-02",
+"tokens": {
+"in": 15069,
+"out": 2929
+},
+"readings": [
+58,
+59,
+60
+],
+"score_raw": 59
+},
+"scored_at": "2026-12-19T00:54:39+00:00",
+"dette": {
+"p_gain": 0.4013,
+"score": 40,
+"ecart_dette": -2.6667,
+"dispersion": 2.0817,
+"p_verbal": 0.46,
+"hypotheses_cles_perte": [
+"Dans les séances suivantes, les divulgations quotidiennes d'ARK n'ont plus montré de nouveaux achats d'Absci.",
+"Les traders ont cité le shelf S-3ASR de novembre comme raison de s'attendre à de nouvelles émissions d'actions.",
+"Le titre est reparti vers ses niveaux post-crash."
+],
+"hypotheses_cles_gain": [
+"In early January the company took part in healthcare-conference season",
+"The company restated that full data were due in Q2 2027",
+"The company said its cash position was strong"
 ],
 "version_methode": "dette-v1"
 },
