@@ -47,6 +47,14 @@
 "src": "wikidata",
 "state": null
 },
+"AHRT": {
+"city": "Virginia Beach",
+"country": "United States",
+"lat": 36.836,
+"lon": -76.146,
+"state": "VA",
+"zip": "23462"
+},
 "ALG": {
 "city": "Seguin",
 "country": null,
@@ -69,6 +77,14 @@
 "lat": 32.897,
 "lon": -117.202,
 "state": "CA"
+},
+"ANGX": {
+"city": "Provo",
+"country": "United States",
+"lat": 40.227,
+"lon": -111.696,
+"state": "UT",
+"zip": "84601"
 },
 "ANNX": {
 "city": "Brisbane",
@@ -352,6 +368,14 @@
 "state": "CA",
 "zip": "90401"
 },
+"DFH": {
+"city": "Jacksonville",
+"country": "United States",
+"lat": 30.175,
+"lon": -81.472,
+"state": "FL",
+"zip": "32256"
+},
 "DGICA": {
 "city": "Marietta",
 "country": "United States",
@@ -450,6 +474,14 @@
 "lon": -77.095,
 "state": "VA",
 "zip": "22201"
+},
+"FMAO": {
+"city": "Archbold",
+"country": "United States",
+"lat": 41.533,
+"lon": -84.303,
+"state": "OH",
+"zip": "43502"
 },
 "FMBH": {
 "city": "Mattoon",
@@ -958,6 +990,14 @@
 "lon": null,
 "state": "L2",
 "zip": "D02 V"
+},
+"PSEC": {
+"city": "New York",
+"country": "United States",
+"lat": 40.745,
+"lon": -73.978,
+"state": "NY",
+"zip": "10016"
 },
 "PUSA": {
 "city": "Rock Hill",
