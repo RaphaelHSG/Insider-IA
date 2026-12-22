@@ -42605,7 +42605,13 @@
 ],
 "version_methode": "dette-v1"
 },
-"outcome": {}
+"outcome": {
+"entry_date": "2026-12-16",
+"entry_open": 16.85,
+"r5": 0.00297,
+"ab5": -0.02992,
+"net5": -0.03592
+}
 },
 {
 "accession": "3c8a34e8246cee7a",
@@ -42807,7 +42813,13 @@
 ],
 "version_methode": "dette-v1"
 },
-"outcome": {}
+"outcome": {
+"entry_date": "2026-12-16",
+"entry_open": 41.65,
+"r5": -0.01513,
+"ab5": -0.04801,
+"net5": -0.05401
+}
 },
 {
 "accession": "3e00cbec2e583dbc",
@@ -44191,7 +44203,13 @@
 ],
 "version_methode": "dette-v1"
 },
-"outcome": {}
+"outcome": {
+"entry_date": "2026-12-16",
+"entry_open": 402.59,
+"r5": 0.06061,
+"ab5": 0.02772,
+"net5": 0.02172
+}
 },
 {
 "accession": "af7aba7d2a9a616b",
@@ -45031,7 +45049,13 @@
 ],
 "version_methode": "dette-v1"
 },
-"outcome": {}
+"outcome": {
+"entry_date": "2026-12-16",
+"entry_open": 55.55,
+"r5": 0.0045,
+"ab5": -0.02839,
+"net5": -0.03439
+}
 },
 {
 "accession": "c9d9ff3f5b0077b3",
@@ -45463,7 +45487,13 @@
 ],
 "version_methode": "dette-v1"
 },
-"outcome": {}
+"outcome": {
+"entry_date": "2026-12-16",
+"entry_open": 55.55,
+"r5": 0.0045,
+"ab5": -0.02839,
+"net5": -0.03439
+}
 },
 {
 "accession": "ddeb20878bacaf83",
