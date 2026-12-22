@@ -40075,7 +40075,13 @@
 ]
 },
 "scored_at": "2026-12-17T00:31:02+00:00",
-"outcome": {},
+"outcome": {
+"entry_date": "2026-12-16",
+"entry_open": 15.95,
+"r5": 0.01881,
+"ab5": -0.01719,
+"net5": -0.02319
+},
 "dette": {
 "p_gain": 0.5,
 "score": 50,
@@ -40368,7 +40374,13 @@
 ],
 "version_methode": "dette-v1"
 },
-"outcome": {}
+"outcome": {
+"entry_date": "2026-12-16",
+"entry_open": 5.69,
+"r5": 0.11248,
+"ab5": 0.07648,
+"net5": 0.07048
+}
 },
 {
 "accession": "11bc744756111ecc",
@@ -40582,7 +40594,13 @@
 ],
 "version_methode": "dette-v1"
 },
-"outcome": {}
+"outcome": {
+"entry_date": "2026-12-16",
+"entry_open": 31.51,
+"r5": -0.01999,
+"ab5": -0.05599,
+"net5": -0.06199
+}
 },
 {
 "accession": "13ed52132ad103ec",
@@ -40777,7 +40795,13 @@
 ],
 "version_methode": "dette-v1"
 },
-"outcome": {}
+"outcome": {
+"entry_date": "2026-12-16",
+"entry_open": 8.67,
+"r5": 0.06228,
+"ab5": 0.02628,
+"net5": 0.02028
+}
 },
 {
 "accession": "1fb38d4f052012aa",
@@ -41148,7 +41172,13 @@
 "score_raw": 63
 },
 "scored_at": "2026-12-17T00:30:28+00:00",
-"outcome": {},
+"outcome": {
+"entry_date": "2026-12-16",
+"entry_open": 48.17,
+"r5": 0.03986,
+"ab5": 0.00386,
+"net5": -0.00214
+},
 "dette": {
 "p_gain": 0.4502,
 "score": 45,
@@ -41433,7 +41463,13 @@
 ],
 "version_methode": "dette-v1"
 },
-"outcome": {}
+"outcome": {
+"entry_date": "2026-12-16",
+"entry_open": 38.13,
+"r5": -0.04275,
+"ab5": -0.07875,
+"net5": -0.08475
+}
 },
 {
 "accession": "31bf78c399c883d7",
@@ -41699,7 +41735,13 @@
 ],
 "version_methode": "dette-v1"
 },
-"outcome": {}
+"outcome": {
+"entry_date": "2026-12-16",
+"entry_open": 14.78,
+"r5": -0.04465,
+"ab5": -0.08065,
+"net5": -0.08665
+}
 },
 {
 "accession": "3451ae857fba332d",
@@ -41967,7 +42009,13 @@
 ],
 "version_methode": "dette-v1"
 },
-"outcome": {}
+"outcome": {
+"entry_date": "2026-12-16",
+"entry_open": 38.13,
+"r5": -0.04275,
+"ab5": -0.07875,
+"net5": -0.08475
+}
 },
 {
 "accession": "34a325a95de9e1ca",
@@ -42163,7 +42211,13 @@
 ],
 "version_methode": "dette-v1"
 },
-"outcome": {}
+"outcome": {
+"entry_date": "2026-12-16",
+"entry_open": 25.55,
+"r5": 0.0501,
+"ab5": 0.0141,
+"net5": 0.0081
+}
 },
 {
 "accession": "397a66f2422c7326",
@@ -42347,7 +42401,13 @@
 ],
 "version_methode": "dette-v1"
 },
-"outcome": {}
+"outcome": {
+"entry_date": "2026-12-16",
+"entry_open": 21.44,
+"r5": 0.01772,
+"ab5": -0.01827,
+"net5": -0.02427
+}
 },
 {
 "accession": "3b5f255feb4d2859",
@@ -42960,7 +43020,13 @@
 ],
 "version_methode": "dette-v1"
 },
-"outcome": {}
+"outcome": {
+"entry_date": "2026-12-16",
+"entry_open": 31.51,
+"r5": -0.01999,
+"ab5": -0.05599,
+"net5": -0.06199
+}
 },
 {
 "accession": "4c042cbd1c5fb033",
@@ -43223,7 +43289,13 @@
 ],
 "version_methode": "dette-v1"
 },
-"outcome": {}
+"outcome": {
+"entry_date": "2026-12-16",
+"entry_open": 14.78,
+"r5": -0.04465,
+"ab5": -0.08065,
+"net5": -0.08665
+}
 },
 {
 "accession": "8365d4f059054c13",
@@ -43396,7 +43468,13 @@
 ]
 },
 "scored_at": "2026-12-17T00:29:40+00:00",
-"outcome": {},
+"outcome": {
+"entry_date": "2026-12-16",
+"entry_open": 51.55,
+"r5": 0.00446,
+"ab5": -0.03154,
+"net5": -0.03754
+},
 "dette": {
 "p_gain": 0.6106,
 "score": 61,
@@ -43667,7 +43745,13 @@
 "score_raw": 57
 },
 "scored_at": "2026-12-17T00:30:53+00:00",
-"outcome": {},
+"outcome": {
+"entry_date": "2026-12-16",
+"entry_open": 15.95,
+"r5": 0.01881,
+"ab5": -0.01719,
+"net5": -0.02319
+},
 "dette": {
 "p_gain": 0.5622,
 "score": 56,
@@ -43931,7 +44015,13 @@
 ],
 "version_methode": "dette-v1"
 },
-"outcome": {}
+"outcome": {
+"entry_date": "2026-12-16",
+"entry_open": 9.1,
+"r5": 0.08297,
+"ab5": 0.04697,
+"net5": 0.04097
+}
 },
 {
 "accession": "993dd20b7321e5ea",
@@ -44285,7 +44375,13 @@
 ],
 "version_methode": "dette-v1"
 },
-"outcome": {}
+"outcome": {
+"entry_date": "2026-12-16",
+"entry_open": 6.43,
+"r5": -0.05521,
+"ab5": -0.09121,
+"net5": -0.09721
+}
 },
 {
 "accession": "b246635ad6cf6ed3",
@@ -44499,7 +44595,13 @@
 ],
 "version_methode": "dette-v1"
 },
-"outcome": {}
+"outcome": {
+"entry_date": "2026-12-16",
+"entry_open": 31.51,
+"r5": -0.01999,
+"ab5": -0.05599,
+"net5": -0.06199
+}
 },
 {
 "accession": "b649f19202d1cc3d",
@@ -44728,7 +44830,13 @@
 ]
 },
 "scored_at": "2026-12-17T00:30:02+00:00",
-"outcome": {},
+"outcome": {
+"entry_date": "2026-12-16",
+"entry_open": 1.17,
+"r5": 0.01282,
+"ab5": -0.02318,
+"net5": -0.02918
+},
 "dette": {
 "p_gain": 0.7006,
 "score": 70,
@@ -45151,7 +45259,13 @@
 ]
 },
 "scored_at": "2026-12-17T00:29:53+00:00",
-"outcome": {},
+"outcome": {
+"entry_date": "2026-12-16",
+"entry_open": 1.17,
+"r5": 0.01282,
+"ab5": -0.02318,
+"net5": -0.02918
+},
 "dette": {
 "p_gain": 0.4134,
 "score": 41,
@@ -45579,7 +45693,13 @@
 ],
 "version_methode": "dette-v1"
 },
-"outcome": {}
+"outcome": {
+"entry_date": "2026-12-16",
+"entry_open": 9.57,
+"r5": -0.02769,
+"ab5": -0.06369,
+"net5": -0.06969
+}
 },
 {
 "accession": "ed3df3a3e19aca0a",
@@ -45724,7 +45844,13 @@
 ]
 },
 "scored_at": "2026-12-17T00:29:45+00:00",
-"outcome": {},
+"outcome": {
+"entry_date": "2026-12-16",
+"entry_open": 13.27,
+"r5": 0.02336,
+"ab5": -0.01264,
+"net5": -0.01864
+},
 "dette": {
 "p_gain": 0.343,
 "score": 34,
