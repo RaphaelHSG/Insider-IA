@@ -5,21 +5,21 @@
  "target_events": 3600,
  "horizons": {
   "5": {
-   "n": 289,
-   "mean_net_all": -0.01182,
-   "hit_rate_all": 0.329,
+   "n": 290,
+   "mean_net_all": -0.01195,
+   "hit_rate_all": 0.328,
    "ai": {
-    "spearman": -0.013,
+    "spearman": -0.0158,
     "terciles": {
-     "top": -0.01732,
+     "top": -0.01789,
      "bottom": -0.01172,
-     "spread": -0.0056,
-     "t": -0.47,
+     "spread": -0.00617,
+     "t": -0.52,
      "n_per_tercile": 96
     }
    },
    "baseline": {
-    "spearman": 0.0304,
+    "spearman": 0.0291,
     "terciles": {
      "top": -0.01159,
      "bottom": -0.00862,
@@ -40,9 +40,9 @@
      "hit_rate": 0.278
     },
     "55-64": {
-     "n": 133,
-     "mean_net": -0.00823,
-     "hit_rate": 0.353
+     "n": 134,
+     "mean_net": -0.00854,
+     "hit_rate": 0.351
     },
     "65+": {
      "n": 3,
@@ -59,7 +59,7 @@
   }
  },
  "last_run": {
-  "started": "2026-12-22T14:35:21+00:00",
+  "started": "2026-12-22T15:02:18+00:00",
   "new_events": 0,
   "new_universe": 0,
   "ai_scored": 0,
@@ -71,9 +71,9 @@
    "failed": 0,
    "pending": 0
   },
-  "seconds": 1563
+  "seconds": 1270
  },
- "updated": "2026-12-22T15:01:23+00:00",
+ "updated": "2026-12-22T15:23:28+00:00",
  "excluded_counts": {
   "penny stock (<1$)": 1
  }

@@ -40987,7 +40987,13 @@
 ],
 "version_methode": "dette-v1"
 },
-"outcome": {}
+"outcome": {
+"entry_date": "2026-12-16",
+"entry_open": 69.1217,
+"r5": -0.00726,
+"ab5": -0.04365,
+"net5": -0.04965
+}
 },
 {
 "accession": "288ef3ceb9fc0108",
