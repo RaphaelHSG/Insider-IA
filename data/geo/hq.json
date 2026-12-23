@@ -272,6 +272,14 @@
 "state": "CA",
 "zip": "94025"
 },
+"CIVB": {
+"city": "Sandusky",
+"country": "United States",
+"lat": 41.42,
+"lon": -82.713,
+"state": "OH",
+"zip": "44870"
+},
 "CLFD": {
 "city": "United States",
 "country": null,

@@ -59104,6 +59104,365 @@
 "outcome": {}
 },
 {
+"accession": "1b9932392880edea",
+"ticker": "ANGX",
+"issuer": "Angel Studios Inc. Class A Common Stock",
+"filing_date": "2026-12-21",
+"owners": [
+{
+"name": "Sarowitz Steven I",
+"title": ""
+}
+],
+"trade_first": "2026-12-18",
+"trade_last": "2026-12-18",
+"n_tx": 1,
+"shares": 188963,
+"value": 840318.46,
+"avg_price": 4.447,
+"owned_after": 3143736,
+"pct_own_increase": 6.4,
+"plan_10b5_1": null,
+"market_cap": 907859577,
+"sector": "Movies/Entertainment",
+"sector_broad": "Consumer Discretionary",
+"url": "https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=ANGX&type=4&dateb=&owner=include&count=40",
+"collected_at": "2026-12-23T00:39:39+00:00",
+"in_universe": true,
+"n_insiders_30d": 1,
+"insiders_30d": [
+"Sarowitz Steven I"
+],
+"value_30d_all_insiders": 3514073,
+"ctx": {
+"price": {
+"last_date": "2026-12-21",
+"last_close": 5.36,
+"ret_5d": 0.1527,
+"ret_20d": 0.4031,
+"ret_60d": 0.1167,
+"ret_250d": 0.0806,
+"vol_60d_ann": 0.845,
+"pct_from_52w_high": -0.0219,
+"avg_dollar_volume_20d": 14348541
+},
+"filings": {
+"eightk_120d": [
+"2026-11-10",
+"2026-10-02"
+],
+"dilution_365d": [
+{
+"date": "2026-04-13",
+"form": "424B5"
+}
+],
+"periodic": [
+{
+"date": "2026-11-10",
+"form": "10-Q"
+},
+{
+"date": "2026-08-04",
+"form": "10-Q"
+}
+],
+"form144_90d": 0
+},
+"news": [
+{
+"date": "2026-12-21",
+"source": "Yahoo",
+"headline": "Why Angel Studios Stock Popped Today",
+"summary": "Angel Studios is flying higher on hopes Zero A.D. will be a commercial success."
+},
+{
+"date": "2026-12-11",
+"source": "Yahoo",
+"headline": "ZERO A.D.: THE BIRTH OF CHRIST Is Projected to Top Friday's Domestic Box Office With a Studio-Estimated $5.5 Million",
+"summary": "PROVO, Utah, December 11, 2026--ZERO A.D.: THE BIRTH OF CHRIST, from Angel, Metanoia Films, and 2521 Entertainment, is estimated to open at #1 at the U.S. domestic box office on Friday with a studio-estimated $5.5 million."
+},
+{
+"date": "2026-12-06",
+"source": "Yahoo",
+"headline": "Angel Studios to Distribute Jon Avnet’s ‘New York Minute,’ a Powerful Feature Film Inspired by the Extraordinary Events of September 11",
+"summary": "PROVO, Utah, December 06, 2026--Angel Studios will theatrically distribute NEW YORK MINUTE, a gripping and deeply moving feature film inspired by true events that unfolded on September 11, 2001. Directed by acclaimed filmmaker Jon Avnet (Fried Green Tomatoes, Up Close & Personal) and starring Neal M"
+}
+],
+"metrics": {
+"marketCapitalization": 1053.2743,
+"52WeekHigh": 5.75,
+"52WeekLow": 2.045,
+"beta": -0.015451693,
+"currentRatioQuarterly": 0.6094,
+"totalDebt/totalEquityQuarterly": 7.3109,
+"netProfitMarginTTM": -24.48,
+"netIncomeEmployeeTTM": -0.4185,
+"cashPerSharePerShareQuarterly": 0.2321,
+"bookValuePerShareQuarterly": 0.0526,
+"pbQuarterly": 84.5014,
+"psTTM": 2.1246,
+"epsTTM": -0.9205
+},
+"insider_history": {
+"company_past_buys": 8,
+"company": {
+"n": 11,
+"n_measured": 10,
+"avg_excess_63d": 0.0234,
+"share_beating_iwm": 0.7,
+"last": "2026-11-17"
+},
+"this_insider": {
+"n": 7,
+"n_measured": 6,
+"avg_excess_63d": 0.0403,
+"share_beating_iwm": 0.67,
+"last": "2026-11-17"
+}
+},
+"earnings": {
+"next_report": "2027-03-10",
+"days_to_next_report": 79
+},
+"market": {
+"iwm_ret_20d": 0.047,
+"iwm_ret_60d": -0.0471
+},
+"buyback": {
+"found": false,
+"searched_days": 365
+}
+},
+"baseline": 22.2,
+"ai": {
+"score": 52,
+"type_achat": "routine",
+"risque_dilution": "moyen",
+"these": "Steven Sarowitz, a large repeat holder who has bought several times recently, added $0.84M (+6.4% of his holding). His 30-day total is $3.5M. The buy came after a 40% run in 20 days on Zero A.D. box-office hype, with the stock near its 52-week high, so the good news looks largely priced in. A weak balance sheet (current ratio 0.61, low cash per share, high leverage, losses) and a prior 424B5 make an equity raise into strength plausible. His track record is mildly positive, which keeps the score near neutral.",
+"signaux_positifs": [
+"Sizable open-market buy of $0.84M; $3.5M from the same insider over 30 days",
+"This insider's past buys beat IWM 67% of the time (+4% avg excess over 63d)",
+"Zero A.D. opened #1 at the domestic box office, so there is real operating momentum"
+],
+"signaux_negatifs": [
+"Bought after a +40% 20-day run, about 2% below the 52-week high; not buying a dip",
+"Single insider and a serial buyer, so the purchase looks more routine than informative",
+"Weak liquidity: current ratio 0.61, cash about $0.23/share, debt/equity about 7.3, net margin -24%",
+"424B5 in April 2026; the stock pop creates an opportunity for further dilution",
+"Very high volatility (about 85% annualised) and a P/B of about 85"
+],
+"catalyseur": "Zero A.D. box-office run over the holidays; no earnings until 2027-03-10",
+"model": "claude-opus-5-5",
+"prompt_version": "v1.3.1-2026-12-02",
+"tokens": {
+"in": 3151,
+"out": 804
+},
+"readings": [
+52
+],
+"score_raw": 52,
+"gate": [
+"routine buy"
+]
+},
+"scored_at": "2026-12-23T00:40:09+00:00",
+"dette": {
+"p_gain": 0.475,
+"score": 48,
+"ecart_dette": -0.6667,
+"dispersion": 3.7859,
+"p_verbal": 0.4,
+"hypotheses_cles_perte": [
+"Zero A.D.'s holiday weekend box office was respectable but not spectacular.",
+"In January the stock drifted back toward its level before the opening-weekend headlines.",
+"Les week-ends suivants de Zero A.D. ont été affaiblis par cette concurrence"
+],
+"hypotheses_cles_gain": [
+"Au jour 21, Angel avait nettement surperformé l'indice de référence",
+"Les rapports de box-office des week-ends des fêtes ont montré que Zero A.D. retenait son public jusqu'à Noël.",
+"Des traders suivant les achats antérieurs de Sarowitz ont vu cet achat comme un vote de confiance."
+],
+"version_methode": "dette-v1"
+},
+"outcome": {}
+},
+{
+"accession": "2372b265f5bd365b",
+"ticker": "AROW",
+"issuer": "Arrow Financial Corporation Common Stock",
+"filing_date": "2026-12-21",
+"owners": [
+{
+"name": "Duffy Kristine D",
+"title": ""
+}
+],
+"trade_first": "2026-12-03",
+"trade_last": "2026-12-03",
+"n_tx": 1,
+"shares": 200,
+"value": 7114.0,
+"avg_price": 35.57,
+"owned_after": 1255,
+"pct_own_increase": 18.96,
+"plan_10b5_1": null,
+"market_cap": 612214419,
+"sector": "Major Banks",
+"sector_broad": "Finance",
+"url": "https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=AROW&type=4&dateb=&owner=include&count=40",
+"collected_at": "2026-12-23T00:39:39+00:00",
+"in_universe": true,
+"n_insiders_30d": 2,
+"insiders_30d": [
+"Duffy Kristine D",
+"Wise Andrew J"
+],
+"value_30d_all_insiders": 91343,
+"ctx": {
+"price": {
+"last_date": "2026-12-21",
+"last_close": 33.45,
+"ret_5d": -0.0216,
+"ret_20d": -0.0853,
+"ret_60d": -0.1047,
+"ret_250d": 0.096,
+"vol_60d_ann": 0.207,
+"pct_from_52w_high": -0.2007,
+"avg_dollar_volume_20d": 6853037
+},
+"filings": {
+"eightk_120d": [
+"2026-10-29",
+"2026-09-14",
+"2026-09-10"
+],
+"dilution_365d": [
+{
+"date": "2026-06-02",
+"form": "S-8"
+},
+{
+"date": "2026-05-12",
+"form": "424B3"
+}
+],
+"periodic": [
+{
+"date": "2026-11-09",
+"form": "10-Q"
+},
+{
+"date": "2026-08-06",
+"form": "10-Q"
+}
+],
+"form144_90d": 0
+},
+"news": [],
+"metrics": {
+"marketCapitalization": 619.99915,
+"52WeekHigh": 42.7,
+"52WeekLow": 30.76,
+"beta": 0.776925,
+"totalDebt/totalEquityQuarterly": 0.0643,
+"netProfitMarginTTM": 24.84848,
+"revenueGrowthTTMYoy": 26.24303,
+"netIncomeEmployeeTTM": 0.0764,
+"cashPerSharePerShareQuarterly": 2.33309,
+"bookValuePerShareQuarterly": 27.7901,
+"pbQuarterly": 1.3252,
+"psTTM": 3.02721,
+"peTTM": 14.0398,
+"epsTTM": 2.6513
+},
+"insider_history": {
+"company_past_buys": 17,
+"company": {
+"n": 23,
+"n_measured": 22,
+"avg_excess_63d": 0.0083,
+"share_beating_iwm": 0.41,
+"last": "2026-11-18"
+},
+"this_insider": {
+"n": 1,
+"n_measured": 1,
+"avg_excess_63d": 0.1633,
+"share_beating_iwm": 1.0,
+"last": "2025-10-16"
+}
+},
+"earnings": {
+"next_report": "2027-01-27",
+"days_to_next_report": 37
+},
+"market": {
+"iwm_ret_20d": 0.047,
+"iwm_ret_60d": -0.0471
+},
+"buyback": {
+"found": false,
+"searched_days": 365
+}
+},
+"baseline": 66.7,
+"ai": {
+"score": 47,
+"type_achat": "symbolique",
+"risque_dilution": "faible",
+"these": "A $7k purchase of 200 shares by a director-level insider at a $612M regional bank is token in size, even if it lifts her small holding by 19%. The filing came 18 days after the trade, and the stock has since fallen further to $33.45, below the $35.57 purchase price. AROW is down 8.5% over 20 days while IWM is up 4.7%, a stock-specific weakness with no explanatory news in the data. A second insider adds a weak cluster of about $91k combined, but the company's long buy history shows no edge (41% beat IWM).",
+"signaux_positifs": [
+"Two insiders buying within 30 days",
+"This insider's one prior buy beat IWM by 16% over 63 days",
+"Stock-specific drop of 8.5% in 20 days while IWM rose; 20% below 52-week high",
+"Reasonable valuation: P/B 1.33, P/E 14, solid margins and revenue growth"
+],
+"signaux_negatifs": [
+"Tiny dollar amount ($7k), symbolic",
+"Filing delayed 18 days; the information is stale and the price has already moved below the purchase price",
+"Company-level insider buys have historically shown no edge (avg +0.8%, 41% beat IWM)",
+"Frequent insider buying at this bank makes it routine",
+"Cause of the recent weakness is unknown"
+],
+"catalyseur": "Q4 earnings on 2027-01-27, outside the 21-day horizon; none known within the window",
+"model": "claude-opus-5-5",
+"prompt_version": "v1.3.1-2026-12-02",
+"tokens": {
+"in": 2691,
+"out": 515
+},
+"readings": [
+47
+],
+"score_raw": 47,
+"gate": [
+"token buy"
+]
+},
+"scored_at": "2026-12-23T00:40:15+00:00",
+"dette": {
+"p_gain": 0.4378,
+"score": 44,
+"ecart_dette": -1.6667,
+"dispersion": 4.5092,
+"p_verbal": 0.4,
+"hypotheses_cles_perte": [
+"Les investisseurs ont favorisé les valeurs à bêta plus élevé.",
+"En janvier, les flux se sont dirigés vers les petites capitalisations à bêta élevé plutôt que vers les banques régionales",
+"Pendant les semaines de fêtes, le titre est resté près de 33,45 $."
+],
+"hypotheses_cles_gain": [
+"Le cours était sous la valeur comptable que suivent les investisseurs bancaires",
+"AROW a remonté progressivement après l'entrée",
+"Début janvier, l'intérêt pour les banques régionales a repris avant les résultats du T4"
+],
+"version_methode": "dette-v1"
+},
+"outcome": {}
+},
+{
 "accession": "29bf6b14bb43ee4d",
 "ticker": "RZLT",
 "issuer": "Rezolute Inc. Common Stock (NV)",
@@ -59332,6 +59691,229 @@
 "L'attention s'est portée sur la voie réglementaire pour l'hyperinsulinisme tumoral.",
 "L'action est remontée vers ses niveaux d'avant la baisse.",
 "Au 21e jour de bourse, l'action a battu le Russell 2000 de plus de 0,6 point."
+],
+"version_methode": "dette-v1"
+},
+"outcome": {}
+},
+{
+"accession": "4865f4621d922100",
+"ticker": "CIVB",
+"issuer": "Civista Bancshares Inc. Common Stock",
+"filing_date": "2026-12-21",
+"owners": [
+{
+"name": "Weaks Nathan E",
+"title": ""
+}
+],
+"trade_first": "2026-12-21",
+"trade_last": "2026-12-21",
+"n_tx": 1,
+"shares": 500,
+"value": 12282.5,
+"avg_price": 24.565,
+"owned_after": 11783,
+"pct_own_increase": 4.43,
+"plan_10b5_1": null,
+"market_cap": 492738789,
+"sector": "Major Banks",
+"sector_broad": "Finance",
+"url": "https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=CIVB&type=4&dateb=&owner=include&count=40",
+"collected_at": "2026-12-23T00:39:39+00:00",
+"in_universe": true,
+"n_insiders_30d": 1,
+"insiders_30d": [
+"Weaks Nathan E"
+],
+"value_30d_all_insiders": 12282,
+"ctx": {
+"price": {
+"last_date": "2026-12-21",
+"last_close": 24.38,
+"ret_5d": 0.0029,
+"ret_20d": -0.1118,
+"ret_60d": -0.0934,
+"ret_250d": 0.0704,
+"vol_60d_ann": 0.206,
+"pct_from_52w_high": -0.1575,
+"avg_dollar_volume_20d": 4049184
+},
+"filings": {
+"eightk_120d": [
+"2026-12-15",
+"2026-12-14",
+"2026-12-14",
+"2026-11-12",
+"2026-10-30",
+"2026-10-23",
+"2026-10-22",
+"2026-10-21",
+"2026-10-01",
+"2026-09-18",
+"2026-09-15",
+"2026-08-31"
+],
+"dilution_365d": [],
+"periodic": [
+{
+"date": "2026-11-05",
+"form": "10-Q"
+},
+{
+"date": "2026-08-06",
+"form": "10-Q"
+}
+],
+"form144_90d": 0
+},
+"news": [
+{
+"date": "2026-12-20",
+"source": "Yahoo",
+"headline": "Civista Bancshares’ $33.75 Million Farmers Bank Deal Targets 10% Earnings Boost by 2028",
+"summary": "Civista Bancshares (NASDAQ:CIVB) has agreed to acquire Farmers Bank of Milton, Kentucky, for approximately $33.75 million in cash, a deal the company said would expand its presence in Kentucky and Indiana and add a source of deposits to fund lending growth. CEO and President Charles A. Parcher said"
+},
+{
+"date": "2026-12-17",
+"source": "Yahoo",
+"headline": "Civista Bancshares (CIVB) Upgraded to Strong Buy: Here's What You Should Know",
+"summary": "Civista Bancshares (CIVB) has been upgraded to a Zacks Rank #1 (Strong Buy), reflecting growing optimism about the company's earnings prospects. This might drive the stock higher in the near term."
+},
+{
+"date": "2026-12-16",
+"source": "SeekingAlpha",
+"headline": "Civista Bancshares, Inc. (CIVB) M&A Call Transcript",
+"summary": "Civista Bancshares, Inc. (CIVB) M&A Call December 14, 2026 11:00 AM ESTCompany ParticipantsCharles Parcher - President, CEO & DirectorIan Whinnem -..."
+},
+{
+"date": "2026-12-15",
+"source": "Yahoo",
+"headline": "CIVISTA BANCSHARES, INC. ANNOUNCES FOURTH QUARTER 2026 EARNINGS RELEASE DATE",
+"summary": "Civista Bancshares, Inc. (NASDAQ:CIVB) (\"Civista\") announced today that it will issue its fourth quarter 2026 financial results prior to market open on Thursday, January 28, 2027."
+},
+{
+"date": "2026-12-15",
+"source": "Benzinga",
+"headline": "DA Davidson Maintains Buy on Civista Bancshares, Lowers Price Target to $30",
+"summary": "DA Davidson  analyst Jeff Rulis   maintains Civista Bancshares (NASDAQ:CIVB) with a Buy and lowers the price target from $33 to $30."
+},
+{
+"date": "2026-12-15",
+"source": "SeekingAlpha",
+"headline": "Civista Bancshares, Inc. (CIVB) First Farmers Financial Corporation - M&A Call - Slideshow",
+"summary": "2026-12-15. The following slide deck was published by Civista Bancshares, Inc."
+},
+{
+"date": "2026-12-14",
+"source": "Yahoo",
+"headline": "Ohio’s Civista continues acquisitive streak",
+"summary": "The Sandusky-based bank is bolstering its Louisville, Kentucky, area presence with a $33.75 million deal, roughly a year after expanding its footprint in northeast Ohio."
+},
+{
+"date": "2026-12-14",
+"source": "Yahoo",
+"headline": "Civista Bancshares, Inc. and Farmers Financial Corporation Announce Agreement for Civista to Acquire The Farmers Bank of Milton",
+"summary": "Sandusky, Ohio based Civista Bancshares, Inc. (\"Civista\") (NASDAQ: CIVB) and Farmers Financial Corporation (\"Farmers\") today announced the signing of a definitive agreement and plan of merger (the \"Merger Agreement\") pursuant to which Civista will acquire Farmers, a bank holding company headquartere"
+}
+],
+"metrics": {
+"marketCapitalization": 503.89984,
+"52WeekHigh": 29.97,
+"52WeekLow": 21.6,
+"beta": 0.6606439,
+"totalDebt/totalEquityQuarterly": 0.1936,
+"netProfitMarginTTM": 27.31545,
+"revenueGrowthTTMYoy": 56.16175,
+"netIncomeEmployeeTTM": 0.1047,
+"cashPerSharePerShareQuarterly": 3.20566,
+"bookValuePerShareQuarterly": 26.687,
+"pbQuarterly": 0.9924,
+"psTTM": 1.45439,
+"peTTM": 8.7495,
+"epsTTM": 2.7989
+},
+"insider_history": {
+"company_past_buys": 22,
+"company": {
+"n": 29,
+"n_measured": 27,
+"avg_excess_63d": -0.0535,
+"share_beating_iwm": 0.33,
+"last": "2026-11-05"
+},
+"this_insider": {
+"n": 6,
+"n_measured": 6,
+"avg_excess_63d": -0.0508,
+"share_beating_iwm": 0.5,
+"last": "2025-11-19"
+}
+},
+"earnings": {
+"next_report": "2027-01-28",
+"days_to_next_report": 38
+},
+"market": {
+"iwm_ret_20d": 0.047,
+"iwm_ret_60d": -0.0471
+},
+"buyback": {
+"found": false,
+"searched_days": 365
+}
+},
+"baseline": 11.1,
+"ai": {
+"score": 50,
+"type_achat": "symbolique",
+"risque_dilution": "faible",
+"these": "A $12k purchase by a director-level insider (role unknown) that adds 4.4% to his holding is token-sized. The stock is down 11% over 20 days while IWM rose 4.7%, but the drop likely reflects the Farmers Bank acquisition announcement and a price-target cut rather than an unexplained selloff. Valuation is cheap (P/B ~1.0, P/E ~8.7) and Zacks upgraded the stock to Strong Buy. However, both this insider and the company's insiders overall have a weak track record of beating IWM after past buys.",
+"signaux_positifs": [
+"Stock down 11% in 20 days while IWM rose 4.7%, a stock-specific drop",
+"Trades at roughly book value and under 9x trailing earnings",
+"Zacks Rank #1 upgrade and DA Davidson Buy rating ($30 target)",
+"No dilutive registration filings in the past year; the deal is all cash"
+],
+"signaux_negatifs": [
+"Tiny $12k purchase, about 4% increase in holding",
+"Single insider, no cluster",
+"Past insider buys averaged -5% vs IWM over 63 days; only 33% of company buys beat IWM",
+"Drop is explained by M&A news and a price-target cut",
+"Q4 earnings on Jan 28 fall just outside the 21-day window"
+],
+"catalyseur": "none known within 21 days; Q4 2026 earnings on 2027-01-28",
+"model": "claude-opus-5-5",
+"prompt_version": "v1.3.1-2026-12-02",
+"tokens": {
+"in": 3933,
+"out": 500
+},
+"readings": [
+50
+],
+"score_raw": 50,
+"gate": [
+"under $50k bought in 30 days",
+"token buy"
+]
+},
+"scored_at": "2026-12-23T00:40:20+00:00",
+"dette": {
+"p_gain": 0.5374,
+"score": 54,
+"ecart_dette": 1.0,
+"dispersion": 1.0,
+"p_verbal": 0.41,
+"hypotheses_cles_perte": [
+"À la sortie, CIVB a sous-performé l'ETF Russell 2000",
+"Ces avis n'ont pas stoppé la baisse",
+"L'achat de l'initié est passé quasi inaperçu"
+],
+"hypotheses_cles_gain": [
+"Le titre a terminé la fenêtre devant l'indice de référence",
+"Le titre a récupéré progressivement du terrain en janvier",
+"À la sortie, le titre restait en avance sur l'indice"
 ],
 "version_methode": "dette-v1"
 },
