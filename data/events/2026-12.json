@@ -59102,5 +59102,1284 @@
 "version_methode": "dette-v1"
 },
 "outcome": {}
+},
+{
+"accession": "29bf6b14bb43ee4d",
+"ticker": "RZLT",
+"issuer": "Rezolute Inc. Common Stock (NV)",
+"filing_date": "2026-12-21",
+"owners": [
+{
+"name": "ROBERTS BRIAN KENNETH",
+"title": ""
+}
+],
+"trade_first": "2026-12-21",
+"trade_last": "2026-12-21",
+"n_tx": 1,
+"shares": 10000,
+"value": 34992.0,
+"avg_price": 3.4992,
+"owned_after": 288888,
+"pct_own_increase": 3.59,
+"plan_10b5_1": null,
+"market_cap": 477428502,
+"sector": "Biotechnology: Pharmaceutical Preparations",
+"sector_broad": "Health Care",
+"url": "https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=RZLT&type=4&dateb=&owner=include&count=40",
+"collected_at": "2026-12-23T00:11:10+00:00",
+"in_universe": true,
+"n_insiders_30d": 1,
+"insiders_30d": [
+"ROBERTS BRIAN KENNETH"
+],
+"value_30d_all_insiders": 34992,
+"ctx": {
+"price": {
+"last_date": "2026-12-21",
+"last_close": 3.65,
+"ret_5d": -0.1119,
+"ret_20d": -0.0689,
+"ret_60d": -0.0641,
+"ret_250d": 0.7805,
+"vol_60d_ann": 0.71,
+"pct_from_52w_high": -0.3126,
+"avg_dollar_volume_20d": 8970925
+},
+"filings": {
+"eightk_120d": [
+"2026-12-16",
+"2026-12-08",
+"2026-11-24",
+"2026-11-16",
+"2026-11-13",
+"2026-11-05",
+"2026-10-29",
+"2026-10-14",
+"2026-10-05",
+"2026-09-24"
+],
+"dilution_365d": [
+{
+"date": "2026-11-16",
+"form": "424B5"
+},
+{
+"date": "2026-11-13",
+"form": "424B5"
+},
+{
+"date": "2026-11-05",
+"form": "S-3"
+}
+],
+"periodic": [
+{
+"date": "2026-11-05",
+"form": "10-Q"
+},
+{
+"date": "2026-09-24",
+"form": "10-K"
+}
+],
+"form144_90d": 0
+},
+"news": [
+{
+"date": "2026-12-19",
+"source": "Yahoo",
+"headline": "Rezolute Drug Meets Phase 3 Goal, Ending IV Glucose Use in 14 of 16 Patients",
+"summary": "Rezolute (NASDAQ:RZLT) said its investigational drug ersodetug met the primary goal of a Phase III study in patients with tumor-related hyperinsulinism, a condition that can cause severe, persistent low blood sugar. In the 16-patient upLIFT study, 14 participants achieved at least a 50% reduction i"
+},
+{
+"date": "2026-12-16",
+"source": "Yahoo",
+"headline": "Rezolute stock rises after ersodetug hits Phase 3 endpoint",
+"summary": "Investing.com -- Rezolute Inc (NASDAQ:RZLT) stock rose 4.5% in after-hours trading Wednesday after the company announced that its drug ersodetug met the primary efficacy endpoint in its Phase 3 upLIFT study in tumor hyperinsulinism (HI)."
+},
+{
+"date": "2026-12-16",
+"source": "SeekingAlpha",
+"headline": "Rezolute, Inc. (RZLT) Discusses Phase 3 upLIFT Results for Ersodetug in Tumor Hyperinsulinism - Slideshow",
+"summary": "2026-12-16. The following slide deck was published by Rezolute, Inc."
+},
+{
+"date": "2026-12-16",
+"source": "SeekingAlpha",
+"headline": "Rezolute, Inc. (RZLT) Discusses Phase 3 upLIFT Results for Ersodetug in Tumor Hyperinsulinism Transcript",
+"summary": "Rezolute, Inc. (RZLT) Discusses Phase 3 upLIFT Results for Ersodetug in Tumor Hyperinsulinism December 16, 2026 5:30 PM ESTCompany ParticipantsChristen..."
+},
+{
+"date": "2026-12-16",
+"source": "Yahoo",
+"headline": "Rezolute Announces Positive Results for the Fully Analyzed Primary Efficacy Endpoint from its Completed Phase 3 upLIFT Study of Ersodetug in Tumor Hyperinsulinism",
+"summary": "14 of 16 participants met the responder criterion and primary efficacy endpoint achieved (88% [95% CI 62-98%]; p <0.0001) Favorable results also observed for other key study outcomes including secondary efficacy andsafety endpoints Conference call including a KOL to be held today at 5:30 pm EST REDW"
+},
+{
+"date": "2026-12-16",
+"source": "Benzinga",
+"headline": "12 Health Care Stocks Moving In Wednesday's After-Market Session",
+"summary": "Gainers\n\nMira Pharmaceuticals (NASDAQ:MIRA) shares increased by 17.4% to $0.12 during Wednesday&#39;s after-market session. The market value of their outstanding shares is at $5.5 million. \nCosmos Health (NASDAQ:COSM)"
+},
+{
+"date": "2026-12-09",
+"source": "Yahoo",
+"headline": "Rezolute Completes Phase 3 upLIFT Treatment Period and Schedules Topline Results for December 16",
+"summary": "Rezolute, Inc. (NASDAQ:RZLT) announced the completion of the pivotal treatment period for its fully enrolled Phase 3 upLIFT clinical trial evaluating ersodetug in patients with tumour hyperinsulinism (HI)."
+},
+{
+"date": "2026-12-09",
+"source": "Yahoo",
+"headline": "Rezolute to Host Conference Call to Review Topline Results from the Phase 3 upLIFT Study in Tumor Hyperinsulinism",
+"summary": "Webcast scheduled for Wednesday, December 16 at 5:30 pm EST REDWOOD CITY, Calif., Dec. 09, 2026 (GLOBE NEWSWIRE) -- Rezolute, Inc. (Nasdaq: RZLT) (Rezolute or the Company), a late-stage ultra-rare, metabolic disease company focused on treating refractory hypoglycemia caused by any form of hyperinsul"
+}
+],
+"metrics": {
+"marketCapitalization": 433.5101,
+"52WeekHigh": 5.635,
+"52WeekLow": 1.77,
+"beta": 0.5601077,
+"currentRatioQuarterly": 9.9158,
+"totalDebt/totalEquityQuarterly": 0,
+"netIncomeEmployeeTTM": -1.3435,
+"cashPerSharePerShareQuarterly": 0.9305,
+"bookValuePerShareQuarterly": 0.8886,
+"pbQuarterly": 4.659,
+"epsTTM": -0.7475
+},
+"insider_history": {
+"company_past_buys": 30,
+"company": {
+"n": 36,
+"n_measured": 36,
+"avg_excess_63d": 0.5502,
+"share_beating_iwm": 0.81,
+"last": "2026-03-31"
+},
+"this_insider": {
+"n": 10,
+"n_measured": 10,
+"avg_excess_63d": 0.6844,
+"share_beating_iwm": 0.9,
+"last": "2025-12-17"
+}
+},
+"earnings": {
+"next_report": "2027-02-10",
+"days_to_next_report": 51
+},
+"market": {
+"iwm_ret_20d": 0.047,
+"iwm_ret_60d": -0.0471
+},
+"buyback": {
+"found": false,
+"searched_days": 365
+}
+},
+"baseline": 0.0,
+"ai": {
+"score": 58,
+"type_achat": "opportuniste",
+"risque_dilution": "moyen",
+"these": "A single insider made a small $35k buy (+3.6% to his holding) right after the stock sold off despite positive Phase 3 upLIFT topline data, so this looks like buying a sell-the-news dip. This insider's record is excellent: 10 past buys, 90% beat IWM, with large average excess returns. The size is token and there is no cluster. The November S-3/424B5 raise makes new near-term dilution less likely but not ruled out, since cash per share is only about $0.93. Modest edge at best.",
+"signaux_positifs": [
+"Insider's past buys beat IWM 90% of the time (avg +68% excess over 63d)",
+"Company-wide insider buys beat IWM 81% of the time",
+"Buying into an ~11% 5-day drop right after a positive Phase 3 readout",
+"Recent financing (Nov 424B5) reduces immediate need for another raise",
+"No Form 144 sales in the last 90 days"
+],
+"signaux_negatifs": [
+"Small purchase ($35k, +3.6% of holding)",
+"Single insider, no cluster",
+"Insider role unknown",
+"Fresh shelf registration (S-3) plus two 424B5 takedowns; biotech still burning cash",
+"Small trial (n=16); market already reacted to the data",
+"High volatility (71% annualised)"
+],
+"catalyseur": "none known within 21 days; possible regulatory/BLA timing updates after the Phase 3 data; next earnings 2027-02-10 (outside horizon)",
+"model": "claude-opus-5-5",
+"prompt_version": "v1.3.1-2026-12-02",
+"tokens": {
+"in": 12588,
+"out": 2448
+},
+"readings": [
+58,
+58,
+58
+],
+"score_raw": 58,
+"gate": [
+"under $50k bought in 30 days"
+]
+},
+"scored_at": "2026-12-23T00:12:46+00:00",
+"dette": {
+"p_gain": 0.4378,
+"score": 44,
+"ecart_dette": -1.6667,
+"dispersion": 3.5119,
+"p_verbal": 0.45,
+"hypotheses_cles_perte": [
+"Au 21e jour de bourse, RZLT avait sous-performé l'IWM.",
+"Des sceptiques ont mis en doute qu'une étude de 16 patients dans une indication tumorale rare suffise pour un dépôt de dossier",
+"Les échanges des fêtes étaient peu fournis"
+],
+"hypotheses_cles_gain": [
+"L'attention s'est portée sur la voie réglementaire pour l'hyperinsulinisme tumoral.",
+"L'action est remontée vers ses niveaux d'avant la baisse.",
+"Au 21e jour de bourse, l'action a battu le Russell 2000 de plus de 0,6 point."
+],
+"version_methode": "dette-v1"
+},
+"outcome": {}
+},
+{
+"accession": "731dd963aa911999",
+"ticker": "LEO",
+"issuer": "BNY Mellon Strategic Municipals Inc. Common Stock",
+"filing_date": "2026-12-21",
+"owners": [
+{
+"name": "Saba Capital Management, L.P.",
+"title": ""
+}
+],
+"trade_first": "2026-12-18",
+"trade_last": "2026-12-18",
+"n_tx": 1,
+"shares": 144568,
+"value": 805243.76,
+"avg_price": 5.57,
+"owned_after": 7695263,
+"pct_own_increase": 1.91,
+"plan_10b5_1": null,
+"market_cap": 349451691,
+"sector": "Trusts Except Educational Religious and Charitable",
+"sector_broad": "Finance",
+"url": "https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=LEO&type=4&dateb=&owner=include&count=40",
+"collected_at": "2026-12-23T00:11:10+00:00",
+"in_universe": true,
+"n_insiders_30d": 1,
+"insiders_30d": [
+"Saba Capital Management, L.P."
+],
+"value_30d_all_insiders": 4274010,
+"ctx": {
+"price": {
+"last_date": "2026-12-21",
+"last_close": 5.58,
+"ret_5d": -0.0141,
+"ret_20d": -0.0142,
+"ret_60d": 0.0069,
+"ret_250d": -0.0614,
+"vol_60d_ann": 0.197,
+"pct_from_52w_high": -0.1164,
+"avg_dollar_volume_20d": 1524779
+},
+"filings": {
+"eightk_120d": [],
+"dilution_365d": [],
+"periodic": [],
+"form144_90d": 0
+},
+"news": [
+{
+"date": "2026-12-19",
+"source": "SeekingAlpha",
+"headline": "Weekly Closed-End Fund Roundup (December 6, 2026)",
+"summary": "Closed-end fund prices averaged a 0.07% decline as NAVs rose 0.74%, widening discounts to 10.41%."
+},
+{
+"date": "2026-12-11",
+"source": "SeekingAlpha",
+"headline": "Weekly Closed-End Fund Roundup (November 29, 2026)",
+"summary": "Closed-end funds rose in all 26 sectors, averaging 3.88% on price and 2.15% on NAV; BlackRock declared capital-gains specials for six funds."
+},
+{
+"date": "2026-11-23",
+"source": "SeekingAlpha",
+"headline": "Weekly Closed-End Fund Roundup (November 15, 2026)",
+"summary": "CEFs fell 0.77% on average this week, widening average sector discounts to 9.38% as NAVs stayed flat."
+}
+],
+"metrics": {
+"marketCapitalization": 352.025,
+"52WeekHigh": 6.55,
+"52WeekLow": 5.41,
+"beta": 0.6086701,
+"currentRatioQuarterly": 0.0025,
+"totalDebt/totalEquityQuarterly": 0.2099,
+"netProfitMarginTTM": -174.81,
+"revenueGrowthTTMYoy": -5.23,
+"cashPerSharePerShareQuarterly": 0.0053,
+"bookValuePerShareQuarterly": 6.1257,
+"pbQuarterly": 0.9077,
+"psTTM": 22.5166,
+"epsTTM": -0.355
+},
+"insider_history": {
+"company_past_buys": 10,
+"company": {
+"n": 12,
+"n_measured": 0,
+"avg_excess_63d": null,
+"share_beating_iwm": null,
+"last": "2026-11-20"
+},
+"this_insider": {
+"n": 10,
+"n_measured": 0,
+"avg_excess_63d": null,
+"share_beating_iwm": null,
+"last": "2026-11-20"
+}
+},
+"earnings": {},
+"market": {
+"iwm_ret_20d": 0.047,
+"iwm_ret_60d": -0.0471
+},
+"buyback": {
+"found": false,
+"searched_days": 365
+}
+},
+"baseline": 22.2,
+"ai": {
+"score": 45,
+"type_achat": "fonds_10pct",
+"risque_dilution": "faible",
+"these": "Saba Capital, an activist 10% owner, is adding to a large stake in a municipal closed-end fund trading at roughly a 9% discount to NAV. This is routine accumulation (about 1.9% added to its holding) as part of a discount-arbitrage campaign, not an insider view on fundamentals. A low-beta muni CEF is unlikely to beat IWM over 21 days unless an activist event narrows the discount, and none is visible in the filings.",
+"signaux_positifs": [
+"Saba accumulation could lead to activist pressure (tender offer or liquidation) that narrows the ~9% NAV discount",
+"Price near 52-week low and below book value (P/B 0.91)",
+"No dilution filings"
+],
+"signaux_negatifs": [
+"10% owner fund averaging into an arbitrage position, a serial buyer with 10 prior buys",
+"Small increase relative to existing holding (1.9%)",
+"Low-beta muni fund with low volatility, so little upside versus IWM in a rising small-cap market",
+"No visible activist catalyst or news in filings"
+],
+"catalyseur": "none known",
+"model": "claude-opus-5-5",
+"prompt_version": "v1.3.1-2026-12-02",
+"tokens": {
+"in": 2876,
+"out": 393
+},
+"readings": [
+45
+],
+"score_raw": 45,
+"gate": [
+"10% holder or fund"
+]
+},
+"scored_at": "2026-12-23T00:11:56+00:00",
+"dette": {
+"p_gain": 0.4013,
+"score": 40,
+"ecart_dette": -2.6667,
+"dispersion": 4.1633,
+"p_verbal": 0.44,
+"hypotheses_cles_perte": [
+"Les détenteurs s'attendaient à ce que la pression activiste réduise la décote.",
+"Fin décembre, LEO a à peine bougé.",
+"Les fonds municipaux ont subi des ventes de fin d'année pour raisons fiscales (tax-loss)."
+],
+"hypotheses_cles_gain": [
+"Closed-end fund discounts began to narrow in January",
+"Traders bid LEO toward its asset value, speculating about activist demands from Saba",
+"Saba's stake kept growing"
+],
+"version_methode": "dette-v1"
+},
+"outcome": {}
+},
+{
+"accession": "a6fae3d3125df05b",
+"ticker": "RDW",
+"issuer": "Redwire Corporation Common Stock",
+"filing_date": "2026-12-21",
+"owners": [
+{
+"name": "Heston Gregory L",
+"title": ""
+}
+],
+"trade_first": "2026-12-17",
+"trade_last": "2026-12-17",
+"n_tx": 1,
+"shares": 4000,
+"value": 23860.0,
+"avg_price": 5.965,
+"owned_after": 18935,
+"pct_own_increase": 26.78,
+"plan_10b5_1": null,
+"market_cap": 1458778612,
+"sector": "Military/Government/Technical",
+"sector_broad": "Industrials",
+"url": "https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=RDW&type=4&dateb=&owner=include&count=40",
+"collected_at": "2026-12-23T00:11:10+00:00",
+"in_universe": true,
+"n_insiders_30d": 2,
+"insiders_30d": [
+"Cannito Peter Anthony Jr",
+"Heston Gregory L"
+],
+"value_30d_all_insiders": 74856,
+"ctx": {
+"price": {
+"last_date": "2026-12-21",
+"last_close": 6.82,
+"ret_5d": 0.1036,
+"ret_20d": 0.2071,
+"ret_60d": -0.4131,
+"ret_250d": -0.1995,
+"vol_60d_ann": 1.008,
+"pct_from_52w_high": -0.7367,
+"avg_dollar_volume_20d": 75719418
+},
+"filings": {
+"eightk_120d": [
+"2026-11-04",
+"2026-10-08"
+],
+"dilution_365d": [
+{
+"date": "2026-06-09",
+"form": "424B5"
+},
+{
+"date": "2026-05-06",
+"form": "424B5"
+}
+],
+"periodic": [
+{
+"date": "2026-11-05",
+"form": "10-Q"
+},
+{
+"date": "2026-08-06",
+"form": "10-Q"
+}
+],
+"form144_90d": 1
+},
+"news": [
+{
+"date": "2026-12-21",
+"source": "Yahoo",
+"headline": "How Investors May Respond To Redwire (RDW) 3D Bioprinted Vascular Tissue",
+"summary": "Space Microgravity Development, a Redwire subsidiary, recently reported successfully 3D bioprinting vascular tissue in microgravity on the International Space Station, returning the constructs to Earth for detailed analysis supporting progeria therapeutics research. This space based bioprinting resu"
+},
+{
+"date": "2026-12-21",
+"source": "Benzinga",
+"headline": "Redwire Stock Rises: What's Going On?",
+"summary": "Redwire shares rise Monday as its subsidiary announces vascular tissue bioprinting in microgravity for research into progeria treatments."
+},
+{
+"date": "2026-12-21",
+"source": "Yahoo",
+"headline": "SpaceMD Achieves Vascular Tissue Bioprint in Space to Advance New Treatments for Premature Aging",
+"summary": "JACKSONVILLE, Fla., December 21, 2026--Space Microgravity Development LLC (SpaceMD), a wholly owned subsidiary of Redwire Corporation (NYSE:RDW) focused on leveraging the microgravity environment to create dynamic innovations, today announced that it has 3D-bioprinted vascular tissue in microgravity"
+},
+{
+"date": "2026-12-20",
+"source": "Yahoo",
+"headline": "Redwire Is Down 75% From Its May High Despite a Record $620 Million Backlog. Time to Buy?",
+"summary": "Key TakeawaysRedwire shares are down 75% from their May 28 high. In that time the company sold $350 million of stock, set up a new $500 million share program and missed on third-quarter revenue."
+},
+{
+"date": "2026-12-20",
+"source": "Yahoo",
+"headline": "Prediction: This Will Be the Best-Performing Space Stock of 2027",
+"summary": "Only one rocket stock may be profitable and free cash flow positive in 2027. You should probably buy it."
+},
+{
+"date": "2026-12-18",
+"source": "Benzinga",
+"headline": "Space Stock Tracker: Bill Ackman Backs SpaceX, Rocket Lab Closes Iridium Deal and More Sector News",
+"summary": "Here&#39;s a look at some of the most interesting space sector news items from the past week, featuring Bill Ackman, Jim Cramer and more."
+},
+{
+"date": "2026-12-17",
+"source": "Yahoo",
+"headline": "Redwire vs. Rocket Lab: Which Space Stock Has Better the Better Revenue Trend?",
+"summary": "Rocket Lab's revenue rose in seven sequential quarters, while Redwire's peaked in the quarter ended June 2026."
+},
+{
+"date": "2026-12-17",
+"source": "Benzinga",
+"headline": "Jim Cramer: This Industrial Stock Does Not Look Good, Hormel Missed Quarter ‘Pretty Badly’",
+"summary": "Cramer criticized Hormel’s weak quarter, praised profitable GigaCloud, and dismissed money-losing Redwire as unattractive."
+},
+{
+"date": "2026-12-17",
+"source": "SeekingAlpha",
+"headline": "Redwire: The Record Backlog Still Has To Turn Into Cash",
+"summary": ""
+},
+{
+"date": "2026-12-16",
+"source": "Yahoo",
+"headline": "Can RDW's EnduroSat Partnership Expand Its European Space Business?",
+"summary": "Redwire's EnduroSat collaboration is likely to broaden its access to European defense, government and commercial space programs."
+},
+{
+"date": "2026-12-16",
+"source": "Yahoo",
+"headline": "Redwire (RDW) Stock Fair Value Edges Lower As Analysts Split On Execution And Growth",
+"summary": "Redwire’s analyst fair value has shifted to US$11.42 from US$12.33, signaling a modest reset in where models place the stock over the longer term. Recent Street research splits between those who focus on growth in space and unmanned systems, and those who stress execution risk, and that tension is s"
+},
+{
+"date": "2026-12-14",
+"source": "Yahoo",
+"headline": "Redwire Lost 18% in a Month. Roth Sees 137% Upside From Here",
+"summary": "Key TakeawaysRedwire stock fell 18% in the past month, mostly in November’s AI-led sell-off, which also hit AST SpaceMobile and Rocket Lab. Redwire’s own news over the month was a run of contract announcements."
+},
+{
+"date": "2026-12-11",
+"source": "Benzinga",
+"headline": "This Nordson Analyst Begins Coverage On A Bullish Note; Here Are Top 5 Initiations For Friday",
+"summary": "Analysts initiated coverage: Buy NDSN ($375), Outperform CPAY ($551), Overweight QSPC ($11), Buy RDW ($9), and Market Perform WEX ($186)."
+},
+{
+"date": "2026-12-11",
+"source": "Benzinga",
+"headline": "Needham Initiates Coverage On Redwire with Buy Rating, Announces Price Target of $9",
+"summary": "Needham  analyst Austin Bohlig   initiates coverage on Redwire (NYSE:RDW) with a Buy rating and announces Price Target of $9."
+},
+{
+"date": "2026-12-11",
+"source": "Yahoo",
+"headline": "Planet Labs PBC Q3 Earnings Call Highlights",
+"summary": "Planet Labs PBC (NYSE:PL) reported fiscal third-quarter revenue growth of 32% and raised its full-year profitability outlook, while a new €450 million European defense contract is expected to push its backlog above $1 billion by year-end. The Earth observation company posted revenue of $107 million"
+}
+],
+"metrics": {
+"marketCapitalization": 1706.4957,
+"52WeekHigh": 26.64,
+"52WeekLow": 5.395,
+"beta": 3.2675583,
+"currentRatioQuarterly": 4.1953,
+"totalDebt/totalEquityQuarterly": 0.0323,
+"netProfitMarginTTM": -52.36,
+"revenueGrowthTTMYoy": 45.83,
+"netIncomeEmployeeTTM": -0.1604,
+"cashPerSharePerShareQuarterly": 1.9511,
+"bookValuePerShareQuarterly": 6.4319,
+"pbQuarterly": 1.6219,
+"psTTM": 3.9514,
+"epsTTM": -1.1741000000000001
+},
+"insider_history": {
+"company_past_buys": 12,
+"company": {
+"n": 14,
+"n_measured": 13,
+"avg_excess_63d": 0.204,
+"share_beating_iwm": 0.85,
+"last": "2026-11-17"
+},
+"this_insider": {
+"n": 0
+}
+},
+"earnings": {
+"next_report": "2027-02-23",
+"days_to_next_report": 64
+},
+"market": {
+"iwm_ret_20d": 0.047,
+"iwm_ret_60d": -0.0471
+},
+"buyback": {
+"found": false,
+"searched_days": 365
+}
+},
+"baseline": 66.7,
+"ai": {
+"score": 50,
+"type_achat": "symbolique",
+"risque_dilution": "eleve",
+"these": "A director-type insider (Heston, first buy on record) added $24k, a 27% increase in a small holding, alongside a second insider for a combined $75k. That is token next to a $1.46B market cap. The stock is down about 74% from its May high, but the fall has fundamental causes: $350M of stock sold, a new $500M share programme (likely an ATM), and a Q3 revenue miss. Shares are also already about 14% above the purchase price after a 20% one-month bounce. Company insiders have a strong buy track record, but small size and ongoing dilution keep this near neutral.",
+"signaux_positifs": [
+"Two insiders buying within 30 days (small cluster)",
+"Past company insider buys beat IWM 85% of the time, averaging +20% excess over 63 days",
+"Bought near the 52-week low after a 74% drawdown",
+"New Needham Buy initiation ($9 target) and Roth bullish; record $620M backlog",
+"Strong balance sheet: current ratio 4.2, minimal debt"
+],
+"signaux_negatifs": [
+"Tiny dollar amounts versus market cap ($24k; $75k cluster)",
+"Heavy dilution: $350M of stock sold since May plus a new $500M share programme, with 424B5 filings in May and June",
+"Drop is explained by fundamentals (revenue miss, peaked revenue trend, losses with -52% net margin)",
+"Stock already up about 14% from the purchase price and 20% over 20 days before entry",
+"Very high volatility (beta about 3.3, 100% annualised vol)",
+"A Form 144 was filed in the last 90 days"
+],
+"catalyseur": "none known; next earnings 2027-02-23, outside the 21-day horizon",
+"model": "claude-opus-5-5",
+"prompt_version": "v1.3.1-2026-12-02",
+"tokens": {
+"in": 4635,
+"out": 839
+},
+"readings": [
+50
+],
+"score_raw": 50,
+"gate": [
+"token buy",
+"high dilution risk"
+]
+},
+"scored_at": "2026-12-23T00:12:19+00:00",
+"dette": {
+"p_gain": 0.4626,
+"score": 46,
+"ecart_dette": -1.0,
+"dispersion": 2.6458,
+"p_verbal": 0.46,
+"hypotheses_cles_perte": [
+"Début janvier, le programme d'actions a de nouveau pesé sur le sentiment",
+"Les investisseurs craignaient davantage de ventes d'actions à chaque hausse",
+"Les valeurs spatiales ont vacillé après la période d'entrée"
+],
+"hypotheses_cles_gain": [
+"Début janvier, un enthousiasme sectoriel est apparu autour des budgets spatiaux 2027",
+"Le partenariat EnduroSat avec l'Europe a attiré des acheteurs de momentum en janvier",
+"Redwire a nettement surperformé le marché"
+],
+"version_methode": "dette-v1"
+},
+"outcome": {}
+},
+{
+"accession": "c616112ba35d42de",
+"ticker": "LXU",
+"issuer": "LSB Industries Inc. Common Stock",
+"filing_date": "2026-12-21",
+"owners": [
+{
+"name": "Ackerman Jonathan Z.",
+"title": ""
+}
+],
+"trade_first": "2026-12-15",
+"trade_last": "2026-12-15",
+"n_tx": 1,
+"shares": 1000,
+"value": 9440.0,
+"avg_price": 9.44,
+"owned_after": 14252,
+"pct_own_increase": 7.55,
+"plan_10b5_1": null,
+"market_cap": 670164851,
+"sector": "Major Chemicals",
+"sector_broad": "Basic Materials",
+"url": "https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=LXU&type=4&dateb=&owner=include&count=40",
+"collected_at": "2026-12-23T00:11:10+00:00",
+"in_universe": true,
+"n_insiders_30d": 1,
+"insiders_30d": [
+"Ackerman Jonathan Z."
+],
+"value_30d_all_insiders": 9440,
+"ctx": {
+"price": {
+"last_date": "2026-12-21",
+"last_close": 9.95,
+"ret_5d": 0.0827,
+"ret_20d": 0.1155,
+"ret_60d": 0.0061,
+"ret_250d": 0.1665,
+"vol_60d_ann": 0.497,
+"pct_from_52w_high": -0.4105,
+"avg_dollar_volume_20d": 6618459
+},
+"filings": {
+"eightk_120d": [
+"2026-10-29",
+"2026-10-28",
+"2026-09-09"
+],
+"dilution_365d": [
+{
+"date": "2026-05-14",
+"form": "S-3"
+},
+{
+"date": "2026-05-14",
+"form": "S-3ASR"
+}
+],
+"periodic": [
+{
+"date": "2026-10-29",
+"form": "10-Q"
+},
+{
+"date": "2026-07-30",
+"form": "10-Q"
+}
+],
+"form144_90d": 0
+},
+"news": [
+{
+"date": "2026-12-14",
+"source": "Yahoo",
+"headline": "LSB Industries Announces Favorable Jury Verdict of Over $185 Million in Litigation Against Leidos",
+"summary": "OKLAHOMA CITY, December 14, 2026--LSB Industries, Inc. (\"LSB\" or the \"Company\") (NYSE: LXU) today announced that a jury returned a verdict in favor of LSB Industries, Inc., and its subsidiaries, El Dorado Ammonia LLC and El Dorado Chemical LLC (now collectively known as LSB Chemical, LLC) in their l"
+},
+{
+"date": "2026-12-12",
+"source": "SeekingAlpha",
+"headline": "LSB Industries: Good For Now, But Normalization Favors Yara",
+"summary": "LSB Industries is a hold, as although two-thirds of its volume is spot-priced, Hormuz normalization, falling gas prices, and other threats persist."
+},
+{
+"date": "2026-12-02",
+"source": "Yahoo",
+"headline": "LSB Industries: 3 Key Takeaways for Long-Term Investors",
+"summary": "Structural cost advantages from domestic natural gas pricing position LSB for sustained margin protection as European competitors curtail output."
+},
+{
+"date": "2026-11-24",
+"source": "Yahoo",
+"headline": "What Did CF Industries Stock Investors Miss Before The Run?",
+"summary": "Today's big story: Reported SEC Probe: Could Nvidia Stock Fall To $92."
+}
+],
+"metrics": {
+"marketCapitalization": 716.4266,
+"52WeekHigh": 17.22,
+"52WeekLow": 8.22,
+"beta": 0.33450124,
+"currentRatioQuarterly": 3.0109,
+"totalDebt/totalEquityQuarterly": 0.7923,
+"netProfitMarginTTM": 6.95,
+"revenueGrowthTTMYoy": 13.02,
+"netIncomeEmployeeTTM": 0.0896,
+"cashPerSharePerShareQuarterly": 2.826,
+"bookValuePerShareQuarterly": 7.7515,
+"pbQuarterly": 1.2604,
+"psTTM": 1.0835,
+"peTTM": 15.583,
+"epsTTM": 0.6289
+},
+"insider_history": {
+"company_past_buys": 5,
+"company": {
+"n": 5,
+"n_measured": 3,
+"avg_excess_63d": 0.0409,
+"share_beating_iwm": 0.67,
+"last": "2026-11-17"
+},
+"this_insider": {
+"n": 4,
+"n_measured": 2,
+"avg_excess_63d": 0.0401,
+"share_beating_iwm": 0.5,
+"last": "2026-11-17"
+}
+},
+"earnings": {
+"next_report": "2027-02-23",
+"days_to_next_report": 64
+},
+"market": {
+"iwm_ret_20d": 0.047,
+"iwm_ret_60d": -0.0471
+},
+"buyback": {
+"found": false,
+"searched_days": 365
+}
+},
+"baseline": 0.0,
+"ai": {
+"score": 51,
+"type_achat": "routine",
+"risque_dilution": "faible",
+"these": "A director-level holder (likely Ackerman, a repeat buyer) added $9.4k, about 7.5% to a small stake, the day after LSB announced a $185M jury verdict against Leidos. The verdict is large relative to the ~$670M market cap, but it was already public and the stock has run up 8% in 5 days. The amount is token, there is no cluster, and this insider's past buys show only a mixed record, so the edge is minimal.",
+"signaux_positifs": [
+"Bought right after a favorable $185M jury verdict (~27% of market cap), suggesting the insider sees value beyond the initial reaction",
+"Repeat buyer; company insider buys averaged +4% vs IWM over 63 days",
+"Stock still ~41% below its 52-week high; reasonable valuation (P/B 1.26, PE ~15.6)",
+"No Form 144 sales, healthy current ratio"
+],
+"signaux_negatifs": [
+"Tiny dollar amount ($9.4k)",
+"Single insider, no cluster",
+"Verdict was already public before the buy and the stock has already rallied 8% in 5 days",
+"Verdict is subject to appeal and collection uncertainty",
+"Shelf S-3/S-3ASR filed in May 2026",
+"Seeking Alpha flags normalization risk to nitrogen pricing as gas prices fall"
+],
+"catalyseur": "Post-trial motions/appeal in Leidos litigation; next earnings 2027-02-23 (outside the 21-day window)",
+"model": "claude-opus-5-5",
+"prompt_version": "v1.3.1-2026-12-02",
+"tokens": {
+"in": 3232,
+"out": 514
+},
+"readings": [
+51
+],
+"score_raw": 51,
+"gate": [
+"under $50k bought in 30 days",
+"routine buy"
+]
+},
+"scored_at": "2026-12-23T00:12:01+00:00",
+"dette": {
+"p_gain": 0.4626,
+"score": 46,
+"ecart_dette": -1.0,
+"dispersion": 4.3589,
+"p_verbal": 0.42,
+"hypotheses_cles_perte": [
+"Leidos fera probablement appel du verdict",
+"Le gaz naturel a baissé en janvier",
+"Le sentiment sur les prix de l'azote a été pénalisé en janvier"
+],
+"hypotheses_cles_gain": [
+"Début janvier, le froid a relevé les attentes de prix de l'azote pour le printemps.",
+"Leidos a indiqué qu'elle contesterait le verdict.",
+"Des achats réguliers ont soutenu le titre avant les résultats de février."
+],
+"version_methode": "dette-v1"
+},
+"outcome": {}
+},
+{
+"accession": "df1a5c5c406714ef",
+"ticker": "NBBK",
+"issuer": "NB Bancorp Inc. Common Stock",
+"filing_date": "2026-12-21",
+"owners": [
+{
+"name": "EVANGELISTA PAUL A",
+"title": ""
+}
+],
+"trade_first": "2026-12-18",
+"trade_last": "2026-12-18",
+"n_tx": 1,
+"shares": 1000,
+"value": 19885.0,
+"avg_price": 19.885,
+"owned_after": 36140,
+"pct_own_increase": 2.85,
+"plan_10b5_1": null,
+"market_cap": 854898740,
+"sector": "Banks",
+"sector_broad": "Finance",
+"url": "https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=NBBK&type=4&dateb=&owner=include&count=40",
+"collected_at": "2026-12-23T00:11:10+00:00",
+"in_universe": true,
+"n_insiders_30d": 4,
+"insiders_30d": [
+"CAMPANELLI JOSEPH P",
+"EVANGELISTA PAUL A",
+"Roberts Christine",
+"Schulman Matthew G"
+],
+"value_30d_all_insiders": 182983,
+"ctx": {
+"price": {
+"last_date": "2026-12-21",
+"last_close": 19.97,
+"ret_5d": 0.0111,
+"ret_20d": -0.0518,
+"ret_60d": -0.1136,
+"ret_250d": -0.0336,
+"vol_60d_ann": 0.213,
+"pct_from_52w_high": -0.1384,
+"avg_dollar_volume_20d": 7316848
+},
+"filings": {
+"eightk_120d": [
+"2026-11-20",
+"2026-11-06",
+"2026-10-15"
+],
+"dilution_365d": [],
+"periodic": [
+{
+"date": "2026-11-04",
+"form": "10-Q"
+},
+{
+"date": "2026-08-07",
+"form": "10-Q"
+}
+],
+"form144_90d": 0
+},
+"news": [],
+"metrics": {
+"marketCapitalization": 815.34296,
+"52WeekHigh": 23.4699,
+"52WeekLow": 18.51,
+"beta": 0.13450027,
+"currentRatioQuarterly": 0.0402,
+"totalDebt/totalEquityQuarterly": 7.7813,
+"netProfitMarginTTM": 15.5,
+"revenueGrowthTTMYoy": 36.29,
+"netIncomeEmployeeTTM": 0.1273,
+"cashPerSharePerShareQuarterly": 5.443,
+"bookValuePerShareQuarterly": 19.5672,
+"pbQuarterly": 1.1305,
+"psTTM": 1.8876,
+"peTTM": 12.1791,
+"epsTTM": 1.6699
+},
+"insider_history": {
+"company_past_buys": 41,
+"company": {
+"n": 48,
+"n_measured": 48,
+"avg_excess_63d": -0.0025,
+"share_beating_iwm": 0.56,
+"last": "2026-08-21"
+},
+"this_insider": {
+"n": 11,
+"n_measured": 11,
+"avg_excess_63d": -0.0047,
+"share_beating_iwm": 0.45,
+"last": "2025-12-19"
+}
+},
+"earnings": {
+"next_report": "2027-01-20",
+"days_to_next_report": 30
+},
+"market": {
+"iwm_ret_20d": 0.047,
+"iwm_ret_60d": -0.0471
+},
+"buyback": {
+"found": true,
+"announced": "2026-01-22",
+"headline": "NB Bancorp, Inc. Reports Fourth Quarter 2025 Financial Results, Declares Quarterly Cash Dividend, Announces Share Repurchase Plan",
+"amount": 15400000.0,
+"pct_mcap": 0.018,
+"mentions": 2
+}
+},
+"baseline": 44.4,
+"ai": {
+"score": 54,
+"type_achat": "routine",
+"risque_dilution": "faible",
+"these": "A small $20k buy by a frequent insider buyer, adding 2.9% to his holding. He also bought in December last year, which suggests a routine year-end pattern. The positives are a 4-insider cluster ($183k) and a stock-specific drop of about 10% against IWM over 20 days, with shares trading near book (P/B 1.13, P/E 12) while a buyback is active. Past insider buys here averaged roughly zero excess return, so the edge is modest.",
+"signaux_positifs": [
+"Cluster of 4 insiders buying within 30 days (~$183k total)",
+"Stock -5.2% over 20d while IWM +4.7%: stock-specific weakness bought into",
+"Valuation near tangible value: P/B 1.13, P/E 12, revenue growth 36%",
+"Company buyback authorised Jan 2026 (~1.8% of market cap)",
+"No dilution filings in past 365 days, no Form 144s"
+],
+"signaux_negatifs": [
+"Tiny purchase ($19.9k, +2.85% of holding)",
+"This insider's 11 past buys averaged -0.5% vs IWM, 45% hit rate",
+"Company insider buys historically show no edge (avg -0.25% excess)",
+"Same-date buy a year earlier suggests routine December buying",
+"Low-beta bank stock with limited short-term upside catalysts",
+"Unexplained 8-Ks on Nov 6 and Nov 20 (content unknown)"
+],
+"catalyseur": "Q4 2026 earnings expected ~2027-01-20, near the end of the 21-day window",
+"model": "claude-opus-5-5",
+"prompt_version": "v1.3.1-2026-12-02",
+"tokens": {
+"in": 2804,
+"out": 894
+},
+"readings": [
+54
+],
+"score_raw": 54,
+"gate": [
+"routine buy"
+]
+},
+"scored_at": "2026-12-23T00:12:10+00:00",
+"dette": {
+"p_gain": 0.3775,
+"score": 38,
+"ecart_dette": -3.3333,
+"dispersion": 2.0817,
+"p_verbal": 0.42,
+"hypotheses_cles_perte": [
+"Les résultats ont montré une croissance régulière des prêts",
+"Les résultats ont montré une marge d'intérêt plus étroite",
+"Des coûts de dépôts plus élevés ont comprimé la marge, annulant la croissance des prêts"
+],
+"hypotheses_cles_gain": [
+"Les investisseurs se sont tournés vers les banques régionales bon marché",
+"Les résultats étaient solides",
+"Le dividende a été maintenu"
+],
+"version_methode": "dette-v1"
+},
+"outcome": {}
+},
+{
+"accession": "e397dae810e17335",
+"ticker": "UTI",
+"issuer": "Universal Technical Institute Inc Common Stock",
+"filing_date": "2026-12-21",
+"owners": [
+{
+"name": "Coliseum Capital Management, LLC",
+"title": ""
+}
+],
+"trade_first": "2026-12-17",
+"trade_last": "2026-12-17",
+"n_tx": 1,
+"shares": 67163,
+"value": 1692003.88,
+"avg_price": 25.1925,
+"owned_after": 2586149,
+"pct_own_increase": 2.67,
+"plan_10b5_1": null,
+"market_cap": 1305015054,
+"sector": "Other Consumer Services",
+"sector_broad": "Real Estate",
+"url": "https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=UTI&type=4&dateb=&owner=include&count=40",
+"collected_at": "2026-12-23T00:11:10+00:00",
+"in_universe": true,
+"n_insiders_30d": 1,
+"insiders_30d": [
+"Coliseum Capital Management, LLC"
+],
+"value_30d_all_insiders": 34210086,
+"ctx": {
+"price": {
+"last_date": "2026-12-21",
+"last_close": 26.13,
+"ret_5d": 0.0511,
+"ret_20d": 0.5218,
+"ret_60d": 0.2872,
+"ret_250d": -0.0254,
+"vol_60d_ann": 0.751,
+"pct_from_52w_high": -0.4896,
+"avg_dollar_volume_20d": 32732590
+},
+"filings": {
+"eightk_120d": [
+"2026-11-18"
+],
+"dilution_365d": [],
+"periodic": [
+{
+"date": "2026-11-30",
+"form": "10-K"
+},
+{
+"date": "2026-08-06",
+"form": "10-Q"
+}
+],
+"form144_90d": 2
+},
+"news": [
+{
+"date": "2026-12-19",
+"source": "Yahoo",
+"headline": "Universal Technical Institute (UTI) Expands To Columbus, Is The Undervaluation Still Compelling?",
+"summary": "Universal Technical Institute (UTI) stock is back in focus after the company outlined plans for a new skilled trades campus in Columbus, Ohio, its first location in the state, scheduled to open in March 2028. That Columbus announcement landed alongside sharp share price momentum for Universal Techni"
+},
+{
+"date": "2026-12-18",
+"source": "Benzinga",
+"headline": "Truist Securities Maintains Buy on Universal Technical, Raises Price Target to $30",
+"summary": "Truist Securities  analyst Jasper Bibb   maintains Universal Technical (NYSE:UTI) with a Buy and raises the price target from $26 to $30."
+},
+{
+"date": "2026-12-18",
+"source": "Yahoo",
+"headline": "Ohio Campus Plan Could Be A Big Step For UTI Stock",
+"summary": "Universal Technical Institute recently outlined plans to open its first Ohio campus in Columbus, a 70,000 square foot skilled trades facility expected to open in March 2028, serve over 1,000 students annually and support about 90 or more jobs across instructional, operations and admissions roles, su"
+},
+{
+"date": "2026-12-17",
+"source": "Yahoo",
+"headline": "Universal Technical Institute, Inc. to Open Skilled Trades Campus in Columbus, Ohio",
+"summary": "Universal Technical Institute, Inc. (NYSE: UTI), a national leader in workforce solutions for transportation, skilled trades and healthcare/dental programs, today announced plans to open a skilled trades campus in Columbus, Ohio. It will be the company's first location in Ohio and marks another mile"
+},
+{
+"date": "2026-12-15",
+"source": "Yahoo",
+"headline": "PRDO vs. UTI: Which Stock Is the Better Value Option?",
+"summary": "PRDO vs. UTI: Which Stock Is the Better Value Option?"
+},
+{
+"date": "2026-12-11",
+"source": "ChartMill",
+"headline": "Gap-Up and Gap-Down Stocks: Dec. 11, 2026 Session",
+"summary": "US-listed gap-up and gap-down stocks from the Dec. 11, 2026 session, including SLNH, SFIX, TANH, NIVF, HUBC, LVWR and other notable movers."
+},
+{
+"date": "2026-12-11",
+"source": "Benzinga",
+"headline": "Coliseum Capital Management Buys $32.5M of Universal Technical As Shares Advance",
+"summary": "Coliseum Capital Management LLC bought 1,547,546 shares of Universal Technical Institute Inc (NYSE:UTI) for $32.5 million from Dec. 8 through Dec. 10. The investment manager increased its holdings by 78.25%, bringing"
+},
+{
+"date": "2026-12-09",
+"source": "SeekingAlpha",
+"headline": "Universal Technical Institute Is Sorely In Need Of An Upgrade After Its Historic Plunge",
+"summary": "Universal Technical Institute stock earns a \"Strong Buy\" upgrade after a 51.2% share-price plunge that looks like an overreaction to slower growth."
+},
+{
+"date": "2026-12-07",
+"source": "Yahoo",
+"headline": "Stride Stock Gains 6% Since Q1 Earnings Release: Buy or Wait?",
+"summary": "LRN stock has gained 5.9% since Q1 results. Rising Career Learning revenues and low leverage meet enrollment, while margin and execution remain concerns."
+},
+{
+"date": "2026-12-05",
+"source": "Yahoo",
+"headline": "Is Universal Technical Institute (UTI) Overvalued As Expansion Spending Rises?",
+"summary": "Universal Technical Institute has delivered a strong long run for shareholders, yet the stock is down so far this year, which puts fresh focus on whether its current US$20 share price lines up with the earnings that support it. With the business investing heavily to expand training capacity, the key"
+},
+{
+"date": "2026-11-27",
+"source": "Yahoo",
+"headline": "PRDO or UTI: Which Is the Better Value Stock Right Now?",
+"summary": "PRDO vs. UTI: Which Stock Is the Better Value Option?"
+},
+{
+"date": "2026-11-24",
+"source": "Yahoo",
+"headline": "Universal Technical Institute (UTI) Shares Jumped, But What Is Drawing Attention Now?",
+"summary": "Universal Technical Institute (UTI) just dropped a dense package of information in its November 18 release, pairing fourth quarter and full year 2026 earnings with fresh 2027 guidance and long-range campus expansion plans. The fresh guidance and expansion blueprint landed against a mixed price backd"
+},
+{
+"date": "2026-11-21",
+"source": "Yahoo",
+"headline": "Is Universal Technical Institute (UTI) Overvalued After Its 2027 Revenue Target?",
+"summary": "Universal Technical Institute has seen its share price move sharply in recent years, yet the recent pullback raises a fresh question about what current earnings really support. With the stock now around US$17, investors are asking how that price lines up with the underlying profit power of the train"
+}
+],
+"metrics": {
+"marketCapitalization": 1225.8593,
+"52WeekHigh": 51.34,
+"52WeekLow": 17.14,
+"beta": 1.2699795,
+"currentRatioQuarterly": 1.0875,
+"totalDebt/totalEquityQuarterly": 0.314,
+"netProfitMarginTTM": 3.74,
+"revenueGrowthTTMYoy": 7.35,
+"netIncomeEmployeeTTM": 0.0076,
+"cashPerSharePerShareQuarterly": 3.0995,
+"bookValuePerShareQuarterly": 6.6088,
+"pbQuarterly": 2.8248,
+"psTTM": 1.3666,
+"peTTM": 36.51,
+"epsTTM": 0.6024999999999999
+},
+"insider_history": {
+"company_past_buys": 12,
+"company": {
+"n": 12,
+"n_measured": 12,
+"avg_excess_63d": 0.1002,
+"share_beating_iwm": 0.58,
+"last": "2026-09-23"
+},
+"this_insider": {
+"n": 0
+}
+},
+"earnings": {
+"next_report": "2027-02-02",
+"days_to_next_report": 43
+},
+"market": {
+"iwm_ret_20d": 0.047,
+"iwm_ret_60d": -0.0471
+},
+"buyback": {
+"found": false,
+"searched_days": 365
+}
+},
+"baseline": 22.2,
+"ai": {
+"score": 55,
+"type_achat": "fonds_10pct",
+"risque_dilution": "faible",
+"these": "Coliseum Capital, a long-time 10% holder of UTI with historical board ties, adds $1.7M after a much larger $32.5M purchase on Dec 8-10, following a roughly 50% post-earnings plunge. The conviction behind the $34M cluster is real, but the stock has already rebounded 52% in 20 days, so much of the mean-reversion edge looks spent at $25. This latest add is small, about 2.7% of the holding. With no catalyst before the Feb 2 report and high volatility, the edge over IWM is modest.",
+"signaux_positifs": [
+"$34M of fund buying in 30 days, a 78% stake increase earlier in the month",
+"Holder likely has board-level insight into the business",
+"Bought into a stock-specific crash widely described as an overreaction to slower growth",
+"Truist raised its target to $30; Columbus campus expansion news",
+"No dilution filings; moderate leverage",
+"Past company insider buys averaged +10% vs IWM over 63 days"
+],
+"signaux_negatifs": [
+"10% owner fund averaging, not an operating executive",
+"Current add is small relative to the existing holding",
+"Stock already up 52% in 20 days, which limits short-term upside",
+"Two Form 144 filings in 90 days suggest some insider selling",
+"Single buyer, no cluster of different insiders",
+"Rich trailing P/E of about 36 and thin net margin"
+],
+"catalyseur": "none known within 21 days (next earnings 2027-02-02)",
+"model": "claude-opus-5-5",
+"prompt_version": "v1.3.1-2026-12-02",
+"tokens": {
+"in": 13296,
+"out": 2459
+},
+"readings": [
+55,
+55,
+57
+],
+"score_raw": 55,
+"gate": [
+"10% holder or fund"
+]
+},
+"scored_at": "2026-12-23T00:13:12+00:00",
+"dette": {
+"p_gain": 0.3894,
+"score": 39,
+"ecart_dette": -3.0,
+"dispersion": 6.245,
+"p_verbal": 0.46,
+"hypotheses_cles_perte": [
+"Début janvier, le titre est retombé vers les bas 20 $",
+"Le titre a fini la fenêtre derrière l'indice (IWM)",
+"Holders who bought near November lows around $17 took profits"
+],
+"hypotheses_cles_gain": [
+"UTI a continué de grimper progressivement.",
+"Début janvier, l'attention pour la demande dans les métiers qualifiés est revenue",
+"Coliseum a continué à soutenir l'action en janvier"
+],
+"version_methode": "dette-v1"
+},
+"outcome": {}
 }
 ]

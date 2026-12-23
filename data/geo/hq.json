@@ -737,6 +737,14 @@
 "lon": -81.189,
 "state": "FL"
 },
+"LXU": {
+"city": "Oklahoma City",
+"country": "United States",
+"lat": 35.547,
+"lon": -97.565,
+"state": "OK",
+"zip": "73116"
+},
 "MAMA": {
 "city": "East Rutherford",
 "country": "United States",
@@ -1045,6 +1053,14 @@
 "lon": -92.467,
 "state": "LA",
 "zip": "71301"
+},
+"RZLT": {
+"city": "Redwood City",
+"country": "United States",
+"lat": 37.533,
+"lon": -122.25,
+"state": "CA",
+"zip": "94065"
 },
 "SFST": {
 "city": "Greenville",
