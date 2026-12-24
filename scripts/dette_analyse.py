@@ -16,7 +16,7 @@ import sys
 
 ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 sys.path.insert(0, ROOT)
-from insider.dette import ISSUES, LOG, read_jsonl  # noqa: E402
+from insider.dette import LOG, current_issues, read_jsonl  # noqa: E402
 
 OUT = os.path.join(ROOT, "data", "research", "dette_analyse")
 MIN_CONCLUSION = 2000
@@ -94,7 +94,7 @@ def load_resolved():
     for r in read_jsonl(LOG):
         first.setdefault(r["trade_id"], r)
     rows = []
-    for i in read_jsonl(ISSUES):
+    for i in current_issues():
         r = first.get(i["trade_id"])
         if r and i.get("issue") in (0, 1):
             rows.append({"trade_id": i["trade_id"], "date": r["decision_date"], "y": i["issue"],

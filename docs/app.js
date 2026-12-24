@@ -792,8 +792,8 @@ function rStats(k) {
   const LR = R.live_rows || [], past = k === "rule" || k === "model";
   const src = (past ? R.samples.history : R.samples.live).net21.methods[k] || {}, c = src.thr?.fixed || { n: 0 };
   const read = LR.filter((r) => r.sc[k] != null), sig = LR.filter((r) => r.sig[k]);
-  const due = sig.filter((r) => r.net21 == null).map((r) => r.d).sort()[0];
-  return { c, past, read: read.length, sig: sig.length, last: read.slice(0, 6), due: due ? sellDay(nextTD(addD(due, 1))) : null };
+  const due = sig.filter((r) => r.net21 == null).map((r) => r.e || nextTD(addD(r.d, 1))).sort()[0];
+  return { c, past, read: read.length, sig: sig.length, last: read.slice(0, 6), due: due ? sellDay(due) : null };
 }
 const rsec = (code, body) => `<section><div class="mp-c"><i>❯</i> ${esc(code)}</div>${body}</section>`;
 // "what it does": plain words, steps, inputs, signal rule, why it matters
@@ -1034,7 +1034,7 @@ async function vResearch() {
         <section class="blk2"><header><h3>Statistics</h3><span>Edge = signals minus all buys. p-values one-sided, Holm-adjusted; ✓ = significant at 5%.</span></header>${forest}</section>
         <section class="blk2"><header><h3>Calibration</h3><span>Mean return vs the Russell 2000 by score band.</span></header><div class="cal">${cal}</div></section>
         ${st.sample === "live" ? `<section class="blk2"><header><h3>Every live buy</h3><span>Highlighted = a signal at score 65+.</span><span class="ct">${LR.length}</span></header>${tbl}</section>` : ""}
-        <section class="blk2"><header><h3>Method</h3><span>Fixed on ${fdate(P.registered)} ${P.registered.slice(0, 4)}, before any live result. Fingerprint ${esc(R.protocol_sha)}.</span></header>
+        <section class="blk2"><header><h3>Method</h3><span>${P.revised ? `Fixed on ${fdate(P.registered)}. Entry and exit prices corrected on ${fdate(P.revised)} ${P.revised.slice(0, 4)}, after the first live results.` : `Fixed on ${fdate(P.registered)} ${P.registered.slice(0, 4)}, before any live result.`} Fingerprint ${esc(R.protocol_sha)}.</span></header>
           <div class="rme">
             <p class="rq">${esc(P.question)}</p>
             <details open><summary>The methods shown (two older agents are still measured, hidden)</summary><ol>${RM.map((m) => `<li style="--c:${m.c}"><b>${m.n}.</b> ${esc((P.methods[m.k] || "").replace(/^\d\.\s*/, ""))}</li>`).join("")}</ol></details>
@@ -1043,9 +1043,10 @@ async function vResearch() {
             <details><summary>Samples</summary>${Object.entries(P.samples).map(([k, v]) => `<p><b>${k === "live" ? "Live" : "Past buys"}.</b> ${esc(v)}</p>`).join("")}</details>
             <details><summary>Statistical tests</summary><p>${esc(P.tests)}</p><p>${esc(P.minimum_sample)}</p></details>
             <details><summary>Limits</summary><ul>${P.limits.map((x) => `<li>${esc(x)}</li>`).join("")}</ul></details>
+            <details><summary>Changes</summary>${P.changes.map((x) => `<p><b>v${esc(x.version)}, ${fdate(x.date)}.</b> ${esc(x.change)}</p>`).join("")}</details>
             <p class="rfz">${esc(P.frozen)}</p>
           </div>
-          <div class="rdl"><span>Data</span><a class="btn2" href="data/research_history.csv" download>Past buys, CSV</a><button class="btn2" data-a="lcsv">Live buys, CSV</button><button class="btn2" data-a="pj">Protocol, JSON</button></div></section>
+          <div class="rdl"><span>Data</span><a class="btn2" href="data/research_history.csv" download>Past buys, CSV</a><button class="btn2" data-a="lcsv">Live buys, CSV</button><button class="btn2" data-a="pj">Protocol, JSON</button>${P.revised ? `<a class="btn2" href="data/research_v1.1.json" download>Old results, v1.1</a>` : ""}</div></section>
       </details>
     `;
   } else {
@@ -1064,7 +1065,7 @@ async function vResearch() {
   }
   $("#view").innerHTML = `<div class="page sig rsr term">
     <div class="wrap">
-      ${cmd(`research.compare(methods=${G.length}, protocol="v${P.version}")`, "fixed " + fdate(P.registered) + " " + P.registered.slice(0, 4) + ", before any live result")}
+      ${cmd(`research.compare(methods=${G.length}, protocol="v${P.version}")`, P.revised ? "prices corrected " + fdate(P.revised) + " " + P.revised.slice(0, 4) : "fixed " + fdate(P.registered) + " " + P.registered.slice(0, 4) + ", before any live result")}
       <div class="xo">${(bf.events || 0).toLocaleString("en-US")} past buys · ${live.net21.n_all} live buys · ${liveKnown} live results · fingerprint ${esc(String(R.protocol_sha || "").slice(0, 12))}</div>
       ${body}
       <p class="note">Updated ${new Date(R.updated).toLocaleString("en-US", { month: "short", day: "numeric", hour: "numeric", minute: "2-digit" })}. Research only, not financial advice.</p>
@@ -1649,7 +1650,7 @@ async function bootData() {
     map: `<span class="w">${cos.length}</span> companies · ${S.ev.length} filings`,
     signals: `<span class="${hot ? "r" : "w"}">${hot} at 65+</span> · ${close} close · ${top.slice(0, 2).map((c) => esc(c.ticker)).join(", ")}`,
     trades: tr.length ? `<span class="w">${open.length}</span> open${nxt ? ` · sell ${esc(nxt[0])} ${fdate(nxt[1])}` : ""}` : "no trade logged yet",
-    research: `${RM.length} methods · protocol v1.0`,
+    research: `${RM.length} methods${S.rsR ? ` · protocol v${esc(S.rsR.protocol.version)}` : ""}`,
   };
   $$("#btch .bt-c").forEach((b) => ($("p", b).innerHTML = P[b.dataset.v]));
   const first = !BT.q.length;

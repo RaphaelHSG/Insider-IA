@@ -2,6 +2,7 @@
 and a paper portfolio that follows the AI's strong signals. Research display only."""
 from datetime import date, timedelta
 
+from . import sessions
 from .net import yahoo_daily
 
 WATCH = [
@@ -50,25 +51,27 @@ def snapshot(events, log=print):
 
 
 def paper_portfolio(events, thr=65, hold=21):
-    """Hypothetical book: buy each AI>=thr signal at next open, equal weight, hold `hold` trading days, vs IWM.
+    """Hypothetical book: buy each AI>=thr signal at the first open after it was scored, equal weight, hold `hold` trading days, vs IWM.
     Marked to market daily with Yahoo closes. No real money."""
     picks = [e for e in events if e.get("in_universe") and e.get("ai") and e["ai"]["score"] >= thr]
     bench = {p["date"]: p for p in yahoo_daily("IWM")}
+    done = sessions.last_done()
     pos = []
     for e in picks:
-        px = yahoo_daily(e["ticker"])
-        idx = next((i for i, p in enumerate(px) if p["date"] > e["filing_date"]), None)
-        if idx is None:
+        day = sessions.event_entry(e)
+        px = [p for p in sessions.common(yahoo_daily(e["ticker"]), bench) if p["date"] <= done]
+        first = sessions.window(px, day, 1, done) if day else None
+        if not first:
             continue
-        ent = px[idx]
-        end = min(idx + hold - 1, len(px) - 1)
-        cur = px[end]
-        be, bx = bench.get(ent["date"]), bench.get(cur["date"])
+        ent = first[0]
+        full = sessions.window(px, day, hold, done)
+        cur = full[1] if full else px[-1]
+        be, bx = bench[ent["date"]], bench[cur["date"]]
         r = cur["close"] / ent["open"] - 1
-        rb = (bx["close"] / be["open"] - 1) if be and bx else None
+        rb = bx["close"] / be["open"] - 1
         pos.append({"ticker": e["ticker"], "issuer": e["issuer"], "score": e["ai"]["score"], "entry_date": ent["date"],
-                    "entry": round(ent["open"], 4), "ret": round(r, 5), "bench": round(rb, 5) if rb is not None else None,
-                    "open": end == len(px) - 1 and end < idx + hold - 1, "days": end - idx + 1})
+                    "entry": round(ent["open"], 4), "ret": round(r, 5), "bench": round(rb, 5),
+                    "open": not full, "days": sum(1 for p in px if ent["date"] <= p["date"] <= cur["date"])})
     if not pos:
         return {"n": 0, "positions": []}
     n = len(pos)

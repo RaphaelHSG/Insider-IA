@@ -1,11 +1,12 @@
 {
  "name": "Meridian research protocol: does the AI select better insider buys?",
- "version": "1.1",
+ "version": "1.2",
  "registered": "2026-12-02",
- "frozen": "Methods, thresholds, endpoint and tests below were fixed on 2026-12-02, before any 21-day live outcome existed. Changes require a new version; results of earlier versions stay published.",
+ "revised": "2026-12-24",
+ "frozen": "Methods, thresholds, endpoint and tests below were fixed on 2026-12-02, before any 21-day live outcome existed. The entry and exit prices were corrected on 2026-12-24 (v1.2), after the first 69 live 21-day results of v1.1 had been seen. Changes require a new version; results of earlier versions stay published.",
  "question": "Among open-market insider purchases in US small caps (market cap 300M to 2B USD), does a method that ranks the purchases pick ones that beat the Russell 2000 more than the average insider purchase does, and does the AI do better than methods without AI?",
  "population": "Form 4 open-market purchases (code P), non-derivative, US-listed common stocks with a market cap of 300M to 2B USD at collection time, last close of at least 1 USD on the filing date. One event per insider, company and filing date.",
- "entry_exit": "Entry at the open of the first trading day after the filing date. Exit at the close of the 21st trading day, the entry day counting as day 1.",
+ "entry_exit": "Live buys: entry at the first US market open that comes at least 30 minutes after Meridian scored the buy, the first price a reader of the alert could get. Past buys, which have no scoring time: entry at the open of the second trading day after the filing date, the usual live delay. Exit at the close of the 21st trading day, the entry day counting as day 1. A closing price is used only once the session is over.",
  "primary_endpoint": "net21: stock return minus Russell 2000 (IWM) return over the same days, minus 0.6% round-trip costs.",
  "secondary_endpoints": [
   "net5 (early read only)",
@@ -38,13 +39,19 @@
   "Costs are an estimate (0.6% round trip); real spreads on small caps vary.",
   "Insider role and 10b5-1 status are missing from the data source.",
   "The live sample is small for months; early differences are mostly noise.",
-  "Method 6 starts on 2026-12-07 and only scores buys whose 21-day result is still unknown, so its live sample is smaller than methods 3-5. Its starting calibration (b1 = 0.15) is a cautious guess, not an estimate."
+  "Method 6 starts on 2026-12-07 and only scores buys whose 21-day result is still unknown, so its live sample is smaller than methods 3-5. Its starting calibration (b1 = 0.15) is a cautious guess, not an estimate.",
+  "Method 6 scored 121 of its first 372 buys, the backlog of its first days, after the entry used here. Its file stops at the filing date and it has no web access, so it could not see the result, but nobody could have traded those signals at that price."
  ],
  "changes": [
   {
    "version": "1.1",
    "date": "2026-12-07",
    "change": "Method 6 added (Agent 4, hypothesis debt), live sample only, in shadow mode: it never sends or changes an alert. Methods 1-5, thresholds, endpoint and tests are unchanged; Holm's adjustment on the live sample now covers the six methods. Results under v1.0 stay in the repository history."
+  },
+  {
+   "version": "1.2",
+   "date": "2026-12-24",
+   "change": "Entry and exit prices corrected; methods, thresholds, endpoint and tests are unchanged. Up to v1.1 the entry was the open after the filing date, but the data source shows a filing about 1.5 days later: for 310 of the 342 live buys measured, that open came before the buy was scored, so nobody could have had the price. The exit was also often read during the last day instead of at its close, and a day missing from the price source could shift the count. All live and past buys are measured again. This change was made after seeing the v1.1 results (69 live buys at 21 days, 342 at 5 days). v1.1 results: docs/data/research_v1.1.json, docs/data/research_history_v1.1.csv, and the outcome_v1_1 field in data/events."
   }
  ]
 }

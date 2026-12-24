@@ -146,7 +146,8 @@ class Calibration(unittest.TestCase):
                 g = rng.uniform(-5, 5)
                 dette.append_jsonl(dette.LOG, {"trade_id": f"t{i}", "sortie": {"ecart_dette": g, "dispersion": 1.0}})
                 dette.append_jsonl(dette.ISSUES, {"trade_id": f"t{i}", "issue": int(rng.random() < 1 / (1 + math.exp(-0.5 * g))),
-                                                  "date_resolution": "2027-01-10" if i < 150 else "2027-02-10"})
+                                                  "date_resolution": "2027-01-10" if i < 150 else "2027-02-10", "mesure": "1.2"})
+                dette.append_jsonl(dette.ISSUES, {"trade_id": f"t{i}", "issue": 0, "date_resolution": "2026-12-24"})  # old rule: ignored
             self.assertIsNone(dette.refit_if_due("2027-02-01", log=lambda *a: None))  # only 150 known before Feb 1
             cv = dette.refit_if_due("2027-03-01", log=lambda *a: None)
             self.assertEqual(cv["n_train"], 260)
@@ -193,7 +194,7 @@ class Agent(unittest.TestCase):
         self.assertEqual(out["score"], round(100 * out["p_gain"]))
         self.assertEqual(out["p_verbal"], 0.62)
         self.assertEqual(out["hypotheses_cles_perte"], ["surprise offering", "lawsuit"])
-        self.assertEqual(out["version_methode"], "dette-v1")
+        self.assertEqual(out["version_methode"], "dette-v1.1")
         for k in ("trade_id", "p_gain", "score", "dette_gain", "dette_perte", "nH_gain", "nH_perte", "ecart_dette",
                   "dispersion", "hypotheses_cles_perte", "hypotheses_cles_gain", "p_verbal", "version_methode"):
             self.assertIn(k, out)
@@ -235,6 +236,8 @@ class Agent(unittest.TestCase):
             self.assertEqual(dette.run_shadow(evs, log=lambda *a: None, call=FakeAPI())["evaluated"], 0)  # never twice
             self.assertEqual(dette.resolve(evs, log=lambda *a: None), 0)  # outcome not known yet
             ev["outcome"] = {"r21": 0.05, "ab21": 0.03, "net21": 0.024, "entry_date": ev["filing_date"]}
+            self.assertEqual(dette.resolve(evs, log=lambda *a: None), 0)  # measured with the old entry rule
+            ev["outcome"]["rule"] = "1.2"
             self.assertEqual(dette.resolve(evs, log=lambda *a: None), 1)
             self.assertEqual(dette.resolve(evs, log=lambda *a: None), 0)
             i = dette.read_jsonl(dette.ISSUES)[0]
