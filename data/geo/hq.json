@@ -1015,6 +1015,14 @@
 "state": "NY",
 "zip": "10016"
 },
+"PSUS": {
+"city": "New York",
+"country": "United States",
+"lat": 40.766,
+"lon": -73.985,
+"state": "NY",
+"zip": "10019"
+},
 "PUSA": {
 "city": "Rock Hill",
 "country": "United States",
@@ -1296,5 +1304,21 @@
 "lon": -77.103,
 "state": "MD",
 "zip": "20814"
+},
+"XZO": {
+"city": "Tampa",
+"country": "United States",
+"lat": 27.965,
+"lon": -82.519,
+"state": "FL",
+"zip": "33607"
+},
+"YORW": {
+"city": "York",
+"country": "United States",
+"lat": 39.959,
+"lon": -76.733,
+"state": "PA",
+"zip": "17401"
 }
 }

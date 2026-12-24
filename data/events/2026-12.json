@@ -60963,5 +60963,1956 @@
 "version_methode": "dette-v1"
 },
 "outcome": {}
+},
+{
+"accession": "02dfece8a1af08b4",
+"ticker": "YORW",
+"issuer": "York Water Company (The) Common Stock",
+"filing_date": "2026-12-22",
+"owners": [
+{
+"name": "Brossman Douglas S",
+"title": ""
+}
+],
+"trade_first": "2026-12-21",
+"trade_last": "2026-12-21",
+"n_tx": 1,
+"shares": 32,
+"value": 1007.62,
+"avg_price": 31.488,
+"owned_after": 614,
+"pct_own_increase": 5.5,
+"plan_10b5_1": null,
+"market_cap": 511924988,
+"sector": "Water Supply",
+"sector_broad": "Utilities",
+"url": "https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=YORW&type=4&dateb=&owner=include&count=40",
+"collected_at": "2026-12-24T00:20:19+00:00",
+"in_universe": true,
+"n_insiders_30d": 1,
+"insiders_30d": [
+"Brossman Douglas S"
+],
+"value_30d_all_insiders": 1008,
+"ctx": {
+"price": {
+"last_date": "2026-12-21",
+"last_close": 30.44,
+"ret_5d": -0.0455,
+"ret_20d": -0.0222,
+"ret_60d": -0.0101,
+"ret_250d": -0.0462,
+"vol_60d_ann": 0.169,
+"pct_from_52w_high": -0.1131,
+"avg_dollar_volume_20d": 3214577
+},
+"filings": {
+"eightk_120d": [
+"2026-11-24",
+"2026-11-06",
+"2026-10-15"
+],
+"dilution_365d": [
+{
+"date": "2026-04-16",
+"form": "424B5"
+},
+{
+"date": "2026-04-15",
+"form": "424B5"
+}
+],
+"periodic": [
+{
+"date": "2026-11-06",
+"form": "10-Q"
+},
+{
+"date": "2026-08-06",
+"form": "10-Q"
+}
+],
+"form144_90d": 0
+},
+"news": [
+{
+"date": "2026-12-22",
+"source": "SeekingAlpha",
+"headline": "York Water: Snatch Up This Undervalued Dividend Champion Now",
+"summary": "The bull case for York Water: its longest U.S. dividend streak continues, with long-term debt at 39.7% of capitalization in Q3 2026."
+},
+{
+"date": "2026-12-09",
+"source": "Yahoo",
+"headline": "Small Cap Utility Stocks Built for a Choppy Market",
+"summary": "While small caps stumble, three tiny utilities keep raising their payouts year after year. One carries the heaviest debt, one looks pricey, and one depends on a single regulator, so which flaw would you accept for a steadier paycheck?"
+},
+{
+"date": "2026-12-01",
+"source": "Yahoo",
+"headline": "When Small Caps Stumble, These Dividend Stocks Hold Up",
+"summary": "While the Russell 2000 slid, four small caps selling water, groceries and senior housing kept their payouts safe, and one even raised its dividend for the 54th straight year. Which ones passed our check of actual payment records?"
+},
+{
+"date": "2026-11-29",
+"source": "SeekingAlpha",
+"headline": "Mastercard Among 15 Dividend Growth Companies To Announce Annual Dividend Increases In First Half Of December",
+"summary": "Balchem, Eli Lilly, Raymond James, and Nucor could join Mastercard with double-digit dividend increases in early December."
+}
+],
+"metrics": {
+"marketCapitalization": 507.8699,
+"52WeekHigh": 34.81,
+"52WeekLow": 28.26,
+"beta": 0.48703477,
+"currentRatioQuarterly": 1.0857,
+"totalDebt/totalEquityQuarterly": 0.6513,
+"netProfitMarginTTM": 29.22,
+"revenueGrowthTTMYoy": 13.78,
+"netIncomeEmployeeTTM": 0.1969,
+"cashPerSharePerShareQuarterly": 0.0001,
+"bookValuePerShareQuarterly": 18.3981,
+"pbQuarterly": 1.6632,
+"psTTM": 5.8407,
+"peTTM": 19.9909,
+"epsTTM": 1.6524
+},
+"insider_history": {
+"company_past_buys": 69,
+"company": {
+"n": 149,
+"n_measured": 146,
+"avg_excess_63d": -0.0521,
+"share_beating_iwm": 0.29,
+"last": "2026-11-20"
+},
+"this_insider": {
+"n": 6,
+"n_measured": 4,
+"avg_excess_63d": 0.0397,
+"share_beating_iwm": 1.0,
+"last": "2026-11-20"
+}
+},
+"earnings": {
+"next_report": "2027-03-01",
+"days_to_next_report": 69
+},
+"market": {
+"iwm_ret_20d": 0.047,
+"iwm_ret_60d": -0.0471
+},
+"buyback": {
+"found": false,
+"searched_days": 365
+}
+},
+"baseline": 0.0,
+"ai": {
+"score": 36,
+"type_achat": "routine",
+"risque_dilution": "moyen",
+"these": "This is a $1,008 purchase of 32 shares by a director. It looks like a dividend-reinvestment or periodic purchase-plan buy, since he made another small buy a month earlier and York Water has a long history of frequent tiny insider buys. Those company-wide buys have averaged -5.2% vs IWM over 63 days, with only 29% beating the index. The amount is token and carries essentially no information, and as a low-beta utility the stock tends to lag in rising small-cap markets.",
+"signaux_positifs": [
+"This insider's past buys beat IWM 4 of 4 times (avg +4.0%)",
+"Stock is about 11% below its 52-week high, with steady fundamentals and a long dividend streak",
+"No earnings report within the 21-day horizon, so no event risk"
+],
+"signaux_negatifs": [
+"Token size (~$1k, 32 shares)",
+"Looks like a routine dividend-reinvestment or periodic plan purchase",
+"Company-wide insider buys have a poor record (29% beat IWM, avg -5.2%)",
+"424B5 equity offerings in April 2026 show the utility regularly issues shares",
+"Low beta (0.49) is a drag versus IWM when small caps rally (IWM +4.7% over 20 days)"
+],
+"catalyseur": "none known",
+"model": "claude-opus-5-5",
+"prompt_version": "v1.3.1-2026-12-02",
+"tokens": {
+"in": 3194,
+"out": 464
+},
+"readings": [
+36
+],
+"score_raw": 36,
+"gate": [
+"under $50k bought in 30 days",
+"routine buy"
+]
+},
+"scored_at": "2026-12-24T00:22:40+00:00",
+"dette": {
+"p_gain": 0.525,
+"score": 52,
+"ecart_dette": 0.6667,
+"dispersion": 3.0551,
+"p_verbal": 0.36,
+"hypotheses_cles_perte": [
+"Début janvier, l'argent est revenu vers les small caps risquées",
+"Le Russell 2000 a pris de l'avance en janvier",
+"Les services publics régulés ont été délaissés"
+],
+"hypotheses_cles_gain": [
+"Des acheteurs défensifs ont été attirés par le titre",
+"Au 21e jour de bourse, l'action avait dépassé IWM de plus du seuil requis",
+"Les small caps avaient fortement progressé le mois précédent (décembre)"
+],
+"version_methode": "dette-v1"
+},
+"outcome": {}
+},
+{
+"accession": "2733f77a723f2aeb",
+"ticker": "XFLT",
+"issuer": "XAI Floating Rate & Alternative Income Trust Common Shares of Beneficial Interest",
+"filing_date": "2026-12-22",
+"owners": [
+{
+"name": "Spence John Yogi",
+"title": ""
+}
+],
+"trade_first": "2026-12-21",
+"trade_last": "2026-12-21",
+"n_tx": 1,
+"shares": 1000,
+"value": 14330.0,
+"avg_price": 14.33,
+"owned_after": 117357,
+"pct_own_increase": 0.86,
+"plan_10b5_1": null,
+"market_cap": 533092036,
+"sector": "Investment Managers",
+"sector_broad": "Finance",
+"url": "https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=XFLT&type=4&dateb=&owner=include&count=40",
+"collected_at": "2026-12-24T00:20:19+00:00",
+"in_universe": true,
+"n_insiders_30d": 1,
+"insiders_30d": [
+"Spence John Yogi"
+],
+"value_30d_all_insiders": 30130,
+"ctx": {
+"price": {
+"last_date": "2026-12-21",
+"last_close": 14.44,
+"ret_5d": -0.0491,
+"ret_20d": -0.0359,
+"ret_60d": -0.2193,
+"ret_250d": -0.2627,
+"vol_60d_ann": 0.238,
+"pct_from_52w_high": -0.2934,
+"avg_dollar_volume_20d": 1111074
+},
+"filings": {
+"eightk_120d": [],
+"dilution_365d": [],
+"periodic": [],
+"form144_90d": 0
+},
+"news": [
+{
+"date": "2026-12-19",
+"source": "SeekingAlpha",
+"headline": "What Moved Markets This Week",
+"summary": "The S&P 500 rose 2.5% for the week as October CPI climbed 0.4%, above 0.3% forecasts, putting a 50-basis-point December hike back in consideration."
+},
+{
+"date": "2026-12-04",
+"source": "Yahoo",
+"headline": "Flight Centre Travel Group And 2 Australian Founder Led Stocks To Own",
+"summary": "The Federal Reserve is expected to keep lifting interest rates, which puts pressure on highly leveraged businesses and short term stories. Founder led Australian companies can look different. Leaders with large personal stakes often think in decades, not quarters, and that mindset can matter more wh"
+},
+{
+"date": "2026-12-02",
+"source": "Yahoo",
+"headline": "XA Investments Launches Atlas Edge™ Evergreen Fund Platform, Serviced by U.S. Bank, for Interval and Tender Offer Funds",
+"summary": "CHICAGO, Dec. 02, 2026 (GLOBE NEWSWIRE) -- XA Investments LLC today announced the launch of the Atlas Edge™ evergreen fund platform, an innovative turnkey solution serviced by U.S. Bank and designed to help asset managers and fund sponsors launch and manage interval funds and tender offer funds. “Al"
+},
+{
+"date": "2026-12-01",
+"source": "Yahoo",
+"headline": "XAI Floating Rate & Alternative Income Trust Declares its Monthly Common Shares Distribution of $0.225 per Share",
+"summary": "CHICAGO, Dec. 01, 2026 (GLOBE NEWSWIRE) -- XAI Floating Rate & Alternative Income Trust (the “Trust”) has declared its regular monthly distribution of $0.225 per share on the Trust’s common shares (NYSE: XFLT), payable on December 31, 2026, to common shareholders of record as of December 15, 2026, a"
+},
+{
+"date": "2026-11-24",
+"source": "SeekingAlpha",
+"headline": "XFLT's Tender Offer Results",
+"summary": "XAI Floating Rate & Alternative Income Trust accepted 26.01% of tendered shares at $21.0602, 98% of NAV, in its tender for up to 12.5% of shares."
+},
+{
+"date": "2026-11-23",
+"source": "SeekingAlpha",
+"headline": "Weekly Closed-End Fund Roundup (November 15, 2026)",
+"summary": "CEFs fell 0.77% on average this week, widening average sector discounts to 9.38% as NAVs stayed flat."
+}
+],
+"metrics": {
+"52WeekHigh": 19.63,
+"52WeekLow": 2.985,
+"beta": -1.5735227
+},
+"insider_history": {
+"company_past_buys": 11,
+"company": {
+"n": 15,
+"n_measured": 13,
+"avg_excess_63d": -0.0286,
+"share_beating_iwm": 0.31,
+"last": "2026-10-26"
+},
+"this_insider": {
+"n": 10,
+"n_measured": 8,
+"avg_excess_63d": -0.0212,
+"share_beating_iwm": 0.25,
+"last": "2026-10-26"
+}
+},
+"earnings": {
+"last_report": "2026-12-01",
+"days_since_last_report": 21
+},
+"market": {
+"iwm_ret_20d": 0.047,
+"iwm_ret_60d": -0.0471
+},
+"buyback": {
+"found": false,
+"searched_days": 365
+}
+},
+"baseline": 0.0,
+"ai": {
+"score": 46,
+"type_achat": "routine",
+"risque_dilution": "moyen",
+"these": "A small $14k buy by a repeat insider, likely a trustee or adviser-affiliated officer, that raises his holding by under 1%. This is typical periodic accumulation in a closed-end fund. The insider's 10 earlier buys mostly lagged IWM (25% beat rate, -2.1% average excess), so the signal carries little weight. The 22% fall over 60 days and possible December tax-loss selling could allow a January rebound. However, CEF returns follow NAV and credit spreads, not management knowledge.",
+"signaux_positifs": [
+"Stock down 22% over 60 days and 29% from its 52-week high, a possible tax-loss-selling low into year-end",
+"Recent tender offer near NAV shows the sponsor is willing to address the discount",
+"Floating-rate assets benefit if the Fed keeps hiking"
+],
+"signaux_negatifs": [
+"Tiny purchase: 1,000 shares, 0.86% increase in holding",
+"Serial buyer with a poor track record (25% of past buys beat IWM)",
+"Closed-end fund: insiders have little informational edge on a NAV-driven credit portfolio",
+"CEFs often issue shares through rights offerings or ATM programmes, a dilution risk",
+"Large drop may reflect credit or NAV deterioration rather than mispricing",
+"Single insider, no cluster"
+],
+"catalyseur": "January monthly distribution declaration and possible reversal of year-end tax-loss selling; none known beyond that",
+"model": "claude-opus-5-5",
+"prompt_version": "v1.3.1-2026-12-02",
+"tokens": {
+"in": 3309,
+"out": 792
+},
+"readings": [
+46
+],
+"score_raw": 46,
+"gate": [
+"under $50k bought in 30 days",
+"routine buy"
+]
+},
+"scored_at": "2026-12-24T00:22:18+00:00",
+"dette": {
+"p_gain": 0.475,
+"score": 48,
+"ecart_dette": -0.6667,
+"dispersion": 1.5275,
+"p_verbal": 0.38,
+"hypotheses_cles_perte": [
+"La vente fiscale de fin d'année sur les fonds fermés a persisté pendant les fêtes",
+"Les emprunteurs de prêts à effet de levier ont été mis sous tension",
+"Les actifs de crédit du trust se sont dégradés"
+],
+"hypotheses_cles_gain": [
+"Income buyers returned to closed-end funds",
+"The discount on XFLT narrowed",
+"XFLT climbed steadily"
+],
+"version_methode": "dette-v1"
+},
+"outcome": {}
+},
+{
+"accession": "30c448aab6ca65f0",
+"ticker": "TCPC",
+"issuer": "BlackRock TCP Capital Corp. Common Stock",
+"filing_date": "2026-12-22",
+"owners": [
+{
+"name": "Saba Capital Management, L.P.",
+"title": ""
+}
+],
+"trade_first": "2026-12-21",
+"trade_last": "2026-12-21",
+"n_tx": 1,
+"shares": 23598,
+"value": 92740.14,
+"avg_price": 3.93,
+"owned_after": 9869672,
+"pct_own_increase": 0.24,
+"plan_10b5_1": null,
+"market_cap": 333094017,
+"sector": "Finance/Investors Services",
+"sector_broad": "Finance",
+"url": "https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=TCPC&type=4&dateb=&owner=include&count=40",
+"collected_at": "2026-12-24T00:20:19+00:00",
+"in_universe": true,
+"n_insiders_30d": 1,
+"insiders_30d": [
+"Saba Capital Management, L.P."
+],
+"value_30d_all_insiders": 4998912,
+"ctx": {
+"price": {
+"last_date": "2026-12-21",
+"last_close": 4.01,
+"ret_5d": 0.0401,
+"ret_20d": 0.0376,
+"ret_60d": 0.0453,
+"ret_250d": -0.1075,
+"vol_60d_ann": 0.287,
+"pct_from_52w_high": -0.1818,
+"avg_dollar_volume_20d": 4704853
+},
+"filings": {
+"eightk_120d": [
+"2026-11-05",
+"2026-09-25",
+"2026-09-04"
+],
+"dilution_365d": [],
+"periodic": [
+{
+"date": "2026-11-05",
+"form": "10-Q"
+},
+{
+"date": "2026-08-06",
+"form": "10-Q"
+}
+],
+"form144_90d": 0
+},
+"news": [
+{
+"date": "2026-12-14",
+"source": "SeekingAlpha",
+"headline": "2 BDCs To Sell Before The Next Dividend Cut Hits",
+"summary": ""
+},
+{
+"date": "2026-12-08",
+"source": "Yahoo",
+"headline": "4 Dividend Stocks Yielding Over 6% That Turn a Roth IRA Into a Tax-Free Cash Machine",
+"summary": "Four high-yield BDCs hand the IRS a surprisingly large cut every single year, and the bill grows with your bracket. One account type decides how much of that income you actually keep, and the 20-year math is hard to ignore."
+},
+{
+"date": "2026-11-24",
+"source": "SeekingAlpha",
+"headline": "Why Retirement Income Portfolios Can't Ignore Private Credit",
+"summary": "The bull case for BDCs: structural benefits could strengthen retirement income, and market pessimism may offer conservative investors an attractive entry..."
+}
+],
+"metrics": {
+"marketCapitalization": 341.48428,
+"52WeekHigh": 5.94,
+"52WeekLow": 3.08,
+"beta": 1.0898616,
+"currentRatioQuarterly": 13.9398,
+"totalDebt/totalEquityQuarterly": 0.693,
+"netProfitMarginTTM": -128.77,
+"revenueGrowthTTMYoy": -29.26,
+"cashPerSharePerShareQuarterly": 3.017,
+"bookValuePerShareQuarterly": 5.6135,
+"pbQuarterly": 0.7126,
+"psTTM": 2.2031,
+"epsTTM": -2.3629
+},
+"insider_history": {
+"company_past_buys": 12,
+"company": {
+"n": 18,
+"n_measured": 18,
+"avg_excess_63d": -0.0992,
+"share_beating_iwm": 0.11,
+"last": "2026-03-17"
+},
+"this_insider": {
+"n": 0
+}
+},
+"earnings": {
+"next_report": "2027-02-25",
+"days_to_next_report": 65
+},
+"market": {
+"iwm_ret_20d": 0.047,
+"iwm_ret_60d": -0.0471
+},
+"buyback": {
+"found": false,
+"searched_days": 365
+}
+},
+"baseline": 0.0,
+"ai": {
+"score": 40,
+"type_achat": "fonds_10pct",
+"risque_dilution": "faible",
+"these": "Saba Capital is an activist closed-end/BDC arbitrage fund steadily accumulating TCPC at a deep discount to NAV (P/B ~0.71). The purchase adds only 0.24% to a ~9.9M share stake, part of a routine $5M accumulation over 30 days. This reflects a discount-arbitrage strategy, not insider information about near-term performance. Past company insider buys lost badly vs IWM (11% beat rate, -9.9% avg excess), and BDC sentiment is weak with dividend-cut worries.",
+"signaux_positifs": [
+"Deep discount to book (P/B ~0.71) may attract activist pressure",
+"Saba accumulating ~$5M in 30 days could foreshadow activism such as a tender or liquidation push",
+"No dilution filings in past year"
+],
+"signaux_negatifs": [
+"10% owner fund, not an operating insider",
+"Tiny increase relative to holding (0.24%)",
+"Company insider buys historically underperformed IWM (11% beat rate)",
+"Negative TTM earnings, revenue down 29%, dividend cut concerns",
+"Stock merely tracking the market's recent rebound"
+],
+"catalyseur": "none known; next earnings 2027-02-25, outside the 21-day horizon",
+"model": "claude-opus-5-5",
+"prompt_version": "v1.3.1-2026-12-02",
+"tokens": {
+"in": 2913,
+"out": 449
+},
+"readings": [
+40
+],
+"score_raw": 40,
+"gate": [
+"10% holder or fund"
+]
+},
+"scored_at": "2026-12-24T00:22:10+00:00",
+"dette": {
+"p_gain": 0.475,
+"score": 48,
+"ecart_dette": -0.6667,
+"dispersion": 6.5064,
+"p_verbal": 0.38,
+"hypotheses_cles_perte": [
+"Des vendeurs de fin d'année pour raisons fiscales ont pesé sur le titre.",
+"En janvier, l'argent s'est dirigé vers les petites capitalisations à bêta élevé.",
+"IWM a progressé davantage que TCPC."
+],
+"hypotheses_cles_gain": [
+"Début janvier, une vague d'acheteurs en quête de revenus est revenue sur les BDC décotées",
+"Les opérateurs ont interprété les achats de Saba comme un signe d'activisme possible (rachats d'actions, réduction de la décote)",
+"Traders who follow Saba treated its buying as a price floor."
+],
+"version_methode": "dette-v1"
+},
+"outcome": {}
+},
+{
+"accession": "328d2468edfdb773",
+"ticker": "LEO",
+"issuer": "BNY Mellon Strategic Municipals Inc. Common Stock",
+"filing_date": "2026-12-22",
+"owners": [
+{
+"name": "Saba Capital Management, L.P.",
+"title": ""
+}
+],
+"trade_first": "2026-12-21",
+"trade_last": "2026-12-21",
+"n_tx": 2,
+"shares": 312019,
+"value": 1739755.08,
+"avg_price": 5.5758,
+"owned_after": 8007282,
+"pct_own_increase": 4.05,
+"plan_10b5_1": null,
+"market_cap": 349451691,
+"sector": "Trusts Except Educational Religious and Charitable",
+"sector_broad": "Finance",
+"url": "https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=LEO&type=4&dateb=&owner=include&count=40",
+"collected_at": "2026-12-24T00:20:19+00:00",
+"in_universe": true,
+"n_insiders_30d": 1,
+"insiders_30d": [
+"Saba Capital Management, L.P."
+],
+"value_30d_all_insiders": 6013765,
+"ctx": {
+"price": {
+"last_date": "2026-12-21",
+"last_close": 5.58,
+"ret_5d": -0.0141,
+"ret_20d": -0.0142,
+"ret_60d": 0.0069,
+"ret_250d": -0.0614,
+"vol_60d_ann": 0.197,
+"pct_from_52w_high": -0.1164,
+"avg_dollar_volume_20d": 1524779
+},
+"filings": {
+"eightk_120d": [],
+"dilution_365d": [],
+"periodic": [],
+"form144_90d": 0
+},
+"news": [
+{
+"date": "2026-12-19",
+"source": "SeekingAlpha",
+"headline": "Weekly Closed-End Fund Roundup (December 6, 2026)",
+"summary": "Closed-end fund prices averaged a 0.07% decline as NAVs rose 0.74%, widening discounts to 10.41%."
+},
+{
+"date": "2026-12-11",
+"source": "SeekingAlpha",
+"headline": "Weekly Closed-End Fund Roundup (November 29, 2026)",
+"summary": "Closed-end funds rose in all 26 sectors, averaging 3.88% on price and 2.15% on NAV; BlackRock declared capital-gains specials for six funds."
+},
+{
+"date": "2026-11-23",
+"source": "SeekingAlpha",
+"headline": "Weekly Closed-End Fund Roundup (November 15, 2026)",
+"summary": "CEFs fell 0.77% on average this week, widening average sector discounts to 9.38% as NAVs stayed flat."
+}
+],
+"metrics": {
+"marketCapitalization": 352.3404,
+"52WeekHigh": 6.55,
+"52WeekLow": 5.41,
+"beta": 0.6098351,
+"currentRatioQuarterly": 0.0025,
+"totalDebt/totalEquityQuarterly": 0.2099,
+"netProfitMarginTTM": -174.81,
+"revenueGrowthTTMYoy": -5.23,
+"cashPerSharePerShareQuarterly": 0.0053,
+"bookValuePerShareQuarterly": 6.1257,
+"pbQuarterly": 0.9077,
+"psTTM": 22.5368,
+"epsTTM": -0.355
+},
+"insider_history": {
+"company_past_buys": 10,
+"company": {
+"n": 12,
+"n_measured": 0,
+"avg_excess_63d": null,
+"share_beating_iwm": null,
+"last": "2026-11-20"
+},
+"this_insider": {
+"n": 10,
+"n_measured": 0,
+"avg_excess_63d": null,
+"share_beating_iwm": null,
+"last": "2026-11-20"
+}
+},
+"earnings": {},
+"market": {
+"iwm_ret_20d": 0.047,
+"iwm_ret_60d": -0.0471
+},
+"buyback": {
+"found": false,
+"searched_days": 365
+}
+},
+"baseline": 22.2,
+"ai": {
+"score": 45,
+"type_achat": "fonds_10pct",
+"risque_dilution": "faible",
+"these": "Saba Capital is an activist 10%+ holder steadily accumulating a discounted municipal closed-end fund (about 9% below NAV), one in a long series of routine buys. Any upside comes from a possible activist outcome such as a tender offer or liquidation narrowing the discount, but nothing in the filings points to an imminent event. A low-beta muni CEF is unlikely to beat IWM over 21 days when small caps are rising.",
+"signaux_positifs": [
+"Trading about 9% below NAV (P/B 0.91), which leaves room for the discount to narrow",
+"Activist Saba keeps accumulating ($6M in 30 days), which could pressure the board",
+"Near the 52-week low"
+],
+"signaux_negatifs": [
+"10%-owner fund on a routine accumulation pattern (10 prior buys), not management with own money",
+"Muni CEF with low beta and volatility, so little chance to outperform IWM short term",
+"No measured track record for past buys",
+"No catalyst disclosed in the filings"
+],
+"catalyseur": "none known",
+"model": "claude-opus-5-5",
+"prompt_version": "v1.3.1-2026-12-02",
+"tokens": {
+"in": 2879,
+"out": 374
+},
+"readings": [
+45
+],
+"score_raw": 45,
+"gate": [
+"10% holder or fund"
+]
+},
+"scored_at": "2026-12-24T00:21:51+00:00",
+"dette": {
+"p_gain": 0.4626,
+"score": 46,
+"ecart_dette": -1.0,
+"dispersion": 3.4641,
+"p_verbal": 0.45,
+"hypotheses_cles_perte": [
+"Aucune bataille de procurations, offre publique de rachat ni réponse du conseil n'a eu lieu pour combler la décote",
+"Les acheteurs entrent à l'ouverture après Noël",
+"Les acheteurs misaient sur la pression de l'activiste pour réduire la décote"
+],
+"hypotheses_cles_gain": [
+"Traders noted Saba's growing stake and priced in pressure for a tender offer or narrower discount.",
+"The discount to NAV narrowed.",
+"Début janvier, les obligations municipales se sont raffermies"
+],
+"version_methode": "dette-v1"
+},
+"outcome": {}
+},
+{
+"accession": "b42ac52671c64763",
+"ticker": "GNL",
+"issuer": "Global Net Lease Inc. Common Stock",
+"filing_date": "2026-12-22",
+"owners": [
+{
+"name": "KAUFFMAN ROBERT I",
+"title": ""
+}
+],
+"trade_first": "2026-12-15",
+"trade_last": "2026-12-15",
+"n_tx": 1,
+"shares": 3110,
+"value": 18666.22,
+"avg_price": 6.002,
+"owned_after": null,
+"pct_own_increase": null,
+"plan_10b5_1": null,
+"market_cap": 1332582722,
+"sector": "Real Estate Investment Trusts",
+"sector_broad": "Real Estate",
+"url": "https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=GNL&type=4&dateb=&owner=include&count=40",
+"collected_at": "2026-12-24T00:20:19+00:00",
+"in_universe": true,
+"n_insiders_30d": 9,
+"insiders_30d": [
+"Galloway Jesse Charles",
+"KAUFFMAN ROBERT I",
+"Kabnick Lisa",
+"Kravel Ori",
+"Masterson Christopher J.",
+"Monahan Michael J. U.",
+"PERLA STANLEY R",
+"Richardson Leon",
+"Weil Edward M Jr."
+],
+"value_30d_all_insiders": 719937,
+"ctx": {
+"price": {
+"last_date": "2026-12-21",
+"last_close": 6.18,
+"ret_5d": 0.0232,
+"ret_20d": 0.03,
+"ret_60d": -0.2595,
+"ret_250d": -0.188,
+"vol_60d_ann": 0.286,
+"pct_from_52w_high": -0.3377,
+"avg_dollar_volume_20d": 22001646
+},
+"filings": {
+"eightk_120d": [
+"2026-12-17",
+"2026-12-14",
+"2026-11-05",
+"2026-11-04",
+"2026-11-04",
+"2026-10-15",
+"2026-10-01",
+"2026-09-17",
+"2026-09-11"
+],
+"dilution_365d": [
+{
+"date": "2026-11-06",
+"form": "424B5"
+},
+{
+"date": "2026-06-24",
+"form": "424B3"
+}
+],
+"periodic": [
+{
+"date": "2026-11-04",
+"form": "10-Q"
+},
+{
+"date": "2026-08-05",
+"form": "10-Q"
+}
+],
+"form144_90d": 0
+},
+"news": [
+{
+"date": "2026-12-22",
+"source": "SeekingAlpha",
+"headline": "Readers Tag 28 Ideal Buys Out Of 30 'Safer' From 41 Dividend Dogs Noted In November",
+"summary": "Novemberâs top 10 dividend dogs yield 13.95% to 32.40%; 30 of 41 pass a screen requiring gains and free-cash-flow yields above dividend yields."
+},
+{
+"date": "2026-12-18",
+"source": "Yahoo",
+"headline": "Global Net Lease (GNL) Shares Just Moved, So What Is Driving Attention Now?",
+"summary": "Global Net Lease (GNL) just locked in 21 lease renewals with Truist Bank, extending average terms to 6.3 years and securing a 6.4% renewal spread with 1.5% annual rent bumps. The Truist renewals land at a time when Global Net Lease’s recent trading has been choppy, with the 1 day share price return "
+},
+{
+"date": "2026-12-17",
+"source": "Fintel",
+"headline": "Global Net Lease, Inc. Declares Preferred Stock Dividends on December 17, 2026",
+"summary": ""
+},
+{
+"date": "2026-12-17",
+"source": "Yahoo",
+"headline": "Global Net Lease, Inc. Announces Preferred Stock Dividends",
+"summary": "NEW YORK, Dec. 17, 2026 (GLOBE NEWSWIRE) -- Global Net Lease, Inc. (“GNL” or the “Company”) (NYSE: GNL/ GNL PRA / GNL PRB / GNL PRD / GNL PRE) announced today that it declared quarterly dividends on its outstanding preferred stock. Specifically, GNL declared (i) a dividend of $0.453125 per share on "
+},
+{
+"date": "2026-12-14",
+"source": "Fintel",
+"headline": "Global Net Lease, Inc. Executes 21 Lease Renewals with Truist Bank",
+"summary": ""
+},
+{
+"date": "2026-12-14",
+"source": "Yahoo",
+"headline": "Global Net Lease Executes 21 Lease Renewals with Truist Bank",
+"summary": "Extends Weighted Average Remaining Lease Term by Five Years, from 1.3 Years to 6.3 YearsAchieves a 6.4% Straight-Line Rent Renewal Spread and Secures 1.5% Annual Rent IncreasesRenewed Leases Account for Approximately 1% of GNL’s Total Portfolio Straight-Line Rent NEW YORK, Dec. 14, 2026 (GLOBE NEWSW"
+},
+{
+"date": "2026-12-14",
+"source": "SeekingAlpha",
+"headline": "Very Bad News For REITs: Why I'm Buying More Anyway",
+"summary": "The Fed's latest rate hikes have triggered another selloff in REITs. Long-term disinflationary forces could eventually push interest rates much lower."
+},
+{
+"date": "2026-12-11",
+"source": "Yahoo",
+"headline": "Is Global Net Lease (GNL) Stock Below Fair Value On Sales?",
+"summary": "Global Net Lease has had a rough year in the market, and that kind of share price slide naturally raises a pointed question about what investors are paying for each dollar of its sales. With the stock under pressure, the key issue is how well its current valuation lines up with the revenue base behi"
+},
+{
+"date": "2026-12-04",
+"source": "Yahoo",
+"headline": "Why Global Net Lease Bears Were Right Before The Drop",
+"summary": "Global Net Lease just closed its all stock acquisition of Modiv Industrial, a move that lifts industrial exposure and reshapes the portfolio around longer leases and U.S. warehouses. If you had acted on that story alone, it might feel like a clear win. Holding Global Net Lease from the start of the "
+},
+{
+"date": "2026-12-04",
+"source": "Yahoo",
+"headline": "Realty Income's European Expansion: Can It Unlock Growth?",
+"summary": "Realty Income accelerates its European expansion with $940.1 million in Q3 investments, industrial property growth and a strategic KKR partnership."
+},
+{
+"date": "2026-11-26",
+"source": "SeekingAlpha",
+"headline": "1 REIT I Would Hold Forever And 1 I Would Never Touch Again",
+"summary": "Analyst sees REITs as management-driven: strong alignment and conservative strategies can build value, while high yields and cheap valuations may hide..."
+},
+{
+"date": "2026-11-23",
+"source": "Benzinga",
+"headline": "Global Net Lease CEO Edward M. Weil Jr. Buys $200K Following Pullback",
+"summary": "Edward M. Weil Jr., CEO and director of Global Net Lease, Inc. (NYSE:GNL), bought 33,060 shares for $200,221.28 on Nov. 20, 2026, increasing his holdings by 1.12%.Global Net Lease shares had fallen 17.58% over the month"
+}
+],
+"metrics": {
+"marketCapitalization": 1334.811,
+"52WeekHigh": 10.035,
+"52WeekLow": 5.85,
+"beta": 1.0736637,
+"currentRatioQuarterly": 2.3546,
+"totalDebt/totalEquityQuarterly": 1.7788,
+"netProfitMarginTTM": -2.13,
+"revenueGrowthTTMYoy": -21.8,
+"netIncomeEmployeeTTM": -0.1715,
+"cashPerSharePerShareQuarterly": 0.6707,
+"bookValuePerShareQuarterly": 6.9121,
+"pbQuarterly": 1.23,
+"psTTM": 2.9558,
+"epsTTM": -0.041299999999999976
+},
+"insider_history": {
+"company_past_buys": 2,
+"company": {
+"n": 2,
+"n_measured": 2,
+"avg_excess_63d": -0.0397,
+"share_beating_iwm": 0.5,
+"last": "2024-11-13"
+},
+"this_insider": {
+"n": 0
+}
+},
+"earnings": {
+"next_report": "2027-02-23",
+"days_to_next_report": 63
+},
+"market": {
+"iwm_ret_20d": 0.047,
+"iwm_ret_60d": -0.0471
+},
+"buyback": {
+"found": true,
+"announced": "2026-05-18",
+"headline": "How The Global Net Lease (GNL) Story Is Shifting With Cautious Targets And Buybacks",
+"amount": null,
+"pct_mcap": null,
+"mentions": 1
+}
+},
+"baseline": 44.4,
+"ai": {
+"score": 60,
+"type_achat": "opportuniste",
+"risque_dilution": "moyen",
+"these": "This director's purchase is small at $18.7k, but it is part of a broad cluster: 9 insiders bought about $720k within 30 days, including the CEO's $200k buy on Nov 20. They are buying a REIT that fell 26% over 60 days while IWM fell 4.7%, a largely stock-specific drop after the all-stock Modiv deal and REIT rate pressure. Tax-loss-selling exhaustion into January could help the rebound. Offsetting this, a November 424B5 points to possible further issuance, revenue is shrinking, leverage is high, and the rate backdrop is hostile.",
+"signaux_positifs": [
+"Cluster of 9 insiders buying within 30 days, ~$720k total",
+"CEO bought $200k on Nov 20 after a ~18% monthly drop",
+"Stock down 26% over 60d vs IWM -4.7%, a stock-specific underperformance",
+"Trades ~11% below book value per share ($6.91) and near its 52-week low",
+"Positive lease news: Truist renewals at a 6.4% spread",
+"Buyback programme referenced in May 2026"
+],
+"signaux_negatifs": [
+"This individual purchase is token-sized ($18.7k)",
+"424B5 filed Nov 2026 signals potential equity issuance or ATM dilution",
+"Revenue down 21.8% TTM, negative EPS, debt/equity 1.78",
+"Fed rate hikes are pressuring REITs as a sector",
+"Past company insider buys averaged -4% vs IWM over 63 days"
+],
+"catalyseur": "none known; next earnings 2027-02-23, outside the 21-day horizon; possible January rebound after tax-loss selling",
+"model": "claude-opus-5-5",
+"prompt_version": "v1.3.1-2026-12-02",
+"tokens": {
+"in": 13698,
+"out": 2289
+},
+"readings": [
+59,
+60,
+61
+],
+"score_raw": 60
+},
+"scored_at": "2026-12-24T00:21:46+00:00",
+"dette": {
+"p_gain": 0.475,
+"score": 48,
+"ecart_dette": -0.6667,
+"dispersion": 2.0817,
+"p_verbal": 0.44,
+"hypotheses_cles_perte": [
+"The dividend-dog crowd was circling GNL but never really arrived to buy",
+"In early January, worries about the Fed's recent rate hikes returned",
+"En janvier, les craintes sur les hausses de taux de la Fed sont revenues et ont pesé sur les REITs à haut rendement"
+],
+"hypotheses_cles_gain": [
+"La remontée a été aidée par un soutien discret de rachats d'actions perçu par les traders",
+"À la sortie, GNL avait battu le Russell",
+"In early January, rate worries eased."
+],
+"version_methode": "dette-v1"
+},
+"outcome": {}
+},
+{
+"accession": "d13e24cf01ac9a93",
+"ticker": "PSUS",
+"issuer": "Pershing Square USA Ltd. Common Shares",
+"filing_date": "2026-12-22",
+"owners": [
+{
+"name": "Bakst Evan",
+"title": ""
+}
+],
+"trade_first": "2026-12-22",
+"trade_last": "2026-12-22",
+"n_tx": 1,
+"shares": 13580,
+"value": 500015.6,
+"avg_price": 36.82,
+"owned_after": 13580,
+"pct_own_increase": 999.0,
+"plan_10b5_1": null,
+"market_cap": 929894000,
+"sector": "",
+"sector_broad": "Other",
+"url": "https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=PSUS&type=4&dateb=&owner=include&count=40",
+"collected_at": "2026-12-24T00:20:19+00:00",
+"in_universe": true,
+"n_insiders_30d": 1,
+"insiders_30d": [
+"Bakst Evan"
+],
+"value_30d_all_insiders": 500016,
+"ctx": {
+"price": {
+"last_date": "2026-12-21",
+"last_close": 36.8,
+"ret_5d": 0.0019,
+"ret_20d": 0.0897,
+"ret_60d": -0.0241,
+"ret_250d": null,
+"vol_60d_ann": 0.263,
+"pct_from_52w_high": -0.1438,
+"avg_dollar_volume_20d": 15345541
+},
+"filings": {
+"eightk_120d": [],
+"dilution_365d": [
+{
+"date": "2026-04-30",
+"form": "424B4"
+}
+],
+"periodic": [],
+"form144_90d": 0
+},
+"news": [
+{
+"date": "2026-12-14",
+"source": "SeekingAlpha",
+"headline": "Pershing Square: Russell 1000 Inclusion Is No Reason To Chase",
+"summary": "The bear case on Pershing Square Inc.: its valuation assumes undelivered earnings growth; Russell 1000 buying impact is uncertain with 72.6% share control."
+},
+{
+"date": "2026-12-11",
+"source": "SeekingAlpha",
+"headline": "Weekly Closed-End Fund Roundup (November 29, 2026)",
+"summary": "Closed-end funds rose in all 26 sectors, averaging 3.88% on price and 2.15% on NAV; BlackRock declared capital-gains specials for six funds."
+},
+{
+"date": "2026-12-04",
+"source": "Yahoo",
+"headline": "Billionaire Bill Ackman Has 38% of His New $5 Billion Portfolio Invested in Just 3 Stocks",
+"summary": "Bill Ackman's concentrated portfolio is full of excellent long-term values."
+},
+{
+"date": "2026-12-03",
+"source": "Yahoo",
+"headline": "Bill Ackman’s Pershing Square Is on Sale. So Are These Other Closed-End Funds.",
+"summary": "These 10 closed-end funds—which range from balanced funds to tax-exempt bond funds—trade at big discounts to their net asset values."
+},
+{
+"date": "2026-12-02",
+"source": "Yahoo",
+"headline": "Pershing Square USA, Ltd. Announces Pricing of Senior Notes Offering",
+"summary": "NEW YORK, December 02, 2026--Pershing Square USA, Ltd. (NYSE: PSUS) (\"PSUS\" or the \"Company\"), a closed-end management investment company managed by Pershing Square Capital Management, L.P. (\"PSCM\"), today announced that it has priced an offering of $500 million aggregate principal amount of its 6.3"
+},
+{
+"date": "2026-11-29",
+"source": "Yahoo",
+"headline": "Billionaire Investor Bill Ackman Has Invested 32% of Pershing Square's $20.5 Billion Stock Portfolio in Just 3 Artificial Intelligence (AI) Stocks",
+"summary": "Bill Ackman has become one of the most-followed billionaire hedge fund managers in modern investing."
+},
+{
+"date": "2026-11-26",
+"source": "SeekingAlpha",
+"headline": "Tracking Bill Ackman's Pershing Square 13F Portfolio: Q3 2026 Update",
+"summary": "Pershing Square Inc. represents ~33% of the $30.80B 13F portfolio, reflecting pre-IPO equity retained by Ackman and partners."
+},
+{
+"date": "2026-11-23",
+"source": "SeekingAlpha",
+"headline": "Weekly Closed-End Fund Roundup (November 15, 2026)",
+"summary": "CEFs fell 0.77% on average this week, widening average sector discounts to 9.38% as NAVs stayed flat."
+},
+{
+"date": "2026-11-23",
+"source": "Yahoo",
+"headline": "Pershing Square USA, Ltd. Announces Proposed Distribution Policy",
+"summary": "NEW YORK, November 23, 2026--Pershing Square USA, Ltd. (NYSE:PSUS) (\"PSUS\" or the \"Fund\") today announced that its Board of Trustees (the \"Board\") has approved a proposed managed distribution policy. Under the policy, PSUS intends to pay monthly cash distributions to shareholders at an initial amoun"
+}
+],
+"metrics": {
+"52WeekHigh": 44,
+"52WeekLow": 33.51,
+"beta": 0.878738
+},
+"insider_history": {
+"company_past_buys": 4,
+"company": {
+"n": 9,
+"n_measured": 8,
+"avg_excess_63d": -0.1642,
+"share_beating_iwm": 0.12,
+"last": "2026-10-06"
+},
+"this_insider": {
+"n": 0
+}
+},
+"earnings": {},
+"market": {
+"iwm_ret_20d": 0.047,
+"iwm_ret_60d": -0.0471
+},
+"buyback": {
+"found": false,
+"searched_days": 365
+}
+},
+"baseline": 44.4,
+"ai": {
+"score": 48,
+"type_achat": "incertain",
+"risque_dilution": "faible",
+"these": "PSUS is a closed-end fund whose 21-day return mostly tracks Ackman's concentrated portfolio NAV and changes in its discount, so one insider buy says little about near-term relative performance. The $500K first-ever stake by Evan Bakst, likely a Pershing Square affiliate or trustee, is meaningful in dollars but is a fresh position, not an addition. Earlier insider buys in this vehicle lagged IWM badly, about -16% on average over 63 days, and only 12% beat it. The new managed distribution policy could narrow the discount, but the stock has already rebounded about 9% in 20 days.",
+"signaux_positifs": [
+"$500K open-market purchase with own money, a meaningful amount",
+"First buy by this insider",
+"Proposed monthly managed distribution policy could narrow the NAV discount",
+"Stock still about 14% below its 52-week high, with press noting a wide discount"
+],
+"signaux_negatifs": [
+"Past insider buys in PSUS underperformed IWM by about 16% on average and only 12% beat it",
+"Closed-end fund performance is driven by a concentrated NAV, so the insider has no information edge over 21 days",
+"Stock already up about 9% over 20 days, roughly double IWM",
+"$500M senior notes offering adds leverage",
+"Insider role unknown"
+],
+"catalyseur": "Possible formal adoption and first payment of the managed distribution policy; no dated catalyst known",
+"model": "claude-opus-5-5",
+"prompt_version": "v1.3.1-2026-12-02",
+"tokens": {
+"in": 3532,
+"out": 714
+},
+"readings": [
+48
+],
+"score_raw": 48
+},
+"scored_at": "2026-12-24T00:21:58+00:00",
+"dette": {
+"p_gain": 0.4626,
+"score": 46,
+"ecart_dette": -1.0,
+"dispersion": 6.245,
+"p_verbal": 0.38,
+"hypotheses_cles_perte": [
+"Les premiers acheteurs ont pris le dépôt comme signal de sortie",
+"Début janvier, la thèse baissière de mi-décembre a gagné du terrain",
+"La décote par rapport à la valeur liquidative s'est de nouveau creusée"
+],
+"hypotheses_cles_gain": [
+"Buyers drawn in by the insider purchase and the notes kept bidding the shares up during the holiday weeks.",
+"In early January the board confirmed the distribution policy.",
+"Income-focused closed-end fund investors took notice of the confirmation."
+],
+"version_methode": "dette-v1"
+},
+"outcome": {}
+},
+{
+"accession": "db2d128cd8388761",
+"ticker": "XZO",
+"issuer": "Exzeo Group Inc. Common Stock",
+"filing_date": "2026-12-22",
+"owners": [
+{
+"name": "Bulku Suela",
+"title": ""
+}
+],
+"trade_first": "2026-12-18",
+"trade_last": "2026-12-18",
+"n_tx": 1,
+"shares": 10020,
+"value": 139678.8,
+"avg_price": 13.94,
+"owned_after": 317283,
+"pct_own_increase": 3.26,
+"plan_10b5_1": null,
+"market_cap": 1248844413,
+"sector": "Computer Software: Prepackaged Software",
+"sector_broad": "Technology",
+"url": "https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=XZO&type=4&dateb=&owner=include&count=40",
+"collected_at": "2026-12-24T00:20:19+00:00",
+"in_universe": true,
+"n_insiders_30d": 3,
+"insiders_30d": [
+"Baker Brook Armstrong",
+"Bulku Suela",
+"Mitchell Kevin Andrew"
+],
+"value_30d_all_insiders": 453747,
+"ctx": {
+"price": {
+"last_date": "2026-12-21",
+"last_close": 14.13,
+"ret_5d": 0.0021,
+"ret_20d": -0.0401,
+"ret_60d": -0.071,
+"ret_250d": -0.3586,
+"vol_60d_ann": 0.475,
+"pct_from_52w_high": -0.4173,
+"avg_dollar_volume_20d": 2053397
+},
+"filings": {
+"eightk_120d": [
+"2026-12-15",
+"2026-11-04"
+],
+"dilution_365d": [],
+"periodic": [
+{
+"date": "2026-11-05",
+"form": "10-Q"
+},
+{
+"date": "2026-08-07",
+"form": "10-Q"
+}
+],
+"form144_90d": 0
+},
+"news": [
+{
+"date": "2026-12-09",
+"source": "Yahoo",
+"headline": "Exzeo Ventures Takes Equity Stake in Pinepeak, Developer of Award-Winning Wildfire Technology",
+"summary": "TAMPA, Fla., December 09, 2026--Exzeo Group Inc. (NYSE: XZO) today announced that Exzeo Ventures has acquired an equity position in Pinepeak Ltd., an award-winning University of Cambridge spinout and Lloyd's Lab alumnus pioneering a new generation of wildfire intelligence and catastrophe modeling te"
+},
+{
+"date": "2026-12-09",
+"source": "Benzinga",
+"headline": "Exzeo Ventures Acquires Equity Position In Pinepeak; Terms Of Investment Not Disclosed",
+"summary": "Exzeo Group Inc. (NYSE:XZO) today announced that Exzeo Ventures has acquired an equity position in Pinepeak Ltd., an award-winning University of Cambridge spinout and Lloyd&#39;s Lab alumnus pioneering a new generation"
+}
+],
+"metrics": {
+"marketCapitalization": 1383.1552,
+"52WeekHigh": 24.6,
+"52WeekLow": 12.36,
+"beta": 6.7469273,
+"currentRatioQuarterly": 1.5326,
+"totalDebt/totalEquityQuarterly": 0,
+"netProfitMarginTTM": 39.67,
+"netIncomeEmployeeTTM": 0.2486,
+"cashPerSharePerShareQuarterly": 3.3584,
+"bookValuePerShareQuarterly": 2.7952,
+"pbQuarterly": 4.3728,
+"psTTM": 6.2354,
+"peTTM": 15.717,
+"epsTTM": 1.2025000000000001
+},
+"insider_history": {
+"company_past_buys": 50,
+"company": {
+"n": 60,
+"n_measured": 60,
+"avg_excess_63d": -0.0739,
+"share_beating_iwm": 0.37,
+"last": "2026-05-28"
+},
+"this_insider": {
+"n": 2,
+"n_measured": 2,
+"avg_excess_63d": -0.3218,
+"share_beating_iwm": 0.0,
+"last": "2025-12-22"
+}
+},
+"earnings": {
+"next_report": "2027-02-23",
+"days_to_next_report": 63
+},
+"market": {
+"iwm_ret_20d": 0.047,
+"iwm_ret_60d": -0.0471
+},
+"buyback": {
+"found": true,
+"announced": "2026-11-10",
+"headline": "Exzeo Group (XZO) Could Be 31% Undervalued After Q3 Earnings And Buyback",
+"amount": null,
+"pct_mcap": null,
+"mentions": 5
+}
+},
+"baseline": 66.7,
+"ai": {
+"score": 51,
+"type_achat": "routine",
+"risque_dilution": "faible",
+"these": "A modest $140k buy that adds only 3% to an existing stake, part of a three-insider cluster worth about $454k on a stock down 36% over the year and 42% off its high. The cluster, the recent buyback and the clean balance sheet (no debt, no dilution filings) help. But this insider's December buy repeats last year's on almost the same date, and that earlier buy lost badly to IWM. The company's insiders buy often (60 past buys) with a poor record, and no catalyst falls inside the 21-day window.",
+"signaux_positifs": [
+"Three insiders buying within 30 days (cluster)",
+"Stock down 36% over 250 days and 42% below its 52-week high, versus a rising IWM over 20 days",
+"Buyback announced Nov 2026 alongside insider buying",
+"No debt, profitable, no dilution filings or Form 144s"
+],
+"signaux_negatifs": [
+"Small purchase relative to holding (+3.3%)",
+"Same insider bought on 2025-12-22, so it looks like a routine year-end buy",
+"This insider's past buys averaged -32% vs IWM, 0% hit rate",
+"Frequent company insider buying with weak history (avg -7.4%, 37% beat IWM)",
+"Buyback size unknown"
+],
+"catalyseur": "none known; next earnings 2027-02-23, outside the 21-day horizon",
+"model": "claude-opus-5-5",
+"prompt_version": "v1.3.1-2026-12-02",
+"tokens": {
+"in": 3113,
+"out": 726
+},
+"readings": [
+51
+],
+"score_raw": 51,
+"gate": [
+"routine buy"
+]
+},
+"scored_at": "2026-12-24T00:22:30+00:00",
+"dette": {
+"p_gain": 0.4378,
+"score": 44,
+"ecart_dette": -1.6667,
+"dispersion": 1.1547,
+"p_verbal": 0.41,
+"hypotheses_cles_perte": [
+"XZO s'est rapproché de son plus bas sur 52 semaines.",
+"XZO n'a pas suivi la hausse des petites capitalisations en janvier",
+"XZO a fait moins bien que l'IWM début janvier"
+],
+"hypotheses_cles_gain": [
+"Début janvier, des rachats d'actions ont semblé amortir le cours de XZO",
+"La saison de renouvellement des assurances en Floride a connu moins de tempêtes que craint",
+"Ce contexte a amélioré le sentiment envers les valeurs insurtech"
+],
+"version_methode": "dette-v1"
+},
+"outcome": {}
+},
+{
+"accession": "e55b2a50518e915e",
+"ticker": "PUSA",
+"issuer": "Powerus Corporation Common Stock",
+"filing_date": "2026-12-22",
+"owners": [
+{
+"name": "Fox Andrew Scott",
+"title": ""
+}
+],
+"trade_first": "2026-12-22",
+"trade_last": "2026-12-22",
+"n_tx": 1,
+"shares": 2500,
+"value": 5375.0,
+"avg_price": 2.15,
+"owned_after": 17648104,
+"pct_own_increase": 0.01,
+"plan_10b5_1": null,
+"market_cap": 358761230,
+"sector": "Hotels/Resorts",
+"sector_broad": "Consumer Discretionary",
+"url": "https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=PUSA&type=4&dateb=&owner=include&count=40",
+"collected_at": "2026-12-24T00:20:19+00:00",
+"in_universe": true,
+"n_insiders_30d": 2,
+"insiders_30d": [
+"Fox Andrew Scott",
+"Velicovich Brett"
+],
+"value_30d_all_insiders": 23880,
+"ctx": {
+"price": {
+"last_date": "2026-12-21",
+"last_close": 2.175,
+"ret_5d": 0.1211,
+"ret_20d": 0.9333,
+"ret_60d": -0.4153,
+"ret_250d": -0.4423,
+"vol_60d_ann": 1.265,
+"pct_from_52w_high": -0.6602,
+"avg_dollar_volume_20d": 4924329
+},
+"filings": {
+"eightk_120d": [
+"2026-12-18",
+"2026-11-16",
+"2026-11-05",
+"2026-10-23",
+"2026-10-16",
+"2026-10-06",
+"2026-10-01"
+],
+"dilution_365d": [
+{
+"date": "2026-10-06",
+"form": "S-8"
+},
+{
+"date": "2026-09-08",
+"form": "424B3"
+}
+],
+"periodic": [
+{
+"date": "2026-11-16",
+"form": "10-Q"
+},
+{
+"date": "2026-08-13",
+"form": "10-Q"
+}
+],
+"form144_90d": 0
+},
+"news": [
+{
+"date": "2026-12-22",
+"source": "Yahoo",
+"headline": "Powerus (Nasdaq: PUSA) Delivers 1,600 Unmanned Aerial Systems to Asia-Pacific Defense Customer",
+"summary": "ROCK HILL, S.C., December 22, 2026--Powerus Corporation (Nasdaq: PUSA), a U.S. defense technology company focused on autonomous and unmanned systems, today announced that it has delivered 1,600 small unmanned aerial systems (sUAS) and associated pilot kits to an Asia-Pacific defense customer. This w"
+},
+{
+"date": "2026-12-22",
+"source": "Benzinga",
+"headline": "Powerus Delivers $2.75M Order Of 1,600 Drones And Pilot Kits To Asia-Pacific Defense Customer On Schedule",
+"summary": "Successful delivery of initial customer order reflects Powerus’s ability to execute international defense orders at volume and on schedulePowerus has completed fulfillment of 1,600 small unmanned aerial systems (sUAS)"
+},
+{
+"date": "2026-12-15",
+"source": "Benzinga",
+"headline": "12 Consumer Discretionary Stocks Moving In Tuesday's Intraday Session",
+"summary": "Gainers\n\nSportsman&#39;s Warehouse (NASDAQ:SPWH) shares increased by 93.5% to $2.69 during Tuesday&#39;s regular session. The company&#39;s market cap stands at $54.4 million. As per the news, the Q3 earnings report"
+},
+{
+"date": "2026-12-14",
+"source": "Benzinga",
+"headline": "12 Consumer Discretionary Stocks Moving In Monday's After-Market Session",
+"summary": "Gainers\n\nEpsium Enterprise (NASDAQ:EPSM) stock increased by 3.8% to $1.09 during Monday&#39;s after-market session. The company&#39;s market cap stands at $9.5 million. \nEVgo (NASDAQ:EVGO) stock rose 3.47% to $1.19. The"
+},
+{
+"date": "2026-12-14",
+"source": "Yahoo",
+"headline": "Powerus (Nasdaq: PUSA) Joins Russell 3000® Index",
+"summary": "ROCK HILL, S.C., December 14, 2026--Powerus Corporation (Nasdaq: PUSA), a U.S. defense technology company focused on autonomous and unmanned systems, today announced that it has been added to the Russell 3000® Index, effective after the U.S. market close on Friday, December 11, 2026."
+},
+{
+"date": "2026-12-09",
+"source": "Yahoo",
+"headline": "Powerus Approved to Post Products on Department of War’s C-UAS Marketplace, Streamlining Procurement for U.S. and Allied Government Buyers",
+"summary": "ROCK HILL, S.C., December 09, 2026--Powerus Corporation (Nasdaq: PUSA), a U.S. defense technology company focused on autonomous and unmanned systems, today announced that it was approved to post products on the C-UAS Marketplace, the counter-unmanned aircraft systems (C-UAS) procurement platform ope"
+},
+{
+"date": "2026-12-03",
+"source": "Yahoo",
+"headline": "Powerus Passes Its 1,500-Drone Delivery Test—Now Comes the $82 Million Challenge",
+"summary": "Powerus Corporation delivered 1,500 drones to a defense contractor in under 60 days, bolstering its case to execute on an $82 million counter-UAS contract."
+},
+{
+"date": "2026-12-01",
+"source": "Yahoo",
+"headline": "How a Drone Startup Is Disrupting Legacy Defense Tech",
+"summary": "Andrew Fox, founder and chief executive of defense tech startup Powerus, discusses how his company is challenging legacy defense contractors, how his time in Ukraine with co-founder Brett Velicovich helped form the company and investments made by Donald Trump Jr. and Eric Trump."
+},
+{
+"date": "2026-12-01",
+"source": "Yahoo",
+"headline": "Powerus Completes Delivery of 1,500 US-Manufactured Drones Under $2.51 Million Defence Order",
+"summary": "Powerus Corporation (NASDAQ:PUSA) announced that it has completed the delivery of 1,500 US-manufactured unmanned aircraft systems (UAS) under a purchase order valued at approximately $2. 51 million."
+},
+{
+"date": "2026-12-01",
+"source": "Yahoo",
+"headline": "Powerus Corporation Completes Delivery of 1,500 Drones Under Order Supporting U.S. Special Operations",
+"summary": "ROCK HILL, S.C., December 01, 2026--Powerus Corporation (Nasdaq: PUSA) (\"Powerus\" or the \"Company\"), a U.S. defense technology company focused on autonomous and unmanned systems, today announced the completion and full delivery of 1,500 U.S.-manufactured unmanned aircraft systems (UAS) and associate"
+},
+{
+"date": "2026-11-25",
+"source": "Benzinga",
+"headline": "11 Consumer Discretionary Stocks Moving In Wednesday's Intraday Session",
+"summary": "Gainers\n\nAmbow Education Holding (AMEX:AMBO) stock rose 26.3% to $1.58 during Wednesday&#39;s regular session. The market value of their outstanding shares is at $3.5 million. \nPark Ha Biological Tech (NASDAQ:BYAH)"
+},
+{
+"date": "2026-11-23",
+"source": "Benzinga",
+"headline": "Shares of coffee-related companies are trading higher after Treasury Secretary Bessent said that there will be announcements regarding tariff relief on imported everyday consumer items that include co",
+"summary": ""
+}
+],
+"metrics": {
+"marketCapitalization": 371.57413,
+"52WeekHigh": 6.57,
+"52WeekLow": 0.99,
+"beta": 1.7044032,
+"currentRatioQuarterly": 36.0518,
+"totalDebt/totalEquityQuarterly": 0,
+"netProfitMarginTTM": -83.44,
+"revenueGrowthTTMYoy": 13.43,
+"netIncomeEmployeeTTM": -0.0589,
+"cashPerSharePerShareQuarterly": 1.5042,
+"bookValuePerShareQuarterly": 1.6331,
+"pbQuarterly": 2.3104,
+"psTTM": 111.9277,
+"epsTTM": -0.1102
+},
+"insider_history": {
+"company_past_buys": 0
+},
+"earnings": {},
+"market": {
+"iwm_ret_20d": 0.047,
+"iwm_ret_60d": -0.0471
+},
+"buyback": {
+"found": false,
+"searched_days": 365
+}
+},
+"baseline": 44.4,
+"ai": {
+"score": 40,
+"type_achat": "symbolique",
+"risque_dilution": "moyen",
+"these": "CEO/founder Andrew Fox bought just $5.4K of stock against a 17.6M-share stake, a 0.01% increase. That is token and carries almost no information. The cluster with co-founder Velicovich totals only $24K. The stock has nearly doubled in 20 days on drone-delivery news and Russell 3000 inclusion, is extremely volatile and trades at about 112x sales, so mean-reversion risk is high.",
+"signaux_positifs": [
+"CEO/founder buying, plus a second co-founder within 30 days",
+"Recent operational news flow: drone deliveries, C-UAS marketplace approval, Russell 3000 inclusion",
+"Strong balance sheet: about $1.50 cash per share, no debt, current ratio 36"
+],
+"signaux_negatifs": [
+"Tiny dollar amount relative to holdings, so likely symbolic",
+"Stock up 93% in 20 days, so the buy comes into strength rather than a dip",
+"Valuation of about 112x sales and heavy losses (net margin -83%)",
+"60-day annualized volatility of 127%",
+"Prior 424B3 and S-8 registrations point to ongoing dilution potential",
+"No prior insider buy history"
+],
+"catalyseur": "none known; possible further contract news ($82M counter-UAS contract execution)",
+"model": "claude-opus-5-5",
+"prompt_version": "v1.3.1-2026-12-02",
+"tokens": {
+"in": 4589,
+"out": 459
+},
+"readings": [
+40
+],
+"score_raw": 40,
+"gate": [
+"under $50k bought in 30 days",
+"token buy"
+]
+},
+"scored_at": "2026-12-24T00:22:05+00:00",
+"dette": {
+"p_gain": 0.5498,
+"score": 55,
+"ecart_dette": 1.3333,
+"dispersion": 5.1316,
+"p_verbal": 0.4,
+"hypotheses_cles_perte": [
+"Le titre a dérivé à la baisse après la décision",
+"La position a fini en échec, nettement sous l'indice",
+"Les actionnaires se sont inquiétés d'une nouvelle levée de capitaux."
+],
+"hypotheses_cles_gain": [
+"De nouveaux acheteurs, désormais autorisés à détenir PUSA grâce au Russell 3000, ont commencé à accumuler le titre.",
+"Des rumeurs de commandes de suivi liées au contrat de 82 M$ ont circulé.",
+"Ces rumeurs ont fait monter le titre sur de gros volumes."
+],
+"version_methode": "dette-v1"
+},
+"outcome": {}
+},
+{
+"accession": "ea512b0a84880757",
+"ticker": "XZO",
+"issuer": "Exzeo Group Inc. Common Stock",
+"filing_date": "2026-12-22",
+"owners": [
+{
+"name": "Mitchell Kevin Andrew",
+"title": ""
+}
+],
+"trade_first": "2026-12-18",
+"trade_last": "2026-12-18",
+"n_tx": 1,
+"shares": 12510,
+"value": 174389.4,
+"avg_price": 13.94,
+"owned_after": 726004,
+"pct_own_increase": 1.75,
+"plan_10b5_1": null,
+"market_cap": 1248844413,
+"sector": "Computer Software: Prepackaged Software",
+"sector_broad": "Technology",
+"url": "https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=XZO&type=4&dateb=&owner=include&count=40",
+"collected_at": "2026-12-24T00:20:19+00:00",
+"in_universe": true,
+"n_insiders_30d": 3,
+"insiders_30d": [
+"Baker Brook Armstrong",
+"Bulku Suela",
+"Mitchell Kevin Andrew"
+],
+"value_30d_all_insiders": 453747,
+"ctx": {
+"price": {
+"last_date": "2026-12-21",
+"last_close": 14.13,
+"ret_5d": 0.0021,
+"ret_20d": -0.0401,
+"ret_60d": -0.071,
+"ret_250d": -0.3586,
+"vol_60d_ann": 0.475,
+"pct_from_52w_high": -0.4173,
+"avg_dollar_volume_20d": 2053397
+},
+"filings": {
+"eightk_120d": [
+"2026-12-15",
+"2026-11-04"
+],
+"dilution_365d": [],
+"periodic": [
+{
+"date": "2026-11-05",
+"form": "10-Q"
+},
+{
+"date": "2026-08-07",
+"form": "10-Q"
+}
+],
+"form144_90d": 0
+},
+"news": [
+{
+"date": "2026-12-09",
+"source": "Yahoo",
+"headline": "Exzeo Ventures Takes Equity Stake in Pinepeak, Developer of Award-Winning Wildfire Technology",
+"summary": "TAMPA, Fla., December 09, 2026--Exzeo Group Inc. (NYSE: XZO) today announced that Exzeo Ventures has acquired an equity position in Pinepeak Ltd., an award-winning University of Cambridge spinout and Lloyd's Lab alumnus pioneering a new generation of wildfire intelligence and catastrophe modeling te"
+},
+{
+"date": "2026-12-09",
+"source": "Benzinga",
+"headline": "Exzeo Ventures Acquires Equity Position In Pinepeak; Terms Of Investment Not Disclosed",
+"summary": "Exzeo Group Inc. (NYSE:XZO) today announced that Exzeo Ventures has acquired an equity position in Pinepeak Ltd., an award-winning University of Cambridge spinout and Lloyd&#39;s Lab alumnus pioneering a new generation"
+}
+],
+"metrics": {
+"marketCapitalization": 1383.1552,
+"52WeekHigh": 24.6,
+"52WeekLow": 12.36,
+"beta": 6.7469273,
+"currentRatioQuarterly": 1.5326,
+"totalDebt/totalEquityQuarterly": 0,
+"netProfitMarginTTM": 39.67,
+"netIncomeEmployeeTTM": 0.2486,
+"cashPerSharePerShareQuarterly": 3.3584,
+"bookValuePerShareQuarterly": 2.7952,
+"pbQuarterly": 4.3728,
+"psTTM": 6.2354,
+"peTTM": 15.717,
+"epsTTM": 1.2025000000000001
+},
+"insider_history": {
+"company_past_buys": 50,
+"company": {
+"n": 60,
+"n_measured": 60,
+"avg_excess_63d": -0.0739,
+"share_beating_iwm": 0.37,
+"last": "2026-05-28"
+},
+"this_insider": {
+"n": 2,
+"n_measured": 2,
+"avg_excess_63d": -0.3218,
+"share_beating_iwm": 0.0,
+"last": "2025-12-22"
+}
+},
+"earnings": {
+"next_report": "2027-02-23",
+"days_to_next_report": 63
+},
+"market": {
+"iwm_ret_20d": 0.047,
+"iwm_ret_60d": -0.0471
+},
+"buyback": {
+"found": true,
+"announced": "2026-11-10",
+"headline": "Exzeo Group (XZO) Could Be 31% Undervalued After Q3 Earnings And Buyback",
+"amount": null,
+"pct_mcap": null,
+"mentions": 5
+}
+},
+"baseline": 66.7,
+"ai": {
+"score": 53,
+"type_achat": "routine",
+"risque_dilution": "faible",
+"these": "A director-level insider added $174k, only 1.75% of a 726k-share holding, as part of a three-insider cluster totaling about $454k. The stock is down 36% over a year and 42% from its high, with no clear fundamental reason given. It is profitable with no debt and a buyback announced in November. However, insiders here buy very often (60 past buys, only 37% beat IWM), and this insider's past buys lost an average of 32% vs IWM, so the signal is diluted. The purchase is small relative to the holding and to a ~$1.25B market cap, which suggests a mild edge at best.",
+"signaux_positifs": [
+"Cluster of 3 insiders within 30 days",
+"Stock down 36% over a year and 42% from 52w high while profitable (PE ~16, net margin ~40%)",
+"No debt, no dilution filings, cash ~$3.36/share",
+"Recent buyback programme announced Nov 2026",
+"Underperformed IWM over 20d (-4% vs +4.7%)"
+],
+"signaux_negatifs": [
+"Small purchase relative to holding (+1.75%)",
+"Frequent insider buying with poor track record (37% beat IWM, avg -7.4%)",
+"This insider's prior buys averaged -32% excess return",
+"Buyback size unknown",
+"Very high beta, volatile stock"
+],
+"catalyseur": "none known; next earnings 2027-02-23, outside the 21-day horizon",
+"model": "claude-opus-5-5",
+"prompt_version": "v1.3.1-2026-12-02",
+"tokens": {
+"in": 3119,
+"out": 490
+},
+"readings": [
+53
+],
+"score_raw": 53,
+"gate": [
+"routine buy"
+]
+},
+"scored_at": "2026-12-24T00:22:35+00:00",
+"dette": {
+"p_gain": 0.4502,
+"score": 45,
+"ecart_dette": -1.3333,
+"dispersion": 2.3094,
+"p_verbal": 0.41,
+"hypotheses_cles_perte": [
+"Les flux sont allés vers les valeurs à plus fort momentum",
+"Le titre est retombé vers son plus bas sur 52 semaines",
+"À la 21e séance XZO sous-performait nettement IWM"
+],
+"hypotheses_cles_gain": [
+"Début janvier, un regain d'intérêt des acheteurs est apparu pour l'action",
+"Le rachat d'actions a effectivement soutenu des achats début janvier",
+"Des investisseurs value ont été attirés par le bilan et la valorisation"
+],
+"version_methode": "dette-v1"
+},
+"outcome": {}
+},
+{
+"accession": "f148ae400b1837a3",
+"ticker": "XZO",
+"issuer": "Exzeo Group Inc. Common Stock",
+"filing_date": "2026-12-22",
+"owners": [
+{
+"name": "Baker Brook Armstrong",
+"title": ""
+}
+],
+"trade_first": "2026-12-18",
+"trade_last": "2026-12-18",
+"n_tx": 1,
+"shares": 10020,
+"value": 139678.8,
+"avg_price": 13.94,
+"owned_after": 250435,
+"pct_own_increase": 4.17,
+"plan_10b5_1": null,
+"market_cap": 1248844413,
+"sector": "Computer Software: Prepackaged Software",
+"sector_broad": "Technology",
+"url": "https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=XZO&type=4&dateb=&owner=include&count=40",
+"collected_at": "2026-12-24T00:20:19+00:00",
+"in_universe": true,
+"n_insiders_30d": 3,
+"insiders_30d": [
+"Baker Brook Armstrong",
+"Bulku Suela",
+"Mitchell Kevin Andrew"
+],
+"value_30d_all_insiders": 453747,
+"ctx": {
+"price": {
+"last_date": "2026-12-21",
+"last_close": 14.13,
+"ret_5d": 0.0021,
+"ret_20d": -0.0401,
+"ret_60d": -0.071,
+"ret_250d": -0.3586,
+"vol_60d_ann": 0.475,
+"pct_from_52w_high": -0.4173,
+"avg_dollar_volume_20d": 2053397
+},
+"filings": {
+"eightk_120d": [
+"2026-12-15",
+"2026-11-04"
+],
+"dilution_365d": [],
+"periodic": [
+{
+"date": "2026-11-05",
+"form": "10-Q"
+},
+{
+"date": "2026-08-07",
+"form": "10-Q"
+}
+],
+"form144_90d": 0
+},
+"news": [
+{
+"date": "2026-12-09",
+"source": "Yahoo",
+"headline": "Exzeo Ventures Takes Equity Stake in Pinepeak, Developer of Award-Winning Wildfire Technology",
+"summary": "TAMPA, Fla., December 09, 2026--Exzeo Group Inc. (NYSE: XZO) today announced that Exzeo Ventures has acquired an equity position in Pinepeak Ltd., an award-winning University of Cambridge spinout and Lloyd's Lab alumnus pioneering a new generation of wildfire intelligence and catastrophe modeling te"
+},
+{
+"date": "2026-12-09",
+"source": "Benzinga",
+"headline": "Exzeo Ventures Acquires Equity Position In Pinepeak; Terms Of Investment Not Disclosed",
+"summary": "Exzeo Group Inc. (NYSE:XZO) today announced that Exzeo Ventures has acquired an equity position in Pinepeak Ltd., an award-winning University of Cambridge spinout and Lloyd&#39;s Lab alumnus pioneering a new generation"
+}
+],
+"metrics": {
+"marketCapitalization": 1383.1552,
+"52WeekHigh": 24.6,
+"52WeekLow": 12.36,
+"beta": 6.7469273,
+"currentRatioQuarterly": 1.5326,
+"totalDebt/totalEquityQuarterly": 0,
+"netProfitMarginTTM": 39.67,
+"netIncomeEmployeeTTM": 0.2486,
+"cashPerSharePerShareQuarterly": 3.3584,
+"bookValuePerShareQuarterly": 2.7952,
+"pbQuarterly": 4.3728,
+"psTTM": 6.2354,
+"peTTM": 15.717,
+"epsTTM": 1.2025000000000001
+},
+"insider_history": {
+"company_past_buys": 50,
+"company": {
+"n": 60,
+"n_measured": 60,
+"avg_excess_63d": -0.0739,
+"share_beating_iwm": 0.37,
+"last": "2026-05-28"
+},
+"this_insider": {
+"n": 3,
+"n_measured": 3,
+"avg_excess_63d": -0.2483,
+"share_beating_iwm": 0.0,
+"last": "2025-12-22"
+}
+},
+"earnings": {
+"next_report": "2027-02-23",
+"days_to_next_report": 63
+},
+"market": {
+"iwm_ret_20d": 0.047,
+"iwm_ret_60d": -0.0471
+},
+"buyback": {
+"found": true,
+"announced": "2026-11-10",
+"headline": "Exzeo Group (XZO) Could Be 31% Undervalued After Q3 Earnings And Buyback",
+"amount": null,
+"pct_mcap": null,
+"mentions": 5
+}
+},
+"baseline": 66.7,
+"ai": {
+"score": 52,
+"type_achat": "routine",
+"risque_dilution": "faible",
+"these": "A $140k buy by an insider (likely a director) adds only about 4% to an existing 250k-share stake, part of a modest three-insider cluster of about $450k. The stock is down 36% over the year and 42% off its high while IWM rose, and the company is profitable, debt-free and has a recently announced buyback. However, insider buying here is frequent: 60 past buys averaged -7% versus IWM, and this insider's three prior buys all lagged badly (-25% on average). Edge looks marginal.",
+"signaux_positifs": [
+"Three insiders buying within 30 days",
+"Stock 42% below 52-week high and lagging IWM over 20 days",
+"Buyback announced Nov 2026 alongside insider buying",
+"Profitable (P/E ~16), no debt, no dilution filings"
+],
+"signaux_negatifs": [
+"Insider buying is habitual here: 60 past buys averaged -7.4% vs IWM, only 37% beat it",
+"This insider's 3 prior buys all underperformed, averaging -25% vs IWM",
+"Small stake increase (~4%), dollar amount modest for a $1.2B cap",
+"Buyback size unknown",
+"No earnings catalyst within 21 days"
+],
+"catalyseur": "none known",
+"model": "claude-opus-5-5",
+"prompt_version": "v1.3.1-2026-12-02",
+"tokens": {
+"in": 3117,
+"out": 431
+},
+"readings": [
+52
+],
+"score_raw": 52,
+"gate": [
+"routine buy"
+]
+},
+"scored_at": "2026-12-24T00:22:23+00:00",
+"dette": {
+"p_gain": 0.4134,
+"score": 41,
+"ecart_dette": -2.3333,
+"dispersion": 2.3094,
+"p_verbal": 0.42,
+"hypotheses_cles_perte": [
+"XZO a dérivé à la baisse vers son plus bas annuel de 12,36 $",
+"Des vendeurs ont utilisé la nouvelle des initiés pour sortir",
+"Au 21e jour, XZO a nettement sous-performé IWM"
+],
+"hypotheses_cles_gain": [
+"Début janvier, les acheteurs se sont souvenus du rachat d'actions annoncé en novembre",
+"La participation dans Pinepeak (incendies) a attiré une attention renouvelée",
+"De modestes flux acheteurs ont fait bondir le titre"
+],
+"version_methode": "dette-v1"
+},
+"outcome": {}
 }
 ]
