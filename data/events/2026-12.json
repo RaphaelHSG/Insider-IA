@@ -55784,7 +55784,13 @@
 ],
 "version_methode": "dette-v1"
 },
-"outcome": {}
+"outcome": {
+"entry_date": "2026-12-18",
+"entry_open": 52.19,
+"r5": -0.01216,
+"ab5": -0.02634,
+"net5": -0.03234
+}
 },
 {
 "accession": "c73c856490bd1437",
@@ -56649,7 +56655,13 @@
 ],
 "version_methode": "dette-v1"
 },
-"outcome": {}
+"outcome": {
+"entry_date": "2026-12-18",
+"entry_open": 41.65,
+"r5": -0.00168,
+"ab5": -0.01587,
+"net5": -0.02187
+}
 },
 {
 "accession": "e7659bbe04c41da1",
