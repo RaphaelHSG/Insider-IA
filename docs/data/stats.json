@@ -5,44 +5,44 @@
  "target_events": 3600,
  "horizons": {
   "5": {
-   "n": 322,
-   "mean_net_all": -0.01235,
-   "hit_rate_all": 0.32,
+   "n": 339,
+   "mean_net_all": -0.01118,
+   "hit_rate_all": 0.33,
    "ai": {
-    "spearman": -0.034,
+    "spearman": -0.038,
     "terciles": {
-     "top": -0.01907,
-     "bottom": -0.01115,
-     "spread": -0.00792,
-     "t": -0.74,
-     "n_per_tercile": 107
+     "top": -0.01767,
+     "bottom": -0.00867,
+     "spread": -0.009,
+     "t": -0.87,
+     "n_per_tercile": 113
     }
    },
    "baseline": {
-    "spearman": 0.0039,
+    "spearman": -0.0002,
     "terciles": {
-     "top": -0.01234,
-     "bottom": -0.00866,
-     "spread": -0.00368,
-     "t": -0.33,
-     "n_per_tercile": 107
+     "top": -0.01024,
+     "bottom": -0.00876,
+     "spread": -0.00149,
+     "t": -0.14,
+     "n_per_tercile": 113
     }
    },
    "by_score": {
     "<45": {
-     "n": 42,
-     "mean_net": 0.00972,
-     "hit_rate": 0.381
+     "n": 44,
+     "mean_net": 0.01102,
+     "hit_rate": 0.409
     },
     "45-54": {
-     "n": 131,
-     "mean_net": -0.02125,
-     "hit_rate": 0.282
+     "n": 140,
+     "mean_net": -0.01941,
+     "hit_rate": 0.293
     },
     "55-64": {
-     "n": 146,
-     "mean_net": -0.00975,
-     "hit_rate": 0.336
+     "n": 152,
+     "mean_net": -0.00907,
+     "hit_rate": 0.342
     },
     "65+": {
      "n": 3,
@@ -52,44 +52,44 @@
    }
   },
   "21": {
-   "n": 46,
-   "mean_net_all": 0.04266,
-   "hit_rate_all": 0.5,
+   "n": 69,
+   "mean_net_all": 0.03959,
+   "hit_rate_all": 0.493,
    "ai": {
-    "spearman": -0.2969,
+    "spearman": -0.0301,
     "terciles": {
-     "top": -0.05157,
-     "bottom": 0.0966,
-     "spread": -0.14817,
-     "t": -1.98,
-     "n_per_tercile": 15
+     "top": -0.01124,
+     "bottom": 0.03709,
+     "spread": -0.04833,
+     "t": -0.85,
+     "n_per_tercile": 23
     }
    },
    "baseline": {
-    "spearman": -0.0963,
+    "spearman": -0.0371,
     "terciles": {
-     "top": 0.06115,
-     "bottom": 0.08129,
-     "spread": -0.02014,
-     "t": -0.19,
-     "n_per_tercile": 15
+     "top": 0.02944,
+     "bottom": 0.08046,
+     "spread": -0.05102,
+     "t": -0.7,
+     "n_per_tercile": 23
     }
    },
    "by_score": {
     "<45": {
-     "n": 4,
-     "mean_net": 0.40983,
-     "hit_rate": 1.0
+     "n": 6,
+     "mean_net": 0.31257,
+     "hit_rate": 0.833
     },
     "45-54": {
-     "n": 17,
-     "mean_net": -0.0173,
-     "hit_rate": 0.529
+     "n": 26,
+     "mean_net": -0.04773,
+     "hit_rate": 0.346
     },
     "55-64": {
-     "n": 25,
-     "mean_net": 0.02469,
-     "hit_rate": 0.4
+     "n": 37,
+     "mean_net": 0.05668,
+     "hit_rate": 0.541
     },
     "65+": {
      "n": 0,
@@ -103,7 +103,7 @@
   }
  },
  "last_run": {
-  "started": "2026-12-24T13:57:33+00:00",
+  "started": "2026-12-24T14:19:52+00:00",
   "new_events": 0,
   "new_universe": 0,
   "ai_scored": 0,
@@ -115,9 +115,9 @@
    "failed": 0,
    "pending": 0
   },
-  "seconds": 1288
+  "seconds": 1271
  },
- "updated": "2026-12-24T14:19:01+00:00",
+ "updated": "2026-12-24T14:41:03+00:00",
  "excluded_counts": {
   "penny stock (<1$)": 1
  }
