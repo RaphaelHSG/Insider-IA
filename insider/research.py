@@ -8,8 +8,10 @@ import hashlib
 import json
 import math
 import os
+import shutil
 from datetime import date, datetime, timedelta, timezone
 
+from . import sessions
 from .net import finnhub, yahoo_daily
 
 ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
@@ -37,15 +39,13 @@ def feats(r):
             clip(r.get("hi52") or 0, -1, 0), math.log10(max(r.get("dvol") or 1e4, 1e4))]
 
 
-def _outcome(px, bench, fd, h):
-    idx = next((i for i, p in enumerate(px) if p["date"] > fd), None)
-    if idx is None or idx + h - 1 >= len(px):
+def _outcome(px, bench, fd, h, done):
+    """Past buys: entry HISTORY_LAG sessions after filing (px: bars already matched with the benchmark's days)."""
+    w = sessions.window(px, sessions.after(fd, sessions.HISTORY_LAG), h, done)
+    if not w:
         return None
-    e, x = px[idx], px[idx + h - 1]
-    be, bx = bench.get(e["date"]), bench.get(x["date"])
-    if not be or not bx:
-        return None
-    return round((x["close"] / e["open"] - 1) - (bx["close"] / be["open"] - 1) - COST, 5)
+    e, x = w
+    return round((x["close"] / e["open"] - 1) - (bench[x["date"]]["close"] / bench[e["date"]]["open"] - 1) - COST, 5)
 
 
 # ---------------------------------------------------------------- historical backfill
@@ -53,7 +53,48 @@ def load_hist():
     try:
         return json.load(open(HIST))
     except Exception:
-        return {"done": {}, "events": []}
+        return {"done": {}, "events": [], "measure": sessions.MEASURE}
+
+
+def save_hist(H):
+    os.makedirs(os.path.dirname(HIST), exist_ok=True)
+    with open(HIST, "w") as fh:
+        json.dump(H, fh, separators=(",", ":"))
+
+
+def remeasure(log=print, n=320):
+    """Moves the past buys to the current entry/exit rule, n tickers per run. New results wait in m5/m21 and replace
+    net5/net21 together once every ticker is done, so the past sample never mixes two rules."""
+    H = load_hist()
+    if H.get("measure") == sessions.MEASURE:
+        return
+    bench = {p["date"]: p for p in yahoo_daily("IWM", "5y")}
+    if not bench:
+        log("research remeasure: IWM prices unavailable")
+        return
+    done, by = sessions.last_done(), {}
+    for r in H["events"]:
+        if "m21" not in r:
+            by.setdefault(r["t"], []).append(r)
+    fails = H.setdefault("remeasure_fails", {})
+    for t in sorted(by, key=lambda t: (fails.get(t, 0), t))[:n]:
+        px = sessions.common(yahoo_daily(t, "5y"), bench)
+        if not px:
+            fails[t] = fails.get(t, 0) + 1
+            if fails[t] < 3:
+                continue
+        for r in by[t]:
+            r["m5"], r["m21"] = (_outcome(px, bench, r["d"], h, done) if px else None for h in (5, 21))
+        del by[t]
+    if not by:
+        for r in H["events"]:
+            r["net5"], r["net21"] = r.pop("m5"), r.pop("m21")
+        H["measure"] = sessions.MEASURE
+        lost = [t for t, k in H.pop("remeasure_fails").items() if k >= 3]
+        log(f"research remeasure: finished, {len(H['events'])} past buys on rule {sessions.MEASURE}, no prices for {lost}")
+    else:
+        log(f"research remeasure: {len(by)} tickers left")
+    save_hist(H)
 
 
 def backfill(tickers, live_first, log=print, n=60):
@@ -66,7 +107,7 @@ def backfill(tickers, live_first, log=print, n=60):
     if not bench:
         log("research backfill: IWM prices unavailable")
         return H
-    added = 0
+    done, added = sessions.last_done(), 0
     for t in todo:
         try:
             rows = (finnhub("/stock/insider-transactions", symbol=t, **{"from": START, "to": live_first}) or {}).get("data") or []
@@ -83,6 +124,7 @@ def backfill(tickers, live_first, log=print, n=60):
                 H["done"][t] = "noprice"
                 continue
             dates = [p["date"] for p in px]
+            both = sessions.common(px, bench)
             groups = {}
             for b in buys:
                 groups.setdefault((b["name"], b["filingDate"][:10]), []).append(b)
@@ -103,12 +145,12 @@ def backfill(tickers, live_first, log=print, n=60):
                                     "r20": round(c[-1] / c[-21] - 1, 4), "r60": round(c[-1] / c[-61] - 1, 4),
                                     "hi52": round(c[-1] / max(c[-252:]) - 1, 4),
                                     "dvol": round(sum(p["raw_close"] * p["volume"] for p in px[i - 19: i + 1]) / 20),
-                                    "net5": _outcome(px, bench, fd, 5), "net21": _outcome(px, bench, fd, 21)})
+                                    "net5": _outcome(both, bench, fd, 5, done), "net21": _outcome(both, bench, fd, 21, done)})
+                if H.get("measure") != sessions.MEASURE:  # remeasure() still under way
+                    H["events"][-1].update({"m5": H["events"][-1]["net5"], "m21": H["events"][-1]["net21"]})
                 added += 1
         H["done"][t] = datetime.now(timezone.utc).date().isoformat()
-    os.makedirs(os.path.dirname(HIST), exist_ok=True)
-    with open(HIST, "w") as fh:
-        json.dump(H, fh, separators=(",", ":"))
+    save_hist(H)
     log(f"research backfill: {len(todo)} tickers, {added} historical buys added ({len(H['done'])}/{len(tickers)} tickers done)")
     return H
 
@@ -256,6 +298,12 @@ BANDS = [("<45", 0, 45), ("45-54", 45, 55), ("55-64", 55, 65), ("65-74", 65, 75)
 
 
 # ---------------------------------------------------------------- thresholds (expanding: only earlier buys are used)
+def _known_on(r):
+    """Day from which the 21-day result of a buy may be used: 21 sessions from the entry fit in 35 days."""
+    e = r.get("e") or sessions.after(r["d"], sessions.HISTORY_LAG)
+    return (date.fromisoformat(e) + timedelta(days=35)).isoformat()
+
+
 def flag(rows, key, kind, hz="net21", grid=range(50, 95, 5)):
     """Sets r['sig'][key][kind] = True/False/None (None = threshold not available yet) for rows sorted by date.
     Only buys filed before the row's date (and, for the learned cut-off, whose outcome was already known) are used."""
@@ -294,7 +342,7 @@ def flag(rows, key, kind, hz="net21", grid=range(50, 95, 5)):
             if s_ is not None:
                 bisect.insort(srt, s_)
                 if r.get(hz) is not None:
-                    known.append(((date.fromisoformat(d) + timedelta(days=32)).isoformat(), s_, r[hz]))
+                    known.append((_known_on(r), s_, r[hz]))
         i = j
 
 
@@ -360,7 +408,7 @@ def live_rows(evs):
         if not e.get("in_universe") or not e.get("ai"):
             continue
         p = (e.get("ctx") or {}).get("price") or {}
-        r = {"t": e["ticker"], "d": e["filing_date"], "value": e["value"], "pct": e.get("pct_own_increase"), "n_ins": e.get("n_insiders_30d") or 1,
+        r = {"t": e["ticker"], "d": e["filing_date"], "e": sessions.event_entry(e), "value": e["value"], "pct": e.get("pct_own_increase"), "n_ins": e.get("n_insiders_30d") or 1,
              "r20": p.get("ret_20d"), "r60": p.get("ret_60d"), "hi52": p.get("pct_from_52w_high"), "dvol": p.get("avg_dollar_volume_20d"),
              "net5": (e.get("outcome") or {}).get("net5"), "net21": (e.get("outcome") or {}).get("net21")}
         a = e["ai"]
@@ -380,13 +428,26 @@ def bench_returns(rows, log=print):
     if not px:
         log("research: IWM prices unavailable, chart shows no Russell 2000 line")
         return
-    ds = [p["date"] for p in px]
-    import bisect
+    done = sessions.last_done()
     for r in rows:
-        i = bisect.bisect_right(ds, r["d"])
+        day = r.get("e") or sessions.after(r["d"], sessions.HISTORY_LAG)
         for h in (5, 21):
-            if r.get(f"net{h}") is not None and i + h - 1 < len(px):
-                r[f"b{h}"] = round(px[i + h - 1]["close"] / px[i]["open"] - 1, 5)
+            w = sessions.window(px, day, h, done) if r.get(f"net{h}") is not None else None
+            if w:
+                r[f"b{h}"] = round(w[1]["close"] / w[0]["open"] - 1, 5)
+
+
+def archive_v1_1(site, log=print):
+    """The results published under protocol v1.1 stay available: copied once, just before v1.2 first replaces them."""
+    src, dst = os.path.join(site, "research.json"), os.path.join(site, "research_v1.1.json")
+    try:
+        if os.path.exists(dst) or json.load(open(src))["protocol"]["version"] != "1.1":
+            return
+    except (OSError, ValueError, KeyError):
+        return
+    shutil.copy(src, dst)
+    shutil.copy(os.path.join(site, "research_history.csv"), os.path.join(site, "research_history_v1.1.csv"))
+    log("research: results of protocol v1.1 archived")
 
 
 def build(evs, site, log=print):
@@ -402,7 +463,7 @@ def build(evs, site, log=print):
     for qq in sorted({q(r["d"]) for r in hist}):
         qs = [r for r in hist if q(r["d"]) == qq]
         start = qs[0]["d"][:8] + "01"
-        train = [r for r in known if (date.fromisoformat(r["d"]) + timedelta(days=35)).isoformat() < start]
+        train = [r for r in known if _known_on(r) < start]
         if len(train) < 300:
             continue
         X = [feats(r) for r in train]
@@ -444,13 +505,15 @@ def build(evs, site, log=print):
         r["sc"]["both"] = min(r["sc"]["ai3"], r["sc"]["rule"])
     out = {"protocol": proto, "protocol_sha": hashlib.sha256(proto_txt.encode()).hexdigest()[:12],
            "updated": datetime.now(timezone.utc).isoformat(timespec="seconds"),
-           "backfill": {"tickers_done": len(H["done"]), "events": len(hist), "span": [hist[0]["d"], hist[-1]["d"]] if hist else None},
+           "backfill": {"tickers_done": len(H["done"]), "events": len(hist), "span": [hist[0]["d"], hist[-1]["d"]] if hist else None,
+                        "measure": H.get("measure", "1.1")},
            "model": model_info, "samples": {}}
     bench_returns(hist + live, log)
     for name, rows, keys in (("history", hist, ["rule", "model"]), ("live", live, METHODS)):
         out["samples"][name] = {hz: analyse(rows, keys, hz) for hz in ("net21", "net5")}
         out["samples"][name]["span"] = [rows[0]["d"], rows[-1]["d"]] if rows else None
-    out["live_rows"] = [{"t": r["t"], "d": r["d"], "sc": r["sc"], "sig": {k: r["sig"][k]["fixed"] for k in METHODS},
+    archive_v1_1(site, log)
+    out["live_rows"] = [{"t": r["t"], "d": r["d"], "e": r["e"], "sc": r["sc"], "sig": {k: r["sig"][k]["fixed"] for k in METHODS},
                          "net5": r["net5"], "net21": r["net21"]} for r in reversed(live)]
     with open(os.path.join(site, "research.json"), "w") as fh:
         json.dump(out, fh, separators=(",", ":"))

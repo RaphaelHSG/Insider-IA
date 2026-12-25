@@ -1,6 +1,7 @@
 """Measure what happened after each event and compare AI vs baseline (the live research protocol)."""
 import math
 
+from . import sessions
 from .net import yahoo_daily
 
 HORIZONS = (5, 21, 63)
@@ -8,46 +9,44 @@ COST_ROUND_TRIP = 0.006  # small-cap estimate: spread + commission + impact (sam
 BENCH = "IWM"
 
 
-def _window(px, entry_after, h):
-    """Entry = open of first trading day strictly after filing date; exit = close h trading days later (incl. entry day)."""
-    idx = next((i for i, p in enumerate(px) if p["date"] > entry_after), None)
-    if idx is None or idx + h - 1 >= len(px):
-        return None
-    return px[idx], px[idx + h - 1]
-
-
-def update_outcomes(events, log=print):
-    bench = yahoo_daily(BENCH)
+def update_outcomes(events, log=print, now=None):
+    """Entry and exit: see sessions.py. A result measured with an older rule is kept aside (outcome_v1_1) and measured
+    again; a buy that was scored again starts from its new scoring time."""
+    bench = {p["date"]: p for p in yahoo_daily(BENCH)}
     if not bench:
         log("benchmark prices unavailable, outcomes not updated")
         return
-    bdates = {p["date"]: p for p in bench}
-    n = 0
+    done = sessions.last_done(now)
+    n = redo = 0
     for ev in events:
         out = ev.setdefault("outcome", {})
-        if all(f"ab{h}" in out for h in HORIZONS) or not ev.get("in_universe"):
+        if not ev.get("in_universe"):
             continue
-        px = yahoo_daily(ev["ticker"])
-        if not px:
+        day = sessions.event_entry(ev)
+        if out and (out.get("rule") != sessions.MEASURE or out.get("entry_day") != day):
+            if "rule" not in out:
+                ev.setdefault("outcome_v1_1", dict(out))
+                redo += 1
+            out.clear()
+        if day is None or day > done or all(f"ab{h}" in out for h in HORIZONS):
             continue
+        px = sessions.common(yahoo_daily(ev["ticker"]), bench)
+        w = sessions.window(px, day, 1, done)
+        if not w:
+            continue
+        out.update({"rule": sessions.MEASURE, "entry_day": day, "entry_date": w[0]["date"], "entry_open": round(w[0]["open"], 4)})
         for h in HORIZONS:
-            if f"ab{h}" in out:
-                continue
-            w = _window(px, ev["filing_date"], h)
+            w = None if f"ab{h}" in out else sessions.window(px, day, h, done)
             if not w:
                 continue
             e, x = w
-            be, bx = bdates.get(e["date"]), bdates.get(x["date"])
-            if not be or not bx:
-                continue
             r = x["close"] / e["open"] - 1
-            rb = bx["close"] / be["open"] - 1
-            out["entry_date"], out["entry_open"] = e["date"], round(e["open"], 4)
+            rb = bench[x["date"]]["close"] / bench[e["date"]]["open"] - 1
             out[f"r{h}"] = round(r, 5)
             out[f"ab{h}"] = round(r - rb, 5)
             out[f"net{h}"] = round(r - rb - COST_ROUND_TRIP, 5)
             n += 1
-    log(f"outcomes updated: {n} new measurements")
+    log(f"outcomes updated: {n} new measurements" + (f", {redo} buys moved to rule {sessions.MEASURE}" if redo else ""))
 
 
 def _spearman(a, b):

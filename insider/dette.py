@@ -1,7 +1,7 @@
 """Agent 4, « dette d'hypothèses » (hypothesis debt). Shadow mode: it scores buys next to the live agents and never
 changes an alert, a gate or a trade. It places no order.
 
-Method (version dette-v1). Instead of asking the model for a probability, it writes two stories from the same dossier:
+Method (version dette-v1.1). Instead of asking the model for a probability, it writes two stories from the same dossier:
 "the trade WON, explain what happened" and "the trade LOST, explain what happened" (N draws of each, same prompt
 word for word except WON/LOST). A blind verifier, a separate call that sees neither the outcome words nor the order,
 splits each story into atomic claims: F = follows from the dossier, H = new information the story had to invent,
@@ -27,7 +27,9 @@ import statistics
 from concurrent.futures import ThreadPoolExecutor
 from datetime import date, datetime, timedelta, timezone
 
-VERSION = "dette-v1"
+from . import sessions
+
+VERSION = "dette-v1.1"  # v1.1 (2026-12-24): entry rule of protocol v1.2 in the success rule; prompts unchanged
 ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 PROMPTS = os.path.join(ROOT, "insider", "prompts", "dette")
 RDIR = os.path.join(ROOT, "data", "research")
@@ -53,9 +55,9 @@ DECLARED_CUTOFF = {"claude-opus-5-5": "2026-06-30"}
 TEMPERATURE = "api-default"
 
 WORD = {"gain": "WON", "perte": "LOST"}
-SUCCESS_RULE = ("Long position. Entry at the open of the first trading day after the decision date; exit at the close of "
-                "the 21st trading day, the entry day counting as day 1. The trade succeeds if the stock's return over "
-                "those days beats the Russell 2000 ETF (IWM) return over the same days by more than 0.6 percentage "
+SUCCESS_RULE = ("Long position. Entry at the first US market open after this trade is evaluated, usually the second "
+                "trading day after the decision date; exit at the close of the 21st trading day, the entry day counting as "
+                "day 1. The trade succeeds if the stock's return over those days beats the Russell 2000 ETF (IWM) return over the same days by more than 0.6 percentage "
                 "points (round-trip costs). Otherwise it fails.")
 SUCCESS_RULE_SHORT = "net21 > 0: stock minus IWM over 21 trading days, minus 0.6% costs"
 
@@ -277,7 +279,7 @@ def refit_if_due(today, log=print, use_dispersion=None):
         return None
     rows = {r["trade_id"]: r for r in read_jsonl(LOG)[::-1]}  # first evaluation of each trade wins
     data = []
-    for i in read_jsonl(ISSUES):
+    for i in current_issues():
         r = rows.get(i["trade_id"])
         if r and i["date_resolution"] < today and i.get("issue") in (0, 1):
             data.append(([r["sortie"]["ecart_dette"]] + ([r["sortie"]["dispersion"]] if use_dispersion else []), i["issue"]))
@@ -482,22 +484,29 @@ def run_shadow(evs, log=print, max_n=None, budget_s=None, call=api_call):
     return {"evaluated": n_ok, "failed": n_fail, "pending": max(0, len(todo) - n_ok - n_fail)}
 
 
+def current_issues():
+    """Outcomes measured with the current entry/exit rule. Lines written under protocol v1.1 have no "mesure" field:
+    they stay in the file and are never used, because their entry price came before the evaluation."""
+    return [i for i in read_jsonl(ISSUES) if i.get("mesure") == sessions.MEASURE]
+
+
 def resolve(evs, log=print):
     """Resolution job: appends the outcome of every logged trade whose 21-day result is now known.
     issue = 1 if net21 > 0 (the success rule), else 0. Never edits an earlier line."""
     logged = {r["trade_id"] for r in read_jsonl(LOG)}
-    have = {r["trade_id"] for r in read_jsonl(ISSUES)}
+    have = {r["trade_id"] for r in current_issues()}
     today = datetime.now(timezone.utc).date().isoformat()
     n = 0
     for ev in evs:
         o = ev.get("outcome") or {}
-        if ev["accession"] not in logged or ev["accession"] in have or o.get("net21") is None:
+        if (ev["accession"] not in logged or ev["accession"] in have or o.get("net21") is None
+                or o.get("rule") != sessions.MEASURE):
             continue
         append_jsonl(ISSUES, {"trade_id": ev["accession"], "issue": 1 if o["net21"] > 0 else 0,
                               "rendement": o.get("r21"), "rendement_indice": round(o["r21"] - o["ab21"], 5)
                               if o.get("r21") is not None and o.get("ab21") is not None else None,
                               "net21": o["net21"], "date_entree": o.get("entry_date"), "date_resolution": today,
-                              "regle": SUCCESS_RULE_SHORT})
+                              "regle": SUCCESS_RULE_SHORT, "mesure": sessions.MEASURE})
         n += 1
     if n:
         log(f"dette: {n} trades resolved")

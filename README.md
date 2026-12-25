@@ -16,7 +16,10 @@ les achats que la règle simple.
 3. Il fige le contexte connu le jour du dépôt : comportement du cours (Yahoo), dépôts récents dont S-1/S-3/424B
    (risque de dilution), news des 30 derniers jours, ratios financiers (`insider/enrich.py`).
 5. Note simple fixée à l'avance + note IA avec thèse, signaux pour/contre (`insider/score.py`).
-6. Mesure des performances nettes de frais et comparaison IA vs règle (`insider/outcomes.py`).
+6. Mesure des performances nettes de frais et comparaison IA vs règle (`insider/outcomes.py`). Entrée : première
+   ouverture de Wall Street au moins 30 minutes après la notation, donc un prix vraiment accessible. Sortie : clôture du
+   5e, 21e ou 63e jour de bourse, lue une fois la séance finie (`insider/sessions.py`, protocole v1.2 du 24/12/2026).
+   Les résultats de la v1.1 restent dans `docs/data/research_v1.1.json` et dans le champ `outcome_v1_1` des achats.
 7. Les résultats sont écrits dans `data/` (complet) et `docs/data/` (pour l'app), puis l'app est publiée sur GitHub Pages.
 
 ## Réglages (Settings > Secrets and variables > Actions)
@@ -33,7 +36,7 @@ Un 6e agent note chaque nouvel achat **à côté** des agents actuels. Il ne cha
 Agent 2 ≥ 65), ni le filtre, ni les trades, et ne passe aucun ordre. Il sert à mesurer la calibration et à collecter
 des données propres pour un article.
 
-Méthode (`insider/dette.py`, version `dette-v1`) : au lieu de demander une probabilité, Claude écrit 3 récits « le
+Méthode (`insider/dette.py`, version `dette-v1.1`) : au lieu de demander une probabilité, Claude écrit 3 récits « le
 trade a GAGNÉ » et 3 récits « le trade a PERDU » (consigne identique à un mot près, 120 mots max). Un vérificateur
 séparé (Sonnet 5.5 par défaut), qui ne sait pas quel récit il lit (mots d'issue neutralisés, ordre mélangé), découpe
 chaque récit en affirmations F (dans le dossier) ou H (inventées, invraisemblance 1 à 3). Dette d'un récit = somme des
@@ -41,6 +44,8 @@ invraisemblances de ses H. `logit P(gain) = b0 + b1 × (dette_perte − dette_ga
 Un appel séparé donne la probabilité verbalisée classique `p_verbal`, référence de l'article, jamais mélangée au score.
 
 - Règle de succès : `net21 > 0` (l'action bat IWM sur 21 séances, frais de 0,6 % déduits), comme le protocole Research.
+  Seules les issues mesurées avec la règle actuelle (`"mesure": "1.2"`) servent à la calibration et à l'analyse ; les
+  69 lignes plus anciennes de `dette_issues.jsonl` restent dans le journal, sans être utilisées.
 - Calibration : `b0 = 0`, `b1 = 0,15`, p borné entre 0,2 et 0,8 (valeurs de départ prudentes, non estimées) tant
   qu'il y a moins de 200 trades résolus ; ensuite régression logistique mensuelle, uniquement sur les issues connues
   avant la date du réajustement. Chaque jeu de coefficients est versionné dans `data/research/dette_calib.json`.

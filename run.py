@@ -220,6 +220,7 @@ def main():
 
     # 3b. research tab: rebuild history a few dozen tickers per run (methods 1-2), then compare all five methods
     try:
+        research.remeasure(log)
         if run_universe and evs:
             research.backfill(run_universe, min(e["filing_date"] for e in evs), log, n=int(os.environ.get("RESEARCH_BACKFILL", "60")))
     except Exception as e:
