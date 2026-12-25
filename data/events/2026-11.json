@@ -236,14 +236,13 @@
 },
 "scored_at": "2026-12-01T20:33:34+00:00",
 "outcome": {
-"entry_date": "2026-11-24",
-"entry_open": 1.96,
-"r5": 0.20918,
-"ab5": 0.16415,
-"net5": 0.15815,
-"r21": -0.0051,
-"ab21": -0.01962,
-"net21": -0.02562
+"rule": "1.2",
+"entry_day": "2026-12-02",
+"entry_date": "2026-12-02",
+"entry_open": 2.32,
+"r5": -0.10345,
+"ab5": -0.08573,
+"net5": -0.09173
 },
 "ai_history": [
 {
@@ -268,6 +267,16 @@
 "In early December, short sellers began covering."
 ],
 "version_methode": "dette-v1"
+},
+"outcome_v1_1": {
+"entry_date": "2026-11-24",
+"entry_open": 1.96,
+"r5": 0.20918,
+"ab5": 0.16415,
+"net5": 0.15815,
+"r21": -0.0051,
+"ab21": -0.01962,
+"net21": -0.02562
 }
 },
 {
@@ -519,14 +528,13 @@
 },
 "scored_at": "2026-12-01T20:34:01+00:00",
 "outcome": {
-"entry_date": "2026-11-24",
-"entry_open": 6.24,
-"r5": 0.02003,
-"ab5": -0.025,
-"net5": -0.031,
-"r21": -0.03205,
-"ab21": -0.04657,
-"net21": -0.05257
+"rule": "1.2",
+"entry_day": "2026-12-02",
+"entry_date": "2026-12-02",
+"entry_open": 6.39,
+"r5": -0.06416,
+"ab5": -0.04644,
+"net5": -0.05244
 },
 "ai_history": [
 {
@@ -551,6 +559,16 @@
 "Management confirmed progress on the car wash and gas station sales."
 ],
 "version_methode": "dette-v1"
+},
+"outcome_v1_1": {
+"entry_date": "2026-11-24",
+"entry_open": 6.24,
+"r5": 0.02003,
+"ab5": -0.025,
+"net5": -0.031,
+"r21": -0.03205,
+"ab21": -0.04657,
+"net21": -0.05257
 }
 },
 {
@@ -702,14 +720,13 @@
 },
 "scored_at": "2026-12-01T20:34:07+00:00",
 "outcome": {
-"entry_date": "2026-11-24",
-"entry_open": 5.8392,
-"r5": 0.00085,
-"ab5": -0.04418,
-"net5": -0.05018,
-"r21": -0.05295,
-"ab21": -0.06746,
-"net21": -0.07346
+"rule": "1.2",
+"entry_day": "2026-12-02",
+"entry_date": "2026-12-02",
+"entry_open": 5.7496,
+"r5": -0.00865,
+"ab5": 0.00907,
+"net5": 0.00307
 },
 "ai_history": [
 {
@@ -734,6 +751,16 @@
 "Speculation grew that Saba might press for a tender offer."
 ],
 "version_methode": "dette-v1"
+},
+"outcome_v1_1": {
+"entry_date": "2026-11-24",
+"entry_open": 5.8392,
+"r5": 0.00085,
+"ab5": -0.04418,
+"net5": -0.05018,
+"r21": -0.05295,
+"ab21": -0.06746,
+"net21": -0.07346
 }
 },
 {
@@ -886,14 +913,13 @@
 },
 "scored_at": "2026-12-01T20:34:40+00:00",
 "outcome": {
-"entry_date": "2026-11-24",
-"entry_open": 365.0,
-"r5": 0.04915,
-"ab5": 0.00412,
-"net5": -0.00188,
-"r21": 0.17118,
-"ab21": 0.15666,
-"net21": 0.15066
+"rule": "1.2",
+"entry_day": "2026-12-02",
+"entry_date": "2026-12-02",
+"entry_open": 385.0,
+"r5": 0.06203,
+"ab5": 0.07975,
+"net5": 0.07375
 },
 "ai_history": [
 {
@@ -918,6 +944,16 @@
 "L'action est remontée vers le coût moyen des initiés"
 ],
 "version_methode": "dette-v1"
+},
+"outcome_v1_1": {
+"entry_date": "2026-11-24",
+"entry_open": 365.0,
+"r5": 0.04915,
+"ab5": 0.00412,
+"net5": -0.00188,
+"r21": 0.17118,
+"ab21": 0.15666,
+"net21": 0.15066
 }
 },
 {
@@ -1070,14 +1106,13 @@
 },
 "baseline": 55.6,
 "outcome": {
-"entry_date": "2026-11-24",
-"entry_open": 6.14,
-"r5": 0.20195,
-"ab5": 0.15692,
-"net5": 0.15092,
-"r21": 0.11238,
-"ab21": 0.09786,
-"net21": 0.09186
+"rule": "1.2",
+"entry_day": "2026-12-02",
+"entry_date": "2026-12-02",
+"entry_open": 7.27,
+"r5": -0.18982,
+"ab5": -0.1721,
+"net5": -0.1781
 },
 "ai": {
 "score": 52,
@@ -1136,6 +1171,16 @@
 "Des investisseurs chasseurs d'affaires ont remarqué la participation fortement accrue de l'initié"
 ],
 "version_methode": "dette-v1"
+},
+"outcome_v1_1": {
+"entry_date": "2026-11-24",
+"entry_open": 6.14,
+"r5": 0.20195,
+"ab5": 0.15692,
+"net5": 0.15092,
+"r21": 0.11238,
+"ab21": 0.09786,
+"net21": 0.09186
 }
 },
 {
@@ -1307,14 +1352,13 @@
 },
 "scored_at": "2026-12-01T20:34:55+00:00",
 "outcome": {
-"entry_date": "2026-11-24",
-"entry_open": 4.01,
-"r5": -0.04738,
-"ab5": -0.09242,
-"net5": -0.09842,
-"r21": 0.58603,
-"ab21": 0.57152,
-"net21": 0.56552
+"rule": "1.2",
+"entry_day": "2026-12-02",
+"entry_date": "2026-12-02",
+"entry_open": 4.19,
+"r5": -0.0716,
+"ab5": -0.05388,
+"net5": -0.05988
 },
 "ai_history": [
 {
@@ -1339,6 +1383,16 @@
 "FBYD's rebound outperformed IWM comfortably over the holding period"
 ],
 "version_methode": "dette-v1"
+},
+"outcome_v1_1": {
+"entry_date": "2026-11-24",
+"entry_open": 4.01,
+"r5": -0.04738,
+"ab5": -0.09242,
+"net5": -0.09842,
+"r21": 0.58603,
+"ab21": 0.57152,
+"net21": 0.56552
 }
 },
 {
@@ -1539,14 +1593,13 @@
 },
 "scored_at": "2026-12-01T20:35:05+00:00",
 "outcome": {
-"entry_date": "2026-11-24",
-"entry_open": 12.8479,
-"r5": 0.07496,
-"ab5": 0.02993,
-"net5": 0.02393,
-"r21": 0.0959,
-"ab21": 0.08138,
-"net21": 0.07538
+"rule": "1.2",
+"entry_day": "2026-12-02",
+"entry_date": "2026-12-02",
+"entry_open": 13.8706,
+"r5": 0.00501,
+"ab5": 0.02273,
+"net5": 0.01673
 },
 "ai_history": [
 {
@@ -1571,6 +1624,16 @@
 "Le paiement stable a ramené des acheteurs de revenu vers le titre"
 ],
 "version_methode": "dette-v1"
+},
+"outcome_v1_1": {
+"entry_date": "2026-11-24",
+"entry_open": 12.8479,
+"r5": 0.07496,
+"ab5": 0.02993,
+"net5": 0.02393,
+"r21": 0.0959,
+"ab21": 0.08138,
+"net21": 0.07538
 }
 },
 {
@@ -1810,14 +1873,13 @@
 },
 "scored_at": "2026-12-01T20:35:32+00:00",
 "outcome": {
-"entry_date": "2026-11-24",
-"entry_open": 9.9105,
-"r5": 0.01458,
-"ab5": -0.03046,
-"net5": -0.03646,
-"r21": 0.00701,
-"ab21": -0.0075,
-"net21": -0.0135
+"rule": "1.2",
+"entry_day": "2026-12-02",
+"entry_date": "2026-12-02",
+"entry_open": 10.1,
+"r5": -0.04257,
+"ab5": -0.02485,
+"net5": -0.03085
 },
 "ai_history": [
 {
@@ -1842,6 +1904,16 @@
 "En décembre, une demande régulière pour l'action est apparue."
 ],
 "version_methode": "dette-v1"
+},
+"outcome_v1_1": {
+"entry_date": "2026-11-24",
+"entry_open": 9.9105,
+"r5": 0.01458,
+"ab5": -0.03046,
+"net5": -0.03646,
+"r21": 0.00701,
+"ab21": -0.0075,
+"net21": -0.0135
 }
 },
 {
@@ -2074,14 +2146,13 @@
 },
 "scored_at": "2026-12-01T20:35:59+00:00",
 "outcome": {
-"entry_date": "2026-11-24",
-"entry_open": 9.48,
-"r5": 0.04272,
-"ab5": -0.00231,
-"net5": -0.00831,
-"r21": 0.0327,
-"ab21": 0.01819,
-"net21": 0.01219
+"rule": "1.2",
+"entry_day": "2026-12-02",
+"entry_date": "2026-12-02",
+"entry_open": 9.83,
+"r5": -0.00712,
+"ab5": 0.0106,
+"net5": 0.0046
 },
 "ai_history": [
 {
@@ -2106,6 +2177,16 @@
 "By the 21st day Ecovyst had outpaced IWM"
 ],
 "version_methode": "dette-v1"
+},
+"outcome_v1_1": {
+"entry_date": "2026-11-24",
+"entry_open": 9.48,
+"r5": 0.04272,
+"ab5": -0.00231,
+"net5": -0.00831,
+"r21": 0.0327,
+"ab21": 0.01819,
+"net21": 0.01219
 }
 },
 {
@@ -2333,14 +2414,13 @@
 },
 "scored_at": "2026-12-01T20:36:36+00:00",
 "outcome": {
-"entry_date": "2026-11-24",
-"entry_open": 5.14,
-"r5": 0.15558,
-"ab5": 0.11055,
-"net5": 0.10455,
-"r21": 0.05447,
-"ab21": 0.03996,
-"net21": 0.03396
+"rule": "1.2",
+"entry_day": "2026-12-02",
+"entry_date": "2026-12-02",
+"entry_open": 5.92,
+"r5": -0.01014,
+"ab5": 0.00759,
+"net5": 0.00159
 },
 "ai_history": [
 {
@@ -2365,6 +2445,16 @@
 "Les actions ont grimpé régulièrement ensuite"
 ],
 "version_methode": "dette-v1"
+},
+"outcome_v1_1": {
+"entry_date": "2026-11-24",
+"entry_open": 5.14,
+"r5": 0.15558,
+"ab5": 0.11055,
+"net5": 0.10455,
+"r21": 0.05447,
+"ab21": 0.03996,
+"net21": 0.03396
 }
 },
 {
@@ -2606,14 +2696,13 @@
 },
 "scored_at": "2026-12-01T20:37:07+00:00",
 "outcome": {
-"entry_date": "2026-11-24",
-"entry_open": 4.33,
-"r5": 0.13279,
-"ab5": 0.08776,
-"net5": 0.08176,
-"r21": 0.66744,
-"ab21": 0.65292,
-"net21": 0.64692
+"rule": "1.2",
+"entry_day": "2026-12-02",
+"entry_date": "2026-12-02",
+"entry_open": 4.85,
+"r5": 0.16082,
+"ab5": 0.17855,
+"net5": 0.17255
 },
 "ai_history": [
 {
@@ -2638,6 +2727,16 @@
 "Fresh fiber news/contracts appeared after the decision date"
 ],
 "version_methode": "dette-v1"
+},
+"outcome_v1_1": {
+"entry_date": "2026-11-24",
+"entry_open": 4.33,
+"r5": 0.13279,
+"ab5": 0.08776,
+"net5": 0.08176,
+"r21": 0.66744,
+"ab21": 0.65292,
+"net21": 0.64692
 }
 },
 {
@@ -2812,14 +2911,13 @@
 },
 "baseline": 100.0,
 "outcome": {
-"entry_date": "2026-11-24",
-"entry_open": 4.44,
-"r5": -0.02027,
-"ab5": -0.0653,
-"net5": -0.0713,
-"r21": -0.38739,
-"ab21": -0.4019,
-"net21": -0.4079
+"rule": "1.2",
+"entry_day": "2026-12-02",
+"entry_date": "2026-12-02",
+"entry_open": 4.69,
+"r5": -0.17058,
+"ab5": -0.15285,
+"net5": -0.15885
 },
 "ai": {
 "score": 60,
@@ -2880,6 +2978,16 @@
 "Deux autres initiés ont aussi acheté ce mois-ci."
 ],
 "version_methode": "dette-v1"
+},
+"outcome_v1_1": {
+"entry_date": "2026-11-24",
+"entry_open": 4.44,
+"r5": -0.02027,
+"ab5": -0.0653,
+"net5": -0.0713,
+"r21": -0.38739,
+"ab21": -0.4019,
+"net21": -0.4079
 }
 },
 {
@@ -3101,14 +3209,13 @@
 },
 "baseline": 77.8,
 "outcome": {
-"entry_date": "2026-11-24",
-"entry_open": 1.56,
-"r5": 0.07372,
-"ab5": 0.02868,
-"net5": 0.02268,
-"r21": 0.20513,
-"ab21": 0.19061,
-"net21": 0.18461
+"rule": "1.2",
+"entry_day": "2026-12-02",
+"entry_date": "2026-12-02",
+"entry_open": 1.72,
+"r5": 0.09884,
+"ab5": 0.11656,
+"net5": 0.11056
 },
 "ai": {
 "score": 57,
@@ -3172,6 +3279,16 @@
 "Au 21e jour de bourse, PCT avait nettement surperformé l'IWM."
 ],
 "version_methode": "dette-v1"
+},
+"outcome_v1_1": {
+"entry_date": "2026-11-24",
+"entry_open": 1.56,
+"r5": 0.07372,
+"ab5": 0.02868,
+"net5": 0.02268,
+"r21": 0.20513,
+"ab21": 0.19061,
+"net21": 0.18461
 }
 },
 {
@@ -3413,14 +3530,13 @@
 },
 "scored_at": "2026-12-01T20:38:34+00:00",
 "outcome": {
-"entry_date": "2026-11-24",
-"entry_open": 4.33,
-"r5": 0.13279,
-"ab5": 0.08776,
-"net5": 0.08176,
-"r21": 0.66744,
-"ab21": 0.65292,
-"net21": 0.64692
+"rule": "1.2",
+"entry_day": "2026-12-02",
+"entry_date": "2026-12-02",
+"entry_open": 4.85,
+"r5": 0.16082,
+"ab5": 0.17855,
+"net5": 0.17255
 },
 "ai_history": [
 {
@@ -3445,6 +3561,16 @@
 "Le titre a rebondi plus vite que le Russell 2000."
 ],
 "version_methode": "dette-v1"
+},
+"outcome_v1_1": {
+"entry_date": "2026-11-24",
+"entry_open": 4.33,
+"r5": 0.13279,
+"ab5": 0.08776,
+"net5": 0.08176,
+"r21": 0.66744,
+"ab21": 0.65292,
+"net21": 0.64692
 }
 },
 {
@@ -3616,14 +3742,13 @@
 },
 "scored_at": "2026-12-01T20:38:53+00:00",
 "outcome": {
-"entry_date": "2026-11-24",
-"entry_open": 29.6084,
-"r5": 0.0127,
-"ab5": -0.03233,
-"net5": -0.03833,
-"r21": -0.09958,
-"ab21": -0.1141,
-"net21": -0.1201
+"rule": "1.2",
+"entry_day": "2026-12-02",
+"entry_date": "2026-12-02",
+"entry_open": 30.123,
+"r5": -0.05453,
+"ab5": -0.03681,
+"net5": -0.04281
 },
 "ai_history": [
 {
@@ -3648,6 +3773,16 @@
 "Des ventes pour raisons fiscales ont pesé sur le titre en octobre puis se sont estompées"
 ],
 "version_methode": "dette-v1"
+},
+"outcome_v1_1": {
+"entry_date": "2026-11-24",
+"entry_open": 29.6084,
+"r5": 0.0127,
+"ab5": -0.03233,
+"net5": -0.03833,
+"r21": -0.09958,
+"ab21": -0.1141,
+"net21": -0.1201
 }
 },
 {
@@ -3875,14 +4010,13 @@
 },
 "scored_at": "2026-12-01T20:39:24+00:00",
 "outcome": {
-"entry_date": "2026-11-24",
-"entry_open": 5.14,
-"r5": 0.15558,
-"ab5": 0.11055,
-"net5": 0.10455,
-"r21": 0.05447,
-"ab21": 0.03996,
-"net21": 0.03396
+"rule": "1.2",
+"entry_day": "2026-12-02",
+"entry_date": "2026-12-02",
+"entry_open": 5.92,
+"r5": -0.01014,
+"ab5": 0.00759,
+"net5": 0.00159
 },
 "ai_history": [
 {
@@ -3907,6 +4041,16 @@
 "Les investisseurs ont réexaminé l'objectif de 75 millions de synergies de la fusion Helix"
 ],
 "version_methode": "dette-v1"
+},
+"outcome_v1_1": {
+"entry_date": "2026-11-24",
+"entry_open": 5.14,
+"r5": 0.15558,
+"ab5": 0.11055,
+"net5": 0.10455,
+"r21": 0.05447,
+"ab21": 0.03996,
+"net21": 0.03396
 }
 },
 {
@@ -4027,14 +4171,13 @@
 },
 "baseline": 0.0,
 "outcome": {
-"entry_date": "2026-11-24",
-"entry_open": 57.9,
-"r5": -0.01105,
-"ab5": -0.05609,
-"net5": -0.06209,
-"r21": -0.09741,
-"ab21": -0.11192,
-"net21": -0.11792
+"rule": "1.2",
+"entry_day": "2026-12-02",
+"entry_date": "2026-12-02",
+"entry_open": 57.23,
+"r5": -0.0519,
+"ab5": -0.03417,
+"net5": -0.04017
 },
 "ai": {
 "score": 52,
@@ -4094,6 +4237,16 @@
 "The stock climbed steadily toward the low sixties"
 ],
 "version_methode": "dette-v1"
+},
+"outcome_v1_1": {
+"entry_date": "2026-11-24",
+"entry_open": 57.9,
+"r5": -0.01105,
+"ab5": -0.05609,
+"net5": -0.06209,
+"r21": -0.09741,
+"ab21": -0.11192,
+"net21": -0.11792
 }
 },
 {
@@ -4346,14 +4499,13 @@
 },
 "scored_at": "2026-12-01T20:39:57+00:00",
 "outcome": {
-"entry_date": "2026-11-24",
-"entry_open": 6.24,
-"r5": 0.02003,
-"ab5": -0.025,
-"net5": -0.031,
-"r21": -0.03205,
-"ab21": -0.04657,
-"net21": -0.05257
+"rule": "1.2",
+"entry_day": "2026-12-02",
+"entry_date": "2026-12-02",
+"entry_open": 6.39,
+"r5": -0.06416,
+"ab5": -0.04644,
+"net5": -0.05244
 },
 "ai_history": [
 {
@@ -4378,6 +4530,16 @@
 "GNL a rebondi régulièrement depuis ses plus bas."
 ],
 "version_methode": "dette-v1"
+},
+"outcome_v1_1": {
+"entry_date": "2026-11-24",
+"entry_open": 6.24,
+"r5": 0.02003,
+"ab5": -0.025,
+"net5": -0.031,
+"r21": -0.03205,
+"ab21": -0.04657,
+"net21": -0.05257
 }
 },
 {
@@ -4610,14 +4772,13 @@
 },
 "baseline": 100.0,
 "outcome": {
-"entry_date": "2026-11-24",
-"entry_open": 7.2,
-"r5": -0.16528,
-"ab5": -0.21031,
-"net5": -0.21631,
-"r21": -0.1125,
-"ab21": -0.12701,
-"net21": -0.13301
+"rule": "1.2",
+"entry_day": "2026-12-02",
+"entry_date": "2026-12-02",
+"entry_open": 6.02,
+"r5": 0.09967,
+"ab5": 0.11739,
+"net5": 0.11139
 },
 "ai": {
 "score": 62,
@@ -4676,6 +4837,16 @@
 "RMIX a grimpé régulièrement jusqu'à la mi-décembre"
 ],
 "version_methode": "dette-v1"
+},
+"outcome_v1_1": {
+"entry_date": "2026-11-24",
+"entry_open": 7.2,
+"r5": -0.16528,
+"ab5": -0.21031,
+"net5": -0.21631,
+"r21": -0.1125,
+"ab21": -0.12701,
+"net21": -0.13301
 }
 },
 {
@@ -4848,14 +5019,13 @@
 },
 "scored_at": "2026-12-01T20:40:30+00:00",
 "outcome": {
-"entry_date": "2026-11-24",
-"entry_open": 40.5,
-"r5": 0.02198,
-"ab5": -0.02306,
-"net5": -0.02906,
-"r21": -0.05333,
-"ab21": -0.06785,
-"net21": -0.07385
+"rule": "1.2",
+"entry_day": "2026-12-02",
+"entry_date": "2026-12-02",
+"entry_open": 41.69,
+"r5": -0.04102,
+"ab5": -0.0233,
+"net5": -0.0293
 },
 "ai_history": [
 {
@@ -4880,6 +5050,16 @@
 "FSBW est revenu vers son niveau d'avant la baisse."
 ],
 "version_methode": "dette-v1"
+},
+"outcome_v1_1": {
+"entry_date": "2026-11-24",
+"entry_open": 40.5,
+"r5": 0.02198,
+"ab5": -0.02306,
+"net5": -0.02906,
+"r21": -0.05333,
+"ab21": -0.06785,
+"net21": -0.07385
 }
 },
 {
@@ -5132,14 +5312,13 @@
 },
 "scored_at": "2026-12-01T20:40:56+00:00",
 "outcome": {
-"entry_date": "2026-11-24",
-"entry_open": 6.24,
-"r5": 0.02003,
-"ab5": -0.025,
-"net5": -0.031,
-"r21": -0.03205,
-"ab21": -0.04657,
-"net21": -0.05257
+"rule": "1.2",
+"entry_day": "2026-12-02",
+"entry_date": "2026-12-02",
+"entry_open": 6.39,
+"r5": -0.06416,
+"ab5": -0.04644,
+"net5": -0.05244
 },
 "ai_history": [
 {
@@ -5164,6 +5343,16 @@
 "A November 424B5 filing had raised fears of dilution"
 ],
 "version_methode": "dette-v1"
+},
+"outcome_v1_1": {
+"entry_date": "2026-11-24",
+"entry_open": 6.24,
+"r5": 0.02003,
+"ab5": -0.025,
+"net5": -0.031,
+"r21": -0.03205,
+"ab21": -0.04657,
+"net21": -0.05257
 }
 },
 {
@@ -5412,14 +5601,13 @@
 },
 "scored_at": "2026-12-01T20:41:06+00:00",
 "outcome": {
-"entry_date": "2026-11-24",
-"entry_open": 22.8,
-"r5": 0.04342,
-"ab5": -0.00161,
-"net5": -0.00761,
-"r21": 0.11184,
-"ab21": 0.09733,
-"net21": 0.09133
+"rule": "1.2",
+"entry_day": "2026-12-02",
+"entry_date": "2026-12-02",
+"entry_open": 23.48,
+"r5": -0.07198,
+"ab5": -0.05425,
+"net5": -0.06025
 },
 "ai_history": [
 {
@@ -5444,6 +5632,16 @@
 "Stable tungsten pricing eased fears about the cash outflow."
 ],
 "version_methode": "dette-v1"
+},
+"outcome_v1_1": {
+"entry_date": "2026-11-24",
+"entry_open": 22.8,
+"r5": 0.04342,
+"ab5": -0.00161,
+"net5": -0.00761,
+"r21": 0.11184,
+"ab21": 0.09733,
+"net21": 0.09133
 }
 },
 {
@@ -5682,14 +5880,13 @@
 },
 "scored_at": "2026-12-01T20:41:15+00:00",
 "outcome": {
-"entry_date": "2026-11-24",
-"entry_open": 11.39,
-"r5": 0.00351,
-"ab5": -0.04152,
-"net5": -0.04752,
-"r21": -0.21071,
-"ab21": -0.22523,
-"net21": -0.23123
+"rule": "1.2",
+"entry_day": "2026-12-02",
+"entry_date": "2026-12-02",
+"entry_open": 11.88,
+"r5": -0.07997,
+"ab5": -0.06224,
+"net5": -0.06824
 },
 "ai_history": [
 {
@@ -5714,6 +5911,16 @@
 "Short sellers started covering during the holiday period on thin volume."
 ],
 "version_methode": "dette-v1"
+},
+"outcome_v1_1": {
+"entry_date": "2026-11-24",
+"entry_open": 11.39,
+"r5": 0.00351,
+"ab5": -0.04152,
+"net5": -0.04752,
+"r21": -0.21071,
+"ab21": -0.22523,
+"net21": -0.23123
 }
 },
 {
@@ -5972,14 +6179,13 @@
 },
 "scored_at": "2026-12-01T20:41:46+00:00",
 "outcome": {
-"entry_date": "2026-11-24",
-"entry_open": 13.62,
-"r5": 0.08003,
-"ab5": 0.03499,
-"net5": 0.02899,
-"r21": 0.23568,
-"ab21": 0.22117,
-"net21": 0.21517
+"rule": "1.2",
+"entry_day": "2026-12-02",
+"entry_date": "2026-12-02",
+"entry_open": 14.75,
+"r5": 0.09424,
+"ab5": 0.11196,
+"net5": 0.10596
 },
 "ai_history": [
 {
@@ -6004,6 +6210,16 @@
 "Début décembre, plusieurs notes d'analystes ont été publiées sur APC"
 ],
 "version_methode": "dette-v1"
+},
+"outcome_v1_1": {
+"entry_date": "2026-11-24",
+"entry_open": 13.62,
+"r5": 0.08003,
+"ab5": 0.03499,
+"net5": 0.02899,
+"r21": 0.23568,
+"ab21": 0.22117,
+"net21": 0.21517
 }
 },
 {
@@ -6212,14 +6428,13 @@
 },
 "baseline": 11.1,
 "outcome": {
-"entry_date": "2026-11-24",
-"entry_open": 6.28,
-"r5": 0.10589,
-"ab5": 0.06086,
-"net5": 0.05486,
-"r21": 0.0,
-"ab21": -0.01451,
-"net21": -0.02051
+"rule": "1.2",
+"entry_day": "2026-12-02",
+"entry_date": "2026-12-02",
+"entry_open": 6.89,
+"r5": -0.02903,
+"ab5": -0.01131,
+"net5": -0.01731
 },
 "ai": {
 "score": 60,
@@ -6278,6 +6493,16 @@
 "Au 21e jour, Redwire avait nettement surperformé IWM."
 ],
 "version_methode": "dette-v1"
+},
+"outcome_v1_1": {
+"entry_date": "2026-11-24",
+"entry_open": 6.28,
+"r5": 0.10589,
+"ab5": 0.06086,
+"net5": 0.05486,
+"r21": 0.0,
+"ab21": -0.01451,
+"net21": -0.02051
 }
 },
 {
@@ -6480,14 +6705,13 @@
 },
 "baseline": 11.1,
 "outcome": {
-"entry_date": "2026-11-24",
-"entry_open": 3.52,
-"r5": 0.16619,
-"ab5": 0.12116,
-"net5": 0.11516,
-"r21": 0.19886,
-"ab21": 0.18435,
-"net21": 0.17835
+"rule": "1.2",
+"entry_day": "2026-12-02",
+"entry_date": "2026-12-02",
+"entry_open": 4.14,
+"r5": -0.03623,
+"ab5": -0.01851,
+"net5": -0.02451
 },
 "ai": {
 "score": 44,
@@ -6548,6 +6772,16 @@
 "Les traders sont revenus sur l'histoire du 800G monofibre"
 ],
 "version_methode": "dette-v1"
+},
+"outcome_v1_1": {
+"entry_date": "2026-11-24",
+"entry_open": 3.52,
+"r5": 0.16619,
+"ab5": 0.12116,
+"net5": 0.11516,
+"r21": 0.19886,
+"ab21": 0.18435,
+"net21": 0.17835
 }
 },
 {
@@ -6762,14 +6996,13 @@
 },
 "scored_at": "2026-12-01T20:42:31+00:00",
 "outcome": {
-"entry_date": "2026-11-24",
-"entry_open": 68.23,
-"r5": 0.00717,
-"ab5": -0.03787,
-"net5": -0.04387,
-"r21": -0.10465,
-"ab21": -0.11916,
-"net21": -0.12516
+"rule": "1.2",
+"entry_day": "2026-12-02",
+"entry_date": "2026-12-02",
+"entry_open": 68.69,
+"r5": -0.01063,
+"ab5": 0.00709,
+"net5": 0.00109
 },
 "ai_history": [
 {
@@ -6794,6 +7027,16 @@
 "At the close of the 21st day Bankwell's lead cleared the hurdle"
 ],
 "version_methode": "dette-v1"
+},
+"outcome_v1_1": {
+"entry_date": "2026-11-24",
+"entry_open": 68.23,
+"r5": 0.00717,
+"ab5": -0.03787,
+"net5": -0.04387,
+"r21": -0.10465,
+"ab21": -0.11916,
+"net21": -0.12516
 }
 },
 {
@@ -7046,14 +7289,13 @@
 },
 "scored_at": "2026-12-01T20:42:57+00:00",
 "outcome": {
-"entry_date": "2026-11-24",
-"entry_open": 6.24,
-"r5": 0.02003,
-"ab5": -0.025,
-"net5": -0.031,
-"r21": -0.03205,
-"ab21": -0.04657,
-"net21": -0.05257
+"rule": "1.2",
+"entry_day": "2026-12-02",
+"entry_date": "2026-12-02",
+"entry_open": 6.39,
+"r5": -0.06416,
+"ab5": -0.04644,
+"net5": -0.05244
 },
 "ai_history": [
 {
@@ -7078,6 +7320,16 @@
 "A steady dividend declaration was made after the decision date"
 ],
 "version_methode": "dette-v1"
+},
+"outcome_v1_1": {
+"entry_date": "2026-11-24",
+"entry_open": 6.24,
+"r5": 0.02003,
+"ab5": -0.025,
+"net5": -0.031,
+"r21": -0.03205,
+"ab21": -0.04657,
+"net21": -0.05257
 }
 },
 {
@@ -7312,14 +7564,13 @@
 },
 "scored_at": "2026-12-01T20:43:26+00:00",
 "outcome": {
-"entry_date": "2026-11-24",
-"entry_open": 9.9105,
-"r5": 0.01458,
-"ab5": -0.03046,
-"net5": -0.03646,
-"r21": 0.00701,
-"ab21": -0.0075,
-"net21": -0.0135
+"rule": "1.2",
+"entry_day": "2026-12-02",
+"entry_date": "2026-12-02",
+"entry_open": 10.1,
+"r5": -0.04257,
+"ab5": -0.02485,
+"net5": -0.03085
 },
 "ai_history": [
 {
@@ -7344,6 +7595,16 @@
 "En décembre, la société a probablement commencé à utiliser son programme de rachat de 50 millions de dollars"
 ],
 "version_methode": "dette-v1"
+},
+"outcome_v1_1": {
+"entry_date": "2026-11-24",
+"entry_open": 9.9105,
+"r5": 0.01458,
+"ab5": -0.03046,
+"net5": -0.03646,
+"r21": 0.00701,
+"ab21": -0.0075,
+"net21": -0.0135
 }
 },
 {
@@ -7596,14 +7857,13 @@
 },
 "scored_at": "2026-12-01T20:43:53+00:00",
 "outcome": {
-"entry_date": "2026-11-24",
-"entry_open": 6.24,
-"r5": 0.02003,
-"ab5": -0.025,
-"net5": -0.031,
-"r21": -0.03205,
-"ab21": -0.04657,
-"net21": -0.05257
+"rule": "1.2",
+"entry_day": "2026-12-02",
+"entry_date": "2026-12-02",
+"entry_open": 6.39,
+"r5": -0.06416,
+"ab5": -0.04644,
+"net5": -0.05244
 },
 "ai_history": [
 {
@@ -7628,6 +7888,16 @@
 "Des vendeurs à découvert avaient accentué la baisse après les résultats."
 ],
 "version_methode": "dette-v1"
+},
+"outcome_v1_1": {
+"entry_date": "2026-11-24",
+"entry_open": 6.24,
+"r5": 0.02003,
+"ab5": -0.025,
+"net5": -0.031,
+"r21": -0.03205,
+"ab21": -0.04657,
+"net21": -0.05257
 }
 },
 {
@@ -7802,14 +8072,13 @@
 },
 "baseline": 100.0,
 "outcome": {
-"entry_date": "2026-11-24",
-"entry_open": 4.44,
-"r5": -0.02027,
-"ab5": -0.0653,
-"net5": -0.0713,
-"r21": -0.38739,
-"ab21": -0.4019,
-"net21": -0.4079
+"rule": "1.2",
+"entry_day": "2026-12-02",
+"entry_date": "2026-12-02",
+"entry_open": 4.69,
+"r5": -0.17058,
+"ab5": -0.15285,
+"net5": -0.15885
 },
 "ai": {
 "score": 58,
@@ -7872,6 +8141,16 @@
 "By the 21st session TMS had clearly outperformed the small-cap index."
 ],
 "version_methode": "dette-v1"
+},
+"outcome_v1_1": {
+"entry_date": "2026-11-24",
+"entry_open": 4.44,
+"r5": -0.02027,
+"ab5": -0.0653,
+"net5": -0.0713,
+"r21": -0.38739,
+"ab21": -0.4019,
+"net21": -0.4079
 }
 },
 {
@@ -8087,14 +8366,13 @@
 },
 "scored_at": "2026-12-01T20:44:24+00:00",
 "outcome": {
-"entry_date": "2026-11-24",
-"entry_open": 47.39,
-"r5": 0.10266,
-"ab5": 0.05762,
-"net5": 0.05162,
-"r21": 0.04168,
-"ab21": 0.02716,
-"net21": 0.02116
+"rule": "1.2",
+"entry_day": "2026-12-02",
+"entry_date": "2026-12-02",
+"entry_open": 51.99,
+"r5": -0.02654,
+"ab5": -0.00882,
+"net5": -0.01482
 },
 "ai_history": [
 {
@@ -8119,6 +8397,16 @@
 "Les achats réguliers d'EcoR1 ont soutenu le cours comme un plancher"
 ],
 "version_methode": "dette-v1"
+},
+"outcome_v1_1": {
+"entry_date": "2026-11-24",
+"entry_open": 47.39,
+"r5": 0.10266,
+"ab5": 0.05762,
+"net5": 0.05162,
+"r21": 0.04168,
+"ab21": 0.02716,
+"net21": 0.02116
 }
 },
 {
@@ -8340,14 +8628,13 @@
 },
 "scored_at": "2026-12-02T11:22:50+00:00",
 "outcome": {
-"entry_date": "2026-11-24",
-"entry_open": 2.06,
-"r5": 0.06068,
-"ab5": 0.01565,
-"net5": 0.00965,
-"r21": 0.08738,
-"ab21": 0.07286,
-"net21": 0.06686
+"rule": "1.2",
+"entry_day": "2026-12-02",
+"entry_date": "2026-12-02",
+"entry_open": 2.25,
+"r5": -0.03556,
+"ab5": -0.01783,
+"net5": -0.02383
 },
 "ai_history": [
 {
@@ -8372,6 +8659,16 @@
 "Les traders ont vu dans la trésorerie confirmée la preuve que Project Matador pouvait encore être financé."
 ],
 "version_methode": "dette-v1"
+},
+"outcome_v1_1": {
+"entry_date": "2026-11-24",
+"entry_open": 2.06,
+"r5": 0.06068,
+"ab5": 0.01565,
+"net5": 0.00965,
+"r21": 0.08738,
+"ab21": 0.07286,
+"net21": 0.06686
 }
 },
 {
@@ -8604,14 +8901,13 @@
 },
 "baseline": 100.0,
 "outcome": {
-"entry_date": "2026-11-24",
-"entry_open": 7.2,
-"r5": -0.16528,
-"ab5": -0.21031,
-"net5": -0.21631,
-"r21": -0.1125,
-"ab21": -0.12701,
-"net21": -0.13301
+"rule": "1.2",
+"entry_day": "2026-12-02",
+"entry_date": "2026-12-02",
+"entry_open": 6.02,
+"r5": 0.09967,
+"ab5": 0.11739,
+"net5": 0.11139
 },
 "ai": {
 "score": 62,
@@ -8672,6 +8968,16 @@
 "Le titre est remonté vers l'objectif de Baird"
 ],
 "version_methode": "dette-v1"
+},
+"outcome_v1_1": {
+"entry_date": "2026-11-24",
+"entry_open": 7.2,
+"r5": -0.16528,
+"ab5": -0.21031,
+"net5": -0.21631,
+"r21": -0.1125,
+"ab21": -0.12701,
+"net21": -0.13301
 }
 },
 {
@@ -8909,14 +9215,13 @@
 },
 "scored_at": "2026-12-02T11:23:27+00:00",
 "outcome": {
-"entry_date": "2026-11-24",
-"entry_open": 27.0,
-"r5": 0.02167,
-"ab5": -0.02337,
-"net5": -0.02937,
-"r21": 0.07519,
-"ab21": 0.06067,
-"net21": 0.05467
+"rule": "1.2",
+"entry_day": "2026-12-02",
+"entry_date": "2026-12-02",
+"entry_open": 27.51,
+"r5": 0.03017,
+"ab5": 0.04789,
+"net5": 0.04189
 },
 "ai_history": [
 {
@@ -8941,6 +9246,16 @@
 "Début décembre, l'entreprise a semblé commencer à utiliser son autorisation de rachat"
 ],
 "version_methode": "dette-v1"
+},
+"outcome_v1_1": {
+"entry_date": "2026-11-24",
+"entry_open": 27.0,
+"r5": 0.02167,
+"ab5": -0.02337,
+"net5": -0.02937,
+"r21": 0.07519,
+"ab21": 0.06067,
+"net21": 0.05467
 }
 },
 {
@@ -9115,14 +9430,13 @@
 },
 "baseline": 44.4,
 "outcome": {
-"entry_date": "2026-11-24",
-"entry_open": 10.14,
-"r5": 0.00542,
-"ab5": -0.03961,
-"net5": -0.04561,
-"r21": -0.01677,
-"ab21": -0.03128,
-"net21": -0.03728
+"rule": "1.2",
+"entry_day": "2026-12-02",
+"entry_date": "2026-12-02",
+"entry_open": 10.15,
+"r5": -0.00493,
+"ab5": 0.0128,
+"net5": 0.0068
 },
 "ai": {
 "score": 60,
@@ -9181,6 +9495,16 @@
 "The stock finished the period comfortably ahead of the Russell 2000."
 ],
 "version_methode": "dette-v1"
+},
+"outcome_v1_1": {
+"entry_date": "2026-11-24",
+"entry_open": 10.14,
+"r5": 0.00542,
+"ab5": -0.03961,
+"net5": -0.04561,
+"r21": -0.01677,
+"ab21": -0.03128,
+"net21": -0.03728
 }
 },
 {
@@ -9385,14 +9709,13 @@
 },
 "baseline": 11.1,
 "outcome": {
-"entry_date": "2026-11-24",
-"entry_open": 7.33,
-"r5": 0.0573,
-"ab5": 0.01226,
-"net5": 0.00626,
-"r21": 0.10778,
-"ab21": 0.09326,
-"net21": 0.08726
+"rule": "1.2",
+"entry_day": "2026-12-02",
+"entry_date": "2026-12-02",
+"entry_open": 7.48,
+"r5": 0.13904,
+"ab5": 0.15676,
+"net5": 0.15076
 },
 "ai": {
 "score": 50,
@@ -9453,6 +9776,16 @@
 "Au 21e jour de bourse, WEST a battu l'IWM avec une marge claire."
 ],
 "version_methode": "dette-v1"
+},
+"outcome_v1_1": {
+"entry_date": "2026-11-24",
+"entry_open": 7.33,
+"r5": 0.0573,
+"ab5": 0.01226,
+"net5": 0.00626,
+"r21": 0.10778,
+"ab21": 0.09326,
+"net21": 0.08726
 }
 },
 {
@@ -9705,14 +10038,13 @@
 },
 "scored_at": "2026-12-02T11:24:28+00:00",
 "outcome": {
-"entry_date": "2026-11-24",
-"entry_open": 6.24,
-"r5": 0.02003,
-"ab5": -0.025,
-"net5": -0.031,
-"r21": -0.03205,
-"ab21": -0.04657,
-"net21": -0.05257
+"rule": "1.2",
+"entry_day": "2026-12-02",
+"entry_date": "2026-12-02",
+"entry_open": 6.39,
+"r5": -0.06416,
+"ab5": -0.04644,
+"net5": -0.05244
 },
 "ai_history": [
 {
@@ -9737,6 +10069,16 @@
 "La direction a annoncé de nouvelles ventes de propriétés non stratégiques dans les semaines suivantes"
 ],
 "version_methode": "dette-v1"
+},
+"outcome_v1_1": {
+"entry_date": "2026-11-24",
+"entry_open": 6.24,
+"r5": 0.02003,
+"ab5": -0.025,
+"net5": -0.031,
+"r21": -0.03205,
+"ab21": -0.04657,
+"net21": -0.05257
 }
 },
 {
@@ -9971,14 +10313,13 @@
 },
 "scored_at": "2026-12-02T11:24:57+00:00",
 "outcome": {
-"entry_date": "2026-11-24",
-"entry_open": 9.48,
-"r5": 0.04272,
-"ab5": -0.00231,
-"net5": -0.00831,
-"r21": 0.0327,
-"ab21": 0.01819,
-"net21": 0.01219
+"rule": "1.2",
+"entry_day": "2026-12-02",
+"entry_date": "2026-12-02",
+"entry_open": 9.83,
+"r5": -0.00712,
+"ab5": 0.0106,
+"net5": 0.0046
 },
 "ai_history": [
 {
@@ -10003,6 +10344,16 @@
 "Les rachats ont aidé à absorber l'offre"
 ],
 "version_methode": "dette-v1"
+},
+"outcome_v1_1": {
+"entry_date": "2026-11-24",
+"entry_open": 9.48,
+"r5": 0.04272,
+"ab5": -0.00231,
+"net5": -0.00831,
+"r21": 0.0327,
+"ab21": 0.01819,
+"net21": 0.01219
 }
 },
 {
@@ -10255,14 +10606,13 @@
 },
 "scored_at": "2026-12-02T11:25:27+00:00",
 "outcome": {
-"entry_date": "2026-11-24",
-"entry_open": 13.62,
-"r5": 0.08003,
-"ab5": 0.03499,
-"net5": 0.02899,
-"r21": 0.23568,
-"ab21": 0.22117,
-"net21": 0.21517
+"rule": "1.2",
+"entry_day": "2026-12-02",
+"entry_date": "2026-12-02",
+"entry_open": 14.75,
+"r5": 0.09424,
+"ab5": 0.11196,
+"net5": 0.10596
 },
 "ai_history": [
 {
@@ -10287,6 +10637,16 @@
 "APC climbed back from its lows after entry"
 ],
 "version_methode": "dette-v1"
+},
+"outcome_v1_1": {
+"entry_date": "2026-11-24",
+"entry_open": 13.62,
+"r5": 0.08003,
+"ab5": 0.03499,
+"net5": 0.02899,
+"r21": 0.23568,
+"ab21": 0.22117,
+"net21": 0.21517
 }
 },
 {
@@ -10467,14 +10827,13 @@
 },
 "baseline": 11.1,
 "outcome": {
-"entry_date": "2026-11-24",
-"entry_open": 2.91,
-"r5": 0.38488,
-"ab5": 0.33985,
-"net5": 0.33385,
-"r21": 0.80069,
-"ab21": 0.78617,
-"net21": 0.78017
+"rule": "1.2",
+"entry_day": "2026-12-02",
+"entry_date": "2026-12-02",
+"entry_open": 3.97,
+"r5": -0.267,
+"ab5": -0.24928,
+"net5": -0.25528
 },
 "ai": {
 "score": 40,
@@ -10536,6 +10895,16 @@
 "Le titre a progressé de façon irrégulière jusqu'en décembre"
 ],
 "version_methode": "dette-v1"
+},
+"outcome_v1_1": {
+"entry_date": "2026-11-24",
+"entry_open": 2.91,
+"r5": 0.38488,
+"ab5": 0.33985,
+"net5": 0.33385,
+"r21": 0.80069,
+"ab21": 0.78617,
+"net21": 0.78017
 }
 },
 {
@@ -10734,14 +11103,13 @@
 },
 "scored_at": "2026-12-02T11:25:44+00:00",
 "outcome": {
-"entry_date": "2026-11-24",
-"entry_open": 12.8479,
-"r5": 0.07496,
-"ab5": 0.02993,
-"net5": 0.02393,
-"r21": 0.0959,
-"ab21": 0.08138,
-"net21": 0.07538
+"rule": "1.2",
+"entry_day": "2026-12-02",
+"entry_date": "2026-12-02",
+"entry_open": 13.8706,
+"r5": 0.00501,
+"ab5": 0.02273,
+"net5": 0.01673
 },
 "ai_history": [
 {
@@ -10766,6 +11134,16 @@
 "La décote s'est réduite avec le retour d'acheteurs en quête de revenu"
 ],
 "version_methode": "dette-v1"
+},
+"outcome_v1_1": {
+"entry_date": "2026-11-24",
+"entry_open": 12.8479,
+"r5": 0.07496,
+"ab5": 0.02993,
+"net5": 0.02393,
+"r21": 0.0959,
+"ab21": 0.08138,
+"net21": 0.07538
 }
 },
 {
@@ -10955,14 +11333,13 @@
 },
 "scored_at": "2026-12-02T11:25:50+00:00",
 "outcome": {
-"entry_date": "2026-11-24",
-"entry_open": 68.75,
-"r5": -0.00873,
-"ab5": -0.05376,
-"net5": -0.05976,
-"r21": -0.07942,
-"ab21": -0.09393,
-"net21": -0.09993
+"rule": "1.2",
+"entry_day": "2026-12-02",
+"entry_date": "2026-12-02",
+"entry_open": 68.13,
+"r5": 0.00954,
+"ab5": 0.02726,
+"net5": 0.02126
 },
 "ai_history": [
 {
@@ -10987,6 +11364,16 @@
 "BHRB a récupéré une grande partie de son repli de novembre."
 ],
 "version_methode": "dette-v1"
+},
+"outcome_v1_1": {
+"entry_date": "2026-11-24",
+"entry_open": 68.75,
+"r5": -0.00873,
+"ab5": -0.05376,
+"net5": -0.05976,
+"r21": -0.07942,
+"ab21": -0.09393,
+"net21": -0.09993
 }
 },
 {
@@ -11202,14 +11589,13 @@
 },
 "baseline": 77.8,
 "outcome": {
-"entry_date": "2026-11-24",
-"entry_open": 1.62,
-"r5": 0.48148,
-"ab5": 0.43645,
-"net5": 0.43045,
-"r21": 0.1358,
-"ab21": 0.12129,
-"net21": 0.11529
+"rule": "1.2",
+"entry_day": "2026-12-02",
+"entry_date": "2026-12-02",
+"entry_open": 2.3,
+"r5": -0.14348,
+"ab5": -0.12576,
+"net5": -0.13176
 },
 "ai": {
 "score": 37,
@@ -11270,6 +11656,16 @@
 "Au 21e jour, Tronox avait nettement surperformé le marché"
 ],
 "version_methode": "dette-v1"
+},
+"outcome_v1_1": {
+"entry_date": "2026-11-24",
+"entry_open": 1.62,
+"r5": 0.48148,
+"ab5": 0.43645,
+"net5": 0.43045,
+"r21": 0.1358,
+"ab21": 0.12129,
+"net21": 0.11529
 }
 },
 {
@@ -11487,14 +11883,13 @@
 },
 "baseline": 44.4,
 "outcome": {
-"entry_date": "2026-11-24",
-"entry_open": 14.09,
-"r5": 0.02803,
-"ab5": -0.017,
-"net5": -0.023,
-"r21": 0.02981,
-"ab21": 0.01529,
-"net21": 0.00929
+"rule": "1.2",
+"entry_day": "2026-12-02",
+"entry_date": "2026-12-02",
+"entry_open": 14.37,
+"r5": -0.01531,
+"ab5": 0.00241,
+"net5": -0.00359
 },
 "ai": {
 "score": 47,
@@ -11553,6 +11948,16 @@
 "Début décembre, la détente des rendements obligataires a ravivé l'intérêt pour les REIT de revenu"
 ],
 "version_methode": "dette-v1"
+},
+"outcome_v1_1": {
+"entry_date": "2026-11-24",
+"entry_open": 14.09,
+"r5": 0.02803,
+"ab5": -0.017,
+"net5": -0.023,
+"r21": 0.02981,
+"ab21": 0.01529,
+"net21": 0.00929
 }
 },
 {
@@ -11806,14 +12211,13 @@
 },
 "scored_at": "2026-12-02T11:26:33+00:00",
 "outcome": {
-"entry_date": "2026-11-24",
-"entry_open": 6.24,
-"r5": 0.02003,
-"ab5": -0.025,
-"net5": -0.031,
-"r21": -0.03205,
-"ab21": -0.04657,
-"net21": -0.05257
+"rule": "1.2",
+"entry_day": "2026-12-02",
+"entry_date": "2026-12-02",
+"entry_open": 6.39,
+"r5": -0.06416,
+"ab5": -0.04644,
+"net5": -0.05244
 },
 "ai_history": [
 {
@@ -11838,6 +12242,16 @@
 "À la sortie GNL avait battu IWM de plus que le seuil"
 ],
 "version_methode": "dette-v1"
+},
+"outcome_v1_1": {
+"entry_date": "2026-11-24",
+"entry_open": 6.24,
+"r5": 0.02003,
+"ab5": -0.025,
+"net5": -0.031,
+"r21": -0.03205,
+"ab21": -0.04657,
+"net21": -0.05257
 }
 },
 {
@@ -12015,14 +12429,13 @@
 },
 "scored_at": "2026-12-01T20:27:20+00:00",
 "outcome": {
-"entry_date": "2026-11-25",
-"entry_open": 31.8106,
-"r5": 0.02129,
-"ab5": -0.03091,
-"net5": -0.03691,
-"r21": -0.05975,
-"ab21": -0.08276,
-"net21": -0.08876
+"rule": "1.2",
+"entry_day": "2026-12-02",
+"entry_date": "2026-12-02",
+"entry_open": 32.8663,
+"r5": -0.05273,
+"ab5": -0.03501,
+"net5": -0.04101
 },
 "ai_history": [
 {
@@ -12047,6 +12460,16 @@
 "Income buyers nibbled at the stock ahead of the dividend."
 ],
 "version_methode": "dette-v1"
+},
+"outcome_v1_1": {
+"entry_date": "2026-11-25",
+"entry_open": 31.8106,
+"r5": 0.02129,
+"ab5": -0.03091,
+"net5": -0.03691,
+"r21": -0.05975,
+"ab21": -0.08276,
+"net21": -0.08876
 }
 },
 {
@@ -12284,14 +12707,13 @@
 },
 "scored_at": "2026-12-01T20:27:42+00:00",
 "outcome": {
-"entry_date": "2026-11-25",
-"entry_open": 38.4273,
-"r5": -0.00168,
-"ab5": -0.04673,
-"net5": -0.05273,
-"r21": -0.09335,
-"ab21": -0.11637,
-"net21": -0.12237
+"rule": "1.2",
+"entry_day": "2026-12-02",
+"entry_date": "2026-12-02",
+"entry_open": 38.4867,
+"r5": -0.0466,
+"ab5": -0.02888,
+"net5": -0.03488
 },
 "ai_history": [
 {
@@ -12316,6 +12738,16 @@
 "En décembre, l'action est remontée vers les 40 $ bas (low forties)"
 ],
 "version_methode": "dette-v1"
+},
+"outcome_v1_1": {
+"entry_date": "2026-11-25",
+"entry_open": 38.4273,
+"r5": -0.00168,
+"ab5": -0.04673,
+"net5": -0.05273,
+"r21": -0.09335,
+"ab21": -0.11637,
+"net21": -0.12237
 }
 },
 {
@@ -12572,14 +13004,13 @@
 },
 "scored_at": "2026-12-01T20:27:48+00:00",
 "outcome": {
-"entry_date": "2026-11-25",
-"entry_open": 1.17,
-"r5": 0.45581,
-"ab5": 0.41076,
-"net5": 0.40476,
-"r21": 0.35897,
-"ab21": 0.33596,
-"net21": 0.32996
+"rule": "1.2",
+"entry_day": "2026-12-02",
+"entry_date": "2026-12-02",
+"entry_open": 1.73,
+"r5": -0.12139,
+"ab5": -0.10367,
+"net5": -0.10967
 },
 "ai_history": [
 {
@@ -12604,6 +13035,16 @@
 "Over Thanksgiving week, short sellers took profits."
 ],
 "version_methode": "dette-v1"
+},
+"outcome_v1_1": {
+"entry_date": "2026-11-25",
+"entry_open": 1.17,
+"r5": 0.45581,
+"ab5": 0.41076,
+"net5": 0.40476,
+"r21": 0.35897,
+"ab21": 0.33596,
+"net21": 0.32996
 }
 },
 {
@@ -12868,14 +13309,13 @@
 },
 "scored_at": "2026-12-01T20:28:14+00:00",
 "outcome": {
-"entry_date": "2026-11-25",
-"entry_open": 5.04,
-"r5": 0.32341,
-"ab5": 0.27836,
-"net5": 0.27236,
-"r21": 0.39881,
-"ab21": 0.3758,
-"net21": 0.3698
+"rule": "1.2",
+"entry_day": "2026-12-02",
+"entry_date": "2026-12-02",
+"entry_open": 6.59,
+"r5": -0.10319,
+"ab5": -0.08547,
+"net5": -0.09147
 },
 "ai_history": [
 {
@@ -12900,6 +13340,16 @@
 "Début décembre, l'attention est revenue sur le verre optique sans Chine et la demande de défense liée au NDAA"
 ],
 "version_methode": "dette-v1"
+},
+"outcome_v1_1": {
+"entry_date": "2026-11-25",
+"entry_open": 5.04,
+"r5": 0.32341,
+"ab5": 0.27836,
+"net5": 0.27236,
+"r21": 0.39881,
+"ab21": 0.3758,
+"net21": 0.3698
 }
 },
 {
@@ -13122,14 +13572,13 @@
 },
 "scored_at": "2026-12-01T20:28:35+00:00",
 "outcome": {
-"entry_date": "2026-11-25",
-"entry_open": 6.62,
-"r5": -0.02039,
-"ab5": -0.06545,
-"net5": -0.07145,
-"r21": 0.03248,
-"ab21": 0.00946,
-"net21": 0.00346
+"rule": "1.2",
+"entry_day": "2026-12-02",
+"entry_date": "2026-12-02",
+"entry_open": 6.52,
+"r5": -0.04908,
+"ab5": -0.03136,
+"net5": -0.03736
 },
 "ai_history": [
 {
@@ -13154,6 +13603,16 @@
 "TRTX a grimpé régulièrement vers l'objectif de 8 $"
 ],
 "version_methode": "dette-v1"
+},
+"outcome_v1_1": {
+"entry_date": "2026-11-25",
+"entry_open": 6.62,
+"r5": -0.02039,
+"ab5": -0.06545,
+"net5": -0.07145,
+"r21": 0.03248,
+"ab21": 0.00946,
+"net21": 0.00346
 }
 },
 {
@@ -13401,14 +13860,13 @@
 },
 "scored_at": "2026-12-01T20:29:01+00:00",
 "outcome": {
-"entry_date": "2026-11-25",
-"entry_open": 22.1,
-"r5": 0.06124,
-"ab5": 0.01618,
-"net5": 0.01018,
-"r21": 0.15113,
-"ab21": 0.12812,
-"net21": 0.12212
+"rule": "1.2",
+"entry_day": "2026-12-02",
+"entry_date": "2026-12-02",
+"entry_open": 23.48,
+"r5": -0.07198,
+"ab5": -0.05425,
+"net5": -0.06025
 },
 "ai_history": [
 {
@@ -13433,6 +13891,16 @@
 "Value buyers returned to the stock in early December."
 ],
 "version_methode": "dette-v1"
+},
+"outcome_v1_1": {
+"entry_date": "2026-11-25",
+"entry_open": 22.1,
+"r5": 0.06124,
+"ab5": 0.01618,
+"net5": 0.01018,
+"r21": 0.15113,
+"ab21": 0.12812,
+"net21": 0.12212
 }
 },
 {
@@ -13699,14 +14167,13 @@
 },
 "scored_at": "2026-12-01T20:29:27+00:00",
 "outcome": {
-"entry_date": "2026-11-25",
-"entry_open": 6.81,
-"r5": -0.09251,
-"ab5": -0.13757,
-"net5": -0.14357,
-"r21": -0.04993,
-"ab21": -0.07294,
-"net21": -0.07894
+"rule": "1.2",
+"entry_day": "2026-12-02",
+"entry_date": "2026-12-02",
+"entry_open": 6.02,
+"r5": 0.09967,
+"ab5": 0.11739,
+"net5": 0.11139
 },
 "ai_history": [
 {
@@ -13731,6 +14198,16 @@
 "No insider sales appeared through December."
 ],
 "version_methode": "dette-v1"
+},
+"outcome_v1_1": {
+"entry_date": "2026-11-25",
+"entry_open": 6.81,
+"r5": -0.09251,
+"ab5": -0.13757,
+"net5": -0.14357,
+"r21": -0.04993,
+"ab21": -0.07294,
+"net21": -0.07894
 }
 },
 {
@@ -13907,14 +14384,13 @@
 },
 "scored_at": "2026-12-01T20:29:33+00:00",
 "outcome": {
-"entry_date": "2026-11-25",
-"entry_open": 31.8106,
-"r5": 0.02129,
-"ab5": -0.03091,
-"net5": -0.03691,
-"r21": -0.05975,
-"ab21": -0.08276,
-"net21": -0.08876
+"rule": "1.2",
+"entry_day": "2026-12-02",
+"entry_date": "2026-12-02",
+"entry_open": 32.8663,
+"r5": -0.05273,
+"ab5": -0.03501,
+"net5": -0.04101
 },
 "ai_history": [
 {
@@ -13939,6 +14415,16 @@
 "Début décembre, les acheteurs sont revenus sur l'action."
 ],
 "version_methode": "dette-v1"
+},
+"outcome_v1_1": {
+"entry_date": "2026-11-25",
+"entry_open": 31.8106,
+"r5": 0.02129,
+"ab5": -0.03091,
+"net5": -0.03691,
+"r21": -0.05975,
+"ab21": -0.08276,
+"net21": -0.08876
 }
 },
 {
@@ -14208,14 +14694,13 @@
 },
 "scored_at": "2026-12-01T20:30:00+00:00",
 "outcome": {
-"entry_date": "2026-11-25",
-"entry_open": 2.68,
-"r5": 0.41978,
-"ab5": 0.37472,
-"net5": 0.36872,
-"r21": 0.26493,
-"ab21": 0.24191,
-"net21": 0.23591
+"rule": "1.2",
+"entry_day": "2026-12-02",
+"entry_date": "2026-12-02",
+"entry_open": 3.85,
+"r5": -0.18182,
+"ab5": -0.1641,
+"net5": -0.1701
 },
 "ai_history": [
 {
@@ -14240,6 +14725,16 @@
 "Le titre a une base courte, c'est-à-dire un faible niveau de prix après la baisse"
 ],
 "version_methode": "dette-v1"
+},
+"outcome_v1_1": {
+"entry_date": "2026-11-25",
+"entry_open": 2.68,
+"r5": 0.41978,
+"ab5": 0.37472,
+"net5": 0.36872,
+"r21": 0.26493,
+"ab21": 0.24191,
+"net21": 0.23591
 }
 },
 {
@@ -14462,14 +14957,13 @@
 },
 "scored_at": "2026-12-01T20:30:04+00:00",
 "outcome": {
-"entry_date": "2026-11-25",
-"entry_open": 19.05,
-"r5": -0.04882,
-"ab5": -0.09387,
-"net5": -0.09987,
-"r21": -0.10052,
-"ab21": -0.12354,
-"net21": -0.12954
+"rule": "1.2",
+"entry_day": "2026-12-02",
+"entry_date": "2026-12-02",
+"entry_open": 17.88,
+"r5": -0.00895,
+"ab5": 0.00877,
+"net5": 0.00277
 },
 "ai_history": [
 {
@@ -14494,6 +14988,16 @@
 "Au 21e jour, DGICA s'était rapproché de son plus haut sur 52 semaines"
 ],
 "version_methode": "dette-v1"
+},
+"outcome_v1_1": {
+"entry_date": "2026-11-25",
+"entry_open": 19.05,
+"r5": -0.04882,
+"ab5": -0.09387,
+"net5": -0.09987,
+"r21": -0.10052,
+"ab21": -0.12354,
+"net21": -0.12954
 }
 },
 {
@@ -14735,14 +15239,13 @@
 },
 "scored_at": "2026-12-01T20:30:10+00:00",
 "outcome": {
-"entry_date": "2026-11-25",
-"entry_open": 5.3841,
-"r5": 0.10326,
-"ab5": 0.0582,
-"net5": 0.0522,
-"r21": -0.06483,
-"ab21": -0.08784,
-"net21": -0.09384
+"rule": "1.2",
+"entry_day": "2026-12-02",
+"entry_date": "2026-12-02",
+"entry_open": 5.9,
+"r5": -0.09492,
+"ab5": -0.07719,
+"net5": -0.08319
 },
 "ai_history": [
 {
@@ -14767,6 +15270,16 @@
 "Jusqu'en décembre, la société a utilisé discrètement son programme de rachat de 35 M$"
 ],
 "version_methode": "dette-v1"
+},
+"outcome_v1_1": {
+"entry_date": "2026-11-25",
+"entry_open": 5.3841,
+"r5": 0.10326,
+"ab5": 0.0582,
+"net5": 0.0522,
+"r21": -0.06483,
+"ab21": -0.08784,
+"net21": -0.09384
 }
 },
 {
@@ -15001,14 +15514,13 @@
 },
 "scored_at": "2026-12-01T20:30:15+00:00",
 "outcome": {
-"entry_date": "2026-11-25",
-"entry_open": 6.3635,
-"r5": 0.02413,
-"ab5": -0.02092,
-"net5": -0.02692,
-"r21": -0.01705,
-"ab21": -0.04007,
-"net21": -0.04607
+"rule": "1.2",
+"entry_day": "2026-12-02",
+"entry_date": "2026-12-02",
+"entry_open": 6.4979,
+"r5": -0.06204,
+"ab5": -0.04432,
+"net5": -0.05032
 },
 "ai_history": [
 {
@@ -15033,6 +15545,16 @@
 "Income buyers settled on the plain facts through late November."
 ],
 "version_methode": "dette-v1"
+},
+"outcome_v1_1": {
+"entry_date": "2026-11-25",
+"entry_open": 6.3635,
+"r5": 0.02413,
+"ab5": -0.02092,
+"net5": -0.02692,
+"r21": -0.01705,
+"ab21": -0.04007,
+"net21": -0.04607
 }
 },
 {
@@ -15185,14 +15707,13 @@
 },
 "scored_at": "2026-12-01T20:30:22+00:00",
 "outcome": {
-"entry_date": "2026-11-25",
-"entry_open": 6.0083,
-"r5": -0.04719,
-"ab5": -0.09224,
-"net5": -0.09824,
-"r21": -0.07294,
-"ab21": -0.09596,
-"net21": -0.10196
+"rule": "1.2",
+"entry_day": "2026-12-02",
+"entry_date": "2026-12-02",
+"entry_open": 5.7496,
+"r5": -0.00865,
+"ab5": 0.00907,
+"net5": 0.00307
 },
 "ai_history": [
 {
@@ -15217,6 +15738,16 @@
 "Début décembre, des investisseurs ont spéculé que la consolidation pousserait Saba à réclamer une offre publique de rachat ou une fusion"
 ],
 "version_methode": "dette-v1"
+},
+"outcome_v1_1": {
+"entry_date": "2026-11-25",
+"entry_open": 6.0083,
+"r5": -0.04719,
+"ab5": -0.09224,
+"net5": -0.09824,
+"r21": -0.07294,
+"ab21": -0.09596,
+"net21": -0.10196
 }
 },
 {
@@ -15450,14 +15981,13 @@
 },
 "scored_at": "2026-12-01T20:30:40+00:00",
 "outcome": {
-"entry_date": "2026-11-25",
-"entry_open": 132.99,
-"r5": 0.07407,
-"ab5": 0.02901,
-"net5": 0.02301,
-"r21": 0.06888,
-"ab21": 0.04586,
-"net21": 0.03986
+"rule": "1.2",
+"entry_day": "2026-12-02",
+"entry_date": "2026-12-02",
+"entry_open": 142.27,
+"r5": 0.01216,
+"ab5": 0.02988,
+"net5": 0.02388
 },
 "ai_history": [
 {
@@ -15482,6 +16012,16 @@
 "Des investisseurs value sont revenus sur le titre après l'entrée."
 ],
 "version_methode": "dette-v1"
+},
+"outcome_v1_1": {
+"entry_date": "2026-11-25",
+"entry_open": 132.99,
+"r5": 0.07407,
+"ab5": 0.02901,
+"net5": 0.02301,
+"r21": 0.06888,
+"ab21": 0.04586,
+"net21": 0.03986
 }
 },
 {
@@ -15730,14 +16270,13 @@
 },
 "scored_at": "2026-12-01T20:30:46+00:00",
 "outcome": {
-"entry_date": "2026-11-25",
-"entry_open": 19.3,
-"r5": -0.00777,
-"ab5": -0.05283,
-"net5": -0.05883,
-"r21": -0.11969,
-"ab21": -0.1427,
-"net21": -0.1487
+"rule": "1.2",
+"entry_day": "2026-12-02",
+"entry_date": "2026-12-02",
+"entry_open": 19.32,
+"r5": -0.04814,
+"ab5": -0.03042,
+"net5": -0.03642
 },
 "ai_history": [
 {
@@ -15762,6 +16301,16 @@
 "Le produit de la cession-bail a été perçu comme une flexibilité de capital accrue"
 ],
 "version_methode": "dette-v1"
+},
+"outcome_v1_1": {
+"entry_date": "2026-11-25",
+"entry_open": 19.3,
+"r5": -0.00777,
+"ab5": -0.05283,
+"net5": -0.05883,
+"r21": -0.11969,
+"ab21": -0.1427,
+"net21": -0.1487
 }
 },
 {
@@ -16013,14 +16562,13 @@
 },
 "scored_at": "2026-12-01T20:31:18+00:00",
 "outcome": {
-"entry_date": "2026-11-25",
-"entry_open": 33.51,
-"r5": 0.05879,
-"ab5": 0.01374,
-"net5": 0.00774,
-"r21": 0.23724,
-"ab21": 0.21423,
-"net21": 0.20823
+"rule": "1.2",
+"entry_day": "2026-12-02",
+"entry_date": "2026-12-02",
+"entry_open": 35.27,
+"r5": 0.06011,
+"ab5": 0.07783,
+"net5": 0.07183
 },
 "ai_history": [
 {
@@ -16045,6 +16593,16 @@
 "Les investisseurs se sont concentrés sur l'occupation, le NOI et les acquisitions plutôt que sur le raté et l'endettement."
 ],
 "version_methode": "dette-v1"
+},
+"outcome_v1_1": {
+"entry_date": "2026-11-25",
+"entry_open": 33.51,
+"r5": 0.05879,
+"ab5": 0.01374,
+"net5": 0.00774,
+"r21": 0.23724,
+"ab21": 0.21423,
+"net21": 0.20823
 }
 },
 {
@@ -16298,14 +16856,13 @@
 },
 "scored_at": "2026-12-01T20:31:26+00:00",
 "outcome": {
-"entry_date": "2026-11-25",
-"entry_open": 16.8461,
-"r5": 0.01586,
-"ab5": -0.02919,
-"net5": -0.03519,
-"r21": -0.03271,
-"ab21": -0.05573,
-"net21": -0.06173
+"rule": "1.2",
+"entry_day": "2026-12-02",
+"entry_date": "2026-12-02",
+"entry_open": 17.242,
+"r5": -0.03387,
+"ab5": -0.01615,
+"net5": -0.02215
 },
 "ai_history": [
 {
@@ -16330,6 +16887,16 @@
 "In December income investors drifted back toward high-yield BDCs"
 ],
 "version_methode": "dette-v1"
+},
+"outcome_v1_1": {
+"entry_date": "2026-11-25",
+"entry_open": 16.8461,
+"r5": 0.01586,
+"ab5": -0.02919,
+"net5": -0.03519,
+"r21": -0.03271,
+"ab21": -0.05573,
+"net21": -0.06173
 }
 },
 {
@@ -16527,14 +17094,13 @@
 },
 "scored_at": "2026-12-01T20:31:32+00:00",
 "outcome": {
-"entry_date": "2026-11-25",
-"entry_open": 34.05,
-"r5": -0.02232,
-"ab5": -0.06738,
-"net5": -0.07338,
-"r21": -0.13656,
-"ab21": -0.15958,
-"net21": -0.16558
+"rule": "1.2",
+"entry_day": "2026-12-02",
+"entry_date": "2026-12-02",
+"entry_open": 33.46,
+"r5": -0.04423,
+"ab5": -0.02651,
+"net5": -0.03251
 },
 "ai_history": [
 {
@@ -16559,6 +17125,16 @@
 "Value-minded buyers rotated toward cheap regional banks as the month went on"
 ],
 "version_methode": "dette-v1"
+},
+"outcome_v1_1": {
+"entry_date": "2026-11-25",
+"entry_open": 34.05,
+"r5": -0.02232,
+"ab5": -0.06738,
+"net5": -0.07338,
+"r21": -0.13656,
+"ab21": -0.15958,
+"net21": -0.16558
 }
 },
 {
@@ -16786,14 +17362,13 @@
 },
 "scored_at": "2026-12-01T20:31:41+00:00",
 "outcome": {
-"entry_date": "2026-11-25",
-"entry_open": 3.4,
-"r5": 0.1,
-"ab5": 0.05494,
-"net5": 0.04894,
-"r21": -0.08676,
-"ab21": -0.10978,
-"net21": -0.11578
+"rule": "1.2",
+"entry_day": "2026-12-02",
+"entry_date": "2026-12-02",
+"entry_open": 3.77,
+"r5": -0.09019,
+"ab5": -0.07246,
+"net5": -0.07846
 },
 "ai_history": [
 {
@@ -16818,6 +17393,16 @@
 "The stock rose sharply on heavy volume in mid-December"
 ],
 "version_methode": "dette-v1"
+},
+"outcome_v1_1": {
+"entry_date": "2026-11-25",
+"entry_open": 3.4,
+"r5": 0.1,
+"ab5": 0.05494,
+"net5": 0.04894,
+"r21": -0.08676,
+"ab21": -0.10978,
+"net21": -0.11578
 }
 },
 {
@@ -17061,14 +17646,13 @@
 },
 "scored_at": "2026-12-01T20:32:11+00:00",
 "outcome": {
-"entry_date": "2026-11-25",
-"entry_open": 19.58,
-"r5": 0.32022,
-"ab5": 0.27517,
-"net5": 0.26917,
-"r21": 0.26762,
-"ab21": 0.24461,
-"net21": 0.23861
+"rule": "1.2",
+"entry_day": "2026-12-02",
+"entry_date": "2026-12-02",
+"entry_open": 25.61,
+"r5": -0.15502,
+"ab5": -0.1373,
+"net5": -0.1433
 },
 "ai_history": [
 {
@@ -17093,6 +17677,16 @@
 "CTEV recovered meaningfully by the twenty-first day"
 ],
 "version_methode": "dette-v1"
+},
+"outcome_v1_1": {
+"entry_date": "2026-11-25",
+"entry_open": 19.58,
+"r5": 0.32022,
+"ab5": 0.27517,
+"net5": 0.26917,
+"r21": 0.26762,
+"ab21": 0.24461,
+"net21": 0.23861
 }
 },
 {
@@ -17284,14 +17878,13 @@
 },
 "scored_at": "2026-12-01T20:32:35+00:00",
 "outcome": {
-"entry_date": "2026-11-25",
-"entry_open": 14.9839,
-"r5": 0.04944,
-"ab5": 0.00438,
-"net5": -0.00162,
-"r21": 0.14323,
-"ab21": 0.12022,
-"net21": 0.11422
+"rule": "1.2",
+"entry_day": "2026-12-02",
+"entry_date": "2026-12-02",
+"entry_open": 15.7889,
+"r5": 0.0685,
+"ab5": 0.08622,
+"net5": 0.08022
 },
 "ai_history": [
 {
@@ -17316,6 +17909,16 @@
 "Les cargaisons d'Afrique de l'Ouest, soulignées par la direction, ont contribué aux flux."
 ],
 "version_methode": "dette-v1"
+},
+"outcome_v1_1": {
+"entry_date": "2026-11-25",
+"entry_open": 14.9839,
+"r5": 0.04944,
+"ab5": 0.00438,
+"net5": -0.00162,
+"r21": 0.14323,
+"ab21": 0.12022,
+"net21": 0.11422
 }
 },
 {
@@ -17543,14 +18146,13 @@
 },
 "scored_at": "2026-12-01T20:33:00+00:00",
 "outcome": {
-"entry_date": "2026-11-25",
-"entry_open": 8.54,
-"r5": 0.06557,
-"ab5": 0.02052,
-"net5": 0.01452,
-"r21": 0.07026,
-"ab21": 0.04724,
-"net21": 0.04124
+"rule": "1.2",
+"entry_day": "2026-12-02",
+"entry_date": "2026-12-02",
+"entry_open": 9.12,
+"r5": -0.03618,
+"ab5": -0.01846,
+"net5": -0.02446
 },
 "ai_history": [
 {
@@ -17575,6 +18177,16 @@
 "Ces acheteurs ont été attirés par la série d'achats d'initiés et les recommandations Achat restantes"
 ],
 "version_methode": "dette-v1"
+},
+"outcome_v1_1": {
+"entry_date": "2026-11-25",
+"entry_open": 8.54,
+"r5": 0.06557,
+"ab5": 0.02052,
+"net5": 0.01452,
+"r21": 0.07026,
+"ab21": 0.04724,
+"net21": 0.04124
 }
 },
 {
@@ -17781,14 +18393,13 @@
 },
 "scored_at": "2026-12-01T20:33:26+00:00",
 "outcome": {
-"entry_date": "2026-11-25",
-"entry_open": 13.3,
-"r5": 0.12368,
-"ab5": 0.07863,
-"net5": 0.07263,
-"r21": 0.33684,
-"ab21": 0.31383,
-"net21": 0.30783
+"rule": "1.2",
+"entry_day": "2026-12-02",
+"entry_date": "2026-12-02",
+"entry_open": 14.8,
+"r5": 0.19662,
+"ab5": 0.21434,
+"net5": 0.20834
 },
 "ai_history": [
 {
@@ -17813,6 +18424,16 @@
 "En décembre, MOBI s'est rapprochée de son plus haut sur 52 semaines."
 ],
 "version_methode": "dette-v1"
+},
+"outcome_v1_1": {
+"entry_date": "2026-11-25",
+"entry_open": 13.3,
+"r5": 0.12368,
+"ab5": 0.07863,
+"net5": 0.07263,
+"r21": 0.33684,
+"ab21": 0.31383,
+"net21": 0.30783
 }
 },
 {
@@ -18056,11 +18677,13 @@
 },
 "scored_at": "2026-12-01T20:26:36+00:00",
 "outcome": {
-"entry_date": "2026-11-30",
-"entry_open": 5.86,
-"r5": -0.07423,
-"ab5": -0.08439,
-"net5": -0.09039
+"rule": "1.2",
+"entry_day": "2026-12-02",
+"entry_date": "2026-12-02",
+"entry_open": 5.9,
+"r5": -0.09492,
+"ab5": -0.07719,
+"net5": -0.08319
 },
 "ai_history": [
 {
@@ -18085,6 +18708,13 @@
 "In early December a few distribution recipients sold shares"
 ],
 "version_methode": "dette-v1"
+},
+"outcome_v1_1": {
+"entry_date": "2026-11-30",
+"entry_open": 5.86,
+"r5": -0.07423,
+"ab5": -0.08439,
+"net5": -0.09039
 }
 },
 {
@@ -18324,11 +18954,13 @@
 },
 "scored_at": "2026-12-01T20:26:58+00:00",
 "outcome": {
-"entry_date": "2026-11-30",
-"entry_open": 29.08,
-"r5": 0.04849,
-"ab5": 0.03833,
-"net5": 0.03233
+"rule": "1.2",
+"entry_day": "2026-12-02",
+"entry_date": "2026-12-02",
+"entry_open": 30.58,
+"r5": -0.01864,
+"ab5": -0.00092,
+"net5": -0.00692
 },
 "ai_history": [
 {
@@ -18353,6 +18985,13 @@
 "By the exit, NGS had beaten the benchmark."
 ],
 "version_methode": "dette-v1"
+},
+"outcome_v1_1": {
+"entry_date": "2026-11-30",
+"entry_open": 29.08,
+"r5": 0.04849,
+"ab5": 0.03833,
+"net5": 0.03233
 }
 },
 {
@@ -18559,11 +19198,13 @@
 },
 "scored_at": "2026-12-01T20:27:03+00:00",
 "outcome": {
-"entry_date": "2026-11-30",
-"entry_open": 74.56,
-"r5": -0.04359,
-"ab5": -0.05374,
-"net5": -0.05974
+"rule": "1.2",
+"entry_day": "2026-12-02",
+"entry_date": "2026-12-02",
+"entry_open": 73.55,
+"r5": -0.06037,
+"ab5": -0.04265,
+"net5": -0.04865
 },
 "ai_history": [
 {
@@ -18588,6 +19229,13 @@
 "Au 21e jour, First Financial a nettement surperformé IWM"
 ],
 "version_methode": "dette-v1"
+},
+"outcome_v1_1": {
+"entry_date": "2026-11-30",
+"entry_open": 74.56,
+"r5": -0.04359,
+"ab5": -0.05374,
+"net5": -0.05974
 }
 },
 {
@@ -18805,11 +19453,13 @@
 },
 "scored_at": "2026-12-01T20:27:10+00:00",
 "outcome": {
-"entry_date": "2026-11-30",
-"entry_open": 18.92,
-"r5": -0.07392,
-"ab5": -0.08408,
-"net5": -0.09008
+"rule": "1.2",
+"entry_day": "2026-12-02",
+"entry_date": "2026-12-02",
+"entry_open": 17.88,
+"r5": -0.00895,
+"ab5": 0.00877,
+"net5": 0.00277
 },
 "ai_history": [
 {
@@ -18834,6 +19484,13 @@
 "L'action a bien tenu pendant cette période"
 ],
 "version_methode": "dette-v1"
+},
+"outcome_v1_1": {
+"entry_date": "2026-11-30",
+"entry_open": 18.92,
+"r5": -0.07392,
+"ab5": -0.08408,
+"net5": -0.09008
 }
 },
 {
@@ -18990,11 +19647,13 @@
 },
 "scored_at": "2026-12-01T20:27:15+00:00",
 "outcome": {
-"entry_date": "2026-11-30",
-"entry_open": 68.15,
-"r5": -0.00572,
-"ab5": -0.01588,
-"net5": -0.02188
+"rule": "1.2",
+"entry_day": "2026-12-02",
+"entry_date": "2026-12-02",
+"entry_open": 68.1,
+"r5": -0.01439,
+"ab5": 0.00333,
+"net5": -0.00267
 },
 "ai_history": [
 {
@@ -19019,6 +19678,13 @@
 "Pendant les deux premières semaines l'action a peu bougé"
 ],
 "version_methode": "dette-v1"
+},
+"outcome_v1_1": {
+"entry_date": "2026-11-30",
+"entry_open": 68.15,
+"r5": -0.00572,
+"ab5": -0.01588,
+"net5": -0.02188
 }
 },
 {
@@ -19178,11 +19844,13 @@
 },
 "scored_at": "2026-12-02T11:18:49+00:00",
 "outcome": {
-"entry_date": "2026-12-01",
-"entry_open": 383.0,
-"r5": 0.07091,
-"ab5": 0.07095,
-"net5": 0.06495
+"rule": "1.2",
+"entry_day": "2026-12-02",
+"entry_date": "2026-12-02",
+"entry_open": 385.0,
+"r5": 0.06203,
+"ab5": 0.07975,
+"net5": 0.07375
 },
 "dette": {
 "p_gain": 0.5374,
@@ -19201,6 +19869,13 @@
 "À la clôture de sortie, BH avait battu l'indice"
 ],
 "version_methode": "dette-v1"
+},
+"outcome_v1_1": {
+"entry_date": "2026-12-01",
+"entry_open": 383.0,
+"r5": 0.07091,
+"ab5": 0.07095,
+"net5": 0.06495
 }
 },
 {
@@ -19470,11 +20145,13 @@
 },
 "scored_at": "2026-12-02T11:22:07+00:00",
 "outcome": {
-"entry_date": "2026-12-01",
-"entry_open": 3.39,
-"r5": -0.00442,
-"ab5": -0.00785,
-"net5": -0.01385
+"rule": "1.2",
+"entry_day": "2026-12-02",
+"entry_date": "2026-12-02",
+"entry_open": 3.85,
+"r5": -0.18182,
+"ab5": -0.1641,
+"net5": -0.1701
 },
 "dette": {
 "p_gain": 0.5498,
@@ -19493,6 +20170,13 @@
 "NRGV a terminé la fenêtre confortablement."
 ],
 "version_methode": "dette-v1"
+},
+"outcome_v1_1": {
+"entry_date": "2026-12-01",
+"entry_open": 3.39,
+"r5": -0.00442,
+"ab5": -0.00785,
+"net5": -0.01385
 }
 },
 {
@@ -19707,11 +20391,13 @@
 },
 "scored_at": "2026-12-02T11:20:47+00:00",
 "outcome": {
-"entry_date": "2026-12-01",
-"entry_open": 12.34,
-"r5": 0.01175,
-"ab5": 0.00832,
-"net5": 0.00232
+"rule": "1.2",
+"entry_day": "2026-12-02",
+"entry_date": "2026-12-02",
+"entry_open": 12.39,
+"r5": -0.03148,
+"ab5": -0.01376,
+"net5": -0.01976
 },
 "dette": {
 "p_gain": 0.5622,
@@ -19730,6 +20416,13 @@
 "INR a progressé de façon régulière en décembre"
 ],
 "version_methode": "dette-v1"
+},
+"outcome_v1_1": {
+"entry_date": "2026-12-01",
+"entry_open": 12.34,
+"r5": 0.01175,
+"ab5": 0.00832,
+"net5": 0.00232
 }
 },
 {
@@ -19889,11 +20582,13 @@
 },
 "scored_at": "2026-12-02T11:22:40+00:00",
 "outcome": {
-"entry_date": "2026-12-01",
-"entry_open": 21.7005,
-"r5": -0.0385,
-"ab5": -0.04193,
-"net5": -0.04793
+"rule": "1.2",
+"entry_day": "2026-12-02",
+"entry_date": "2026-12-02",
+"entry_open": 21.77,
+"r5": -0.04777,
+"ab5": -0.03005,
+"net5": -0.03605
 },
 "dette": {
 "p_gain": 0.5622,
@@ -19912,6 +20607,13 @@
 "Le titre a reculé brièvement après le détachement du dividende."
 ],
 "version_methode": "dette-v1"
+},
+"outcome_v1_1": {
+"entry_date": "2026-12-01",
+"entry_open": 21.7005,
+"r5": -0.0385,
+"ab5": -0.04193,
+"net5": -0.04793
 }
 },
 {
@@ -20165,11 +20867,13 @@
 },
 "scored_at": "2026-12-02T11:22:35+00:00",
 "outcome": {
-"entry_date": "2026-12-01",
-"entry_open": 6.67,
-"r5": -0.00949,
-"ab5": -0.01292,
-"net5": -0.01892
+"rule": "1.2",
+"entry_day": "2026-12-02",
+"entry_date": "2026-12-02",
+"entry_open": 6.486,
+"r5": -0.05632,
+"ab5": -0.0386,
+"net5": -0.0446
 },
 "dette": {
 "p_gain": 0.4134,
@@ -20188,6 +20892,13 @@
 "Les investisseurs en quête de revenu sont revenus quand les ventes fiscales de fin d'année ont diminué"
 ],
 "version_methode": "dette-v1"
+},
+"outcome_v1_1": {
+"entry_date": "2026-12-01",
+"entry_open": 6.67,
+"r5": -0.00949,
+"ab5": -0.01292,
+"net5": -0.01892
 }
 },
 {
@@ -20398,11 +21109,13 @@
 },
 "scored_at": "2026-12-02T11:21:39+00:00",
 "outcome": {
-"entry_date": "2026-12-01",
-"entry_open": 14.85,
-"r5": 0.20707,
-"ab5": 0.20364,
-"net5": 0.19764
+"rule": "1.2",
+"entry_day": "2026-12-02",
+"entry_date": "2026-12-02",
+"entry_open": 14.8,
+"r5": 0.19662,
+"ab5": 0.21434,
+"net5": 0.20834
 },
 "dette": {
 "p_gain": 0.4013,
@@ -20421,6 +21134,13 @@
 "Au 21e jour, Mobia a battu l'IWM."
 ],
 "version_methode": "dette-v1"
+},
+"outcome_v1_1": {
+"entry_date": "2026-12-01",
+"entry_open": 14.85,
+"r5": 0.20707,
+"ab5": 0.20364,
+"net5": 0.19764
 }
 },
 {
@@ -20678,11 +21398,13 @@
 },
 "scored_at": "2026-12-02T11:19:50+00:00",
 "outcome": {
-"entry_date": "2026-12-01",
-"entry_open": 6.43,
-"r5": -0.01866,
-"ab5": -0.02209,
-"net5": -0.02809
+"rule": "1.2",
+"entry_day": "2026-12-02",
+"entry_date": "2026-12-02",
+"entry_open": 6.39,
+"r5": -0.06416,
+"ab5": -0.04644,
+"net5": -0.05244
 },
 "dette": {
 "p_gain": 0.2994,
@@ -20701,6 +21423,13 @@
 "Des espoirs de baisse de taux ont soutenu les valeurs à rendement à la mi-décembre"
 ],
 "version_methode": "dette-v1"
+},
+"outcome_v1_1": {
+"entry_date": "2026-12-01",
+"entry_open": 6.43,
+"r5": -0.01866,
+"ab5": -0.02209,
+"net5": -0.02809
 }
 },
 {
@@ -20922,11 +21651,13 @@
 },
 "scored_at": "2026-12-02T11:21:12+00:00",
 "outcome": {
-"entry_date": "2026-12-01",
-"entry_open": 23.65,
-"r5": 0.02114,
-"ab5": 0.01771,
-"net5": 0.01171
+"rule": "1.2",
+"entry_day": "2026-12-02",
+"entry_date": "2026-12-02",
+"entry_open": 23.79,
+"r5": -0.01219,
+"ab5": 0.00553,
+"net5": -0.00047
 },
 "dette": {
 "p_gain": 0.5125,
@@ -20945,6 +21676,13 @@
 "Début décembre, des acheteurs ont maintenu une pression haussière sur le titre."
 ],
 "version_methode": "dette-v1"
+},
+"outcome_v1_1": {
+"entry_date": "2026-12-01",
+"entry_open": 23.65,
+"r5": 0.02114,
+"ab5": 0.01771,
+"net5": 0.01171
 }
 },
 {
@@ -21164,11 +21902,13 @@
 },
 "scored_at": "2026-12-02T11:20:19+00:00",
 "outcome": {
-"entry_date": "2026-12-01",
-"entry_open": 12.34,
-"r5": 0.01175,
-"ab5": 0.00832,
-"net5": 0.00232
+"rule": "1.2",
+"entry_day": "2026-12-02",
+"entry_date": "2026-12-02",
+"entry_open": 12.39,
+"r5": -0.03148,
+"ab5": -0.01376,
+"net5": -0.01976
 },
 "dette": {
 "p_gain": 0.4875,
@@ -21187,6 +21927,13 @@
 "Le titre a nettement battu un marché (Russell 2000) faible."
 ],
 "version_methode": "dette-v1"
+},
+"outcome_v1_1": {
+"entry_date": "2026-12-01",
+"entry_open": 12.34,
+"r5": 0.01175,
+"ab5": 0.00832,
+"net5": 0.00232
 }
 },
 {
@@ -21332,11 +22079,13 @@
 },
 "scored_at": "2026-12-02T11:18:23+00:00",
 "outcome": {
-"entry_date": "2026-12-01",
-"entry_open": 143.93,
-"r5": -0.0337,
-"ab5": -0.03713,
-"net5": -0.04313
+"rule": "1.2",
+"entry_day": "2026-12-02",
+"entry_date": "2026-12-02",
+"entry_open": 141.6532,
+"r5": -0.07315,
+"ab5": -0.05543,
+"net5": -0.06143
 },
 "dette": {
 "p_gain": 0.6682,
@@ -21355,6 +22104,13 @@
 "À la mi-décembre, des anticipations de taux plus fermes ont soutenu les prêteurs."
 ],
 "version_methode": "dette-v1"
+},
+"outcome_v1_1": {
+"entry_date": "2026-12-01",
+"entry_open": 143.93,
+"r5": -0.0337,
+"ab5": -0.03713,
+"net5": -0.04313
 }
 },
 {
@@ -21593,11 +22349,13 @@
 },
 "scored_at": "2026-12-02T11:19:23+00:00",
 "outcome": {
-"entry_date": "2026-12-01",
-"entry_open": 24.0,
-"r5": 0.11125,
-"ab5": 0.10782,
-"net5": 0.10182
+"rule": "1.2",
+"entry_day": "2026-12-02",
+"entry_date": "2026-12-02",
+"entry_open": 24.72,
+"r5": 0.1161,
+"ab5": 0.13382,
+"net5": 0.12782
 },
 "dette": {
 "p_gain": 0.4134,
@@ -21616,6 +22374,13 @@
 "Short sellers who had profited from the slide began covering"
 ],
 "version_methode": "dette-v1"
+},
+"outcome_v1_1": {
+"entry_date": "2026-12-01",
+"entry_open": 24.0,
+"r5": 0.11125,
+"ab5": 0.10782,
+"net5": 0.10182
 }
 },
 {
@@ -21783,11 +22548,13 @@
 },
 "scored_at": "2026-12-02T11:18:55+00:00",
 "outcome": {
-"entry_date": "2026-12-01",
-"entry_open": 47.03,
-"r5": -0.03572,
-"ab5": -0.03915,
-"net5": -0.04515
+"rule": "1.2",
+"entry_day": "2026-12-02",
+"entry_date": "2026-12-02",
+"entry_open": 46.96,
+"r5": -0.07517,
+"ab5": -0.05745,
+"net5": -0.06345
 },
 "dette": {
 "p_gain": 0.5622,
@@ -21806,6 +22573,13 @@
 "À la sortie fin décembre, l'action avait surperformé."
 ],
 "version_methode": "dette-v1"
+},
+"outcome_v1_1": {
+"entry_date": "2026-12-01",
+"entry_open": 47.03,
+"r5": -0.03572,
+"ab5": -0.03915,
+"net5": -0.04515
 }
 }
 ]

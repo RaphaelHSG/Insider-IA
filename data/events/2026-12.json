@@ -252,11 +252,13 @@
 },
 "scored_at": "2026-12-03T00:15:22+00:00",
 "outcome": {
-"entry_date": "2026-12-02",
-"entry_open": 2.3,
-"r5": -0.04352,
-"ab5": -0.02565,
-"net5": -0.03165
+"rule": "1.2",
+"entry_day": "2026-12-03",
+"entry_date": "2026-12-03",
+"entry_open": 2.25,
+"r5": -0.09778,
+"ab5": -0.08919,
+"net5": -0.09519
 },
 "dette": {
 "p_gain": 0.4626,
@@ -275,6 +277,13 @@
 "Des vendeurs à découvert s'étaient accumulés pendant la chute."
 ],
 "version_methode": "dette-v1"
+},
+"outcome_v1_1": {
+"entry_date": "2026-12-02",
+"entry_open": 2.3,
+"r5": -0.04352,
+"ab5": -0.02565,
+"net5": -0.03165
 }
 },
 {
@@ -518,11 +527,13 @@
 },
 "scored_at": "2026-12-03T00:40:45+00:00",
 "outcome": {
-"entry_date": "2026-12-02",
-"entry_open": 11.55,
-"r5": -0.03766,
-"ab5": -0.0198,
-"net5": -0.0258
+"rule": "1.2",
+"entry_day": "2026-12-03",
+"entry_date": "2026-12-03",
+"entry_open": 11.25,
+"r5": -0.18044,
+"ab5": -0.17186,
+"net5": -0.17786
 },
 "dette": {
 "p_gain": 0.5622,
@@ -541,6 +552,13 @@
 "L'action est remontée vers ses plus hauts récents."
 ],
 "version_methode": "dette-v1"
+},
+"outcome_v1_1": {
+"entry_date": "2026-12-02",
+"entry_open": 11.55,
+"r5": -0.03766,
+"ab5": -0.0198,
+"net5": -0.0258
 }
 },
 {
@@ -767,11 +785,13 @@
 },
 "scored_at": "2026-12-03T00:15:13+00:00",
 "outcome": {
-"entry_date": "2026-12-02",
-"entry_open": 4.69,
-"r5": -0.15657,
-"ab5": -0.13699,
-"net5": -0.14299
+"rule": "1.2",
+"entry_day": "2026-12-03",
+"entry_date": "2026-12-03",
+"entry_open": 3.91,
+"r5": -0.03836,
+"ab5": -0.02978,
+"net5": -0.03578
 },
 "dette": {
 "p_gain": 0.5622,
@@ -790,6 +810,13 @@
 "Ces actionnaires ont commencé à racheter/couvrir leurs positions"
 ],
 "version_methode": "dette-v1"
+},
+"outcome_v1_1": {
+"entry_date": "2026-12-02",
+"entry_open": 4.69,
+"r5": -0.15657,
+"ab5": -0.13699,
+"net5": -0.14299
 }
 },
 {
@@ -1058,11 +1085,13 @@
 },
 "scored_at": "2026-12-03T00:12:57+00:00",
 "outcome": {
-"entry_date": "2026-12-02",
-"entry_open": 3.85,
-"r5": -0.13506,
-"ab5": -0.1172,
-"net5": -0.1232
+"rule": "1.2",
+"entry_day": "2026-12-03",
+"entry_date": "2026-12-03",
+"entry_open": 3.72,
+"r5": -0.1586,
+"ab5": -0.15001,
+"net5": -0.15601
 },
 "dette": {
 "p_gain": 0.6225,
@@ -1081,6 +1110,13 @@
 "À la mi-décembre, le positionnement de fin d'année sur les valeurs d'énergie propre a relancé le titre"
 ],
 "version_methode": "dette-v1"
+},
+"outcome_v1_1": {
+"entry_date": "2026-12-02",
+"entry_open": 3.85,
+"r5": -0.13506,
+"ab5": -0.1172,
+"net5": -0.1232
 }
 },
 {
@@ -1280,11 +1316,13 @@
 },
 "scored_at": "2026-12-03T00:41:29+00:00",
 "outcome": {
-"entry_date": "2026-12-02",
-"entry_open": 81.55,
-"r5": -0.04059,
-"ab5": -0.02102,
-"net5": -0.02702
+"rule": "1.2",
+"entry_day": "2026-12-03",
+"entry_date": "2026-12-03",
+"entry_open": 79.4685,
+"r5": -0.023,
+"ab5": -0.01441,
+"net5": -0.02041
 },
 "dette": {
 "p_gain": 0.4256,
@@ -1303,6 +1341,13 @@
 "Au 21e jour de bourse, CZFS a battu IWM de plus du seuil de la transaction"
 ],
 "version_methode": "dette-v1"
+},
+"outcome_v1_1": {
+"entry_date": "2026-12-02",
+"entry_open": 81.55,
+"r5": -0.04059,
+"ab5": -0.02102,
+"net5": -0.02702
 }
 },
 {
@@ -1513,11 +1558,13 @@
 },
 "scored_at": "2026-12-03T00:13:29+00:00",
 "outcome": {
-"entry_date": "2026-12-02",
-"entry_open": 5.18,
-"r5": -0.10618,
-"ab5": -0.08831,
-"net5": -0.09431
+"rule": "1.2",
+"entry_day": "2026-12-03",
+"entry_date": "2026-12-03",
+"entry_open": 5.2,
+"r5": -0.08269,
+"ab5": -0.0741,
+"net5": -0.0801
 },
 "dette": {
 "p_gain": 0.3894,
@@ -1536,6 +1583,13 @@
 "Jusqu'à la mi-décembre, l'entreprise a commencé à utiliser son programme de rachat"
 ],
 "version_methode": "dette-v1"
+},
+"outcome_v1_1": {
+"entry_date": "2026-12-02",
+"entry_open": 5.18,
+"r5": -0.10618,
+"ab5": -0.08831,
+"net5": -0.09431
 }
 },
 {
@@ -1800,11 +1854,13 @@
 },
 "scored_at": "2026-12-03T00:41:35+00:00",
 "outcome": {
-"entry_date": "2026-12-02",
-"entry_open": 5.71,
-"r5": -0.12084,
-"ab5": -0.10297,
-"net5": -0.10897
+"rule": "1.2",
+"entry_day": "2026-12-03",
+"entry_date": "2026-12-03",
+"entry_open": 5.67,
+"r5": -0.03439,
+"ab5": -0.0258,
+"net5": -0.0318
 },
 "dette": {
 "p_gain": 0.4013,
@@ -1823,6 +1879,13 @@
 "Les investisseurs se sont aussi concentrés sur la montée en cadence de la production à Houston."
 ],
 "version_methode": "dette-v1"
+},
+"outcome_v1_1": {
+"entry_date": "2026-12-02",
+"entry_open": 5.71,
+"r5": -0.12084,
+"ab5": -0.10297,
+"net5": -0.10897
 }
 },
 {
@@ -2032,11 +2095,13 @@
 },
 "scored_at": "2026-12-03T00:13:53+00:00",
 "outcome": {
-"entry_date": "2026-12-02",
-"entry_open": 5.18,
-"r5": -0.10618,
-"ab5": -0.08831,
-"net5": -0.09431
+"rule": "1.2",
+"entry_day": "2026-12-03",
+"entry_date": "2026-12-03",
+"entry_open": 5.2,
+"r5": -0.08269,
+"ab5": -0.0741,
+"net5": -0.0801
 },
 "dette": {
 "p_gain": 0.4378,
@@ -2055,6 +2120,13 @@
 "D'ici la fin de l'année, les actions sont remontées vers leurs sommets d'automne."
 ],
 "version_methode": "dette-v1"
+},
+"outcome_v1_1": {
+"entry_date": "2026-12-02",
+"entry_open": 5.18,
+"r5": -0.10618,
+"ab5": -0.08831,
+"net5": -0.09431
 }
 },
 {
@@ -2306,11 +2378,13 @@
 },
 "scored_at": "2026-12-03T00:13:08+00:00",
 "outcome": {
-"entry_date": "2026-12-02",
-"entry_open": 1.14,
-"r5": -0.00298,
-"ab5": 0.01488,
-"net5": 0.00888
+"rule": "1.2",
+"entry_day": "2026-12-03",
+"entry_date": "2026-12-03",
+"entry_open": 1.23,
+"r5": -0.11382,
+"ab5": -0.10523,
+"net5": -0.11123
 },
 "dette": {
 "p_gain": 0.4013,
@@ -2329,6 +2403,13 @@
 "Des vendeurs à découvert s'étaient accumulés après la baisse de l'objectif par UBS"
 ],
 "version_methode": "dette-v1"
+},
+"outcome_v1_1": {
+"entry_date": "2026-12-02",
+"entry_open": 1.14,
+"r5": -0.00298,
+"ab5": 0.01488,
+"net5": 0.00888
 }
 },
 {
@@ -2580,11 +2661,13 @@
 },
 "scored_at": "2026-12-03T00:42:01+00:00",
 "outcome": {
-"entry_date": "2026-12-02",
-"entry_open": 5.9,
-"r5": -0.08475,
-"ab5": -0.06688,
-"net5": -0.07288
+"rule": "1.2",
+"entry_day": "2026-12-03",
+"entry_date": "2026-12-03",
+"entry_open": 5.66,
+"r5": -0.0477,
+"ab5": -0.03912,
+"net5": -0.04512
 },
 "dette": {
 "p_gain": 0.343,
@@ -2603,6 +2686,13 @@
 "Le titre est remonté vers son plus haut sur 52 semaines"
 ],
 "version_methode": "dette-v1"
+},
+"outcome_v1_1": {
+"entry_date": "2026-12-02",
+"entry_open": 5.9,
+"r5": -0.08475,
+"ab5": -0.06688,
+"net5": -0.07288
 }
 },
 {
@@ -2814,11 +2904,13 @@
 },
 "scored_at": "2026-12-03T00:14:15+00:00",
 "outcome": {
-"entry_date": "2026-12-02",
-"entry_open": 5.18,
-"r5": -0.10618,
-"ab5": -0.08831,
-"net5": -0.09431
+"rule": "1.2",
+"entry_day": "2026-12-03",
+"entry_date": "2026-12-03",
+"entry_open": 5.2,
+"r5": -0.08269,
+"ab5": -0.0741,
+"net5": -0.0801
 },
 "dette": {
 "p_gain": 0.5744,
@@ -2837,6 +2929,13 @@
 "Traders read the insider filing together with the quarterly results."
 ],
 "version_methode": "dette-v1"
+},
+"outcome_v1_1": {
+"entry_date": "2026-12-02",
+"entry_open": 5.18,
+"r5": -0.10618,
+"ab5": -0.08831,
+"net5": -0.09431
 }
 },
 {
@@ -3010,11 +3109,13 @@
 },
 "scored_at": "2026-12-03T00:41:44+00:00",
 "outcome": {
-"entry_date": "2026-12-02",
-"entry_open": 55.99,
-"r5": -0.00268,
-"ab5": 0.01689,
-"net5": 0.01089
+"rule": "1.2",
+"entry_day": "2026-12-03",
+"entry_date": "2026-12-03",
+"entry_open": 56.0,
+"r5": -0.01661,
+"ab5": -0.00802,
+"net5": -0.01402
 },
 "dette": {
 "p_gain": 0.6225,
@@ -3033,6 +3134,13 @@
 "Des acheteurs en quête de revenu sont revenus sur GAM"
 ],
 "version_methode": "dette-v1"
+},
+"outcome_v1_1": {
+"entry_date": "2026-12-02",
+"entry_open": 55.99,
+"r5": -0.00268,
+"ab5": 0.01689,
+"net5": 0.01089
 }
 },
 {
@@ -3195,11 +3303,13 @@
 },
 "scored_at": "2026-12-03T00:41:06+00:00",
 "outcome": {
-"entry_date": "2026-12-02",
-"entry_open": 24.04,
-"r5": -0.03619,
-"ab5": -0.01832,
-"net5": -0.02432
+"rule": "1.2",
+"entry_day": "2026-12-03",
+"entry_date": "2026-12-03",
+"entry_open": 23.43,
+"r5": -0.02134,
+"ab5": -0.01275,
+"net5": -0.01875
 },
 "dette": {
 "p_gain": 0.4626,
@@ -3218,6 +3328,13 @@
 "Des investisseurs chasseurs de bonnes affaires ont remarqué le groupe d'achats d'initiés."
 ],
 "version_methode": "dette-v1"
+},
+"outcome_v1_1": {
+"entry_date": "2026-12-02",
+"entry_open": 24.04,
+"r5": -0.03619,
+"ab5": -0.01832,
+"net5": -0.02432
 }
 },
 {
@@ -3392,11 +3509,13 @@
 },
 "scored_at": "2026-12-03T00:41:53+00:00",
 "outcome": {
-"entry_date": "2026-12-02",
-"entry_open": 55.99,
-"r5": -0.00268,
-"ab5": 0.01689,
-"net5": 0.01089
+"rule": "1.2",
+"entry_day": "2026-12-03",
+"entry_date": "2026-12-03",
+"entry_open": 56.0,
+"r5": -0.01661,
+"ab5": -0.00802,
+"net5": -0.01402
 },
 "dette": {
 "p_gain": 0.657,
@@ -3415,6 +3534,13 @@
 "Des investisseurs en quête de revenu et de décotes sont intervenus à l'achat sur GAM."
 ],
 "version_methode": "dette-v1"
+},
+"outcome_v1_1": {
+"entry_date": "2026-12-02",
+"entry_open": 55.99,
+"r5": -0.00268,
+"ab5": 0.01689,
+"net5": 0.01089
 }
 },
 {
@@ -3638,11 +3764,13 @@
 },
 "scored_at": "2026-12-03T00:14:45+00:00",
 "outcome": {
-"entry_date": "2026-12-02",
-"entry_open": 4.69,
-"r5": -0.15657,
-"ab5": -0.13699,
-"net5": -0.14299
+"rule": "1.2",
+"entry_day": "2026-12-03",
+"entry_date": "2026-12-03",
+"entry_open": 3.91,
+"r5": -0.03836,
+"ab5": -0.02978,
+"net5": -0.03578
 },
 "dette": {
 "p_gain": 0.5374,
@@ -3661,6 +3789,13 @@
 "Les vendeurs à court terme se sont épuisés"
 ],
 "version_methode": "dette-v1"
+},
+"outcome_v1_1": {
+"entry_date": "2026-12-02",
+"entry_open": 4.69,
+"r5": -0.15657,
+"ab5": -0.13699,
+"net5": -0.14299
 }
 },
 {
@@ -3898,11 +4033,13 @@
 },
 "scored_at": "2026-12-03T00:16:27+00:00",
 "outcome": {
-"entry_date": "2026-12-02",
-"entry_open": 35.25,
-"r5": -0.01986,
-"ab5": -0.00199,
-"net5": -0.00799
+"rule": "1.2",
+"entry_day": "2026-12-03",
+"entry_date": "2026-12-03",
+"entry_open": 35.4,
+"r5": -0.01469,
+"ab5": -0.0061,
+"net5": -0.0121
 },
 "dette": {
 "p_gain": 0.5622,
@@ -3921,6 +4058,13 @@
 "Les investisseurs de revenu attirés par les listes de Dividend Kings sont revenus."
 ],
 "version_methode": "dette-v1"
+},
+"outcome_v1_1": {
+"entry_date": "2026-12-02",
+"entry_open": 35.25,
+"r5": -0.01986,
+"ab5": -0.00199,
+"net5": -0.00799
 }
 },
 {
@@ -4080,11 +4224,13 @@
 },
 "scored_at": "2026-12-03T00:41:23+00:00",
 "outcome": {
-"entry_date": "2026-12-02",
-"entry_open": 24.04,
-"r5": -0.03619,
-"ab5": -0.01832,
-"net5": -0.02432
+"rule": "1.2",
+"entry_day": "2026-12-03",
+"entry_date": "2026-12-03",
+"entry_open": 23.43,
+"r5": -0.02134,
+"ab5": -0.01275,
+"net5": -0.01875
 },
 "dette": {
 "p_gain": 0.4502,
@@ -4103,6 +4249,13 @@
 "À la clôture de la position, l'action a battu l'IWM"
 ],
 "version_methode": "dette-v1"
+},
+"outcome_v1_1": {
+"entry_date": "2026-12-02",
+"entry_open": 24.04,
+"r5": -0.03619,
+"ab5": -0.01832,
+"net5": -0.02432
 }
 },
 {
@@ -4368,11 +4521,13 @@
 "scored_at": "2026-12-03T00:15:55+00:00",
 "notified": true,
 "outcome": {
-"entry_date": "2026-12-02",
-"entry_open": 12.05,
-"r5": -0.12739,
-"ab5": -0.10952,
-"net5": -0.11552
+"rule": "1.2",
+"entry_day": "2026-12-03",
+"entry_date": "2026-12-03",
+"entry_open": 12.55,
+"r5": -0.1012,
+"ab5": -0.09261,
+"net5": -0.09861
 },
 "notified_at": "2026-12-03T00:15:55+00:00",
 "reminded": true,
@@ -4393,6 +4548,13 @@
 "La direction a soutenu que les composants conformes NDAA complètent l'effort des constructeurs de Detroit plutôt que de le concurrencer"
 ],
 "version_methode": "dette-v1"
+},
+"outcome_v1_1": {
+"entry_date": "2026-12-02",
+"entry_open": 12.05,
+"r5": -0.12739,
+"ab5": -0.10952,
+"net5": -0.11552
 }
 },
 {
@@ -4553,11 +4715,13 @@
 },
 "scored_at": "2026-12-03T00:41:15+00:00",
 "outcome": {
-"entry_date": "2026-12-02",
-"entry_open": 24.04,
-"r5": -0.03619,
-"ab5": -0.01832,
-"net5": -0.02432
+"rule": "1.2",
+"entry_day": "2026-12-03",
+"entry_date": "2026-12-03",
+"entry_open": 23.43,
+"r5": -0.02134,
+"ab5": -0.01275,
+"net5": -0.01875
 },
 "dette": {
 "p_gain": 0.343,
@@ -4576,6 +4740,13 @@
 "CWBC slowly recovered from its lows in early December"
 ],
 "version_methode": "dette-v1"
+},
+"outcome_v1_1": {
+"entry_date": "2026-12-02",
+"entry_open": 24.04,
+"r5": -0.03619,
+"ab5": -0.01832,
+"net5": -0.02432
 }
 },
 {
@@ -4831,11 +5002,13 @@
 },
 "scored_at": "2026-12-04T00:07:40+00:00",
 "outcome": {
-"entry_date": "2026-12-03",
-"entry_open": 6.52,
-"r5": -0.04755,
-"ab5": -0.03688,
-"net5": -0.04288
+"rule": "1.2",
+"entry_day": "2026-12-04",
+"entry_date": "2026-12-04",
+"entry_open": 6.4761,
+"r5": -0.0625,
+"ab5": -0.016,
+"net5": -0.022
 },
 "dette": {
 "p_gain": 0.5125,
@@ -4854,6 +5027,13 @@
 "Le titre est remonté légèrement vers la trajectoire de reprise soutenue par UBS"
 ],
 "version_methode": "dette-v1"
+},
+"outcome_v1_1": {
+"entry_date": "2026-12-03",
+"entry_open": 6.52,
+"r5": -0.04755,
+"ab5": -0.03688,
+"net5": -0.04288
 }
 },
 {
@@ -5071,11 +5251,13 @@
 },
 "scored_at": "2026-12-04T02:16:30+00:00",
 "outcome": {
-"entry_date": "2026-12-03",
-"entry_open": 1.79,
-"r5": 0.02235,
-"ab5": 0.03301,
-"net5": 0.02701
+"rule": "1.2",
+"entry_day": "2026-12-04",
+"entry_date": "2026-12-04",
+"entry_open": 1.76,
+"r5": 0.0625,
+"ab5": 0.109,
+"net5": 0.103
 },
 "dette": {
 "p_gain": 0.5744,
@@ -5094,6 +5276,13 @@
 "Une nouvelle annonce de contrat de défense a fait monter PUSA."
 ],
 "version_methode": "dette-v1"
+},
+"outcome_v1_1": {
+"entry_date": "2026-12-03",
+"entry_open": 1.79,
+"r5": 0.02235,
+"ab5": 0.03301,
+"net5": 0.02701
 }
 },
 {
@@ -5255,11 +5444,13 @@
 },
 "scored_at": "2026-12-04T00:31:00+00:00",
 "outcome": {
-"entry_date": "2026-12-03",
-"entry_open": 23.43,
-"r5": 0.0,
-"ab5": 0.01066,
-"net5": 0.00466
+"rule": "1.2",
+"entry_day": "2026-12-04",
+"entry_date": "2026-12-04",
+"entry_open": 23.64,
+"r5": -0.04695,
+"ab5": -0.00046,
+"net5": -0.00646
 },
 "dette": {
 "p_gain": 0.4626,
@@ -5278,6 +5469,13 @@
 "Des achats soutenus ont ramené l'action vers 25 $"
 ],
 "version_methode": "dette-v1"
+},
+"outcome_v1_1": {
+"entry_date": "2026-12-03",
+"entry_open": 23.43,
+"r5": 0.0,
+"ab5": 0.01066,
+"net5": 0.00466
 }
 },
 {
@@ -5512,11 +5710,13 @@
 },
 "scored_at": "2026-12-04T00:07:47+00:00",
 "outcome": {
-"entry_date": "2026-12-03",
-"entry_open": 8.43,
-"r5": 0.01423,
-"ab5": 0.0249,
-"net5": 0.0189
+"rule": "1.2",
+"entry_day": "2026-12-04",
+"entry_date": "2026-12-04",
+"entry_open": 7.96,
+"r5": -0.01633,
+"ab5": 0.03016,
+"net5": 0.02416
 },
 "dette": {
 "p_gain": 0.6682,
@@ -5535,6 +5735,13 @@
 "En décembre, un intérêt précoce des clients pour Cue est apparu"
 ],
 "version_methode": "dette-v1"
+},
+"outcome_v1_1": {
+"entry_date": "2026-12-03",
+"entry_open": 8.43,
+"r5": 0.01423,
+"ab5": 0.0249,
+"net5": 0.0189
 }
 },
 {
@@ -5750,11 +5957,13 @@
 },
 "scored_at": "2026-12-04T02:16:39+00:00",
 "outcome": {
-"entry_date": "2026-12-03",
-"entry_open": 1.79,
-"r5": 0.02235,
-"ab5": 0.03301,
-"net5": 0.02701
+"rule": "1.2",
+"entry_day": "2026-12-04",
+"entry_date": "2026-12-04",
+"entry_open": 1.76,
+"r5": 0.0625,
+"ab5": 0.109,
+"net5": 0.103
 },
 "dette": {
 "p_gain": 0.4256,
@@ -5773,6 +5982,13 @@
 "Le rebond ne s'est pas estompé après l'entrée"
 ],
 "version_methode": "dette-v1"
+},
+"outcome_v1_1": {
+"entry_date": "2026-12-03",
+"entry_open": 1.79,
+"r5": 0.02235,
+"ab5": 0.03301,
+"net5": 0.02701
 }
 },
 {
@@ -6013,11 +6229,13 @@
 },
 "scored_at": "2026-12-04T00:08:22+00:00",
 "outcome": {
-"entry_date": "2026-12-03",
-"entry_open": 35.4,
-"r5": -0.0428,
-"ab5": -0.03213,
-"net5": -0.03813
+"rule": "1.2",
+"entry_day": "2026-12-04",
+"entry_date": "2026-12-04",
+"entry_open": 36.55,
+"r5": -0.05992,
+"ab5": -0.01342,
+"net5": -0.01942
 },
 "dette": {
 "p_gain": 0.5744,
@@ -6036,6 +6254,13 @@
 "Les investisseurs ont perçu cette nomination comme une nouvelle impulsion pour corriger les problèmes de coûts de la division."
 ],
 "version_methode": "dette-v1"
+},
+"outcome_v1_1": {
+"entry_date": "2026-12-03",
+"entry_open": 35.4,
+"r5": -0.0428,
+"ab5": -0.03213,
+"net5": -0.03813
 }
 },
 {
@@ -6281,11 +6506,13 @@
 },
 "scored_at": "2026-12-04T00:31:06+00:00",
 "outcome": {
-"entry_date": "2026-12-03",
-"entry_open": 12.12,
-"r5": -0.0033,
-"ab5": 0.00736,
-"net5": 0.00136
+"rule": "1.2",
+"entry_day": "2026-12-04",
+"entry_date": "2026-12-04",
+"entry_open": 12.17,
+"r5": 0.00822,
+"ab5": 0.05471,
+"net5": 0.04871
 },
 "dette": {
 "p_gain": 0.5744,
@@ -6304,6 +6531,13 @@
 "Des rumeurs d'acquéreurs potentiels pour Fluid Quip ont circulé"
 ],
 "version_methode": "dette-v1"
+},
+"outcome_v1_1": {
+"entry_date": "2026-12-03",
+"entry_open": 12.12,
+"r5": -0.0033,
+"ab5": 0.00736,
+"net5": 0.00136
 }
 },
 {
@@ -6552,11 +6786,13 @@
 },
 "scored_at": "2026-12-05T00:22:29+00:00",
 "outcome": {
-"entry_date": "2026-12-04",
-"entry_open": 12.17,
-"r5": 0.04519,
-"ab5": 0.07021,
-"net5": 0.06421
+"rule": "1.2",
+"entry_day": "2026-12-07",
+"entry_date": "2026-12-07",
+"entry_open": 12.38,
+"r5": -0.02423,
+"ab5": 0.01815,
+"net5": 0.01215
 },
 "dette": {
 "p_gain": 0.3894,
@@ -6575,6 +6811,13 @@
 "The stock finished the window comfortably"
 ],
 "version_methode": "dette-v1"
+},
+"outcome_v1_1": {
+"entry_date": "2026-12-04",
+"entry_open": 12.17,
+"r5": 0.04519,
+"ab5": 0.07021,
+"net5": 0.06421
 }
 },
 {
@@ -6744,11 +6987,13 @@
 },
 "scored_at": "2026-12-05T00:20:42+00:00",
 "outcome": {
-"entry_date": "2026-12-04",
-"entry_open": 13.75,
-"r5": -0.04291,
-"ab5": -0.01789,
-"net5": -0.02389
+"rule": "1.2",
+"entry_day": "2026-12-07",
+"entry_date": "2026-12-07",
+"entry_open": 13.48,
+"r5": -0.0408,
+"ab5": 0.00158,
+"net5": -0.00442
 },
 "dette": {
 "p_gain": 0.5744,
@@ -6767,6 +7012,13 @@
 "La banque a renouvelé son programme de rachat d'actions à la mi-décembre"
 ],
 "version_methode": "dette-v1"
+},
+"outcome_v1_1": {
+"entry_date": "2026-12-04",
+"entry_open": 13.75,
+"r5": -0.04291,
+"ab5": -0.01789,
+"net5": -0.02389
 }
 },
 {
@@ -6935,11 +7187,13 @@
 },
 "scored_at": "2026-12-05T00:19:53+00:00",
 "outcome": {
-"entry_date": "2026-12-04",
-"entry_open": 30.32,
-"r5": -0.05986,
-"ab5": -0.03484,
-"net5": -0.04084
+"rule": "1.2",
+"entry_day": "2026-12-07",
+"entry_date": "2026-12-07",
+"entry_open": 29.648,
+"r5": -0.07245,
+"ab5": -0.03007,
+"net5": -0.03607
 },
 "dette": {
 "p_gain": 0.5622,
@@ -6958,6 +7212,13 @@
 "BCML kept most of its gains through the year-end period."
 ],
 "version_methode": "dette-v1"
+},
+"outcome_v1_1": {
+"entry_date": "2026-12-04",
+"entry_open": 30.32,
+"r5": -0.05986,
+"ab5": -0.03484,
+"net5": -0.04084
 }
 },
 {
@@ -7229,11 +7490,13 @@
 },
 "scored_at": "2026-12-05T00:24:42+00:00",
 "outcome": {
-"entry_date": "2026-12-04",
-"entry_open": 7.2,
-"r5": -0.125,
-"ab5": -0.09998,
-"net5": -0.10598
+"rule": "1.2",
+"entry_day": "2026-12-07",
+"entry_date": "2026-12-07",
+"entry_open": 6.79,
+"r5": -0.08689,
+"ab5": -0.04451,
+"net5": -0.05051
 },
 "dette": {
 "p_gain": 0.6106,
@@ -7252,6 +7515,13 @@
 "Les acheteurs ont continué d'acheter en décembre vers l'objectif de 9 $ de Baird"
 ],
 "version_methode": "dette-v1"
+},
+"outcome_v1_1": {
+"entry_date": "2026-12-04",
+"entry_open": 7.2,
+"r5": -0.125,
+"ab5": -0.09998,
+"net5": -0.10598
 }
 },
 {
@@ -7504,11 +7774,13 @@
 },
 "scored_at": "2026-12-05T00:23:22+00:00",
 "outcome": {
-"entry_date": "2026-12-04",
-"entry_open": 12.17,
-"r5": 0.04519,
-"ab5": 0.07021,
-"net5": 0.06421
+"rule": "1.2",
+"entry_day": "2026-12-07",
+"entry_date": "2026-12-07",
+"entry_open": 12.38,
+"r5": -0.02423,
+"ab5": 0.01815,
+"net5": 0.01215
 },
 "dette": {
 "p_gain": 0.4502,
@@ -7527,6 +7799,13 @@
 "GPRE a tenu son niveau et a continué de grimper progressivement."
 ],
 "version_methode": "dette-v1"
+},
+"outcome_v1_1": {
+"entry_date": "2026-12-04",
+"entry_open": 12.17,
+"r5": 0.04519,
+"ab5": 0.07021,
+"net5": 0.06421
 }
 },
 {
@@ -7714,11 +7993,13 @@
 },
 "scored_at": "2026-12-05T00:20:30+00:00",
 "outcome": {
-"entry_date": "2026-12-04",
-"entry_open": 47.8,
-"r5": -0.05377,
-"ab5": -0.02875,
-"net5": -0.03475
+"rule": "1.2",
+"entry_day": "2026-12-07",
+"entry_date": "2026-12-07",
+"entry_open": 46.86,
+"r5": -0.05442,
+"ab5": -0.01204,
+"net5": -0.01804
 },
 "dette": {
 "p_gain": 0.6106,
@@ -7737,6 +8018,13 @@
 "Le support du marteau a tenu après la décision."
 ],
 "version_methode": "dette-v1"
+},
+"outcome_v1_1": {
+"entry_date": "2026-12-04",
+"entry_open": 47.8,
+"r5": -0.05377,
+"ab5": -0.02875,
+"net5": -0.03475
 }
 },
 {
@@ -7896,11 +8184,13 @@
 },
 "scored_at": "2026-12-05T00:24:15+00:00",
 "outcome": {
-"entry_date": "2026-12-04",
-"entry_open": 8.42,
-"r5": -0.00238,
-"ab5": 0.02264,
-"net5": 0.01664
+"rule": "1.2",
+"entry_day": "2026-12-07",
+"entry_date": "2026-12-07",
+"entry_open": 8.3111,
+"r5": -0.00358,
+"ab5": 0.0388,
+"net5": 0.0328
 },
 "dette": {
 "p_gain": 0.475,
@@ -7919,6 +8209,13 @@
 "The discount to net asset value narrowed"
 ],
 "version_methode": "dette-v1"
+},
+"outcome_v1_1": {
+"entry_date": "2026-12-04",
+"entry_open": 8.42,
+"r5": -0.00238,
+"ab5": 0.02264,
+"net5": 0.01664
 }
 },
 {
@@ -8162,11 +8459,13 @@
 },
 "scored_at": "2026-12-05T00:21:11+00:00",
 "outcome": {
-"entry_date": "2026-12-04",
-"entry_open": 12.4,
-"r5": -0.13065,
-"ab5": -0.10563,
-"net5": -0.11163
+"rule": "1.2",
+"entry_day": "2026-12-07",
+"entry_date": "2026-12-07",
+"entry_open": 12.36,
+"r5": -0.17233,
+"ab5": -0.12995,
+"net5": -0.13595
 },
 "dette": {
 "p_gain": 0.475,
@@ -8185,6 +8484,13 @@
 "À la mi-décembre, les vendeurs à découvert semblaient se retirer"
 ],
 "version_methode": "dette-v1"
+},
+"outcome_v1_1": {
+"entry_date": "2026-12-04",
+"entry_open": 12.4,
+"r5": -0.13065,
+"ab5": -0.10563,
+"net5": -0.11163
 }
 },
 {
@@ -8430,11 +8736,13 @@
 },
 "scored_at": "2026-12-05T00:48:17+00:00",
 "outcome": {
-"entry_date": "2026-12-04",
-"entry_open": 5.04,
-"r5": 0.05754,
-"ab5": 0.08256,
-"net5": 0.07656
+"rule": "1.2",
+"entry_day": "2026-12-07",
+"entry_date": "2026-12-07",
+"entry_open": 4.67,
+"r5": -0.07281,
+"ab5": -0.03043,
+"net5": -0.03643
 },
 "dette": {
 "p_gain": 0.4378,
@@ -8453,6 +8761,13 @@
 "Des vendeurs ont mis en doute la faible part garantie des 460 millions de dollars."
 ],
 "version_methode": "dette-v1"
+},
+"outcome_v1_1": {
+"entry_date": "2026-12-04",
+"entry_open": 5.04,
+"r5": 0.05754,
+"ab5": 0.08256,
+"net5": 0.07656
 }
 },
 {
@@ -8701,11 +9016,13 @@
 },
 "scored_at": "2026-12-05T00:22:56+00:00",
 "outcome": {
-"entry_date": "2026-12-04",
-"entry_open": 12.17,
-"r5": 0.04519,
-"ab5": 0.07021,
-"net5": 0.06421
+"rule": "1.2",
+"entry_day": "2026-12-07",
+"entry_date": "2026-12-07",
+"entry_open": 12.38,
+"r5": -0.02423,
+"ab5": 0.01815,
+"net5": 0.01215
 },
 "dette": {
 "p_gain": 0.3318,
@@ -8724,6 +9041,13 @@
 "Les vendeurs à découvert qui avaient pesé sur le titre ont couvert leurs positions."
 ],
 "version_methode": "dette-v1"
+},
+"outcome_v1_1": {
+"entry_date": "2026-12-04",
+"entry_open": 12.17,
+"r5": 0.04519,
+"ab5": 0.07021,
+"net5": 0.06421
 }
 },
 {
@@ -8916,11 +9240,13 @@
 },
 "scored_at": "2026-12-05T00:23:43+00:00",
 "outcome": {
-"entry_date": "2026-12-04",
-"entry_open": 22.27,
-"r5": -0.05029,
-"ab5": -0.02527,
-"net5": -0.03127
+"rule": "1.2",
+"entry_day": "2026-12-07",
+"entry_date": "2026-12-07",
+"entry_open": 21.95,
+"r5": -0.05513,
+"ab5": -0.01275,
+"net5": -0.01875
 },
 "dette": {
 "p_gain": 0.6457,
@@ -8939,6 +9265,13 @@
 "Après l'entrée, le titre est resté stable."
 ],
 "version_methode": "dette-v1"
+},
+"outcome_v1_1": {
+"entry_date": "2026-12-04",
+"entry_open": 22.27,
+"r5": -0.05029,
+"ab5": -0.02527,
+"net5": -0.03127
 }
 },
 {
@@ -9108,11 +9441,13 @@
 },
 "scored_at": "2026-12-05T00:20:36+00:00",
 "outcome": {
-"entry_date": "2026-12-04",
-"entry_open": 13.75,
-"r5": -0.04291,
-"ab5": -0.01789,
-"net5": -0.02389
+"rule": "1.2",
+"entry_day": "2026-12-07",
+"entry_date": "2026-12-07",
+"entry_open": 13.48,
+"r5": -0.0408,
+"ab5": 0.00158,
+"net5": -0.00442
 },
 "dette": {
 "p_gain": 0.4502,
@@ -9131,6 +9466,13 @@
 "Le titre a nettement surperformé IWM sur la période"
 ],
 "version_methode": "dette-v1"
+},
+"outcome_v1_1": {
+"entry_date": "2026-12-04",
+"entry_open": 13.75,
+"r5": -0.04291,
+"ab5": -0.01789,
+"net5": -0.02389
 }
 },
 {
@@ -9381,11 +9723,13 @@
 },
 "scored_at": "2026-12-05T00:21:39+00:00",
 "outcome": {
-"entry_date": "2026-12-04",
-"entry_open": 12.17,
-"r5": 0.04519,
-"ab5": 0.07021,
-"net5": 0.06421
+"rule": "1.2",
+"entry_day": "2026-12-07",
+"entry_date": "2026-12-07",
+"entry_open": 12.38,
+"r5": -0.02423,
+"ab5": 0.01815,
+"net5": 0.01215
 },
 "dette": {
 "p_gain": 0.5744,
@@ -9404,6 +9748,13 @@
 "Les vendeurs à découvert ont réduit leurs positions d'ici la fin de l'année"
 ],
 "version_methode": "dette-v1"
+},
+"outcome_v1_1": {
+"entry_date": "2026-12-04",
+"entry_open": 12.17,
+"r5": 0.04519,
+"ab5": 0.07021,
+"net5": 0.06421
 }
 },
 {
@@ -9651,11 +10002,13 @@
 },
 "scored_at": "2026-12-05T00:48:07+00:00",
 "outcome": {
-"entry_date": "2026-12-04",
-"entry_open": 5.04,
-"r5": 0.05754,
-"ab5": 0.08256,
-"net5": 0.07656
+"rule": "1.2",
+"entry_day": "2026-12-07",
+"entry_date": "2026-12-07",
+"entry_open": 4.67,
+"r5": -0.07281,
+"ab5": -0.03043,
+"net5": -0.03643
 },
 "dette": {
 "p_gain": 0.4013,
@@ -9674,6 +10027,13 @@
 "La direction a présenté des plans pour redéployer les mineurs conservés."
 ],
 "version_methode": "dette-v1"
+},
+"outcome_v1_1": {
+"entry_date": "2026-12-04",
+"entry_open": 5.04,
+"r5": 0.05754,
+"ab5": 0.08256,
+"net5": 0.07656
 }
 },
 {
@@ -9927,11 +10287,13 @@
 },
 "scored_at": "2026-12-05T00:23:29+00:00",
 "outcome": {
-"entry_date": "2026-12-04",
-"entry_open": 5.5,
-"r5": -0.01745,
-"ab5": 0.00756,
-"net5": 0.00156
+"rule": "1.2",
+"entry_day": "2026-12-07",
+"entry_date": "2026-12-07",
+"entry_open": 5.44,
+"r5": -0.13419,
+"ab5": -0.09181,
+"net5": -0.09781
 },
 "dette": {
 "p_gain": 0.6106,
@@ -9950,6 +10312,13 @@
 "Au 21e jour de bourse, GRNT a battu IWM de plus que les coûts de transaction"
 ],
 "version_methode": "dette-v1"
+},
+"outcome_v1_1": {
+"entry_date": "2026-12-04",
+"entry_open": 5.5,
+"r5": -0.01745,
+"ab5": 0.00756,
+"net5": 0.00156
 }
 },
 {
@@ -10119,11 +10488,13 @@
 },
 "scored_at": "2026-12-05T00:23:37+00:00",
 "outcome": {
-"entry_date": "2026-12-04",
-"entry_open": 34.69,
-"r5": -0.02364,
-"ab5": 0.00138,
-"net5": -0.00462
+"rule": "1.2",
+"entry_day": "2026-12-07",
+"entry_date": "2026-12-07",
+"entry_open": 34.71,
+"r5": -0.06799,
+"ab5": -0.02561,
+"net5": -0.03161
 },
 "dette": {
 "p_gain": 0.4502,
@@ -10142,6 +10513,13 @@
 "IBCP a terminé la fenêtre devant IWM."
 ],
 "version_methode": "dette-v1"
+},
+"outcome_v1_1": {
+"entry_date": "2026-12-04",
+"entry_open": 34.69,
+"r5": -0.02364,
+"ab5": 0.00138,
+"net5": -0.00462
 }
 },
 {
@@ -10397,11 +10775,13 @@
 "notified": true,
 "notified_at": "2026-12-05T00:24:42+00:00",
 "outcome": {
-"entry_date": "2026-12-04",
-"entry_open": 25.845,
-"r5": -0.00716,
-"ab5": 0.01786,
-"net5": 0.01186
+"rule": "1.2",
+"entry_day": "2026-12-07",
+"entry_date": "2026-12-07",
+"entry_open": 26.11,
+"r5": -0.05707,
+"ab5": -0.01469,
+"net5": -0.02069
 },
 "reminded": true,
 "dette": {
@@ -10421,6 +10801,13 @@
 "Le marché a interprété ces éléments comme un vrai élan plutôt qu'une défense."
 ],
 "version_methode": "dette-v1"
+},
+"outcome_v1_1": {
+"entry_date": "2026-12-04",
+"entry_open": 25.845,
+"r5": -0.00716,
+"ab5": 0.01786,
+"net5": 0.01186
 }
 },
 {
@@ -10670,11 +11057,13 @@
 },
 "scored_at": "2026-12-05T00:22:08+00:00",
 "outcome": {
-"entry_date": "2026-12-04",
-"entry_open": 12.17,
-"r5": 0.04519,
-"ab5": 0.07021,
-"net5": 0.06421
+"rule": "1.2",
+"entry_day": "2026-12-07",
+"entry_date": "2026-12-07",
+"entry_open": 12.38,
+"r5": -0.02423,
+"ab5": 0.01815,
+"net5": 0.01215
 },
 "dette": {
 "p_gain": 0.4502,
@@ -10693,6 +11082,13 @@
 "Les vendeurs à découvert ont racheté leurs positions d'ici la fin d'année"
 ],
 "version_methode": "dette-v1"
+},
+"outcome_v1_1": {
+"entry_date": "2026-12-04",
+"entry_open": 12.17,
+"r5": 0.04519,
+"ab5": 0.07021,
+"net5": 0.06421
 }
 },
 {
@@ -10930,11 +11326,13 @@
 },
 "scored_at": "2026-12-05T00:48:39+00:00",
 "outcome": {
-"entry_date": "2026-12-04",
-"entry_open": 16.28,
-"r5": -0.04177,
-"ab5": -0.01675,
-"net5": -0.02275
+"rule": "1.2",
+"entry_day": "2026-12-07",
+"entry_date": "2026-12-07",
+"entry_open": 15.3,
+"r5": 0.0549,
+"ab5": 0.09728,
+"net5": 0.09128
 },
 "dette": {
 "p_gain": 0.5866,
@@ -10953,6 +11351,13 @@
 "Pendant décembre l'entreprise a semblé racheter régulièrement ses actions"
 ],
 "version_methode": "dette-v1"
+},
+"outcome_v1_1": {
+"entry_date": "2026-12-04",
+"entry_open": 16.28,
+"r5": -0.04177,
+"ab5": -0.01675,
+"net5": -0.02275
 }
 },
 {
@@ -11201,11 +11606,13 @@
 },
 "scored_at": "2026-12-05T00:24:09+00:00",
 "outcome": {
-"entry_date": "2026-12-04",
-"entry_open": 37.67,
-"r5": 0.0146,
-"ab5": 0.03962,
-"net5": 0.03362
+"rule": "1.2",
+"entry_day": "2026-12-07",
+"entry_date": "2026-12-07",
+"entry_open": 36.41,
+"r5": 0.02774,
+"ab5": 0.07012,
+"net5": 0.06412
 },
 "dette": {
 "p_gain": 0.5744,
@@ -11224,6 +11631,13 @@
 "L'action a fini nettement au-dessus de l'indice de référence"
 ],
 "version_methode": "dette-v1"
+},
+"outcome_v1_1": {
+"entry_date": "2026-12-04",
+"entry_open": 37.67,
+"r5": 0.0146,
+"ab5": 0.03962,
+"net5": 0.03362
 }
 },
 {
@@ -11459,11 +11873,13 @@
 },
 "scored_at": "2026-12-05T00:49:04+00:00",
 "outcome": {
-"entry_date": "2026-12-04",
-"entry_open": 16.28,
-"r5": -0.04177,
-"ab5": -0.01675,
-"net5": -0.02275
+"rule": "1.2",
+"entry_day": "2026-12-07",
+"entry_date": "2026-12-07",
+"entry_open": 15.3,
+"r5": 0.0549,
+"ab5": 0.09728,
+"net5": 0.09128
 },
 "dette": {
 "p_gain": 0.4256,
@@ -11482,6 +11898,13 @@
 "Les analystes sont revenus à l'argument des flux de trésorerie."
 ],
 "version_methode": "dette-v1"
+},
+"outcome_v1_1": {
+"entry_date": "2026-12-04",
+"entry_open": 16.28,
+"r5": -0.04177,
+"ab5": -0.01675,
+"net5": -0.02275
 }
 },
 {
@@ -11715,11 +12138,13 @@
 },
 "scored_at": "2026-12-06T00:20:14+00:00",
 "outcome": {
+"rule": "1.2",
+"entry_day": "2026-12-07",
 "entry_date": "2026-12-07",
 "entry_open": 5.73,
-"r5": 0.00087,
-"ab5": 0.04001,
-"net5": 0.03401
+"r5": 0.00873,
+"ab5": 0.05111,
+"net5": 0.04511
 },
 "dette": {
 "p_gain": 0.31,
@@ -11738,6 +12163,13 @@
 "À la clôture finale, MNTN a surperformé le Russell 2000 d'une marge suffisante."
 ],
 "version_methode": "dette-v1"
+},
+"outcome_v1_1": {
+"entry_date": "2026-12-07",
+"entry_open": 5.73,
+"r5": 0.00087,
+"ab5": 0.04001,
+"net5": 0.03401
 }
 },
 {
@@ -11995,11 +12427,13 @@
 },
 "scored_at": "2026-12-06T00:20:52+00:00",
 "outcome": {
+"rule": "1.2",
+"entry_day": "2026-12-07",
 "entry_date": "2026-12-07",
-"entry_open": 6.6,
-"r5": -0.06364,
-"ab5": -0.02449,
-"net5": -0.03049
+"entry_open": 6.5156,
+"r5": -0.05455,
+"ab5": -0.01217,
+"net5": -0.01817
 },
 "dette": {
 "p_gain": 0.5125,
@@ -12018,6 +12452,13 @@
 "Début janvier, l'action avait assez monté pour battre nettement l'IWM"
 ],
 "version_methode": "dette-v1"
+},
+"outcome_v1_1": {
+"entry_date": "2026-12-07",
+"entry_open": 6.6,
+"r5": -0.06364,
+"ab5": -0.02449,
+"net5": -0.03049
 }
 },
 {
@@ -12265,11 +12706,13 @@
 },
 "scored_at": "2026-12-06T00:19:29+00:00",
 "outcome": {
+"rule": "1.2",
+"entry_day": "2026-12-07",
 "entry_date": "2026-12-07",
 "entry_open": 10.14,
-"r5": -0.06706,
-"ab5": -0.02792,
-"net5": -0.03392
+"r5": -0.08383,
+"ab5": -0.04145,
+"net5": -0.04745
 },
 "dette": {
 "p_gain": 0.4502,
@@ -12288,6 +12731,13 @@
 "L'action a grimpé régulièrement jusqu'aux fêtes."
 ],
 "version_methode": "dette-v1"
+},
+"outcome_v1_1": {
+"entry_date": "2026-12-07",
+"entry_open": 10.14,
+"r5": -0.06706,
+"ab5": -0.02792,
+"net5": -0.03392
 }
 },
 {
@@ -12449,11 +12899,13 @@
 },
 "scored_at": "2026-12-06T00:18:37+00:00",
 "outcome": {
+"rule": "1.2",
+"entry_day": "2026-12-07",
 "entry_date": "2026-12-07",
 "entry_open": 23.56,
-"r5": -0.04839,
-"ab5": -0.00925,
-"net5": -0.01525
+"r5": -0.06027,
+"ab5": -0.01789,
+"net5": -0.02389
 },
 "dette": {
 "p_gain": 0.5744,
@@ -12472,6 +12924,13 @@
 "L'action a regagné une bonne partie de sa baisse de novembre"
 ],
 "version_methode": "dette-v1"
+},
+"outcome_v1_1": {
+"entry_date": "2026-12-07",
+"entry_open": 23.56,
+"r5": -0.04839,
+"ab5": -0.00925,
+"net5": -0.01525
 }
 },
 {
@@ -12632,11 +13091,13 @@
 },
 "scored_at": "2026-12-06T00:20:19+00:00",
 "outcome": {
+"rule": "1.2",
+"entry_day": "2026-12-07",
 "entry_date": "2026-12-07",
 "entry_open": 21.0,
 "r5": -0.03952,
-"ab5": 0.00456,
-"net5": -0.00144
+"ab5": 0.00286,
+"net5": -0.00314
 },
 "dette": {
 "p_gain": 0.4134,
@@ -12655,6 +13116,13 @@
 "Le rachat a probablement aidé à absorber les ventes de fin d'année pour raisons fiscales"
 ],
 "version_methode": "dette-v1"
+},
+"outcome_v1_1": {
+"entry_date": "2026-12-07",
+"entry_open": 21.0,
+"r5": -0.03952,
+"ab5": 0.00456,
+"net5": -0.00144
 }
 },
 {
@@ -12896,11 +13364,13 @@
 },
 "scored_at": "2026-12-06T00:20:07+00:00",
 "outcome": {
+"rule": "1.2",
+"entry_day": "2026-12-07",
 "entry_date": "2026-12-07",
 "entry_open": 12.36,
-"r5": -0.13916,
-"ab5": -0.10002,
-"net5": -0.10602
+"r5": -0.17233,
+"ab5": -0.12995,
+"net5": -0.13595
 },
 "dette": {
 "p_gain": 0.3659,
@@ -12919,6 +13389,13 @@
 "L'action a grimpé vers le milieu de la fourchette des 15 dollars."
 ],
 "version_methode": "dette-v1"
+},
+"outcome_v1_1": {
+"entry_date": "2026-12-07",
+"entry_open": 12.36,
+"r5": -0.13916,
+"ab5": -0.10002,
+"net5": -0.10602
 }
 },
 {
@@ -13175,11 +13652,13 @@
 },
 "scored_at": "2026-12-06T00:21:36+00:00",
 "outcome": {
+"rule": "1.2",
+"entry_day": "2026-12-07",
 "entry_date": "2026-12-07",
-"entry_open": 34.29,
-"r5": -0.00117,
-"ab5": 0.03797,
-"net5": 0.03197
+"entry_open": 34.1452,
+"r5": 0.02333,
+"ab5": 0.06571,
+"net5": 0.05971
 },
 "dette": {
 "p_gain": 0.657,
@@ -13198,6 +13677,13 @@
 "Des informations ont indiqué que l'accord progressait vers des termes définitifs"
 ],
 "version_methode": "dette-v1"
+},
+"outcome_v1_1": {
+"entry_date": "2026-12-07",
+"entry_open": 34.29,
+"r5": -0.00117,
+"ab5": 0.03797,
+"net5": 0.03197
 }
 },
 {
@@ -13366,11 +13852,13 @@
 },
 "scored_at": "2026-12-06T00:20:24+00:00",
 "outcome": {
+"rule": "1.2",
+"entry_day": "2026-12-07",
 "entry_date": "2026-12-07",
 "entry_open": 66.85,
-"r5": -0.05071,
-"ab5": -0.01157,
-"net5": -0.01757
+"r5": -0.06911,
+"ab5": -0.02673,
+"net5": -0.03273
 },
 "dette": {
 "p_gain": 0.5866,
@@ -13389,6 +13877,13 @@
 "PFIS a rebondi plus vite que les petites capitalisations en général jusqu'à la mi-décembre"
 ],
 "version_methode": "dette-v1"
+},
+"outcome_v1_1": {
+"entry_date": "2026-12-07",
+"entry_open": 66.85,
+"r5": -0.05071,
+"ab5": -0.01157,
+"net5": -0.01757
 }
 },
 {
@@ -13558,11 +14053,13 @@
 },
 "scored_at": "2026-12-06T00:19:51+00:00",
 "outcome": {
+"rule": "1.2",
+"entry_day": "2026-12-07",
 "entry_date": "2026-12-07",
-"entry_open": 38.18,
-"r5": -0.04845,
-"ab5": -0.00931,
-"net5": -0.01531
+"entry_open": 37.8327,
+"r5": -0.05657,
+"ab5": -0.0142,
+"net5": -0.0202
 },
 "dette": {
 "p_gain": 0.7109,
@@ -13581,6 +14078,13 @@
 "The dividend attracted investors to FISI"
 ],
 "version_methode": "dette-v1"
+},
+"outcome_v1_1": {
+"entry_date": "2026-12-07",
+"entry_open": 38.18,
+"r5": -0.04845,
+"ab5": -0.00931,
+"net5": -0.01531
 }
 },
 {
@@ -13826,11 +14330,13 @@
 },
 "scored_at": "2026-12-06T00:19:06+00:00",
 "outcome": {
+"rule": "1.2",
+"entry_day": "2026-12-07",
 "entry_date": "2026-12-07",
 "entry_open": 10.14,
-"r5": -0.06706,
-"ab5": -0.02792,
-"net5": -0.03392
+"r5": -0.08383,
+"ab5": -0.04145,
+"net5": -0.04745
 },
 "dette": {
 "p_gain": 0.4013,
@@ -13849,6 +14355,13 @@
 "L'action a grimpé régulièrement pendant la période des fêtes."
 ],
 "version_methode": "dette-v1"
+},
+"outcome_v1_1": {
+"entry_date": "2026-12-07",
+"entry_open": 10.14,
+"r5": -0.06706,
+"ab5": -0.02792,
+"net5": -0.03392
 }
 },
 {
@@ -14106,11 +14619,13 @@
 },
 "scored_at": "2026-12-06T00:21:26+00:00",
 "outcome": {
+"rule": "1.2",
+"entry_day": "2026-12-07",
 "entry_date": "2026-12-07",
-"entry_open": 34.29,
-"r5": -0.00117,
-"ab5": 0.03797,
-"net5": 0.03197
+"entry_open": 34.1452,
+"r5": 0.02333,
+"ab5": 0.06571,
+"net5": 0.05971
 },
 "dette": {
 "p_gain": 0.4502,
@@ -14129,6 +14644,13 @@
 "Ces informations ont fait revenir les investisseurs sur le titre."
 ],
 "version_methode": "dette-v1"
+},
+"outcome_v1_1": {
+"entry_date": "2026-12-07",
+"entry_open": 34.29,
+"r5": -0.00117,
+"ab5": 0.03797,
+"net5": 0.03197
 }
 },
 {
@@ -14384,11 +14906,13 @@
 },
 "scored_at": "2026-12-06T00:18:13+00:00",
 "outcome": {
+"rule": "1.2",
+"entry_day": "2026-12-07",
 "entry_date": "2026-12-07",
 "entry_open": 24.82,
-"r5": -0.03344,
-"ab5": 0.0057,
-"net5": -0.0003
+"r5": -0.0971,
+"ab5": -0.05472,
+"net5": -0.06072
 },
 "dette": {
 "p_gain": 0.5622,
@@ -14407,6 +14931,13 @@
 "Au 21e jour, Claritev a surperformé l'ETF Russell 2000"
 ],
 "version_methode": "dette-v1"
+},
+"outcome_v1_1": {
+"entry_date": "2026-12-07",
+"entry_open": 24.82,
+"r5": -0.03344,
+"ab5": 0.0057,
+"net5": -0.0003
 }
 },
 {
@@ -14661,11 +15192,13 @@
 },
 "scored_at": "2026-12-06T00:21:01+00:00",
 "outcome": {
+"rule": "1.2",
+"entry_day": "2026-12-07",
 "entry_date": "2026-12-07",
-"entry_open": 34.29,
-"r5": -0.00117,
-"ab5": 0.03797,
-"net5": 0.03197
+"entry_open": 34.1452,
+"r5": 0.02333,
+"ab5": 0.06571,
+"net5": 0.05971
 },
 "dette": {
 "p_gain": 0.2592,
@@ -14684,6 +15217,13 @@
 "Chiron a un accord Harmony de 365 millions de dollars dans le senior housing."
 ],
 "version_methode": "dette-v1"
+},
+"outcome_v1_1": {
+"entry_date": "2026-12-07",
+"entry_open": 34.29,
+"r5": -0.00117,
+"ab5": 0.03797,
+"net5": 0.03197
 }
 },
 {
@@ -14846,11 +15386,13 @@
 },
 "scored_at": "2026-12-06T00:19:57+00:00",
 "outcome": {
+"rule": "1.2",
+"entry_day": "2026-12-07",
 "entry_date": "2026-12-07",
 "entry_open": 13.48,
-"r5": -0.03561,
-"ab5": 0.00353,
-"net5": -0.00247
+"r5": -0.0408,
+"ab5": 0.00158,
+"net5": -0.00442
 },
 "dette": {
 "p_gain": 0.2891,
@@ -14869,6 +15411,13 @@
 "Les banques de petite capitalisation se sont raffermies jusqu'aux fêtes"
 ],
 "version_methode": "dette-v1"
+},
+"outcome_v1_1": {
+"entry_date": "2026-12-07",
+"entry_open": 13.48,
+"r5": -0.03561,
+"ab5": 0.00353,
+"net5": -0.00247
 }
 },
 {
@@ -15078,6 +15627,15 @@
 "version_methode": "dette-v1"
 },
 "outcome": {
+"rule": "1.2",
+"entry_day": "2026-12-09",
+"entry_date": "2026-12-09",
+"entry_open": 17.73,
+"r5": -0.04343,
+"ab5": 0.00433,
+"net5": -0.00167
+},
+"outcome_v1_1": {
 "entry_date": "2026-12-08",
 "entry_open": 17.76,
 "r5": -0.04505,
@@ -15256,6 +15814,15 @@
 "version_methode": "dette-v1"
 },
 "outcome": {
+"rule": "1.2",
+"entry_day": "2026-12-09",
+"entry_date": "2026-12-09",
+"entry_open": 18.45,
+"r5": -0.10569,
+"ab5": -0.05794,
+"net5": -0.06394
+},
+"outcome_v1_1": {
 "entry_date": "2026-12-08",
 "entry_open": 18.57,
 "r5": -0.06704,
@@ -15441,6 +16008,15 @@
 "version_methode": "dette-v1"
 },
 "outcome": {
+"rule": "1.2",
+"entry_day": "2026-12-09",
+"entry_date": "2026-12-09",
+"entry_open": 13.27,
+"r5": -0.06632,
+"ab5": -0.01856,
+"net5": -0.02456
+},
+"outcome_v1_1": {
 "entry_date": "2026-12-08",
 "entry_open": 13.25,
 "r5": -0.0234,
@@ -15615,6 +16191,15 @@
 "version_methode": "dette-v1"
 },
 "outcome": {
+"rule": "1.2",
+"entry_day": "2026-12-09",
+"entry_date": "2026-12-09",
+"entry_open": 411.22,
+"r5": -0.03463,
+"ab5": 0.01313,
+"net5": 0.00713
+},
+"outcome_v1_1": {
 "entry_date": "2026-12-08",
 "entry_open": 414.69,
 "r5": -0.02373,
@@ -15893,6 +16478,15 @@
 "version_methode": "dette-v1"
 },
 "outcome": {
+"rule": "1.2",
+"entry_day": "2026-12-09",
+"entry_date": "2026-12-09",
+"entry_open": 32.6814,
+"r5": 0.16484,
+"ab5": 0.21259,
+"net5": 0.20659
+},
+"outcome_v1_1": {
 "entry_date": "2026-12-08",
 "entry_open": 33.99,
 "r5": 0.04442,
@@ -16084,6 +16678,15 @@
 "version_methode": "dette-v1"
 },
 "outcome": {
+"rule": "1.2",
+"entry_day": "2026-12-09",
+"entry_date": "2026-12-09",
+"entry_open": 21.5471,
+"r5": -0.07041,
+"ab5": -0.02265,
+"net5": -0.02865
+},
+"outcome_v1_1": {
 "entry_date": "2026-12-08",
 "entry_open": 21.78,
 "r5": -0.04316,
@@ -16268,6 +16871,15 @@
 "version_methode": "dette-v1"
 },
 "outcome": {
+"rule": "1.2",
+"entry_day": "2026-12-09",
+"entry_date": "2026-12-09",
+"entry_open": 67.67,
+"r5": -0.09073,
+"ab5": -0.04298,
+"net5": -0.04898
+},
+"outcome_v1_1": {
 "entry_date": "2026-12-08",
 "entry_open": 67.58,
 "r5": -0.06104,
@@ -16445,6 +17057,15 @@
 "version_methode": "dette-v1"
 },
 "outcome": {
+"rule": "1.2",
+"entry_day": "2026-12-09",
+"entry_date": "2026-12-09",
+"entry_open": 18.45,
+"r5": -0.10569,
+"ab5": -0.05794,
+"net5": -0.06394
+},
+"outcome_v1_1": {
 "entry_date": "2026-12-08",
 "entry_open": 18.57,
 "r5": -0.06704,
@@ -16629,6 +17250,15 @@
 "version_methode": "dette-v1"
 },
 "outcome": {
+"rule": "1.2",
+"entry_day": "2026-12-09",
+"entry_date": "2026-12-09",
+"entry_open": 67.67,
+"r5": -0.09073,
+"ab5": -0.04298,
+"net5": -0.04898
+},
+"outcome_v1_1": {
 "entry_date": "2026-12-08",
 "entry_open": 67.58,
 "r5": -0.06104,
@@ -16910,6 +17540,15 @@
 "version_methode": "dette-v1"
 },
 "outcome": {
+"rule": "1.2",
+"entry_day": "2026-12-09",
+"entry_date": "2026-12-09",
+"entry_open": 16.6581,
+"r5": -0.04671,
+"ab5": 0.00105,
+"net5": -0.00495
+},
+"outcome_v1_1": {
 "entry_date": "2026-12-08",
 "entry_open": 16.8461,
 "r5": -0.03301,
@@ -17102,6 +17741,15 @@
 "version_methode": "dette-v1"
 },
 "outcome": {
+"rule": "1.2",
+"entry_day": "2026-12-09",
+"entry_date": "2026-12-09",
+"entry_open": 55.55,
+"r5": -0.05131,
+"ab5": -0.00355,
+"net5": -0.00955
+},
+"outcome_v1_1": {
 "entry_date": "2026-12-08",
 "entry_open": 55.46,
 "r5": -0.02164,
@@ -17287,6 +17935,15 @@
 "version_methode": "dette-v1"
 },
 "outcome": {
+"rule": "1.2",
+"entry_day": "2026-12-09",
+"entry_date": "2026-12-09",
+"entry_open": 67.67,
+"r5": -0.09073,
+"ab5": -0.04298,
+"net5": -0.04898
+},
+"outcome_v1_1": {
 "entry_date": "2026-12-08",
 "entry_open": 67.58,
 "r5": -0.06104,
@@ -17489,6 +18146,15 @@
 "version_methode": "dette-v1"
 },
 "outcome": {
+"rule": "1.2",
+"entry_day": "2026-12-09",
+"entry_date": "2026-12-09",
+"entry_open": 36.46,
+"r5": -0.04388,
+"ab5": 0.00387,
+"net5": -0.00213
+},
+"outcome_v1_1": {
 "entry_date": "2026-12-08",
 "entry_open": 36.41,
 "r5": -0.02582,
@@ -17685,6 +18351,15 @@
 "version_methode": "dette-v1"
 },
 "outcome": {
+"rule": "1.2",
+"entry_day": "2026-12-09",
+"entry_date": "2026-12-09",
+"entry_open": 25.93,
+"r5": -0.07752,
+"ab5": -0.02976,
+"net5": -0.03576
+},
+"outcome_v1_1": {
 "entry_date": "2026-12-08",
 "entry_open": 26.11,
 "r5": -0.03141,
@@ -17902,6 +18577,15 @@
 "version_methode": "dette-v1"
 },
 "outcome": {
+"rule": "1.2",
+"entry_day": "2026-12-09",
+"entry_date": "2026-12-09",
+"entry_open": 16.15,
+"r5": -0.04149,
+"ab5": 0.00627,
+"net5": 0.00027
+},
+"outcome_v1_1": {
 "entry_date": "2026-12-08",
 "entry_open": 15.99,
 "r5": -0.00813,
@@ -18088,6 +18772,15 @@
 "version_methode": "dette-v1"
 },
 "outcome": {
+"rule": "1.2",
+"entry_day": "2026-12-09",
+"entry_date": "2026-12-09",
+"entry_open": 67.67,
+"r5": -0.09073,
+"ab5": -0.04298,
+"net5": -0.04898
+},
+"outcome_v1_1": {
 "entry_date": "2026-12-08",
 "entry_open": 67.58,
 "r5": -0.06104,
@@ -18347,6 +19040,15 @@
 "version_methode": "dette-v1"
 },
 "outcome": {
+"rule": "1.2",
+"entry_day": "2026-12-09",
+"entry_date": "2026-12-09",
+"entry_open": 6.98,
+"r5": -0.0086,
+"ab5": 0.03916,
+"net5": 0.03316
+},
+"outcome_v1_1": {
 "entry_date": "2026-12-08",
 "entry_open": 6.87,
 "r5": 0.0706,
@@ -18552,6 +19254,15 @@
 "version_methode": "dette-v1"
 },
 "outcome": {
+"rule": "1.2",
+"entry_day": "2026-12-09",
+"entry_date": "2026-12-09",
+"entry_open": 40.43,
+"r5": -0.09374,
+"ab5": -0.04599,
+"net5": -0.05199
+},
+"outcome_v1_1": {
 "entry_date": "2026-12-08",
 "entry_open": 39.77,
 "r5": -0.01458,
@@ -18750,6 +19461,15 @@
 "version_methode": "dette-v1"
 },
 "outcome": {
+"rule": "1.2",
+"entry_day": "2026-12-09",
+"entry_date": "2026-12-09",
+"entry_open": 25.93,
+"r5": -0.07752,
+"ab5": -0.02976,
+"net5": -0.03576
+},
+"outcome_v1_1": {
 "entry_date": "2026-12-08",
 "entry_open": 26.11,
 "r5": -0.03141,
@@ -19018,6 +19738,15 @@
 "version_methode": "dette-v1"
 },
 "outcome": {
+"rule": "1.2",
+"entry_day": "2026-12-09",
+"entry_date": "2026-12-09",
+"entry_open": 5.25,
+"r5": -0.2019,
+"ab5": -0.15415,
+"net5": -0.16015
+},
+"outcome_v1_1": {
 "entry_date": "2026-12-08",
 "entry_open": 5.2,
 "r5": -0.15942,
@@ -19232,6 +19961,15 @@
 "version_methode": "dette-v1"
 },
 "outcome": {
+"rule": "1.2",
+"entry_day": "2026-12-09",
+"entry_date": "2026-12-09",
+"entry_open": 32.03,
+"r5": -0.07399,
+"ab5": -0.02624,
+"net5": -0.03224
+},
+"outcome_v1_1": {
 "entry_date": "2026-12-08",
 "entry_open": 32.36,
 "r5": -0.04419,
@@ -19418,6 +20156,15 @@
 "version_methode": "dette-v1"
 },
 "outcome": {
+"rule": "1.2",
+"entry_day": "2026-12-09",
+"entry_date": "2026-12-09",
+"entry_open": 67.67,
+"r5": -0.09073,
+"ab5": -0.04298,
+"net5": -0.04898
+},
+"outcome_v1_1": {
 "entry_date": "2026-12-08",
 "entry_open": 67.58,
 "r5": -0.06104,
@@ -19722,6 +20469,15 @@
 "version_methode": "dette-v1"
 },
 "outcome": {
+"rule": "1.2",
+"entry_day": "2026-12-10",
+"entry_date": "2026-12-10",
+"entry_open": 22.16,
+"r5": 0.03114,
+"ab5": 0.06874,
+"net5": 0.06274
+},
+"outcome_v1_1": {
 "entry_date": "2026-12-09",
 "entry_open": 22.52,
 "r5": -0.00566,
@@ -19919,6 +20675,15 @@
 "version_methode": "dette-v1"
 },
 "outcome": {
+"rule": "1.2",
+"entry_day": "2026-12-10",
+"entry_date": "2026-12-10",
+"entry_open": 28.35,
+"r5": -0.07654,
+"ab5": -0.03894,
+"net5": -0.04494
+},
+"outcome_v1_1": {
 "entry_date": "2026-12-09",
 "entry_open": 29.17,
 "r5": -0.08948,
@@ -20118,6 +20883,15 @@
 "version_methode": "dette-v1"
 },
 "outcome": {
+"rule": "1.2",
+"entry_day": "2026-12-10",
+"entry_date": "2026-12-10",
+"entry_open": 39.89,
+"r5": -0.06368,
+"ab5": -0.02608,
+"net5": -0.03208
+},
+"outcome_v1_1": {
 "entry_date": "2026-12-09",
 "entry_open": 40.43,
 "r5": -0.07222,
@@ -20391,6 +21165,15 @@
 "version_methode": "dette-v1"
 },
 "outcome": {
+"rule": "1.2",
+"entry_day": "2026-12-10",
+"entry_date": "2026-12-10",
+"entry_open": 38.0,
+"r5": -0.09342,
+"ab5": -0.05582,
+"net5": -0.06182
+},
+"outcome_v1_1": {
 "entry_date": "2026-12-09",
 "entry_open": 36.84,
 "r5": 0.03881,
@@ -20662,6 +21445,15 @@
 "version_methode": "dette-v1"
 },
 "outcome": {
+"rule": "1.2",
+"entry_day": "2026-12-10",
+"entry_date": "2026-12-10",
+"entry_open": 38.0,
+"r5": -0.09342,
+"ab5": -0.05582,
+"net5": -0.06182
+},
+"outcome_v1_1": {
 "entry_date": "2026-12-09",
 "entry_open": 36.84,
 "r5": 0.03881,
@@ -20853,6 +21645,15 @@
 "version_methode": "dette-v1"
 },
 "outcome": {
+"rule": "1.2",
+"entry_day": "2026-12-10",
+"entry_date": "2026-12-10",
+"entry_open": 22.8,
+"r5": -0.05263,
+"ab5": -0.01503,
+"net5": -0.02103
+},
+"outcome_v1_1": {
 "entry_date": "2026-12-09",
 "entry_open": 23.22,
 "r5": -0.06008,
@@ -21038,6 +21839,15 @@
 "version_methode": "dette-v1"
 },
 "outcome": {
+"rule": "1.2",
+"entry_day": "2026-12-10",
+"entry_date": "2026-12-10",
+"entry_open": 13.18,
+"r5": -0.05539,
+"ab5": -0.01779,
+"net5": -0.02379
+},
+"outcome_v1_1": {
 "entry_date": "2026-12-09",
 "entry_open": 13.27,
 "r5": -0.04446,
@@ -21236,6 +22046,15 @@
 "version_methode": "dette-v1"
 },
 "outcome": {
+"rule": "1.2",
+"entry_day": "2026-12-10",
+"entry_date": "2026-12-10",
+"entry_open": 15.3032,
+"r5": -0.02962,
+"ab5": 0.00798,
+"net5": 0.00198
+},
+"outcome_v1_1": {
 "entry_date": "2026-12-09",
 "entry_open": 15.72,
 "r5": -0.03721,
@@ -21421,6 +22240,15 @@
 "version_methode": "dette-v1"
 },
 "outcome": {
+"rule": "1.2",
+"entry_day": "2026-12-10",
+"entry_date": "2026-12-10",
+"entry_open": 13.18,
+"r5": -0.05539,
+"ab5": -0.01779,
+"net5": -0.02379
+},
+"outcome_v1_1": {
 "entry_date": "2026-12-09",
 "entry_open": 13.27,
 "r5": -0.04446,
@@ -21589,6 +22417,15 @@
 "version_methode": "dette-v1"
 },
 "outcome": {
+"rule": "1.2",
+"entry_day": "2026-12-10",
+"entry_date": "2026-12-10",
+"entry_open": 5.6701,
+"r5": -0.01412,
+"ab5": 0.02348,
+"net5": 0.01748
+},
+"outcome_v1_1": {
 "entry_date": "2026-12-09",
 "entry_open": 5.6899,
 "r5": -0.00528,
@@ -21842,6 +22679,15 @@
 "version_methode": "dette-v1"
 },
 "outcome": {
+"rule": "1.2",
+"entry_day": "2026-12-10",
+"entry_date": "2026-12-10",
+"entry_open": 14.55,
+"r5": -0.03368,
+"ab5": 0.00392,
+"net5": -0.00208
+},
+"outcome_v1_1": {
 "entry_date": "2026-12-09",
 "entry_open": 14.86,
 "r5": -0.0498,
@@ -22041,6 +22887,15 @@
 "version_methode": "dette-v1"
 },
 "outcome": {
+"rule": "1.2",
+"entry_day": "2026-12-10",
+"entry_date": "2026-12-10",
+"entry_open": 69.9,
+"r5": -0.07525,
+"ab5": -0.03765,
+"net5": -0.04365
+},
+"outcome_v1_1": {
 "entry_date": "2026-12-09",
 "entry_open": 70.68,
 "r5": -0.07003,
@@ -22257,6 +23112,15 @@
 "version_methode": "dette-v1"
 },
 "outcome": {
+"rule": "1.2",
+"entry_day": "2026-12-10",
+"entry_date": "2026-12-10",
+"entry_open": 18.15,
+"r5": -0.07218,
+"ab5": -0.03458,
+"net5": -0.04058
+},
+"outcome_v1_1": {
 "entry_date": "2026-12-09",
 "entry_open": 18.53,
 "r5": -0.08203,
@@ -22441,6 +23305,15 @@
 "version_methode": "dette-v1"
 },
 "outcome": {
+"rule": "1.2",
+"entry_day": "2026-12-10",
+"entry_date": "2026-12-10",
+"entry_open": 13.18,
+"r5": -0.05539,
+"ab5": -0.01779,
+"net5": -0.02379
+},
+"outcome_v1_1": {
 "entry_date": "2026-12-09",
 "entry_open": 13.27,
 "r5": -0.04446,
@@ -22644,6 +23517,15 @@
 "version_methode": "dette-v1"
 },
 "outcome": {
+"rule": "1.2",
+"entry_day": "2026-12-10",
+"entry_date": "2026-12-10",
+"entry_open": 36.56,
+"r5": -0.0517,
+"ab5": -0.0141,
+"net5": -0.0201
+},
+"outcome_v1_1": {
 "entry_date": "2026-12-09",
 "entry_open": 36.46,
 "r5": -0.06061,
@@ -22920,6 +23802,15 @@
 "version_methode": "dette-v1"
 },
 "outcome": {
+"rule": "1.2",
+"entry_day": "2026-12-11",
+"entry_date": "2026-12-11",
+"entry_open": 39.64,
+"r5": -0.0719,
+"ab5": -0.07995,
+"net5": -0.08595
+},
+"outcome_v1_1": {
 "entry_date": "2026-12-10",
 "entry_open": 42.51,
 "r5": -0.12397,
@@ -23112,6 +24003,15 @@
 "version_methode": "dette-v1"
 },
 "outcome": {
+"rule": "1.2",
+"entry_day": "2026-12-11",
+"entry_date": "2026-12-11",
+"entry_open": 54.38,
+"r5": -0.03954,
+"ab5": -0.04759,
+"net5": -0.05359
+},
+"outcome_v1_1": {
 "entry_date": "2026-12-10",
 "entry_open": 55.37,
 "r5": -0.07342,
@@ -23384,6 +24284,15 @@
 "version_methode": "dette-v1"
 },
 "outcome": {
+"rule": "1.2",
+"entry_day": "2026-12-11",
+"entry_date": "2026-12-11",
+"entry_open": 5.0,
+"r5": -0.042,
+"ab5": -0.05005,
+"net5": -0.05605
+},
+"outcome_v1_1": {
 "entry_date": "2026-12-10",
 "entry_open": 5.39,
 "r5": -0.10668,
@@ -23661,6 +24570,15 @@
 "version_methode": "dette-v1"
 },
 "outcome": {
+"rule": "1.2",
+"entry_day": "2026-12-11",
+"entry_date": "2026-12-11",
+"entry_open": 1.03,
+"r5": 0.0,
+"ab5": -0.00805,
+"net5": -0.01405
+},
+"outcome_v1_1": {
 "entry_date": "2026-12-10",
 "entry_open": 1.08,
 "r5": -0.02778,
@@ -23897,6 +24815,15 @@
 "version_methode": "dette-v1"
 },
 "outcome": {
+"rule": "1.2",
+"entry_day": "2026-12-11",
+"entry_date": "2026-12-11",
+"entry_open": 9.55,
+"r5": 0.02304,
+"ab5": 0.01499,
+"net5": 0.00899
+},
+"outcome_v1_1": {
 "entry_date": "2026-12-10",
 "entry_open": 9.62,
 "r5": -0.00676,
@@ -24105,6 +25032,15 @@
 "version_methode": "dette-v1"
 },
 "outcome": {
+"rule": "1.2",
+"entry_day": "2026-12-11",
+"entry_date": "2026-12-11",
+"entry_open": 16.64,
+"r5": 0.02584,
+"ab5": 0.01779,
+"net5": 0.01179
+},
+"outcome_v1_1": {
 "entry_date": "2026-12-10",
 "entry_open": 17.66,
 "r5": -0.02479,
@@ -24378,6 +25314,15 @@
 "version_methode": "dette-v1"
 },
 "outcome": {
+"rule": "1.2",
+"entry_day": "2026-12-11",
+"entry_date": "2026-12-11",
+"entry_open": 35.52,
+"r5": 0.00282,
+"ab5": -0.00524,
+"net5": -0.01124
+},
+"outcome_v1_1": {
 "entry_date": "2026-12-10",
 "entry_open": 38.0,
 "r5": -0.11395,
@@ -24559,6 +25504,15 @@
 "version_methode": "dette-v1"
 },
 "outcome": {
+"rule": "1.2",
+"entry_day": "2026-12-11",
+"entry_date": "2026-12-11",
+"entry_open": 36.0788,
+"r5": -0.03711,
+"ab5": -0.04516,
+"net5": -0.05116
+},
+"outcome_v1_1": {
 "entry_date": "2026-12-10",
 "entry_open": 36.2076,
 "r5": -0.04137,
@@ -24725,6 +25679,15 @@
 "version_methode": "dette-v1"
 },
 "outcome": {
+"rule": "1.2",
+"entry_day": "2026-12-11",
+"entry_date": "2026-12-11",
+"entry_open": 5.64,
+"r5": -0.00709,
+"ab5": -0.01514,
+"net5": -0.02114
+},
+"outcome_v1_1": {
 "entry_date": "2026-12-10",
 "entry_open": 5.6701,
 "r5": -0.01676,
@@ -24942,6 +25905,15 @@
 "version_methode": "dette-v1"
 },
 "outcome": {
+"rule": "1.2",
+"entry_day": "2026-12-11",
+"entry_date": "2026-12-11",
+"entry_open": 2.62,
+"r5": -0.33206,
+"ab5": -0.34011,
+"net5": -0.34611
+},
+"outcome_v1_1": {
 "entry_date": "2026-12-10",
 "entry_open": 2.47,
 "r5": -0.43522,
@@ -25183,6 +26155,15 @@
 "version_methode": "dette-v1"
 },
 "outcome": {
+"rule": "1.2",
+"entry_day": "2026-12-11",
+"entry_date": "2026-12-11",
+"entry_open": 9.55,
+"r5": 0.02304,
+"ab5": 0.01499,
+"net5": 0.00899
+},
+"outcome_v1_1": {
 "entry_date": "2026-12-10",
 "entry_open": 9.62,
 "r5": -0.00676,
@@ -25435,6 +26416,15 @@
 "version_methode": "dette-v1"
 },
 "outcome": {
+"rule": "1.2",
+"entry_day": "2026-12-11",
+"entry_date": "2026-12-11",
+"entry_open": 8.95,
+"r5": 0.04693,
+"ab5": 0.03888,
+"net5": 0.03288
+},
+"outcome_v1_1": {
 "entry_date": "2026-12-10",
 "entry_open": 9.28,
 "r5": -0.00108,
@@ -25657,6 +26647,15 @@
 "version_methode": "dette-v1"
 },
 "outcome": {
+"rule": "1.2",
+"entry_day": "2026-12-11",
+"entry_date": "2026-12-11",
+"entry_open": 35.16,
+"r5": -0.04664,
+"ab5": -0.0547,
+"net5": -0.0607
+},
+"outcome_v1_1": {
 "entry_date": "2026-12-10",
 "entry_open": 35.45,
 "r5": -0.06798,
@@ -25937,13 +26936,22 @@
 "version_methode": "dette-v1"
 },
 "outcome": {
+"rule": "1.2",
+"entry_day": "2026-12-11",
+"entry_date": "2026-12-11",
+"entry_open": 35.52,
+"r5": 0.00282,
+"ab5": -0.00524,
+"net5": -0.01124
+},
+"reminded": true,
+"outcome_v1_1": {
 "entry_date": "2026-12-10",
 "entry_open": 38.0,
 "r5": -0.11395,
 "ab5": -0.06954,
 "net5": -0.07554
-},
-"reminded": true
+}
 },
 {
 "accession": "d29210d2c2e43608",
@@ -26209,6 +27217,15 @@
 "version_methode": "dette-v1"
 },
 "outcome": {
+"rule": "1.2",
+"entry_day": "2026-12-11",
+"entry_date": "2026-12-11",
+"entry_open": 105.7,
+"r5": -0.05156,
+"ab5": -0.05961,
+"net5": -0.06561
+},
+"outcome_v1_1": {
 "entry_date": "2026-12-10",
 "entry_open": 114.71,
 "r5": -0.15456,
@@ -26483,6 +27500,15 @@
 "version_methode": "dette-v1"
 },
 "outcome": {
+"rule": "1.2",
+"entry_day": "2026-12-11",
+"entry_date": "2026-12-11",
+"entry_open": 35.52,
+"r5": 0.00282,
+"ab5": -0.00524,
+"net5": -0.01124
+},
+"outcome_v1_1": {
 "entry_date": "2026-12-10",
 "entry_open": 38.0,
 "r5": -0.11395,
@@ -26742,6 +27768,15 @@
 "version_methode": "dette-v1"
 },
 "outcome": {
+"rule": "1.2",
+"entry_day": "2026-12-11",
+"entry_date": "2026-12-11",
+"entry_open": 14.2,
+"r5": -0.01549,
+"ab5": -0.02354,
+"net5": -0.02954
+},
+"outcome_v1_1": {
 "entry_date": "2026-12-10",
 "entry_open": 14.55,
 "r5": -0.04433,
@@ -26947,6 +27982,15 @@
 "version_methode": "dette-v1"
 },
 "outcome": {
+"rule": "1.2",
+"entry_day": "2026-12-11",
+"entry_date": "2026-12-11",
+"entry_open": 43.63,
+"r5": -0.04011,
+"ab5": -0.04816,
+"net5": -0.05416
+},
+"outcome_v1_1": {
 "entry_date": "2026-12-10",
 "entry_open": 43.9,
 "r5": -0.05513,
@@ -27125,6 +28169,15 @@
 "version_methode": "dette-v1"
 },
 "outcome": {
+"rule": "1.2",
+"entry_day": "2026-12-14",
+"entry_date": "2026-12-14",
+"entry_open": 24.68,
+"r5": -0.01702,
+"ab5": -0.0277,
+"net5": -0.0337
+},
+"outcome_v1_1": {
 "entry_date": "2026-12-11",
 "entry_open": 24.92,
 "r5": -0.0004,
@@ -27406,6 +28459,15 @@
 "version_methode": "dette-v1"
 },
 "outcome": {
+"rule": "1.2",
+"entry_day": "2026-12-14",
+"entry_date": "2026-12-14",
+"entry_open": 16.29,
+"r5": -0.01228,
+"ab5": -0.02296,
+"net5": -0.02896
+},
+"outcome_v1_1": {
 "entry_date": "2026-12-11",
 "entry_open": 16.5,
 "r5": -0.03758,
@@ -27619,6 +28681,15 @@
 "version_methode": "dette-v1"
 },
 "outcome": {
+"rule": "1.2",
+"entry_day": "2026-12-14",
+"entry_date": "2026-12-14",
+"entry_open": 10.4,
+"r5": 0.01635,
+"ab5": 0.00566,
+"net5": -0.00034
+},
+"outcome_v1_1": {
 "entry_date": "2026-12-11",
 "entry_open": 10.0976,
 "r5": 0.03425,
@@ -27821,6 +28892,15 @@
 "version_methode": "dette-v1"
 },
 "outcome": {
+"rule": "1.2",
+"entry_day": "2026-12-14",
+"entry_date": "2026-12-14",
+"entry_open": 8.36,
+"r5": -0.07057,
+"ab5": -0.08126,
+"net5": -0.08726
+},
+"outcome_v1_1": {
 "entry_date": "2026-12-11",
 "entry_open": 8.22,
 "r5": -0.01338,
@@ -28129,6 +29209,15 @@
 "version_methode": "dette-v1"
 },
 "outcome": {
+"rule": "1.2",
+"entry_day": "2026-12-14",
+"entry_date": "2026-12-14",
+"entry_open": 11.38,
+"r5": -0.06327,
+"ab5": -0.07395,
+"net5": -0.07995
+},
+"outcome_v1_1": {
 "entry_date": "2026-12-11",
 "entry_open": 11.4,
 "r5": -0.12281,
@@ -28390,6 +29479,15 @@
 "version_methode": "dette-v1"
 },
 "outcome": {
+"rule": "1.2",
+"entry_day": "2026-12-14",
+"entry_date": "2026-12-14",
+"entry_open": 22.1,
+"r5": 0.20905,
+"ab5": 0.19836,
+"net5": 0.19236
+},
+"outcome_v1_1": {
 "entry_date": "2026-12-11",
 "entry_open": 22.7,
 "r5": 0.07709,
@@ -28613,6 +29711,15 @@
 "version_methode": "dette-v1"
 },
 "outcome": {
+"rule": "1.2",
+"entry_day": "2026-12-14",
+"entry_date": "2026-12-14",
+"entry_open": 71.47,
+"r5": -0.03568,
+"ab5": -0.04636,
+"net5": -0.05236
+},
+"outcome_v1_1": {
 "entry_date": "2026-12-11",
 "entry_open": 70.8,
 "r5": -0.03743,
@@ -28794,6 +29901,15 @@
 "version_methode": "dette-v1"
 },
 "outcome": {
+"rule": "1.2",
+"entry_day": "2026-12-14",
+"entry_date": "2026-12-14",
+"entry_open": 24.68,
+"r5": -0.01702,
+"ab5": -0.0277,
+"net5": -0.0337
+},
+"outcome_v1_1": {
 "entry_date": "2026-12-11",
 "entry_open": 24.92,
 "r5": -0.0004,
@@ -28978,6 +30094,15 @@
 "version_methode": "dette-v1"
 },
 "outcome": {
+"rule": "1.2",
+"entry_day": "2026-12-14",
+"entry_date": "2026-12-14",
+"entry_open": 3.8457,
+"r5": 0.02453,
+"ab5": 0.01385,
+"net5": 0.00785
+},
+"outcome_v1_1": {
 "entry_date": "2026-12-11",
 "entry_open": 3.97,
 "r5": -0.05793,
@@ -29172,6 +30297,15 @@
 "version_methode": "dette-v1"
 },
 "outcome": {
+"rule": "1.2",
+"entry_day": "2026-12-14",
+"entry_date": "2026-12-14",
+"entry_open": 128.2476,
+"r5": -0.0891,
+"ab5": -0.09978,
+"net5": -0.10578
+},
+"outcome_v1_1": {
 "entry_date": "2026-12-11",
 "entry_open": 129.07,
 "r5": -0.08298,
@@ -29465,6 +30599,15 @@
 "version_methode": "dette-v1"
 },
 "outcome": {
+"rule": "1.2",
+"entry_day": "2026-12-14",
+"entry_date": "2026-12-14",
+"entry_open": 23.1756,
+"r5": -0.0244,
+"ab5": -0.03509,
+"net5": -0.04109
+},
+"outcome_v1_1": {
 "entry_date": "2026-12-11",
 "entry_open": 22.8788,
 "r5": -0.00519,
@@ -29682,6 +30825,15 @@
 "version_methode": "dette-v1"
 },
 "outcome": {
+"rule": "1.2",
+"entry_day": "2026-12-14",
+"entry_date": "2026-12-14",
+"entry_open": 67.68,
+"r5": -0.06546,
+"ab5": -0.07614,
+"net5": -0.08214
+},
+"outcome_v1_1": {
 "entry_date": "2026-12-11",
 "entry_open": 67.54,
 "r5": -0.0687,
@@ -29916,6 +31068,15 @@
 "version_methode": "dette-v1"
 },
 "outcome": {
+"rule": "1.2",
+"entry_day": "2026-12-14",
+"entry_date": "2026-12-14",
+"entry_open": 35.06,
+"r5": -0.0482,
+"ab5": -0.05889,
+"net5": -0.06489
+},
+"outcome_v1_1": {
 "entry_date": "2026-12-11",
 "entry_open": 35.16,
 "r5": -0.04522,
@@ -30084,6 +31245,15 @@
 "version_methode": "dette-v1"
 },
 "outcome": {
+"rule": "1.2",
+"entry_day": "2026-12-14",
+"entry_date": "2026-12-14",
+"entry_open": 17.37,
+"r5": 0.18423,
+"ab5": 0.17354,
+"net5": 0.16754
+},
+"outcome_v1_1": {
 "entry_date": "2026-12-11",
 "entry_open": 16.96,
 "r5": 0.05749,
@@ -30389,6 +31559,15 @@
 "version_methode": "dette-v1"
 },
 "outcome": {
+"rule": "1.2",
+"entry_day": "2026-12-14",
+"entry_date": "2026-12-14",
+"entry_open": 11.38,
+"r5": -0.06327,
+"ab5": -0.07395,
+"net5": -0.07995
+},
+"outcome_v1_1": {
 "entry_date": "2026-12-11",
 "entry_open": 11.4,
 "r5": -0.12281,
@@ -30659,6 +31838,15 @@
 "version_methode": "dette-v1"
 },
 "outcome": {
+"rule": "1.2",
+"entry_day": "2026-12-14",
+"entry_date": "2026-12-14",
+"entry_open": 21.36,
+"r5": -0.01732,
+"ab5": -0.02801,
+"net5": -0.03401
+},
+"outcome_v1_1": {
 "entry_date": "2026-12-11",
 "entry_open": 21.06,
 "r5": -0.06173,
@@ -30827,6 +32015,15 @@
 "version_methode": "dette-v1"
 },
 "outcome": {
+"rule": "1.2",
+"entry_day": "2026-12-14",
+"entry_date": "2026-12-14",
+"entry_open": 5.7,
+"r5": -0.02456,
+"ab5": -0.03525,
+"net5": -0.04125
+},
+"outcome_v1_1": {
 "entry_date": "2026-12-11",
 "entry_open": 5.64,
 "r5": -0.0133,
@@ -31069,6 +32266,15 @@
 "version_methode": "dette-v1"
 },
 "outcome": {
+"rule": "1.2",
+"entry_day": "2026-12-14",
+"entry_date": "2026-12-14",
+"entry_open": 9.79,
+"r5": 0.04086,
+"ab5": 0.03017,
+"net5": 0.02417
+},
+"outcome_v1_1": {
 "entry_date": "2026-12-11",
 "entry_open": 9.73,
 "r5": -0.01439,
@@ -31245,6 +32451,15 @@
 "version_methode": "dette-v1"
 },
 "outcome": {
+"rule": "1.2",
+"entry_day": "2026-12-14",
+"entry_date": "2026-12-14",
+"entry_open": 20.25,
+"r5": -0.0237,
+"ab5": -0.03439,
+"net5": -0.04039
+},
+"outcome_v1_1": {
 "entry_date": "2026-12-11",
 "entry_open": 20.25,
 "r5": -0.02864,
@@ -31503,6 +32718,15 @@
 "version_methode": "dette-v1"
 },
 "outcome": {
+"rule": "1.2",
+"entry_day": "2026-12-14",
+"entry_date": "2026-12-14",
+"entry_open": 7.34,
+"r5": 0.18665,
+"ab5": 0.17596,
+"net5": 0.16996
+},
+"outcome_v1_1": {
 "entry_date": "2026-12-14",
 "entry_open": 7.34,
 "r5": 0.08583,
@@ -31717,6 +32941,15 @@
 "version_methode": "dette-v1"
 },
 "outcome": {
+"rule": "1.2",
+"entry_day": "2026-12-14",
+"entry_date": "2026-12-14",
+"entry_open": 14.37,
+"r5": -0.02784,
+"ab5": -0.03852,
+"net5": -0.04452
+},
+"outcome_v1_1": {
 "entry_date": "2026-12-14",
 "entry_open": 14.37,
 "r5": -0.02192,
@@ -31902,6 +33135,15 @@
 "version_methode": "dette-v1"
 },
 "outcome": {
+"rule": "1.2",
+"entry_day": "2026-12-14",
+"entry_date": "2026-12-14",
+"entry_open": 34.48,
+"r5": -0.0261,
+"ab5": -0.03679,
+"net5": -0.04279
+},
+"outcome_v1_1": {
 "entry_date": "2026-12-14",
 "entry_open": 34.48,
 "r5": -0.01827,
@@ -32101,6 +33343,15 @@
 "version_methode": "dette-v1"
 },
 "outcome": {
+"rule": "1.2",
+"entry_day": "2026-12-14",
+"entry_date": "2026-12-14",
+"entry_open": 89.4127,
+"r5": -0.04265,
+"ab5": -0.05333,
+"net5": -0.05933
+},
+"outcome_v1_1": {
 "entry_date": "2026-12-14",
 "entry_open": 89.57,
 "r5": -0.03539,
@@ -32280,6 +33531,15 @@
 "version_methode": "dette-v1"
 },
 "outcome": {
+"rule": "1.2",
+"entry_day": "2026-12-14",
+"entry_date": "2026-12-14",
+"entry_open": 17.49,
+"r5": -0.02115,
+"ab5": -0.03184,
+"net5": -0.03784
+},
+"outcome_v1_1": {
 "entry_date": "2026-12-14",
 "entry_open": 17.49,
 "r5": -0.01601,
@@ -32478,6 +33738,15 @@
 "version_methode": "dette-v1"
 },
 "outcome": {
+"rule": "1.2",
+"entry_day": "2026-12-14",
+"entry_date": "2026-12-14",
+"entry_open": 54.37,
+"r5": 0.00589,
+"ab5": -0.0048,
+"net5": -0.0108
+},
+"outcome_v1_1": {
 "entry_date": "2026-12-14",
 "entry_open": 54.37,
 "r5": -0.00763,
@@ -32656,6 +33925,15 @@
 "version_methode": "dette-v1"
 },
 "outcome": {
+"rule": "1.2",
+"entry_day": "2026-12-14",
+"entry_date": "2026-12-14",
+"entry_open": 93.7,
+"r5": -0.03074,
+"ab5": -0.04142,
+"net5": -0.04742
+},
+"outcome_v1_1": {
 "entry_date": "2026-12-14",
 "entry_open": 93.7,
 "r5": -0.03479,
@@ -32842,6 +34120,15 @@
 "version_methode": "dette-v1"
 },
 "outcome": {
+"rule": "1.2",
+"entry_day": "2026-12-14",
+"entry_date": "2026-12-14",
+"entry_open": 12.99,
+"r5": 0.00077,
+"ab5": -0.00992,
+"net5": -0.01592
+},
+"outcome_v1_1": {
 "entry_date": "2026-12-14",
 "entry_open": 12.99,
 "r5": -0.01078,
@@ -33033,6 +34320,15 @@
 "version_methode": "dette-v1"
 },
 "outcome": {
+"rule": "1.2",
+"entry_day": "2026-12-14",
+"entry_date": "2026-12-14",
+"entry_open": 10.73,
+"r5": -0.00559,
+"ab5": -0.01628,
+"net5": -0.02228
+},
+"outcome_v1_1": {
 "entry_date": "2026-12-14",
 "entry_open": 10.73,
 "r5": -0.00186,
@@ -33319,6 +34615,15 @@
 "version_methode": "dette-v1"
 },
 "outcome": {
+"rule": "1.2",
+"entry_day": "2026-12-14",
+"entry_date": "2026-12-14",
+"entry_open": 6.1799,
+"r5": 0.01296,
+"ab5": 0.00227,
+"net5": -0.00373
+},
+"outcome_v1_1": {
 "entry_date": "2026-12-14",
 "entry_open": 6.1799,
 "r5": 0.01377,
@@ -33532,6 +34837,15 @@
 "version_methode": "dette-v1"
 },
 "outcome": {
+"rule": "1.2",
+"entry_day": "2026-12-14",
+"entry_date": "2026-12-14",
+"entry_open": 67.68,
+"r5": -0.06546,
+"ab5": -0.07614,
+"net5": -0.08214
+},
+"outcome_v1_1": {
 "entry_date": "2026-12-14",
 "entry_open": 67.68,
 "r5": -0.05903,
@@ -33745,6 +35059,15 @@
 "version_methode": "dette-v1"
 },
 "outcome": {
+"rule": "1.2",
+"entry_day": "2026-12-14",
+"entry_date": "2026-12-14",
+"entry_open": 30.93,
+"r5": -0.05852,
+"ab5": -0.0692,
+"net5": -0.0752
+},
+"outcome_v1_1": {
 "entry_date": "2026-12-14",
 "entry_open": 30.93,
 "r5": -0.04429,
@@ -34022,6 +35345,15 @@
 "version_methode": "dette-v1"
 },
 "outcome": {
+"rule": "1.2",
+"entry_day": "2026-12-14",
+"entry_date": "2026-12-14",
+"entry_open": 5.79,
+"r5": 0.038,
+"ab5": 0.02731,
+"net5": 0.02131
+},
+"outcome_v1_1": {
 "entry_date": "2026-12-14",
 "entry_open": 5.79,
 "r5": -0.02245,
@@ -34196,6 +35528,15 @@
 "version_methode": "dette-v1"
 },
 "outcome": {
+"rule": "1.2",
+"entry_day": "2026-12-14",
+"entry_date": "2026-12-14",
+"entry_open": 5.7,
+"r5": -0.02456,
+"ab5": -0.03525,
+"net5": -0.04125
+},
+"outcome_v1_1": {
 "entry_date": "2026-12-14",
 "entry_open": 5.7,
 "r5": -0.02018,
@@ -34380,6 +35721,15 @@
 "version_methode": "dette-v1"
 },
 "outcome": {
+"rule": "1.2",
+"entry_day": "2026-12-14",
+"entry_date": "2026-12-14",
+"entry_open": 3.8457,
+"r5": 0.02453,
+"ab5": 0.01385,
+"net5": 0.00785
+},
+"outcome_v1_1": {
 "entry_date": "2026-12-14",
 "entry_open": 3.8457,
 "r5": -0.02098,
@@ -34594,6 +35944,15 @@
 "version_methode": "dette-v1"
 },
 "outcome": {
+"rule": "1.2",
+"entry_day": "2026-12-14",
+"entry_date": "2026-12-14",
+"entry_open": 17.17,
+"r5": -0.01922,
+"ab5": -0.0299,
+"net5": -0.0359
+},
+"outcome_v1_1": {
 "entry_date": "2026-12-14",
 "entry_open": 17.17,
 "r5": 0.00495,
@@ -34779,6 +36138,15 @@
 "version_methode": "dette-v1"
 },
 "outcome": {
+"rule": "1.2",
+"entry_day": "2026-12-14",
+"entry_date": "2026-12-14",
+"entry_open": 12.99,
+"r5": 0.00077,
+"ab5": -0.00992,
+"net5": -0.01592
+},
+"outcome_v1_1": {
 "entry_date": "2026-12-14",
 "entry_open": 12.99,
 "r5": -0.01078,
@@ -34998,6 +36366,15 @@
 "version_methode": "dette-v1"
 },
 "outcome": {
+"rule": "1.2",
+"entry_day": "2026-12-14",
+"entry_date": "2026-12-14",
+"entry_open": 9.79,
+"r5": 0.04086,
+"ab5": 0.03017,
+"net5": 0.02417
+},
+"outcome_v1_1": {
 "entry_date": "2026-12-14",
 "entry_open": 9.79,
 "r5": 0.04392,
@@ -35191,6 +36568,15 @@
 "version_methode": "dette-v1"
 },
 "outcome": {
+"rule": "1.2",
+"entry_day": "2026-12-16",
+"entry_date": "2026-12-16",
+"entry_open": 21.44,
+"r5": 0.01353,
+"ab5": -0.01894,
+"net5": -0.02494
+},
+"outcome_v1_1": {
 "entry_date": "2026-12-15",
 "entry_open": 21.72,
 "r5": 0.00138,
@@ -35405,6 +36791,15 @@
 "version_methode": "dette-v1"
 },
 "outcome": {
+"rule": "1.2",
+"entry_day": "2026-12-16",
+"entry_date": "2026-12-16",
+"entry_open": 7.98,
+"r5": 0.03258,
+"ab5": 0.00012,
+"net5": -0.00588
+},
+"outcome_v1_1": {
 "entry_date": "2026-12-15",
 "entry_open": 8.06,
 "r5": 0.00112,
@@ -35589,6 +36984,15 @@
 "version_methode": "dette-v1"
 },
 "outcome": {
+"rule": "1.2",
+"entry_day": "2026-12-16",
+"entry_date": "2026-12-16",
+"entry_open": 3.7787,
+"r5": 0.07709,
+"ab5": 0.04463,
+"net5": 0.03863
+},
+"outcome_v1_1": {
 "entry_date": "2026-12-15",
 "entry_open": 3.8552,
 "r5": 0.02199,
@@ -35800,6 +37204,15 @@
 "version_methode": "dette-v1"
 },
 "outcome": {
+"rule": "1.2",
+"entry_day": "2026-12-16",
+"entry_date": "2026-12-16",
+"entry_open": 52.66,
+"r5": 0.04045,
+"ab5": 0.00799,
+"net5": 0.00199
+},
+"outcome_v1_1": {
 "entry_date": "2026-12-15",
 "entry_open": 53.21,
 "r5": 0.03759,
@@ -36038,6 +37451,15 @@
 "version_methode": "dette-v1"
 },
 "outcome": {
+"rule": "1.2",
+"entry_day": "2026-12-16",
+"entry_date": "2026-12-16",
+"entry_open": 4.82,
+"r5": 0.05394,
+"ab5": 0.02148,
+"net5": 0.01548
+},
+"outcome_v1_1": {
 "entry_date": "2026-12-15",
 "entry_open": 4.8,
 "r5": 0.05625,
@@ -36214,6 +37636,15 @@
 "version_methode": "dette-v1"
 },
 "outcome": {
+"rule": "1.2",
+"entry_day": "2026-12-16",
+"entry_date": "2026-12-16",
+"entry_open": 13.64,
+"r5": 0.02493,
+"ab5": -0.00753,
+"net5": -0.01353
+},
+"outcome_v1_1": {
 "entry_date": "2026-12-15",
 "entry_open": 13.47,
 "r5": 0.04417,
@@ -36387,6 +37818,15 @@
 "version_methode": "dette-v1"
 },
 "outcome": {
+"rule": "1.2",
+"entry_day": "2026-12-16",
+"entry_date": "2026-12-16",
+"entry_open": 5.55,
+"r5": 0.0018,
+"ab5": -0.03066,
+"net5": -0.03666
+},
+"outcome_v1_1": {
 "entry_date": "2026-12-15",
 "entry_open": 5.66,
 "r5": -0.02155,
@@ -36563,6 +38003,15 @@
 "version_methode": "dette-v1"
 },
 "outcome": {
+"rule": "1.2",
+"entry_day": "2026-12-16",
+"entry_date": "2026-12-16",
+"entry_open": 12.43,
+"r5": 0.03942,
+"ab5": 0.00696,
+"net5": 0.00096
+},
+"outcome_v1_1": {
 "entry_date": "2026-12-15",
 "entry_open": 12.38,
 "r5": 0.04039,
@@ -36759,6 +38208,15 @@
 "version_methode": "dette-v1"
 },
 "outcome": {
+"rule": "1.2",
+"entry_day": "2026-12-16",
+"entry_date": "2026-12-16",
+"entry_open": 5.44,
+"r5": 0.13235,
+"ab5": 0.09989,
+"net5": 0.09389
+},
+"outcome_v1_1": {
 "entry_date": "2026-12-15",
 "entry_open": 5.5,
 "r5": 0.10818,
@@ -36934,6 +38392,15 @@
 "version_methode": "dette-v1"
 },
 "outcome": {
+"rule": "1.2",
+"entry_day": "2026-12-16",
+"entry_date": "2026-12-16",
+"entry_open": 19.49,
+"r5": 0.02104,
+"ab5": -0.01142,
+"net5": -0.01742
+},
+"outcome_v1_1": {
 "entry_date": "2026-12-15",
 "entry_open": 19.87,
 "r5": -0.00554,
@@ -37112,6 +38579,15 @@
 "version_methode": "dette-v1"
 },
 "outcome": {
+"rule": "1.2",
+"entry_day": "2026-12-16",
+"entry_date": "2026-12-16",
+"entry_open": 16.5,
+"r5": 0.01879,
+"ab5": -0.01367,
+"net5": -0.01967
+},
+"outcome_v1_1": {
 "entry_date": "2026-12-15",
 "entry_open": 17.03,
 "r5": 0.01233,
@@ -37296,6 +38772,15 @@
 "version_methode": "dette-v1"
 },
 "outcome": {
+"rule": "1.2",
+"entry_day": "2026-12-16",
+"entry_date": "2026-12-16",
+"entry_open": 27.65,
+"r5": 0.00542,
+"ab5": -0.02704,
+"net5": -0.03304
+},
+"outcome_v1_1": {
 "entry_date": "2026-12-15",
 "entry_open": 28.09,
 "r5": -0.01032,
@@ -37483,6 +38968,15 @@
 "version_methode": "dette-v1"
 },
 "outcome": {
+"rule": "1.2",
+"entry_day": "2026-12-16",
+"entry_date": "2026-12-16",
+"entry_open": 30.03,
+"r5": -0.00067,
+"ab5": -0.03313,
+"net5": -0.03913
+},
+"outcome_v1_1": {
 "entry_date": "2026-12-15",
 "entry_open": 31.15,
 "r5": -0.01701,
@@ -37664,6 +39158,15 @@
 "version_methode": "dette-v1"
 },
 "outcome": {
+"rule": "1.2",
+"entry_day": "2026-12-16",
+"entry_date": "2026-12-16",
+"entry_open": 51.53,
+"r5": -0.00058,
+"ab5": -0.03304,
+"net5": -0.03904
+},
+"outcome_v1_1": {
 "entry_date": "2026-12-15",
 "entry_open": 52.92,
 "r5": -0.02268,
@@ -37884,6 +39387,15 @@
 "version_methode": "dette-v1"
 },
 "outcome": {
+"rule": "1.2",
+"entry_day": "2026-12-16",
+"entry_date": "2026-12-16",
+"entry_open": 81.17,
+"r5": -0.01232,
+"ab5": -0.04478,
+"net5": -0.05078
+},
+"outcome_v1_1": {
 "entry_date": "2026-12-15",
 "entry_open": 80.06,
 "r5": 0.01892,
@@ -38096,6 +39608,15 @@
 "version_methode": "dette-v1"
 },
 "outcome": {
+"rule": "1.2",
+"entry_day": "2026-12-16",
+"entry_date": "2026-12-16",
+"entry_open": 1.6,
+"r5": 0.08125,
+"ab5": 0.04879,
+"net5": 0.04279
+},
+"outcome_v1_1": {
 "entry_date": "2026-12-15",
 "entry_open": 1.54,
 "r5": 0.13312,
@@ -38348,6 +39869,15 @@
 "version_methode": "dette-v1"
 },
 "outcome": {
+"rule": "1.2",
+"entry_day": "2026-12-16",
+"entry_date": "2026-12-16",
+"entry_open": 12.57,
+"r5": 0.00716,
+"ab5": -0.0253,
+"net5": -0.0313
+},
+"outcome_v1_1": {
 "entry_date": "2026-12-15",
 "entry_open": 12.92,
 "r5": -0.02399,
@@ -38536,6 +40066,15 @@
 "version_methode": "dette-v1"
 },
 "outcome": {
+"rule": "1.2",
+"entry_day": "2026-12-16",
+"entry_date": "2026-12-16",
+"entry_open": 7.72,
+"r5": -0.00259,
+"ab5": -0.03505,
+"net5": -0.04105
+},
+"outcome_v1_1": {
 "entry_date": "2026-12-15",
 "entry_open": 8.14,
 "r5": -0.04177,
@@ -38761,6 +40300,15 @@
 "version_methode": "dette-v1"
 },
 "outcome": {
+"rule": "1.2",
+"entry_day": "2026-12-16",
+"entry_date": "2026-12-16",
+"entry_open": 32.69,
+"r5": 0.01377,
+"ab5": -0.0187,
+"net5": -0.0247
+},
+"outcome_v1_1": {
 "entry_date": "2026-12-15",
 "entry_open": 33.2,
 "r5": 0.0012,
@@ -38958,6 +40506,15 @@
 "version_methode": "dette-v1"
 },
 "outcome": {
+"rule": "1.2",
+"entry_day": "2026-12-16",
+"entry_date": "2026-12-16",
+"entry_open": 29.7,
+"r5": -0.01616,
+"ab5": -0.04862,
+"net5": -0.05462
+},
+"outcome_v1_1": {
 "entry_date": "2026-12-15",
 "entry_open": 30.39,
 "r5": -0.04574,
@@ -39198,6 +40755,15 @@
 "version_methode": "dette-v1"
 },
 "outcome": {
+"rule": "1.2",
+"entry_day": "2026-12-16",
+"entry_date": "2026-12-16",
+"entry_open": 4.82,
+"r5": 0.05394,
+"ab5": 0.02148,
+"net5": 0.01548
+},
+"outcome_v1_1": {
 "entry_date": "2026-12-15",
 "entry_open": 4.8,
 "r5": 0.05625,
@@ -39465,6 +41031,15 @@
 "version_methode": "dette-v1"
 },
 "outcome": {
+"rule": "1.2",
+"entry_day": "2026-12-16",
+"entry_date": "2026-12-16",
+"entry_open": 15.675,
+"r5": 0.16236,
+"ab5": 0.1299,
+"net5": 0.1239
+},
+"outcome_v1_1": {
 "entry_date": "2026-12-15",
 "entry_open": 16.4,
 "r5": 0.0939,
@@ -39627,6 +41202,15 @@
 "version_methode": "dette-v1"
 },
 "outcome": {
+"rule": "1.2",
+"entry_day": "2026-12-16",
+"entry_date": "2026-12-16",
+"entry_open": 16.75,
+"r5": 0.08478,
+"ab5": 0.05231,
+"net5": 0.04631
+},
+"outcome_v1_1": {
 "entry_date": "2026-12-15",
 "entry_open": 16.87,
 "r5": 0.07884,
@@ -39811,6 +41395,15 @@
 "version_methode": "dette-v1"
 },
 "outcome": {
+"rule": "1.2",
+"entry_day": "2026-12-16",
+"entry_date": "2026-12-16",
+"entry_open": 27.65,
+"r5": 0.00542,
+"ab5": -0.02704,
+"net5": -0.03304
+},
+"outcome_v1_1": {
 "entry_date": "2026-12-15",
 "entry_open": 28.09,
 "r5": -0.01032,
@@ -40076,11 +41669,13 @@
 },
 "scored_at": "2026-12-17T00:31:02+00:00",
 "outcome": {
-"entry_date": "2026-12-16",
-"entry_open": 15.95,
-"r5": 0.01881,
-"ab5": -0.01719,
-"net5": -0.02319
+"rule": "1.2",
+"entry_day": "2026-12-17",
+"entry_date": "2026-12-17",
+"entry_open": 16.3,
+"r5": -0.00184,
+"ab5": -0.02579,
+"net5": -0.03179
 },
 "dette": {
 "p_gain": 0.5,
@@ -40099,6 +41694,13 @@
 "Début janvier, de l'argent frais s'est tourné vers les valeurs à haut rendement pénalisées en décembre"
 ],
 "version_methode": "dette-v1"
+},
+"outcome_v1_1": {
+"entry_date": "2026-12-16",
+"entry_open": 15.95,
+"r5": 0.01881,
+"ab5": -0.01719,
+"net5": -0.02319
 }
 },
 {
@@ -40375,6 +41977,15 @@
 "version_methode": "dette-v1"
 },
 "outcome": {
+"rule": "1.2",
+"entry_day": "2026-12-17",
+"entry_date": "2026-12-17",
+"entry_open": 6.45,
+"r5": -0.02015,
+"ab5": -0.04411,
+"net5": -0.05011
+},
+"outcome_v1_1": {
 "entry_date": "2026-12-16",
 "entry_open": 5.69,
 "r5": 0.11248,
@@ -40595,6 +42206,15 @@
 "version_methode": "dette-v1"
 },
 "outcome": {
+"rule": "1.2",
+"entry_day": "2026-12-17",
+"entry_date": "2026-12-17",
+"entry_open": 31.31,
+"r5": -0.01693,
+"ab5": -0.04088,
+"net5": -0.04688
+},
+"outcome_v1_1": {
 "entry_date": "2026-12-16",
 "entry_open": 31.51,
 "r5": -0.01999,
@@ -40796,6 +42416,15 @@
 "version_methode": "dette-v1"
 },
 "outcome": {
+"rule": "1.2",
+"entry_day": "2026-12-17",
+"entry_date": "2026-12-17",
+"entry_open": 8.58,
+"r5": 0.07576,
+"ab5": 0.05181,
+"net5": 0.04581
+},
+"outcome_v1_1": {
 "entry_date": "2026-12-16",
 "entry_open": 8.67,
 "r5": 0.06228,
@@ -40988,6 +42617,15 @@
 "version_methode": "dette-v1"
 },
 "outcome": {
+"rule": "1.2",
+"entry_day": "2026-12-17",
+"entry_date": "2026-12-17",
+"entry_open": 69.9772,
+"r5": -0.02282,
+"ab5": -0.04678,
+"net5": -0.05278
+},
+"outcome_v1_1": {
 "entry_date": "2026-12-16",
 "entry_open": 69.1217,
 "r5": -0.00726,
@@ -41179,11 +42817,13 @@
 },
 "scored_at": "2026-12-17T00:30:28+00:00",
 "outcome": {
-"entry_date": "2026-12-16",
-"entry_open": 48.17,
-"r5": 0.03986,
-"ab5": 0.00386,
-"net5": -0.00214
+"rule": "1.2",
+"entry_day": "2026-12-17",
+"entry_date": "2026-12-17",
+"entry_open": 51.0,
+"r5": -0.02059,
+"ab5": -0.04454,
+"net5": -0.05054
 },
 "dette": {
 "p_gain": 0.4502,
@@ -41202,6 +42842,13 @@
 "Les vendeurs à découvert ont commencé à se couvrir après la baisse."
 ],
 "version_methode": "dette-v1"
+},
+"outcome_v1_1": {
+"entry_date": "2026-12-16",
+"entry_open": 48.17,
+"r5": 0.03986,
+"ab5": 0.00386,
+"net5": -0.00214
 }
 },
 {
@@ -41470,6 +43117,15 @@
 "version_methode": "dette-v1"
 },
 "outcome": {
+"rule": "1.2",
+"entry_day": "2026-12-17",
+"entry_date": "2026-12-17",
+"entry_open": 37.01,
+"r5": 0.02702,
+"ab5": 0.00307,
+"net5": -0.00293
+},
+"outcome_v1_1": {
 "entry_date": "2026-12-16",
 "entry_open": 38.13,
 "r5": -0.04275,
@@ -41742,6 +43398,15 @@
 "version_methode": "dette-v1"
 },
 "outcome": {
+"rule": "1.2",
+"entry_day": "2026-12-17",
+"entry_date": "2026-12-17",
+"entry_open": 14.71,
+"r5": -0.02311,
+"ab5": -0.04706,
+"net5": -0.05306
+},
+"outcome_v1_1": {
 "entry_date": "2026-12-16",
 "entry_open": 14.78,
 "r5": -0.04465,
@@ -42016,6 +43681,15 @@
 "version_methode": "dette-v1"
 },
 "outcome": {
+"rule": "1.2",
+"entry_day": "2026-12-17",
+"entry_date": "2026-12-17",
+"entry_open": 37.01,
+"r5": 0.02702,
+"ab5": 0.00307,
+"net5": -0.00293
+},
+"outcome_v1_1": {
 "entry_date": "2026-12-16",
 "entry_open": 38.13,
 "r5": -0.04275,
@@ -42218,6 +43892,15 @@
 "version_methode": "dette-v1"
 },
 "outcome": {
+"rule": "1.2",
+"entry_day": "2026-12-17",
+"entry_date": "2026-12-17",
+"entry_open": 26.85,
+"r5": -0.00037,
+"ab5": -0.02432,
+"net5": -0.03032
+},
+"outcome_v1_1": {
 "entry_date": "2026-12-16",
 "entry_open": 25.55,
 "r5": 0.0501,
@@ -42408,6 +44091,15 @@
 "version_methode": "dette-v1"
 },
 "outcome": {
+"rule": "1.2",
+"entry_day": "2026-12-17",
+"entry_date": "2026-12-17",
+"entry_open": 21.69,
+"r5": 0.00553,
+"ab5": -0.01842,
+"net5": -0.02442
+},
+"outcome_v1_1": {
 "entry_date": "2026-12-16",
 "entry_open": 21.44,
 "r5": 0.01772,
@@ -42612,6 +44304,15 @@
 "version_methode": "dette-v1"
 },
 "outcome": {
+"rule": "1.2",
+"entry_day": "2026-12-17",
+"entry_date": "2026-12-17",
+"entry_open": 16.98,
+"r5": -0.00059,
+"ab5": -0.02454,
+"net5": -0.03054
+},
+"outcome_v1_1": {
 "entry_date": "2026-12-16",
 "entry_open": 16.85,
 "r5": 0.00297,
@@ -42820,6 +44521,15 @@
 "version_methode": "dette-v1"
 },
 "outcome": {
+"rule": "1.2",
+"entry_day": "2026-12-17",
+"entry_date": "2026-12-17",
+"entry_open": 41.45,
+"r5": 0.00169,
+"ab5": -0.02226,
+"net5": -0.02826
+},
+"outcome_v1_1": {
 "entry_date": "2026-12-16",
 "entry_open": 41.65,
 "r5": -0.01513,
@@ -43039,6 +44749,15 @@
 "version_methode": "dette-v1"
 },
 "outcome": {
+"rule": "1.2",
+"entry_day": "2026-12-17",
+"entry_date": "2026-12-17",
+"entry_open": 31.31,
+"r5": -0.01693,
+"ab5": -0.04088,
+"net5": -0.04688
+},
+"outcome_v1_1": {
 "entry_date": "2026-12-16",
 "entry_open": 31.51,
 "r5": -0.01999,
@@ -43308,6 +45027,15 @@
 "version_methode": "dette-v1"
 },
 "outcome": {
+"rule": "1.2",
+"entry_day": "2026-12-17",
+"entry_date": "2026-12-17",
+"entry_open": 14.71,
+"r5": -0.02311,
+"ab5": -0.04706,
+"net5": -0.05306
+},
+"outcome_v1_1": {
 "entry_date": "2026-12-16",
 "entry_open": 14.78,
 "r5": -0.04465,
@@ -43487,11 +45215,13 @@
 },
 "scored_at": "2026-12-17T00:29:40+00:00",
 "outcome": {
-"entry_date": "2026-12-16",
-"entry_open": 51.55,
-"r5": 0.00446,
-"ab5": -0.03154,
-"net5": -0.03754
+"rule": "1.2",
+"entry_day": "2026-12-17",
+"entry_date": "2026-12-17",
+"entry_open": 51.97,
+"r5": -0.00597,
+"ab5": -0.02992,
+"net5": -0.03592
 },
 "dette": {
 "p_gain": 0.6106,
@@ -43510,6 +45240,13 @@
 "Le titre a terminé la fenêtre en avance sur l'indice"
 ],
 "version_methode": "dette-v1"
+},
+"outcome_v1_1": {
+"entry_date": "2026-12-16",
+"entry_open": 51.55,
+"r5": 0.00446,
+"ab5": -0.03154,
+"net5": -0.03754
 }
 },
 {
@@ -43764,11 +45501,13 @@
 },
 "scored_at": "2026-12-17T00:30:53+00:00",
 "outcome": {
-"entry_date": "2026-12-16",
-"entry_open": 15.95,
-"r5": 0.01881,
-"ab5": -0.01719,
-"net5": -0.02319
+"rule": "1.2",
+"entry_day": "2026-12-17",
+"entry_date": "2026-12-17",
+"entry_open": 16.3,
+"r5": -0.00184,
+"ab5": -0.02579,
+"net5": -0.03179
 },
 "dette": {
 "p_gain": 0.5622,
@@ -43787,6 +45526,13 @@
 "Le Russell 2000 a rebondi moins que Trinity"
 ],
 "version_methode": "dette-v1"
+},
+"outcome_v1_1": {
+"entry_date": "2026-12-16",
+"entry_open": 15.95,
+"r5": 0.01881,
+"ab5": -0.01719,
+"net5": -0.02319
 }
 },
 {
@@ -44034,6 +45780,15 @@
 "version_methode": "dette-v1"
 },
 "outcome": {
+"rule": "1.2",
+"entry_day": "2026-12-17",
+"entry_date": "2026-12-17",
+"entry_open": 9.06,
+"r5": 0.06843,
+"ab5": 0.04448,
+"net5": 0.03848
+},
+"outcome_v1_1": {
 "entry_date": "2026-12-16",
 "entry_open": 9.1,
 "r5": 0.08297,
@@ -44210,6 +45965,15 @@
 "version_methode": "dette-v1"
 },
 "outcome": {
+"rule": "1.2",
+"entry_day": "2026-12-17",
+"entry_date": "2026-12-17",
+"entry_open": 393.96,
+"r5": 0.08508,
+"ab5": 0.06113,
+"net5": 0.05513
+},
+"outcome_v1_1": {
 "entry_date": "2026-12-16",
 "entry_open": 402.59,
 "r5": 0.06061,
@@ -44400,6 +46164,15 @@
 "version_methode": "dette-v1"
 },
 "outcome": {
+"rule": "1.2",
+"entry_day": "2026-12-17",
+"entry_date": "2026-12-17",
+"entry_open": 5.93,
+"r5": 0.04216,
+"ab5": 0.01821,
+"net5": 0.01221
+},
+"outcome_v1_1": {
 "entry_date": "2026-12-16",
 "entry_open": 6.43,
 "r5": -0.05521,
@@ -44620,6 +46393,15 @@
 "version_methode": "dette-v1"
 },
 "outcome": {
+"rule": "1.2",
+"entry_day": "2026-12-17",
+"entry_date": "2026-12-17",
+"entry_open": 31.31,
+"r5": -0.01693,
+"ab5": -0.04088,
+"net5": -0.04688
+},
+"outcome_v1_1": {
 "entry_date": "2026-12-16",
 "entry_open": 31.51,
 "r5": -0.01999,
@@ -44855,11 +46637,13 @@
 },
 "scored_at": "2026-12-17T00:30:02+00:00",
 "outcome": {
-"entry_date": "2026-12-16",
-"entry_open": 1.17,
-"r5": 0.01282,
-"ab5": -0.02318,
-"net5": -0.02918
+"rule": "1.2",
+"entry_day": "2026-12-17",
+"entry_date": "2026-12-17",
+"entry_open": 1.07,
+"r5": 0.19626,
+"ab5": 0.17231,
+"net5": 0.16631
 },
 "dette": {
 "p_gain": 0.7006,
@@ -44878,6 +46662,13 @@
 "PROK a fini la période nettement devant le marché."
 ],
 "version_methode": "dette-v1"
+},
+"outcome_v1_1": {
+"entry_date": "2026-12-16",
+"entry_open": 1.17,
+"r5": 0.01282,
+"ab5": -0.02318,
+"net5": -0.02918
 }
 },
 {
@@ -45056,6 +46847,15 @@
 "version_methode": "dette-v1"
 },
 "outcome": {
+"rule": "1.2",
+"entry_day": "2026-12-17",
+"entry_date": "2026-12-17",
+"entry_open": 56.17,
+"r5": -0.00178,
+"ab5": -0.02573,
+"net5": -0.03173
+},
+"outcome_v1_1": {
 "entry_date": "2026-12-16",
 "entry_open": 55.55,
 "r5": 0.0045,
@@ -45290,11 +47090,13 @@
 },
 "scored_at": "2026-12-17T00:29:53+00:00",
 "outcome": {
-"entry_date": "2026-12-16",
-"entry_open": 1.17,
-"r5": 0.01282,
-"ab5": -0.02318,
-"net5": -0.02918
+"rule": "1.2",
+"entry_day": "2026-12-17",
+"entry_date": "2026-12-17",
+"entry_open": 1.07,
+"r5": 0.19626,
+"ab5": 0.17231,
+"net5": 0.16631
 },
 "dette": {
 "p_gain": 0.4134,
@@ -45313,6 +47115,13 @@
 "Healthcare-conference season in early January brought renewed attention to late-stage biotech"
 ],
 "version_methode": "dette-v1"
+},
+"outcome_v1_1": {
+"entry_date": "2026-12-16",
+"entry_open": 1.17,
+"r5": 0.01282,
+"ab5": -0.02318,
+"net5": -0.02918
 }
 },
 {
@@ -45494,6 +47303,15 @@
 "version_methode": "dette-v1"
 },
 "outcome": {
+"rule": "1.2",
+"entry_day": "2026-12-17",
+"entry_date": "2026-12-17",
+"entry_open": 56.17,
+"r5": -0.00178,
+"ab5": -0.02573,
+"net5": -0.03173
+},
+"outcome_v1_1": {
 "entry_date": "2026-12-16",
 "entry_open": 55.55,
 "r5": 0.0045,
@@ -45730,6 +47548,15 @@
 "version_methode": "dette-v1"
 },
 "outcome": {
+"rule": "1.2",
+"entry_day": "2026-12-17",
+"entry_date": "2026-12-17",
+"entry_open": 9.35,
+"r5": -0.01283,
+"ab5": -0.03679,
+"net5": -0.04279
+},
+"outcome_v1_1": {
 "entry_date": "2026-12-16",
 "entry_open": 9.57,
 "r5": -0.02769,
@@ -45881,11 +47708,13 @@
 },
 "scored_at": "2026-12-17T00:29:45+00:00",
 "outcome": {
-"entry_date": "2026-12-16",
-"entry_open": 13.27,
-"r5": 0.02336,
-"ab5": -0.01264,
-"net5": -0.01864
+"rule": "1.2",
+"entry_day": "2026-12-17",
+"entry_date": "2026-12-17",
+"entry_open": 13.33,
+"r5": 0.0165,
+"ab5": -0.00745,
+"net5": -0.01345
 },
 "dette": {
 "p_gain": 0.343,
@@ -45904,6 +47733,13 @@
 "Northpointe climbed back toward the mid-teens in the window."
 ],
 "version_methode": "dette-v1"
+},
+"outcome_v1_1": {
+"entry_date": "2026-12-16",
+"entry_open": 13.27,
+"r5": 0.02336,
+"ab5": -0.01264,
+"net5": -0.01864
 }
 },
 {
@@ -46092,11 +47928,13 @@
 },
 "scored_at": "2026-12-18T10:50:26+00:00",
 "outcome": {
-"entry_date": "2026-12-17",
-"entry_open": 51.0,
-"r5": -0.02059,
-"ab5": -0.04454,
-"net5": -0.05054
+"rule": "1.2",
+"entry_day": "2026-12-18",
+"entry_date": "2026-12-18",
+"entry_open": 51.53,
+"r5": -0.02736,
+"ab5": -0.0414,
+"net5": -0.0474
 },
 "dette": {
 "p_gain": 0.6106,
@@ -46115,6 +47953,13 @@
 "Un intérêt renouvelé pour la plateforme Triumph Intelligence est apparu"
 ],
 "version_methode": "dette-v1"
+},
+"outcome_v1_1": {
+"entry_date": "2026-12-17",
+"entry_open": 51.0,
+"r5": -0.02059,
+"ab5": -0.04454,
+"net5": -0.05054
 }
 },
 {
@@ -46317,6 +48162,15 @@
 "version_methode": "dette-v1"
 },
 "outcome": {
+"rule": "1.2",
+"entry_day": "2026-12-18",
+"entry_date": "2026-12-18",
+"entry_open": 7.86,
+"r5": 0.03817,
+"ab5": 0.02413,
+"net5": 0.01813
+},
+"outcome_v1_1": {
 "entry_date": "2026-12-17",
 "entry_open": 7.61,
 "r5": 0.06176,
@@ -46501,11 +48355,13 @@
 },
 "scored_at": "2026-12-18T10:49:28+00:00",
 "outcome": {
-"entry_date": "2026-12-17",
-"entry_open": 75.7929,
-"r5": -0.01257,
-"ab5": -0.03652,
-"net5": -0.04252
+"rule": "1.2",
+"entry_day": "2026-12-18",
+"entry_date": "2026-12-18",
+"entry_open": 75.43,
+"r5": -0.00186,
+"ab5": -0.01589,
+"net5": -0.02189
 },
 "dette": {
 "p_gain": 0.5744,
@@ -46524,6 +48380,13 @@
 "Republic a progressé régulièrement début janvier"
 ],
 "version_methode": "dette-v1"
+},
+"outcome_v1_1": {
+"entry_date": "2026-12-17",
+"entry_open": 75.7929,
+"r5": -0.01257,
+"ab5": -0.03652,
+"net5": -0.04252
 }
 },
 {
@@ -46722,11 +48585,13 @@
 },
 "scored_at": "2026-12-18T10:48:44+00:00",
 "outcome": {
-"entry_date": "2026-12-17",
-"entry_open": 155.45,
-"r5": 0.0166,
-"ab5": -0.00735,
-"net5": -0.01335
+"rule": "1.2",
+"entry_day": "2026-12-18",
+"entry_date": "2026-12-18",
+"entry_open": 157.67,
+"r5": -0.01636,
+"ab5": -0.0304,
+"net5": -0.0364
 },
 "dette": {
 "p_gain": 0.657,
@@ -46745,6 +48610,13 @@
 "L'entreprise a peut-être utilisé discrètement son programme de rachat"
 ],
 "version_methode": "dette-v1"
+},
+"outcome_v1_1": {
+"entry_date": "2026-12-17",
+"entry_open": 155.45,
+"r5": 0.0166,
+"ab5": -0.00735,
+"net5": -0.01335
 }
 },
 {
@@ -46907,11 +48779,13 @@
 },
 "scored_at": "2026-12-18T10:49:33+00:00",
 "outcome": {
-"entry_date": "2026-12-17",
-"entry_open": 3.75,
-"r5": 0.08,
-"ab5": 0.05605,
-"net5": 0.05005
+"rule": "1.2",
+"entry_day": "2026-12-18",
+"entry_date": "2026-12-18",
+"entry_open": 3.77,
+"r5": 0.10345,
+"ab5": 0.08941,
+"net5": 0.08341
 },
 "dette": {
 "p_gain": 0.475,
@@ -46930,6 +48804,13 @@
 "Aucun nouveau dépôt ni mauvaise nouvelle avant le rapport de février"
 ],
 "version_methode": "dette-v1"
+},
+"outcome_v1_1": {
+"entry_date": "2026-12-17",
+"entry_open": 3.75,
+"r5": 0.08,
+"ab5": 0.05605,
+"net5": 0.05005
 }
 },
 {
@@ -47116,6 +48997,15 @@
 "version_methode": "dette-v1"
 },
 "outcome": {
+"rule": "1.2",
+"entry_day": "2026-12-18",
+"entry_date": "2026-12-18",
+"entry_open": 218.89,
+"r5": 0.03536,
+"ab5": 0.02133,
+"net5": 0.01533
+},
+"outcome_v1_1": {
 "entry_date": "2026-12-17",
 "entry_open": 214.19,
 "r5": 0.0493,
@@ -47359,11 +49249,13 @@
 },
 "scored_at": "2026-12-18T10:48:58+00:00",
 "outcome": {
-"entry_date": "2026-12-17",
-"entry_open": 24.35,
-"r5": 0.00205,
-"ab5": -0.0219,
-"net5": -0.0279
+"rule": "1.2",
+"entry_day": "2026-12-18",
+"entry_date": "2026-12-18",
+"entry_open": 23.64,
+"r5": 0.0055,
+"ab5": -0.00853,
+"net5": -0.01453
 },
 "dette": {
 "p_gain": 0.4626,
@@ -47382,6 +49274,13 @@
 "Le dividende a été divisé par deux"
 ],
 "version_methode": "dette-v1"
+},
+"outcome_v1_1": {
+"entry_date": "2026-12-17",
+"entry_open": 24.35,
+"r5": 0.00205,
+"ab5": -0.0219,
+"net5": -0.0279
 }
 },
 {
@@ -47576,6 +49475,15 @@
 "version_methode": "dette-v1"
 },
 "outcome": {
+"rule": "1.2",
+"entry_day": "2026-12-18",
+"entry_date": "2026-12-18",
+"entry_open": 20.89,
+"r5": 0.00718,
+"ab5": -0.00685,
+"net5": -0.01285
+},
+"outcome_v1_1": {
 "entry_date": "2026-12-17",
 "entry_open": 20.58,
 "r5": 0.01312,
@@ -47813,6 +49721,15 @@
 "version_methode": "dette-v1"
 },
 "outcome": {
+"rule": "1.2",
+"entry_day": "2026-12-18",
+"entry_date": "2026-12-18",
+"entry_open": 27.87,
+"r5": 0.00718,
+"ab5": -0.00686,
+"net5": -0.01286
+},
+"outcome_v1_1": {
 "entry_date": "2026-12-17",
 "entry_open": 26.28,
 "r5": 0.06088,
@@ -48018,6 +49935,15 @@
 "version_methode": "dette-v1"
 },
 "outcome": {
+"rule": "1.2",
+"entry_day": "2026-12-18",
+"entry_date": "2026-12-18",
+"entry_open": 16.96,
+"r5": 0.01297,
+"ab5": -0.00106,
+"net5": -0.00706
+},
+"outcome_v1_1": {
 "entry_date": "2026-12-17",
 "entry_open": 16.98,
 "r5": -0.00059,
@@ -48224,6 +50150,15 @@
 "version_methode": "dette-v1"
 },
 "outcome": {
+"rule": "1.2",
+"entry_day": "2026-12-18",
+"entry_date": "2026-12-18",
+"entry_open": 54.11,
+"r5": 0.02033,
+"ab5": 0.00629,
+"net5": 0.00029
+},
+"outcome_v1_1": {
 "entry_date": "2026-12-17",
 "entry_open": 53.33,
 "r5": 0.03244,
@@ -48402,6 +50337,15 @@
 "version_methode": "dette-v1"
 },
 "outcome": {
+"rule": "1.2",
+"entry_day": "2026-12-18",
+"entry_date": "2026-12-18",
+"entry_open": 29.46,
+"r5": 0.0129,
+"ab5": -0.00114,
+"net5": -0.00714
+},
+"outcome_v1_1": {
 "entry_date": "2026-12-17",
 "entry_open": 29.01,
 "r5": 0.02068,
@@ -48599,11 +50543,13 @@
 },
 "scored_at": "2026-12-18T10:50:00+00:00",
 "outcome": {
-"entry_date": "2026-12-17",
-"entry_open": 51.0,
-"r5": -0.02059,
-"ab5": -0.04454,
-"net5": -0.05054
+"rule": "1.2",
+"entry_day": "2026-12-18",
+"entry_date": "2026-12-18",
+"entry_open": 51.53,
+"r5": -0.02736,
+"ab5": -0.0414,
+"net5": -0.0474
 },
 "dette": {
 "p_gain": 0.5866,
@@ -48622,6 +50568,13 @@
 "Fin décembre, le changement de propriétaire d'OTR Solutions a continué à alimenter l'actualité du financement du transport routier"
 ],
 "version_methode": "dette-v1"
+},
+"outcome_v1_1": {
+"entry_date": "2026-12-17",
+"entry_open": 51.0,
+"r5": -0.02059,
+"ab5": -0.04454,
+"net5": -0.05054
 }
 },
 {
@@ -48808,6 +50761,15 @@
 "version_methode": "dette-v1"
 },
 "outcome": {
+"rule": "1.2",
+"entry_day": "2026-12-18",
+"entry_date": "2026-12-18",
+"entry_open": 8.95,
+"r5": 0.01341,
+"ab5": -0.00063,
+"net5": -0.00663
+},
+"outcome_v1_1": {
 "entry_date": "2026-12-17",
 "entry_open": 8.8,
 "r5": 0.00341,
@@ -48999,6 +50961,15 @@
 "version_methode": "dette-v1"
 },
 "outcome": {
+"rule": "1.2",
+"entry_day": "2026-12-18",
+"entry_date": "2026-12-18",
+"entry_open": 41.28,
+"r5": 0.01308,
+"ab5": -0.00095,
+"net5": -0.00695
+},
+"outcome_v1_1": {
 "entry_date": "2026-12-17",
 "entry_open": 41.72,
 "r5": -0.00935,
@@ -49161,11 +51132,13 @@
 },
 "scored_at": "2026-12-18T10:51:27+00:00",
 "outcome": {
-"entry_date": "2026-12-17",
-"entry_open": 16.91,
-"r5": -0.00828,
-"ab5": -0.03223,
-"net5": -0.03823
+"rule": "1.2",
+"entry_day": "2026-12-18",
+"entry_date": "2026-12-18",
+"entry_open": 17.21,
+"r5": -0.01511,
+"ab5": -0.02914,
+"net5": -0.03514
 },
 "dette": {
 "p_gain": 0.69,
@@ -49184,6 +51157,13 @@
 "Le titre a grimpé régulièrement début janvier"
 ],
 "version_methode": "dette-v1"
+},
+"outcome_v1_1": {
+"entry_date": "2026-12-17",
+"entry_open": 16.91,
+"r5": -0.00828,
+"ab5": -0.03223,
+"net5": -0.03823
 }
 },
 {
@@ -49341,6 +51321,15 @@
 "version_methode": "dette-v1"
 },
 "outcome": {
+"rule": "1.2",
+"entry_day": "2026-12-18",
+"entry_date": "2026-12-18",
+"entry_open": 17.62,
+"r5": 0.03462,
+"ab5": 0.02059,
+"net5": 0.01459
+},
+"outcome_v1_1": {
 "entry_date": "2026-12-17",
 "entry_open": 17.3,
 "r5": 0.05434,
@@ -49532,6 +51521,15 @@
 "version_methode": "dette-v1"
 },
 "outcome": {
+"rule": "1.2",
+"entry_day": "2026-12-18",
+"entry_date": "2026-12-18",
+"entry_open": 41.28,
+"r5": 0.01308,
+"ab5": -0.00095,
+"net5": -0.00695
+},
+"outcome_v1_1": {
 "entry_date": "2026-12-17",
 "entry_open": 41.72,
 "r5": -0.00935,
@@ -49796,11 +51794,13 @@
 },
 "scored_at": "2026-12-18T10:50:33+00:00",
 "outcome": {
-"entry_date": "2026-12-17",
-"entry_open": 14.05,
-"r5": 0.03274,
-"ab5": 0.00879,
-"net5": 0.00279
+"rule": "1.2",
+"entry_day": "2026-12-18",
+"entry_date": "2026-12-18",
+"entry_open": 14.07,
+"r5": 0.04264,
+"ab5": 0.02861,
+"net5": 0.02261
 },
 "dette": {
 "p_gain": 0.6106,
@@ -49819,6 +51819,13 @@
 "Into January UMH drifted steadily higher"
 ],
 "version_methode": "dette-v1"
+},
+"outcome_v1_1": {
+"entry_date": "2026-12-17",
+"entry_open": 14.05,
+"r5": 0.03274,
+"ab5": 0.00879,
+"net5": 0.00279
 }
 },
 {
@@ -50079,11 +52086,13 @@
 },
 "scored_at": "2026-12-18T10:50:40+00:00",
 "outcome": {
-"entry_date": "2026-12-17",
-"entry_open": 14.05,
-"r5": 0.03274,
-"ab5": 0.00879,
-"net5": 0.00279
+"rule": "1.2",
+"entry_day": "2026-12-18",
+"entry_date": "2026-12-18",
+"entry_open": 14.07,
+"r5": 0.04264,
+"ab5": 0.02861,
+"net5": 0.02261
 },
 "dette": {
 "p_gain": 0.4378,
@@ -50102,6 +52111,13 @@
 "Erez kept pressing its case for change at UMH."
 ],
 "version_methode": "dette-v1"
+},
+"outcome_v1_1": {
+"entry_date": "2026-12-17",
+"entry_open": 14.05,
+"r5": 0.03274,
+"ab5": 0.00879,
+"net5": 0.00279
 }
 },
 {
@@ -50303,6 +52319,15 @@
 "version_methode": "dette-v1"
 },
 "outcome": {
+"rule": "1.2",
+"entry_day": "2026-12-18",
+"entry_date": "2026-12-18",
+"entry_open": 16.96,
+"r5": 0.01297,
+"ab5": -0.00106,
+"net5": -0.00706
+},
+"outcome_v1_1": {
 "entry_date": "2026-12-17",
 "entry_open": 16.98,
 "r5": -0.00059,
@@ -50553,11 +52578,13 @@
 },
 "scored_at": "2026-12-18T10:48:50+00:00",
 "outcome": {
-"entry_date": "2026-12-17",
-"entry_open": 24.35,
-"r5": 0.00205,
-"ab5": -0.0219,
-"net5": -0.0279
+"rule": "1.2",
+"entry_day": "2026-12-18",
+"entry_date": "2026-12-18",
+"entry_open": 23.64,
+"r5": 0.0055,
+"ab5": -0.00853,
+"net5": -0.01453
 },
 "dette": {
 "p_gain": 0.5374,
@@ -50576,6 +52603,13 @@
 "Des vendeurs pour perte fiscale ont fini de liquider le titre fin décembre"
 ],
 "version_methode": "dette-v1"
+},
+"outcome_v1_1": {
+"entry_date": "2026-12-17",
+"entry_open": 24.35,
+"r5": 0.00205,
+"ab5": -0.0219,
+"net5": -0.0279
 }
 },
 {
@@ -50760,6 +52794,15 @@
 "version_methode": "dette-v1"
 },
 "outcome": {
+"rule": "1.2",
+"entry_day": "2026-12-18",
+"entry_date": "2026-12-18",
+"entry_open": 34.8,
+"r5": 0.01322,
+"ab5": -0.00082,
+"net5": -0.00682
+},
+"outcome_v1_1": {
 "entry_date": "2026-12-17",
 "entry_open": 34.68,
 "r5": 0.01211,
@@ -50934,6 +52977,15 @@
 "version_methode": "dette-v1"
 },
 "outcome": {
+"rule": "1.2",
+"entry_day": "2026-12-18",
+"entry_date": "2026-12-18",
+"entry_open": 5.55,
+"r5": 0.0,
+"ab5": -0.01403,
+"net5": -0.02003
+},
+"outcome_v1_1": {
 "entry_date": "2026-12-17",
 "entry_open": 5.52,
 "r5": 0.00181,
@@ -51139,6 +53191,15 @@
 "version_methode": "dette-v1"
 },
 "outcome": {
+"rule": "1.2",
+"entry_day": "2026-12-18",
+"entry_date": "2026-12-18",
+"entry_open": 16.96,
+"r5": 0.01297,
+"ab5": -0.00106,
+"net5": -0.00706
+},
+"outcome_v1_1": {
 "entry_date": "2026-12-17",
 "entry_open": 16.98,
 "r5": -0.00059,
@@ -51334,6 +53395,15 @@
 "version_methode": "dette-v1"
 },
 "outcome": {
+"rule": "1.2",
+"entry_day": "2026-12-18",
+"entry_date": "2026-12-18",
+"entry_open": 34.8,
+"r5": 0.01322,
+"ab5": -0.00082,
+"net5": -0.00682
+},
+"outcome_v1_1": {
 "entry_date": "2026-12-17",
 "entry_open": 34.68,
 "r5": 0.01211,
@@ -51712,11 +53782,13 @@
 },
 "scored_at": "2026-12-18T10:51:01+00:00",
 "outcome": {
-"entry_date": "2026-12-17",
-"entry_open": 16.91,
-"r5": -0.00828,
-"ab5": -0.03223,
-"net5": -0.03823
+"rule": "1.2",
+"entry_day": "2026-12-18",
+"entry_date": "2026-12-18",
+"entry_open": 17.21,
+"r5": -0.01511,
+"ab5": -0.02914,
+"net5": -0.03514
 },
 "dette": {
 "p_gain": 0.5622,
@@ -51735,6 +53807,13 @@
 "Au 21e jour de bourse, USCB avait rebondi depuis ses plus bas"
 ],
 "version_methode": "dette-v1"
+},
+"outcome_v1_1": {
+"entry_date": "2026-12-17",
+"entry_open": 16.91,
+"r5": -0.00828,
+"ab5": -0.03223,
+"net5": -0.03823
 }
 },
 {
@@ -51989,11 +54068,13 @@
 },
 "scored_at": "2026-12-18T10:51:35+00:00",
 "outcome": {
-"entry_date": "2026-12-17",
-"entry_open": 36.9632,
-"r5": 0.02616,
-"ab5": 0.0022,
-"net5": -0.0038
+"rule": "1.2",
+"entry_day": "2026-12-18",
+"entry_date": "2026-12-18",
+"entry_open": 38.8452,
+"r5": -0.01532,
+"ab5": -0.02936,
+"net5": -0.03536
 },
 "dette": {
 "p_gain": 0.4626,
@@ -52012,6 +54093,13 @@
 "The shares pushed past their old 52-week high in January"
 ],
 "version_methode": "dette-v1"
+},
+"outcome_v1_1": {
+"entry_date": "2026-12-17",
+"entry_open": 36.9632,
+"r5": 0.02616,
+"ab5": 0.0022,
+"net5": -0.0038
 }
 },
 {
@@ -52180,6 +54268,15 @@
 "version_methode": "dette-v1"
 },
 "outcome": {
+"rule": "1.2",
+"entry_day": "2026-12-18",
+"entry_date": "2026-12-18",
+"entry_open": 19.81,
+"r5": 0.02928,
+"ab5": 0.01524,
+"net5": 0.00924
+},
+"outcome_v1_1": {
 "entry_date": "2026-12-17",
 "entry_open": 19.67,
 "r5": 0.02135,
@@ -52371,6 +54468,15 @@
 "version_methode": "dette-v1"
 },
 "outcome": {
+"rule": "1.2",
+"entry_day": "2026-12-18",
+"entry_date": "2026-12-18",
+"entry_open": 41.28,
+"r5": 0.01308,
+"ab5": -0.00095,
+"net5": -0.00695
+},
+"outcome_v1_1": {
 "entry_date": "2026-12-17",
 "entry_open": 41.72,
 "r5": -0.00935,
@@ -52570,6 +54676,15 @@
 "version_methode": "dette-v1"
 },
 "outcome": {
+"rule": "1.2",
+"entry_day": "2026-12-18",
+"entry_date": "2026-12-18",
+"entry_open": 24.53,
+"r5": 0.01264,
+"ab5": -0.0014,
+"net5": -0.0074
+},
+"outcome_v1_1": {
 "entry_date": "2026-12-17",
 "entry_open": 24.37,
 "r5": 0.0078,
@@ -52840,6 +54955,15 @@
 "version_methode": "dette-v1"
 },
 "outcome": {
+"rule": "1.2",
+"entry_day": "2026-12-18",
+"entry_date": "2026-12-18",
+"entry_open": 8.89,
+"r5": -0.03937,
+"ab5": -0.0534,
+"net5": -0.0594
+},
+"outcome_v1_1": {
 "entry_date": "2026-12-17",
 "entry_open": 8.45,
 "r5": 0.00473,
@@ -53045,6 +55169,12 @@
 "version_methode": "dette-v1"
 },
 "outcome": {
+"rule": "1.2",
+"entry_day": "2026-12-21",
+"entry_date": "2026-12-21",
+"entry_open": 54.84
+},
+"outcome_v1_1": {
 "entry_date": "2026-12-18",
 "entry_open": 54.11,
 "r5": 0.01922,
@@ -53259,6 +55389,12 @@
 "version_methode": "dette-v1"
 },
 "outcome": {
+"rule": "1.2",
+"entry_day": "2026-12-21",
+"entry_date": "2026-12-21",
+"entry_open": 4.573
+},
+"outcome_v1_1": {
 "entry_date": "2026-12-18",
 "entry_open": 4.5038,
 "r5": 0.04222,
@@ -53443,6 +55579,12 @@
 "version_methode": "dette-v1"
 },
 "outcome": {
+"rule": "1.2",
+"entry_day": "2026-12-21",
+"entry_date": "2026-12-21",
+"entry_open": 3.9
+},
+"outcome_v1_1": {
 "entry_date": "2026-12-18",
 "entry_open": 3.77,
 "r5": 0.07692,
@@ -53619,6 +55761,12 @@
 "version_methode": "dette-v1"
 },
 "outcome": {
+"rule": "1.2",
+"entry_day": "2026-12-21",
+"entry_date": "2026-12-21",
+"entry_open": 19.82
+},
+"outcome_v1_1": {
 "entry_date": "2026-12-18",
 "entry_open": 19.81,
 "r5": 0.02433,
@@ -53810,6 +55958,12 @@
 "version_methode": "dette-v1"
 },
 "outcome": {
+"rule": "1.2",
+"entry_day": "2026-12-21",
+"entry_date": "2026-12-21",
+"entry_open": 34.83
+},
+"outcome_v1_1": {
 "entry_date": "2026-12-18",
 "entry_open": 34.8,
 "r5": 0.00115,
@@ -54041,6 +56195,12 @@
 "version_methode": "dette-v1"
 },
 "outcome": {
+"rule": "1.2",
+"entry_day": "2026-12-21",
+"entry_date": "2026-12-21",
+"entry_open": 33.27
+},
+"outcome_v1_1": {
 "entry_date": "2026-12-18",
 "entry_open": 33.04,
 "r5": 0.02088,
@@ -54296,6 +56456,12 @@
 "version_methode": "dette-v1"
 },
 "outcome": {
+"rule": "1.2",
+"entry_day": "2026-12-21",
+"entry_date": "2026-12-21",
+"entry_open": 10.04
+},
+"outcome_v1_1": {
 "entry_date": "2026-12-18",
 "entry_open": 9.79,
 "r5": -0.00613,
@@ -54486,6 +56652,12 @@
 "version_methode": "dette-v1"
 },
 "outcome": {
+"rule": "1.2",
+"entry_day": "2026-12-21",
+"entry_date": "2026-12-21",
+"entry_open": 29.84
+},
+"outcome_v1_1": {
 "entry_date": "2026-12-18",
 "entry_open": 29.08,
 "r5": 0.04058,
@@ -54657,6 +56829,12 @@
 "version_methode": "dette-v1"
 },
 "outcome": {
+"rule": "1.2",
+"entry_day": "2026-12-21",
+"entry_date": "2026-12-21",
+"entry_open": 5.52
+},
+"outcome_v1_1": {
 "entry_date": "2026-12-18",
 "entry_open": 5.55,
 "r5": 0.0036,
@@ -54958,6 +57136,12 @@
 "version_methode": "dette-v1"
 },
 "outcome": {
+"rule": "1.2",
+"entry_day": "2026-12-21",
+"entry_date": "2026-12-21",
+"entry_open": 5.24
+},
+"outcome_v1_1": {
 "entry_date": "2026-12-18",
 "entry_open": 4.76,
 "r5": 0.15534,
@@ -55231,6 +57415,12 @@
 "version_methode": "dette-v1"
 },
 "outcome": {
+"rule": "1.2",
+"entry_day": "2026-12-21",
+"entry_date": "2026-12-21",
+"entry_open": 1.15
+},
+"outcome_v1_1": {
 "entry_date": "2026-12-18",
 "entry_open": 1.07,
 "r5": 0.06458,
@@ -55410,6 +57600,12 @@
 "version_methode": "dette-v1"
 },
 "outcome": {
+"rule": "1.2",
+"entry_day": "2026-12-21",
+"entry_date": "2026-12-21",
+"entry_open": 39.38
+},
+"outcome_v1_1": {
 "entry_date": "2026-12-18",
 "entry_open": 39.23,
 "r5": 0.02128,
@@ -55604,6 +57800,12 @@
 "version_methode": "dette-v1"
 },
 "outcome": {
+"rule": "1.2",
+"entry_day": "2026-12-21",
+"entry_date": "2026-12-21",
+"entry_open": 34.83
+},
+"outcome_v1_1": {
 "entry_date": "2026-12-18",
 "entry_open": 34.8,
 "r5": 0.00115,
@@ -55785,6 +57987,12 @@
 "version_methode": "dette-v1"
 },
 "outcome": {
+"rule": "1.2",
+"entry_day": "2026-12-21",
+"entry_date": "2026-12-21",
+"entry_open": 52.05
+},
+"outcome_v1_1": {
 "entry_date": "2026-12-18",
 "entry_open": 52.19,
 "r5": -0.01216,
@@ -56068,6 +58276,12 @@
 "version_methode": "dette-v1"
 },
 "outcome": {
+"rule": "1.2",
+"entry_day": "2026-12-21",
+"entry_date": "2026-12-21",
+"entry_open": 16.14
+},
+"outcome_v1_1": {
 "entry_date": "2026-12-18",
 "entry_open": 16.15,
 "r5": 0.00898,
@@ -56252,6 +58466,12 @@
 "version_methode": "dette-v1"
 },
 "outcome": {
+"rule": "1.2",
+"entry_day": "2026-12-21",
+"entry_date": "2026-12-21",
+"entry_open": 30.51
+},
+"outcome_v1_1": {
 "entry_date": "2026-12-18",
 "entry_open": 30.32,
 "r5": -0.0127,
@@ -56453,6 +58673,12 @@
 "version_methode": "dette-v1"
 },
 "outcome": {
+"rule": "1.2",
+"entry_day": "2026-12-21",
+"entry_date": "2026-12-21",
+"entry_open": 59.66
+},
+"outcome_v1_1": {
 "entry_date": "2026-12-18",
 "entry_open": 59.61,
 "r5": -0.0406,
@@ -56662,6 +58888,12 @@
 "version_methode": "dette-v1"
 },
 "outcome": {
+"rule": "1.2",
+"entry_day": "2026-12-21",
+"entry_date": "2026-12-21",
+"entry_open": 41.9
+},
+"outcome_v1_1": {
 "entry_date": "2026-12-18",
 "entry_open": 41.65,
 "r5": -0.00168,
@@ -56933,6 +59165,12 @@
 "version_methode": "dette-v1"
 },
 "outcome": {
+"rule": "1.2",
+"entry_day": "2026-12-21",
+"entry_date": "2026-12-21",
+"entry_open": 8.895
+},
+"outcome_v1_1": {
 "entry_date": "2026-12-18",
 "entry_open": 8.89,
 "r5": -0.05399,
@@ -57237,6 +59475,12 @@
 "version_methode": "dette-v1"
 },
 "outcome": {
+"rule": "1.2",
+"entry_day": "2026-12-21",
+"entry_date": "2026-12-21",
+"entry_open": 5.24
+},
+"outcome_v1_1": {
 "entry_date": "2026-12-18",
 "entry_open": 4.76,
 "r5": 0.15534,
@@ -57425,7 +59669,12 @@
 ],
 "version_methode": "dette-v1"
 },
-"outcome": {}
+"outcome": {
+"rule": "1.2",
+"entry_day": "2026-12-21",
+"entry_date": "2026-12-21",
+"entry_open": 5.0
+}
 },
 {
 "accession": "3799e2dea02fffc8",
@@ -57618,7 +59867,12 @@
 ],
 "version_methode": "dette-v1"
 },
-"outcome": {}
+"outcome": {
+"rule": "1.2",
+"entry_day": "2026-12-21",
+"entry_date": "2026-12-21",
+"entry_open": 6.27
+}
 },
 {
 "accession": "3d11e4ac3a319ddd",
@@ -57831,7 +60085,12 @@
 ],
 "version_methode": "dette-v1"
 },
-"outcome": {}
+"outcome": {
+"rule": "1.2",
+"entry_day": "2026-12-21",
+"entry_date": "2026-12-21",
+"entry_open": 4.573
+}
 },
 {
 "accession": "4181f696aca8b922",
@@ -58010,7 +60269,12 @@
 ],
 "version_methode": "dette-v1"
 },
-"outcome": {}
+"outcome": {
+"rule": "1.2",
+"entry_day": "2026-12-21",
+"entry_date": "2026-12-21",
+"entry_open": 3.9
+}
 },
 {
 "accession": "62d361b6b77f4a92",
@@ -58199,7 +60463,12 @@
 ],
 "version_methode": "dette-v1"
 },
-"outcome": {}
+"outcome": {
+"rule": "1.2",
+"entry_day": "2026-12-21",
+"entry_date": "2026-12-21",
+"entry_open": 31.06
+}
 },
 {
 "accession": "a5d533bae92eca77",
@@ -58359,7 +60628,12 @@
 ],
 "version_methode": "dette-v1"
 },
-"outcome": {}
+"outcome": {
+"rule": "1.2",
+"entry_day": "2026-12-21",
+"entry_date": "2026-12-21",
+"entry_open": 5.52
+}
 },
 {
 "accession": "ae482d32a747e67f",
@@ -58545,7 +60819,12 @@
 ],
 "version_methode": "dette-v1"
 },
-"outcome": {}
+"outcome": {
+"rule": "1.2",
+"entry_day": "2026-12-21",
+"entry_date": "2026-12-21",
+"entry_open": 31.06
+}
 },
 {
 "accession": "cb8b6ca35b68b98e",
@@ -58745,7 +61024,12 @@
 ],
 "version_methode": "dette-v1"
 },
-"outcome": {}
+"outcome": {
+"rule": "1.2",
+"entry_day": "2026-12-21",
+"entry_date": "2026-12-21",
+"entry_open": 17.05
+}
 },
 {
 "accession": "cc30c49c0fa7e5fa",
@@ -58935,7 +61219,12 @@
 ],
 "version_methode": "dette-v1"
 },
-"outcome": {}
+"outcome": {
+"rule": "1.2",
+"entry_day": "2026-12-21",
+"entry_date": "2026-12-21",
+"entry_open": 7.84
+}
 },
 {
 "accession": "cced5bc7d1be658a",
@@ -59198,7 +61487,12 @@
 ],
 "version_methode": "dette-v1"
 },
-"outcome": {}
+"outcome": {
+"rule": "1.2",
+"entry_day": "2026-12-21",
+"entry_date": "2026-12-21",
+"entry_open": 1.24
+}
 },
 {
 "accession": "e69208d729f0f88a",
@@ -59413,7 +61707,12 @@
 ],
 "version_methode": "dette-v1"
 },
-"outcome": {}
+"outcome": {
+"rule": "1.2",
+"entry_day": "2026-12-21",
+"entry_date": "2026-12-21",
+"entry_open": 6.07
+}
 },
 {
 "accession": "1b9932392880edea",
@@ -59598,7 +61897,12 @@
 ],
 "version_methode": "dette-v1"
 },
-"outcome": {}
+"outcome": {
+"rule": "1.2",
+"entry_day": "2026-12-23",
+"entry_date": "2026-12-23",
+"entry_open": 5.35
+}
 },
 {
 "accession": "2372b265f5bd365b",
@@ -59772,7 +62076,12 @@
 ],
 "version_methode": "dette-v1"
 },
-"outcome": {}
+"outcome": {
+"rule": "1.2",
+"entry_day": "2026-12-23",
+"entry_date": "2026-12-23",
+"entry_open": 33.29
+}
 },
 {
 "accession": "29bf6b14bb43ee4d",
@@ -60006,7 +62315,12 @@
 ],
 "version_methode": "dette-v1"
 },
-"outcome": {}
+"outcome": {
+"rule": "1.2",
+"entry_day": "2026-12-23",
+"entry_date": "2026-12-23",
+"entry_open": 3.83
+}
 },
 {
 "accession": "4865f4621d922100",
@@ -60229,7 +62543,12 @@
 ],
 "version_methode": "dette-v1"
 },
-"outcome": {}
+"outcome": {
+"rule": "1.2",
+"entry_day": "2026-12-23",
+"entry_date": "2026-12-23",
+"entry_open": 24.38
+}
 },
 {
 "accession": "731dd963aa911999",
@@ -60393,7 +62712,12 @@
 ],
 "version_methode": "dette-v1"
 },
-"outcome": {}
+"outcome": {
+"rule": "1.2",
+"entry_day": "2026-12-23",
+"entry_date": "2026-12-23",
+"entry_open": 5.55
+}
 },
 {
 "accession": "a6fae3d3125df05b",
@@ -60656,7 +62980,12 @@
 ],
 "version_methode": "dette-v1"
 },
-"outcome": {}
+"outcome": {
+"rule": "1.2",
+"entry_day": "2026-12-23",
+"entry_date": "2026-12-23",
+"entry_open": 6.33
+}
 },
 {
 "accession": "c616112ba35d42de",
@@ -60857,7 +63186,12 @@
 ],
 "version_methode": "dette-v1"
 },
-"outcome": {}
+"outcome": {
+"rule": "1.2",
+"entry_day": "2026-12-23",
+"entry_date": "2026-12-23",
+"entry_open": 9.88
+}
 },
 {
 "accession": "df1a5c5c406714ef",
@@ -61031,7 +63365,12 @@
 ],
 "version_methode": "dette-v1"
 },
-"outcome": {}
+"outcome": {
+"rule": "1.2",
+"entry_day": "2026-12-23",
+"entry_date": "2026-12-23",
+"entry_open": 20.03
+}
 },
 {
 "accession": "e397dae810e17335",
@@ -61274,7 +63613,12 @@
 ],
 "version_methode": "dette-v1"
 },
-"outcome": {}
+"outcome": {
+"rule": "1.2",
+"entry_day": "2026-12-23",
+"entry_date": "2026-12-23",
+"entry_open": 26.88
+}
 },
 {
 "accession": "02dfece8a1af08b4",
@@ -61473,7 +63817,12 @@
 ],
 "version_methode": "dette-v1"
 },
-"outcome": {}
+"outcome": {
+"rule": "1.2",
+"entry_day": "2026-12-24",
+"entry_date": "2026-12-24",
+"entry_open": 30.72
+}
 },
 {
 "accession": "2733f77a723f2aeb",
@@ -61651,7 +64000,12 @@
 ],
 "version_methode": "dette-v1"
 },
-"outcome": {}
+"outcome": {
+"rule": "1.2",
+"entry_day": "2026-12-24",
+"entry_date": "2026-12-24",
+"entry_open": 14.58
+}
 },
 {
 "accession": "30c448aab6ca65f0",
@@ -61828,7 +64182,12 @@
 ],
 "version_methode": "dette-v1"
 },
-"outcome": {}
+"outcome": {
+"rule": "1.2",
+"entry_day": "2026-12-24",
+"entry_date": "2026-12-24",
+"entry_open": 4.04
+}
 },
 {
 "accession": "328d2468edfdb773",
@@ -61992,7 +64351,12 @@
 ],
 "version_methode": "dette-v1"
 },
-"outcome": {}
+"outcome": {
+"rule": "1.2",
+"entry_day": "2026-12-24",
+"entry_date": "2026-12-24",
+"entry_open": 5.51
+}
 },
 {
 "accession": "b42ac52671c64763",
@@ -62253,7 +64617,12 @@
 ],
 "version_methode": "dette-v1"
 },
-"outcome": {}
+"outcome": {
+"rule": "1.2",
+"entry_day": "2026-12-24",
+"entry_date": "2026-12-24",
+"entry_open": 6.05
+}
 },
 {
 "accession": "d13e24cf01ac9a93",
@@ -62443,7 +64812,12 @@
 ],
 "version_methode": "dette-v1"
 },
-"outcome": {}
+"outcome": {
+"rule": "1.2",
+"entry_day": "2026-12-24",
+"entry_date": "2026-12-24",
+"entry_open": 37.25
+}
 },
 {
 "accession": "db2d128cd8388761",
@@ -62625,7 +64999,12 @@
 ],
 "version_methode": "dette-v1"
 },
-"outcome": {}
+"outcome": {
+"rule": "1.2",
+"entry_day": "2026-12-24",
+"entry_date": "2026-12-24",
+"entry_open": 14.11
+}
 },
 {
 "accession": "e55b2a50518e915e",
@@ -62860,7 +65239,12 @@
 ],
 "version_methode": "dette-v1"
 },
-"outcome": {}
+"outcome": {
+"rule": "1.2",
+"entry_day": "2026-12-24",
+"entry_date": "2026-12-24",
+"entry_open": 2.01
+}
 },
 {
 "accession": "ea512b0a84880757",
@@ -63043,7 +65427,12 @@
 ],
 "version_methode": "dette-v1"
 },
-"outcome": {}
+"outcome": {
+"rule": "1.2",
+"entry_day": "2026-12-24",
+"entry_date": "2026-12-24",
+"entry_open": 14.11
+}
 },
 {
 "accession": "f148ae400b1837a3",
@@ -63225,7 +65614,12 @@
 ],
 "version_methode": "dette-v1"
 },
-"outcome": {}
+"outcome": {
+"rule": "1.2",
+"entry_day": "2026-12-24",
+"entry_date": "2026-12-24",
+"entry_open": 14.11
+}
 },
 {
 "accession": "032efe3174b91978",
