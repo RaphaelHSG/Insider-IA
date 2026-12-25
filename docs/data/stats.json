@@ -59,7 +59,7 @@
   }
  },
  "last_run": {
-  "started": "2026-12-25T08:37:42+00:00",
+  "started": "2026-12-25T09:00:07+00:00",
   "new_events": 0,
   "new_universe": 0,
   "ai_scored": 0,
@@ -71,9 +71,9 @@
    "failed": 0,
    "pending": 0
   },
-  "seconds": 1281
+  "seconds": 1282
  },
- "updated": "2026-12-25T08:59:03+00:00",
+ "updated": "2026-12-25T09:21:28+00:00",
  "excluded_counts": {
   "penny stock (<1$)": 1
  }
