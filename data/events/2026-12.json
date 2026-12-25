@@ -63484,6 +63484,401 @@
 "outcome": {}
 },
 {
+"accession": "3fa1a5975df55955",
+"ticker": "APEI",
+"issuer": "American Public Education Inc. Common Stock",
+"filing_date": "2026-12-23",
+"owners": [
+{
+"name": "325 CAPITAL LLC",
+"title": ""
+}
+],
+"trade_first": "2026-11-17",
+"trade_last": "2026-11-20",
+"n_tx": 8,
+"shares": 158720,
+"value": 6477384.38,
+"avg_price": 40.8101,
+"owned_after": 969679,
+"pct_own_increase": 19.57,
+"plan_10b5_1": null,
+"market_cap": 849182872,
+"sector": "Other Consumer Services",
+"sector_broad": "Real Estate",
+"url": "https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=APEI&type=4&dateb=&owner=include&count=40",
+"collected_at": "2026-12-25T00:31:13+00:00",
+"in_universe": true,
+"n_insiders_30d": 1,
+"insiders_30d": [
+"325 CAPITAL LLC"
+],
+"value_30d_all_insiders": 6477384,
+"ctx": {
+"price": {
+"last_date": "2026-12-23",
+"last_close": 46.79,
+"ret_5d": 0.0398,
+"ret_20d": 0.1172,
+"ret_60d": 0.1387,
+"ret_250d": 0.2467,
+"vol_60d_ann": 0.458,
+"pct_from_52w_high": -0.2312,
+"avg_dollar_volume_20d": 12477754
+},
+"filings": {
+"eightk_120d": [
+"2026-11-09",
+"2026-10-27"
+],
+"dilution_365d": [],
+"periodic": [
+{
+"date": "2026-11-09",
+"form": "10-Q"
+},
+{
+"date": "2026-08-10",
+"form": "10-Q"
+}
+],
+"form144_90d": 3
+},
+"news": [
+{
+"date": "2026-12-11",
+"source": "Benzinga",
+"headline": "Coliseum Capital Management Buys $32.5M of Universal Technical As Shares Advance",
+"summary": "Coliseum Capital Management LLC bought 1,547,546 shares of Universal Technical Institute Inc (NYSE:UTI) for $32.5 million from Dec. 8 through Dec. 10. The investment manager increased its holdings by 78.25%, bringing"
+},
+{
+"date": "2026-12-09",
+"source": "Yahoo",
+"headline": "Why Is American Public Education (APEI) Up 9.2% Since Last Earnings Report?",
+"summary": "American Public Education (APEI) reported earnings 30 days ago. What's next for the stock? We take a look at earnings estimates for some clues."
+},
+{
+"date": "2026-12-01",
+"source": "Yahoo",
+"headline": "American Military University and American Public University Invite Community to Support Wreaths Across America and Remember Fallen Heroes",
+"summary": "American Military University and American Public University part of American Public University System (AMU|APU) are joining communities nationwide in supporting Wreaths Across America to remember the fallen, honor veterans, and teach the next generation the value of freedom."
+}
+],
+"metrics": {
+"marketCapitalization": 851.7314,
+"52WeekHigh": 61.59,
+"52WeekLow": 36.01,
+"beta": 1.4127926,
+"currentRatioQuarterly": 2.9084,
+"totalDebt/totalEquityQuarterly": 0.2765,
+"netProfitMarginTTM": 6.83,
+"revenueGrowthTTMYoy": 2.95,
+"netIncomeEmployeeTTM": 0.0195,
+"cashPerSharePerShareQuarterly": 11.7661,
+"bookValuePerShareQuarterly": 17.1294,
+"pbQuarterly": 2.4729,
+"psTTM": 1.2638,
+"peTTM": 18.5143,
+"epsTTM": 2.4466
+},
+"insider_history": {
+"company_past_buys": 12,
+"company": {
+"n": 17,
+"n_measured": 17,
+"avg_excess_63d": 0.0277,
+"share_beating_iwm": 0.53,
+"last": "2024-09-04"
+},
+"this_insider": {
+"n": 0
+}
+},
+"earnings": {
+"next_report": "2027-03-10",
+"days_to_next_report": 77
+},
+"market": {
+"iwm_ret_20d": 0.0027,
+"iwm_ret_60d": -0.04
+},
+"buyback": {
+"found": true,
+"announced": "2026-03-24",
+"headline": "A Look At American Public Education (APEI) Valuation After Refinancing, Earnings Growth And New Buyback Program",
+"amount": 50000000.0,
+"pct_mcap": 0.0589,
+"mentions": 1
+}
+},
+"baseline": 44.4,
+"ai": {
+"score": 52,
+"type_achat": "fonds_10pct",
+"risque_dilution": "faible",
+"these": "325 Capital, an activist-style fund and likely a 10% owner, added $6.5M (+19.6% to its stake) at about $40.8 in mid-November. The buy was only disclosed on Dec 23, after the stock had already rallied to $46.79, so most of the edge may be priced in. Fundamentals look solid: a P/E around 18.5, about $11.8/share in cash, low leverage, no dilution filings, and a $50M buyback (about 5.9% of market cap). Still, a fund buy on a lagged filing with no near-term catalyst justifies only a slight tilt above neutral.",
+"signaux_positifs": [
+"Large $6.5M purchase increasing the fund's stake by ~20%",
+"Active $50M buyback (~5.9% of market cap) announced 2026-03",
+"Clean balance sheet: current ratio 2.9, debt/equity 0.28, cash ~25% of price",
+"No S-1/S-3/424B dilution filings in the past year",
+"Stock still 23% below its 52-week high; reasonable valuation at ~18.5x earnings"
+],
+"signaux_negatifs": [
+"Buyer is a fund (likely 10% owner), not management buying with personal money",
+"Filing came about a month after the trades; stock already up ~15% above the purchase price",
+"Three Form 144 filings in the last 90 days suggest other insiders are selling",
+"Stock up 11.7% over 20 days vs. a flat IWM, raising short-term mean-reversion risk",
+"Past company insider buys show only marginal excess return (+2.8%, 53% hit rate)",
+"High volatility (46% annualized) and beta of 1.4"
+],
+"catalyseur": "none known; next earnings 2027-03-10, outside the 21-day window",
+"model": "claude-opus-5-5",
+"prompt_version": "v1.3.1-2026-12-02",
+"tokens": {
+"in": 3103,
+"out": 880
+},
+"readings": [
+52
+],
+"score_raw": 52,
+"gate": [
+"10% holder or fund"
+]
+},
+"scored_at": "2026-12-25T00:31:36+00:00",
+"dette": {
+"p_gain": 0.4378,
+"score": 44,
+"ecart_dette": -1.6667,
+"dispersion": 3.2146,
+"p_verbal": 0.44,
+"hypotheses_cles_perte": [
+"Début janvier, les capitaux des petites capitalisations se sont déplacés vers d'autres valeurs.",
+"APEI est retombée vers la zone d'achat du fonds.",
+"À la sortie, l'action avait fait moins bien qu'IWM."
+],
+"hypotheses_cles_gain": [
+"Début janvier, les investisseurs sont revenus vers les valeurs de l'enseignement à but lucratif",
+"Au 21e jour de bourse, APEI a battu IWM de plus que les coûts aller-retour",
+"APEI a grimpé régulièrement vers le bas des 50 $"
+],
+"version_methode": "dette-v1"
+},
+"outcome": {}
+},
+{
+"accession": "738ef3d4beadace2",
+"ticker": "NXRT",
+"issuer": "NexPoint Residential Trust Inc. Common Stock",
+"filing_date": "2026-12-23",
+"owners": [
+{
+"name": "DONDERO JAMES D",
+"title": ""
+}
+],
+"trade_first": "2026-12-17",
+"trade_last": "2026-12-17",
+"n_tx": 1,
+"shares": 18411,
+"value": 270089.37,
+"avg_price": 14.67,
+"owned_after": 893751,
+"pct_own_increase": 2.1,
+"plan_10b5_1": null,
+"market_cap": 387973910,
+"sector": "Real Estate Investment Trusts",
+"sector_broad": "Real Estate",
+"url": "https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=NXRT&type=4&dateb=&owner=include&count=40",
+"collected_at": "2026-12-25T00:31:13+00:00",
+"in_universe": true,
+"n_insiders_30d": 1,
+"insiders_30d": [
+"DONDERO JAMES D"
+],
+"value_30d_all_insiders": 270089,
+"ctx": {
+"price": {
+"last_date": "2026-12-23",
+"last_close": 16.26,
+"ret_5d": 0.1084,
+"ret_20d": 0.1235,
+"ret_60d": -0.126,
+"ret_250d": -0.3842,
+"vol_60d_ann": 0.488,
+"pct_from_52w_high": -0.4331,
+"avg_dollar_volume_20d": 10126832
+},
+"filings": {
+"eightk_120d": [
+"2026-11-03"
+],
+"dilution_365d": [],
+"periodic": [
+{
+"date": "2026-11-04",
+"form": "10-Q"
+},
+{
+"date": "2026-08-05",
+"form": "10-Q"
+}
+],
+"form144_90d": 2
+},
+"news": [
+{
+"date": "2026-12-23",
+"source": "SeekingAlpha",
+"headline": "The State Of REITs: December 2026 Edition",
+"summary": "REITs averaged -0.62% in November; mid- and large caps gained, while Infrastructure fell 15.69%, and the average NAV discount narrowed to 16.11%."
+},
+{
+"date": "2026-12-21",
+"source": "Yahoo",
+"headline": "NexPoint: 3 Key Takeaways for Long-Term Investors",
+"summary": "Management's sharpest test is whether pulling maintenance into 2026 wins back prospects before newer Sunbelt buildings lure them away."
+},
+{
+"date": "2026-12-19",
+"source": "Yahoo",
+"headline": "NexPoint Residential Trust (NXRT) Stock Fair Value Moves Lower As Analysts Cut NFFO Views",
+"summary": "The latest analyst update on NexPoint Residential Trust centers on a reduced fair value estimate, moving from $18.25 to $16.25, an adjustment of about 11%. This shift aligns with Street commentary that has trimmed future NFFO expectations and stepped down target prices as higher interest costs and l"
+},
+{
+"date": "2026-12-18",
+"source": "Benzinga",
+"headline": "Truist Securities Maintains Hold on NexPoint Residential Tr, Lowers Price Target to $14",
+"summary": "Truist Securities  analyst Michael Lewis   maintains NexPoint Residential Tr (NYSE:NXRT) with a Hold and lowers the price target from $18 to $14."
+},
+{
+"date": "2026-12-14",
+"source": "SeekingAlpha",
+"headline": "Very Bad News For REITs: Why I'm Buying More Anyway",
+"summary": "The Fed's latest rate hikes have triggered another selloff in REITs. Long-term disinflationary forces could eventually push interest rates much lower."
+},
+{
+"date": "2026-12-11",
+"source": "SeekingAlpha",
+"headline": "Dividend Champion, Contender, And Challenger Highlights: Week Of December 13",
+"summary": "Weekly dividend roundup for Dividend Champions, Contenders and Challengers covers dividend changes, upcoming ex-dividend dates and pay dates for December..."
+},
+{
+"date": "2026-12-08",
+"source": "SeekingAlpha",
+"headline": "2 High Yield REITs I Would Not Touch Right Now",
+"summary": "What REITs could soon cut their dividends? Two REITs and their dividends are under some investor scrutiny."
+},
+{
+"date": "2026-11-25",
+"source": "Yahoo",
+"headline": "NexPoint Residential Trust (NXRT) Stock Is Up 5.1% Today Without Company News",
+"summary": "On Wednesday, Nov. 25, the shares rose 5.1% without company-specific news as the S&P 500 fell 2.7%"
+}
+],
+"metrics": {
+"marketCapitalization": 417.11203,
+"52WeekHigh": 31.935,
+"52WeekLow": 13.83,
+"beta": 1.2100903,
+"currentRatioQuarterly": 1.2234,
+"totalDebt/totalEquityQuarterly": 7.0989,
+"netProfitMarginTTM": -14.59,
+"revenueGrowthTTMYoy": 0.68,
+"netIncomeEmployeeTTM": -37.158,
+"cashPerSharePerShareQuarterly": 0.6185,
+"bookValuePerShareQuarterly": 8.7727,
+"pbQuarterly": 2.2239,
+"psTTM": 1.6376,
+"epsTTM": -1.4592
+},
+"insider_history": {
+"company_past_buys": 11,
+"company": {
+"n": 15,
+"n_measured": 10,
+"avg_excess_63d": -0.0802,
+"share_beating_iwm": 0.0,
+"last": "2026-11-19"
+},
+"this_insider": {
+"n": 0
+}
+},
+"earnings": {
+"next_report": "2027-02-22",
+"days_to_next_report": 61
+},
+"market": {
+"iwm_ret_20d": 0.0027,
+"iwm_ret_60d": -0.04
+},
+"buyback": {
+"found": true,
+"announced": "2026-03-02",
+"headline": "NexPoint Real Estate Finance: Big Book Value Discount Provides Buyback Potential",
+"amount": null,
+"pct_mcap": null,
+"mentions": 1
+}
+},
+"baseline": 22.2,
+"ai": {
+"score": 44,
+"type_achat": "opportuniste",
+"risque_dilution": "faible",
+"these": "Dondero, the NexPoint co-founder and likely chairman, bought $270k near the 52-week low after a roughly 38% one-year decline. The amount is modest relative to his 894k-share stake (+2.1%). The stock has already bounced about 11% since the trade price, so tomorrow's entry captures less of the discount. Past insider buys at NXRT have uniformly lagged IWM, and high leverage plus analyst NFFO cuts in a rising-rate backdrop weigh against a near-term edge.",
+"signaux_positifs": [
+"Purchase by the founder/controlling figure with his own money",
+"Bought near the 52-week low, about 43% below the 52-week high",
+"No dilutive registration filed in the past year",
+"First recorded open-market buy by this insider in the data window"
+],
+"signaux_negatifs": [
+"Small increase (2.1%) relative to existing holding",
+"Company insider buys historically 0/10 beating IWM, average -8% over 63 days",
+"Stock already up 11% since the trade date, so the entry is after the bounce",
+"Debt/equity around 7x, negative earnings, rate-hike headwinds for REITs",
+"Analyst price-target cuts (Truist to $14) and lower NFFO estimates",
+"Two Form 144 sale notices in the past 90 days",
+"Buyback headline refers to NexPoint Real Estate Finance, not NXRT"
+],
+"catalyseur": "none known; next earnings around 2027-02-22, outside the 21-day horizon",
+"model": "claude-opus-5-5",
+"prompt_version": "v1.3.1-2026-12-02",
+"tokens": {
+"in": 3635,
+"out": 744
+},
+"readings": [
+44
+],
+"score_raw": 44
+},
+"scored_at": "2026-12-25T00:31:44+00:00",
+"dette": {
+"p_gain": 0.4256,
+"score": 43,
+"ecart_dette": -2.0,
+"dispersion": 1.7321,
+"p_verbal": 0.42,
+"hypotheses_cles_perte": [
+"Début janvier, les rendements des Treasuries ont de nouveau augmenté.",
+"Les REIT endettés ont chuté début janvier.",
+"NXRT a baissé plus fortement que la plupart des REIT."
+],
+"hypotheses_cles_gain": [
+"In early January, Treasury yields eased.",
+"In early January, investors questioned how much further the Fed would hike.",
+"Beaten-down Sunbelt apartment REITs drew bargain hunters in January."
+],
+"version_methode": "dette-v1"
+},
+"outcome": {}
+},
+{
 "accession": "75b662f23d70fffb",
 "ticker": "PRLD",
 "issuer": "Prelude Therapeutics Incorporated Common Stock",

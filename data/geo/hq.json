@@ -102,6 +102,14 @@
 "src": "wikidata",
 "state": null
 },
+"APEI": {
+"city": "Charles Town",
+"country": null,
+"lat": 39.284,
+"lon": -77.856,
+"src": "wikidata",
+"state": null
+},
 "AROW": {
 "city": "Glens Falls",
 "country": null,
@@ -936,6 +944,14 @@
 "lon": -75.258,
 "state": "PA",
 "zip": "18431"
+},
+"NXRT": {
+"city": "Dallas",
+"country": "United States",
+"lat": 32.788,
+"lon": -96.8,
+"state": "TX",
+"zip": "75201"
 },
 "OIG": {
 "city": "Melbourne",
