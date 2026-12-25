@@ -786,14 +786,15 @@ const RINFO = {
     ins: ["Form 4 purchase", "Company file (anonymised)", "Market context", "Success rule: beat the Russell 2000 by 0.6% in 21 days"], buy: "Score 65 or more, recorded only: it never sends an alert.", why: "A new way to forecast: judge an outcome by how much fiction it needs, not by gut feeling.", f: ["6 stories", "Blind checker", "Shadow test"] },
 };
 const rnum = (n) => (n || 0).toLocaleString("en-US");
+// day of the next 21-day result among these signals, counted from each buy's real entry day (r.e, protocol v1.2)
+const dueOf = (sig) => { const e = sig.filter((r) => r.net21 == null).map((r) => r.e || nextTD(addD(r.d, 1))).sort()[0]; return e ? sellDay(e) : null; };
 // live numbers of one method, for the hero and the method page
 function rStats(k) {
   const R = S.rsR; if (!R) return null;
   const LR = R.live_rows || [], past = k === "rule" || k === "model";
   const src = (past ? R.samples.history : R.samples.live).net21.methods[k] || {}, c = src.thr?.fixed || { n: 0 };
   const read = LR.filter((r) => r.sc[k] != null), sig = LR.filter((r) => r.sig[k]);
-  const due = sig.filter((r) => r.net21 == null).map((r) => r.e || nextTD(addD(r.d, 1))).sort()[0];
-  return { c, past, read: read.length, sig: sig.length, last: read.slice(0, 6), due: due ? sellDay(due) : null };
+  return { c, past, read: read.length, sig: sig.length, last: read.slice(0, 6), due: dueOf(sig) };
 }
 const rsec = (code, body) => `<section><div class="mp-c"><i>❯</i> ${esc(code)}</div>${body}</section>`;
 // "what it does": plain words, steps, inputs, signal rule, why it matters
@@ -912,7 +913,7 @@ async function vResearch() {
   const bx = (v) => ((v - gA) / (gB - gA)) * 100, z0 = bx(0);
   const verdict = (c) => !c.n || c.n < 30 ? ["Waiting", "wait"] : c.sig ? ["Beats average", "go"] : c.edge < 0 ? ["Below average", "bad"] : ["Not proven", "mid"];
   // pending signals: when the first 21-day result of each method arrives
-  const firstDue = (k) => { const ds = (R.live_rows || []).filter((r) => r.sig[k] && r.net21 == null).map((r) => r.d).sort(); return ds.length ? sellDay(nextTD(addD(ds[0], 1))) : null; };
+  const firstDue = (k) => dueOf((R.live_rows || []).filter((r) => r.sig[k]));
   const aiK = ["ai1", "ai3", "both", "debt"], aiDone = G.filter((g) => aiK.includes(g.m.k) && g.c.n >= 30);
   const aiDue = aiK.map(firstDue).filter(Boolean).sort()[0];
   const best = G.filter((g) => g.c.n >= 30 && g.c.sig).sort((a, b) => b.c.mean - a.c.mean)[0];
