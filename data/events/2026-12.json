@@ -63226,5 +63226,516 @@
 "version_methode": "dette-v1"
 },
 "outcome": {}
+},
+{
+"accession": "032efe3174b91978",
+"ticker": "PRLD",
+"issuer": "Prelude Therapeutics Incorporated Common Stock",
+"filing_date": "2026-12-23",
+"owners": [
+{
+"name": "ORBIMED ADVISORS LLC",
+"title": ""
+}
+],
+"trade_first": "2026-12-21",
+"trade_last": "2026-12-21",
+"n_tx": 2,
+"shares": 2000000,
+"value": 8000000,
+"avg_price": 4.0,
+"owned_after": 12558945,
+"pct_own_increase": 18.94,
+"plan_10b5_1": null,
+"market_cap": 325086904,
+"sector": "Biotechnology: Pharmaceutical Preparations",
+"sector_broad": "Health Care",
+"url": "https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=PRLD&type=4&dateb=&owner=include&count=40",
+"collected_at": "2026-12-25T00:06:16+00:00",
+"in_universe": true,
+"n_insiders_30d": 2,
+"insiders_30d": [
+"Bonita David P",
+"ORBIMED ADVISORS LLC"
+],
+"value_30d_all_insiders": 16000000,
+"ctx": {
+"price": {
+"last_date": "2026-12-23",
+"last_close": 4.28,
+"ret_5d": 0.0414,
+"ret_20d": -0.0489,
+"ret_60d": 0.0808,
+"ret_250d": 0.9193,
+"vol_60d_ann": 0.913,
+"pct_from_52w_high": -0.3544,
+"avg_dollar_volume_20d": 2268871
+},
+"filings": {
+"eightk_120d": [
+"2026-12-18",
+"2026-12-17",
+"2026-12-14",
+"2026-11-16",
+"2026-09-10"
+],
+"dilution_365d": [
+{
+"date": "2026-12-18",
+"form": "424B5"
+},
+{
+"date": "2026-12-17",
+"form": "424B5"
+},
+{
+"date": "2026-04-21",
+"form": "424B5"
+},
+{
+"date": "2026-03-12",
+"form": "424B5"
+},
+{
+"date": "2026-03-10",
+"form": "S-8"
+}
+],
+"periodic": [
+{
+"date": "2026-11-16",
+"form": "10-Q"
+},
+{
+"date": "2026-08-11",
+"form": "10-Q"
+}
+],
+"form144_90d": 0
+},
+"news": [
+{
+"date": "2026-12-18",
+"source": "Benzinga",
+"headline": "Nasdaq Surges 1.5%; US Consumer Sentiment Rises In December",
+"summary": "U.S. stocks rallied Friday: Dow +1.77%, Nasdaq +1.53%, S&amp;P +1.60%. Consumer discretionary led; JUNS surged 295%, while NBTX plunged 39%."
+},
+{
+"date": "2026-12-18",
+"source": "Benzinga",
+"headline": "BlackBerry Posts Upbeat Q3 Results, Joins Prelude Therapeutics, Carmax And Other Big Stocks Moving Higher On Friday",
+"summary": "U.S. stocks rose Friday; BlackBerry jumped 15% after beating Q3 estimates and raising FY27 guidance, while Gamehaus and others gained."
+},
+{
+"date": "2026-12-18",
+"source": "Yahoo",
+"headline": "Prelude Therapeutics Announces Pricing of $35.0 Million Public Offering",
+"summary": "WILMINGTON, Del., Dec. 17, 2026 (GLOBE NEWSWIRE) -- Prelude Therapeutics Incorporated (Nasdaq: PRLD) (“Prelude” or the “Company”), a clinical-stage precision oncology company, today announced the pricing of a public offering of 6,250,000 shares of its voting common stock (the “Common Stock”) at a pr"
+},
+{
+"date": "2026-12-17",
+"source": "Yahoo",
+"headline": "Prelude Therapeutics stock falls on proposed $35M share offering",
+"summary": "Investing.com -- Prelude Therapeutics Inc (NASDAQ:PRLD) stock fell 1.9% in after-hours trading Thursday after the clinical-stage oncology company announced a proposed underwritten public offering of $35.0 million in shares of its common stock."
+},
+{
+"date": "2026-12-17",
+"source": "Yahoo",
+"headline": "Prelude Therapeutics Announces Proposed Public Offering",
+"summary": "WILMINGTON, Del., Dec. 17, 2026 (GLOBE NEWSWIRE) -- Prelude Therapeutics Incorporated (Nasdaq: PRLD) (“Prelude” or the “Company”), a clinical-stage precision oncology company, today announced a proposed underwritten public offering of $35.0 million of shares of its voting common stock (the “Common S"
+},
+{
+"date": "2026-12-17",
+"source": "Yahoo",
+"headline": "Prelude Therapeutics Announces Plans to Develop PRT811, a Clinical Stage, SAM-Competitive PRMT5 Inhibitor in Combination with daraxonrasib for RAS-mutant Pancreatic Ductal Adenocarcinoma (PDAC)",
+"summary": "PRT811 and daraxonrasib combination demonstrated potent activity in preclinical models of MTAP wild-type and MTAP deleted PDAC Prior clinical experience with PRT811 demonstrated generally well-tolerated safety profile; achieved target coverage required for preclinical efficacy in PDAC models The Com"
+},
+{
+"date": "2026-12-17",
+"source": "Benzinga",
+"headline": "Prelude Therapeutics Plans To Initiate Development With PRT811, Clinical-Stage, SAM-Competitive PRMT5 Inhibitor In Combination With RASONQUE For Patients With Pancreatic Ductal Adenocarcinoma",
+"summary": "PRT811 and daraxonrasib combination demonstrated potent activity in preclinical models of MTAP wild-type and MTAP deleted PDACPrior clinical experience with PRT811 demonstrated generally well-tolerated safety profile;"
+},
+{
+"date": "2026-12-14",
+"source": "Yahoo",
+"headline": "Prelude Therapeutics Presents Preclinical Data from its First-in-Class Degrader Antibody Conjugate Targeting Mutant Calreticulin (mCALR) in Myeloproliferative Neoplasms (MPNs)",
+"summary": "PRA0017 demonstrated significantly more potent inhibition of mCALR-driven neoplastic effects in both in preclinical models regardless of the type of mutations compared to reference antibodies that block signaling only Preclinical safety, efficacy and pharmacokinetic profile of PRA0017 is supportive "
+},
+{
+"date": "2026-12-14",
+"source": "Benzinga",
+"headline": "Prelude Therapeutics Advances PRA0017 Cancer DAC Candidate To IND-Enabling Studies, Targets H1 2028 IND Filing",
+"summary": "PRA0017 demonstrated significantly more potent inhibition of mCALR-driven neoplastic effects in both in preclinical models regardless of the type of mutations compared to reference antibodies that block signaling"
+},
+{
+"date": "2026-11-26",
+"source": "SeekingAlpha",
+"headline": "Prelude: POC KAT6A Degrader Effect And Selective PRT12396, Initiating With A 'Hold'",
+"summary": "Prelude Therapeutics is rated \"Hold,\" awaiting PRT13722 proof-of-concept data after at least six program discontinuations since its IPO."
+},
+{
+"date": "2026-11-24",
+"source": "Yahoo",
+"headline": "Prelude Therapeutics (PRLD) Stock Is Up 18.3% Today Without Company News",
+"summary": "On Tuesday, Nov. 24, the stock rose 18.3% without company-specific news"
+}
+],
+"metrics": {
+"marketCapitalization": 342.70245,
+"52WeekHigh": 6.83,
+"52WeekLow": 1.765,
+"beta": 1.0946709,
+"currentRatioQuarterly": 4.1975,
+"totalDebt/totalEquityQuarterly": 0,
+"netProfitMarginTTM": -247.12,
+"netIncomeEmployeeTTM": -0.6748,
+"cashPerSharePerShareQuarterly": 2.2216,
+"bookValuePerShareQuarterly": 1.9698,
+"pbQuarterly": 2.5136,
+"psTTM": 15.8872,
+"epsTTM": -0.5955
+},
+"insider_history": {
+"company_past_buys": 12,
+"company": {
+"n": 18,
+"n_measured": 18,
+"avg_excess_63d": -0.2278,
+"share_beating_iwm": 0.17,
+"last": "2026-04-23"
+},
+"this_insider": {
+"n": 2,
+"n_measured": 2,
+"avg_excess_63d": -0.3373,
+"share_beating_iwm": 0.0,
+"last": "2026-04-23"
+}
+},
+"earnings": {
+"next_report": "2027-03-08",
+"days_to_next_report": 75
+},
+"market": {
+"iwm_ret_20d": 0.0027,
+"iwm_ret_60d": -0.04
+},
+"buyback": {
+"found": false,
+"searched_days": 365
+}
+},
+"baseline": 88.9,
+"ai": {
+"score": 36,
+"type_achat": "lie_a_une_emission",
+"risque_dilution": "eleve",
+"these": "OrbiMed, a 10% owner fund, bought 2M shares at $4.00, which looks like the price of the $35M public offering priced Dec 17-18 (6.25M shares, about $5.60 each, so the $4 is ambiguous). The other insider, David Bonita, is also an OrbiMed person, so this is effectively one investor taking part in or around a financing rather than an independent open-market signal. Past insider buys in this company, including OrbiMed's, badly lagged IWM. With fresh dilution and no near-term catalyst, expect no edge or slight underperformance.",
+"signaux_positifs": [
+"Large $8M purchase, ~19% increase in OrbiMed's holding",
+"Stock trading above the $4 purchase price",
+"Offering extends cash runway; no debt, current ratio ~4",
+"New PRT811 + daraxonrasib PDAC program adds a story"
+],
+"signaux_negatifs": [
+"Purchase likely tied to the Dec 17-18 $35M underwritten offering",
+"Buyer is a 10% owner healthcare fund, not management",
+"Cluster is the same fund family (Bonita/OrbiMed)",
+"Repeated 424B5 filings in 2026 show serial dilution",
+"Insider history: 18 past buys averaged -23% vs IWM; OrbiMed's past buys averaged -34%",
+"Six or more program discontinuations; 91% annualized volatility"
+],
+"catalyseur": "none known; next earnings 2027-03-08, outside the 21-day window",
+"model": "claude-opus-5-5",
+"prompt_version": "v1.3.1-2026-12-02",
+"tokens": {
+"in": 4697,
+"out": 531
+},
+"readings": [
+36
+],
+"score_raw": 36,
+"gate": [
+"tied to an offering",
+"high dilution risk"
+]
+},
+"scored_at": "2026-12-25T00:06:46+00:00",
+"dette": {
+"p_gain": 0.5,
+"score": 50,
+"ecart_dette": 0.0,
+"dispersion": 3.0,
+"p_verbal": 0.4,
+"hypotheses_cles_perte": [
+"L'achat d'OrbiMed faisait partie de l'offre publique de 35 millions de dollars.",
+"Pendant les fêtes, des détenteurs ayant reçu de nouvelles actions de l'offre ont vendu à chaque hausse",
+"PRLD est ensuite passée sous le prix d'achat de l'initié"
+],
+"hypotheses_cles_gain": [
+"Prelude's story gave investors something to buy at the January healthcare conferences.",
+"Prelude issued a pipeline update in early January.",
+"The early-January update reaffirmed the company's funding."
+],
+"version_methode": "dette-v1"
+},
+"outcome": {}
+},
+{
+"accession": "75b662f23d70fffb",
+"ticker": "PRLD",
+"issuer": "Prelude Therapeutics Incorporated Common Stock",
+"filing_date": "2026-12-23",
+"owners": [
+{
+"name": "Bonita David P",
+"title": ""
+}
+],
+"trade_first": "2026-12-21",
+"trade_last": "2026-12-21",
+"n_tx": 2,
+"shares": 2000000,
+"value": 8000000,
+"avg_price": 4.0,
+"owned_after": 12558945,
+"pct_own_increase": 18.94,
+"plan_10b5_1": null,
+"market_cap": 325086904,
+"sector": "Biotechnology: Pharmaceutical Preparations",
+"sector_broad": "Health Care",
+"url": "https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=PRLD&type=4&dateb=&owner=include&count=40",
+"collected_at": "2026-12-25T00:06:16+00:00",
+"in_universe": true,
+"n_insiders_30d": 2,
+"insiders_30d": [
+"Bonita David P",
+"ORBIMED ADVISORS LLC"
+],
+"value_30d_all_insiders": 16000000,
+"ctx": {
+"price": {
+"last_date": "2026-12-23",
+"last_close": 4.28,
+"ret_5d": 0.0414,
+"ret_20d": -0.0489,
+"ret_60d": 0.0808,
+"ret_250d": 0.9193,
+"vol_60d_ann": 0.913,
+"pct_from_52w_high": -0.3544,
+"avg_dollar_volume_20d": 2268871
+},
+"filings": {
+"eightk_120d": [
+"2026-12-18",
+"2026-12-17",
+"2026-12-14",
+"2026-11-16",
+"2026-09-10"
+],
+"dilution_365d": [
+{
+"date": "2026-12-18",
+"form": "424B5"
+},
+{
+"date": "2026-12-17",
+"form": "424B5"
+},
+{
+"date": "2026-04-21",
+"form": "424B5"
+},
+{
+"date": "2026-03-12",
+"form": "424B5"
+},
+{
+"date": "2026-03-10",
+"form": "S-8"
+}
+],
+"periodic": [
+{
+"date": "2026-11-16",
+"form": "10-Q"
+},
+{
+"date": "2026-08-11",
+"form": "10-Q"
+}
+],
+"form144_90d": 0
+},
+"news": [
+{
+"date": "2026-12-18",
+"source": "Benzinga",
+"headline": "Nasdaq Surges 1.5%; US Consumer Sentiment Rises In December",
+"summary": "U.S. stocks rallied Friday: Dow +1.77%, Nasdaq +1.53%, S&amp;P +1.60%. Consumer discretionary led; JUNS surged 295%, while NBTX plunged 39%."
+},
+{
+"date": "2026-12-18",
+"source": "Benzinga",
+"headline": "BlackBerry Posts Upbeat Q3 Results, Joins Prelude Therapeutics, Carmax And Other Big Stocks Moving Higher On Friday",
+"summary": "U.S. stocks rose Friday; BlackBerry jumped 15% after beating Q3 estimates and raising FY27 guidance, while Gamehaus and others gained."
+},
+{
+"date": "2026-12-18",
+"source": "Yahoo",
+"headline": "Prelude Therapeutics Announces Pricing of $35.0 Million Public Offering",
+"summary": "WILMINGTON, Del., Dec. 17, 2026 (GLOBE NEWSWIRE) -- Prelude Therapeutics Incorporated (Nasdaq: PRLD) (“Prelude” or the “Company”), a clinical-stage precision oncology company, today announced the pricing of a public offering of 6,250,000 shares of its voting common stock (the “Common Stock”) at a pr"
+},
+{
+"date": "2026-12-17",
+"source": "Yahoo",
+"headline": "Prelude Therapeutics stock falls on proposed $35M share offering",
+"summary": "Investing.com -- Prelude Therapeutics Inc (NASDAQ:PRLD) stock fell 1.9% in after-hours trading Thursday after the clinical-stage oncology company announced a proposed underwritten public offering of $35.0 million in shares of its common stock."
+},
+{
+"date": "2026-12-17",
+"source": "Yahoo",
+"headline": "Prelude Therapeutics Announces Proposed Public Offering",
+"summary": "WILMINGTON, Del., Dec. 17, 2026 (GLOBE NEWSWIRE) -- Prelude Therapeutics Incorporated (Nasdaq: PRLD) (“Prelude” or the “Company”), a clinical-stage precision oncology company, today announced a proposed underwritten public offering of $35.0 million of shares of its voting common stock (the “Common S"
+},
+{
+"date": "2026-12-17",
+"source": "Yahoo",
+"headline": "Prelude Therapeutics Announces Plans to Develop PRT811, a Clinical Stage, SAM-Competitive PRMT5 Inhibitor in Combination with daraxonrasib for RAS-mutant Pancreatic Ductal Adenocarcinoma (PDAC)",
+"summary": "PRT811 and daraxonrasib combination demonstrated potent activity in preclinical models of MTAP wild-type and MTAP deleted PDAC Prior clinical experience with PRT811 demonstrated generally well-tolerated safety profile; achieved target coverage required for preclinical efficacy in PDAC models The Com"
+},
+{
+"date": "2026-12-17",
+"source": "Benzinga",
+"headline": "Prelude Therapeutics Plans To Initiate Development With PRT811, Clinical-Stage, SAM-Competitive PRMT5 Inhibitor In Combination With RASONQUE For Patients With Pancreatic Ductal Adenocarcinoma",
+"summary": "PRT811 and daraxonrasib combination demonstrated potent activity in preclinical models of MTAP wild-type and MTAP deleted PDACPrior clinical experience with PRT811 demonstrated generally well-tolerated safety profile;"
+},
+{
+"date": "2026-12-14",
+"source": "Yahoo",
+"headline": "Prelude Therapeutics Presents Preclinical Data from its First-in-Class Degrader Antibody Conjugate Targeting Mutant Calreticulin (mCALR) in Myeloproliferative Neoplasms (MPNs)",
+"summary": "PRA0017 demonstrated significantly more potent inhibition of mCALR-driven neoplastic effects in both in preclinical models regardless of the type of mutations compared to reference antibodies that block signaling only Preclinical safety, efficacy and pharmacokinetic profile of PRA0017 is supportive "
+},
+{
+"date": "2026-12-14",
+"source": "Benzinga",
+"headline": "Prelude Therapeutics Advances PRA0017 Cancer DAC Candidate To IND-Enabling Studies, Targets H1 2028 IND Filing",
+"summary": "PRA0017 demonstrated significantly more potent inhibition of mCALR-driven neoplastic effects in both in preclinical models regardless of the type of mutations compared to reference antibodies that block signaling"
+},
+{
+"date": "2026-11-26",
+"source": "SeekingAlpha",
+"headline": "Prelude: POC KAT6A Degrader Effect And Selective PRT12396, Initiating With A 'Hold'",
+"summary": "Prelude Therapeutics is rated \"Hold,\" awaiting PRT13722 proof-of-concept data after at least six program discontinuations since its IPO."
+},
+{
+"date": "2026-11-24",
+"source": "Yahoo",
+"headline": "Prelude Therapeutics (PRLD) Stock Is Up 18.3% Today Without Company News",
+"summary": "On Tuesday, Nov. 24, the stock rose 18.3% without company-specific news"
+}
+],
+"metrics": {
+"marketCapitalization": 342.70245,
+"52WeekHigh": 6.83,
+"52WeekLow": 1.765,
+"beta": 1.0946709,
+"currentRatioQuarterly": 4.1975,
+"totalDebt/totalEquityQuarterly": 0,
+"netProfitMarginTTM": -247.12,
+"netIncomeEmployeeTTM": -0.6748,
+"cashPerSharePerShareQuarterly": 2.2216,
+"bookValuePerShareQuarterly": 1.9698,
+"pbQuarterly": 2.5136,
+"psTTM": 15.8872,
+"epsTTM": -0.5955
+},
+"insider_history": {
+"company_past_buys": 12,
+"company": {
+"n": 18,
+"n_measured": 18,
+"avg_excess_63d": -0.2278,
+"share_beating_iwm": 0.17,
+"last": "2026-04-23"
+},
+"this_insider": {
+"n": 2,
+"n_measured": 2,
+"avg_excess_63d": -0.3373,
+"share_beating_iwm": 0.0,
+"last": "2026-04-23"
+}
+},
+"earnings": {
+"next_report": "2027-03-08",
+"days_to_next_report": 75
+},
+"market": {
+"iwm_ret_20d": 0.0027,
+"iwm_ret_60d": -0.04
+},
+"buyback": {
+"found": false,
+"searched_days": 365
+}
+},
+"baseline": 88.9,
+"ai": {
+"score": 35,
+"type_achat": "lie_a_une_emission",
+"risque_dilution": "eleve",
+"these": "The $8M buy at exactly $4.00 came two days after Prelude priced a $35M public offering. A matching $8M buy by OrbiMed points to the insiders (Bonita appears linked to OrbiMed) taking an allocation in the deal rather than buying on the open market. Purchases tied to an offering carry little information, and the fresh share supply plus repeated 424B5 filings weigh on the stock. Past insider buys here have lagged IWM badly, averaging -23% over 63 days.",
+"signaux_positifs": [
+"$16M total from two insiders, about 5% of market cap",
+"19% increase in Bonita's stake",
+"Cash per share of about $2.2 with no debt; the raise extends runway",
+"New PRT811 + daraxonrasib PDAC plan gives some story momentum"
+],
+"signaux_negatifs": [
+"Purchase at a round $4.00 right after offering pricing, likely an allocation in the offering",
+"Repeated 424B5 filings in 2026 point to ongoing dilution",
+"Insider history is poor: 17% of past buys beat IWM, and this insider is 0 for 2",
+"Likely a 10% owner fund (OrbiMed) rather than an operating executive",
+"Clinical-stage biotech with at least six program discontinuations; high volatility"
+],
+"catalyseur": "none known within 21 days; next earnings 2027-03-08",
+"model": "claude-opus-5-5",
+"prompt_version": "v1.3.1-2026-12-02",
+"tokens": {
+"in": 4688,
+"out": 774
+},
+"readings": [
+35
+],
+"score_raw": 35,
+"gate": [
+"tied to an offering",
+"high dilution risk"
+]
+},
+"scored_at": "2026-12-25T00:06:39+00:00",
+"dette": {
+"p_gain": 0.4256,
+"score": 43,
+"ecart_dette": -2.0,
+"dispersion": 1.0,
+"p_verbal": 0.4,
+"hypotheses_cles_perte": [
+"Biotech peers rallied on healthcare-conference deal news in January",
+"L'achat était en réalité un fonds qui soutient sa propre émission d'actions (participation à l'offre).",
+"Certains participants à l'offre ont vendu à chaque rebond."
+],
+"hypotheses_cles_gain": [
+"La direction de Prelude a probablement présenté la combinaison PDAC et le pipeline d'anticorps dégradeurs à la conférence",
+"L'action a grimpé régulièrement pendant la fenêtre",
+"L'action a terminé la fenêtre nettement devant le Russell 2000"
+],
+"version_methode": "dette-v1"
+},
+"outcome": {}
 }
 ]

@@ -991,6 +991,14 @@
 "src": "wikidata",
 "state": null
 },
+"PRLD": {
+"city": "Wilmington",
+"country": "United States",
+"lat": 39.745,
+"lon": -75.594,
+"state": "DE",
+"zip": "19805"
+},
 "PROK": {
 "city": "Winston-Salem",
 "country": "United States",
