@@ -12,7 +12,7 @@
 <meta name="apple-mobile-web-app-title" content="Meridian">
 <link rel="apple-touch-icon" href="apple-touch-icon.png?v=82">
 <link rel="icon" type="image/png" href="icon-192.png?v=82">
-<link rel="manifest" href="manifest.json?v=90">
+<link rel="manifest" href="manifest.json?v=91">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Geist:wght@400;500;600&family=Geist+Mono:wght@400;500&display=swap">
@@ -1473,6 +1473,24 @@ header .home,.tabs,.tabs button,.search input,.sres,.sres button,.back,.cdn,.zoo
 .mp-lh{font-size:11px;color:#4A5755!important}
 .mp-l div{grid-template-columns:80px 1fr 50px 70px 80px}
 .mp-l div span:last-child{text-align:right}
+/* v91: gauge of the 11 goals on top of Research */
+.gl{margin:26px 0 34px}
+.gl summary{list-style:none;cursor:pointer;padding:8px 0 4px}.gl summary::-webkit-details-marker{display:none}
+.gl-h{display:flex;align-items:baseline;gap:16px;color:#AEBAB7}
+.gl-h b{font-size:52px;line-height:1.1;font-weight:500;letter-spacing:-.02em;color:#F4F7F6}
+.gl-h i{margin-left:auto;font-style:normal;font-size:12px;color:#8D9B98}.gl-h i::after{content:"show the goals +"}
+.gl details[open] .gl-h i::after{content:"hide the goals -"}
+.gl summary:hover .gl-h i{color:#00C896}
+.gl-b{display:grid;grid-template-columns:repeat(11,1fr);gap:4px;margin-top:12px}
+.gl-b i{height:14px;background:rgba(213,221,218,.1)}.gl-b i.on{background:#00C896}
+.rsr.term .gl h4{margin:26px 0 4px;font-size:12px;font-weight:400;color:#8D9B98}
+.gl ol,.gl ul{list-style:none;margin:0;padding:0}
+.gl li{display:grid;grid-template-columns:30px 26px minmax(0,1fr) minmax(0,230px);gap:12px;align-items:baseline;padding:10px 0;border-bottom:1px solid rgba(213,221,218,.07);color:#8D9B98}
+.gl ul li{grid-template-columns:130px minmax(0,1fr) 80px}
+.gl li b{font-weight:500;color:#D5DDDA}.gl li p{margin:2px 0 0;font-size:12.5px;line-height:1.5}
+.gl-x{white-space:pre}.gl .ok .gl-x{color:#00C896}.gl .ok b{color:#F4F7F6}
+.gl-s{font-size:12px;text-align:right}
+@media (max-width:700px){.gl li{grid-template-columns:30px 22px minmax(0,1fr)}.gl ol .gl-s{grid-column:3;text-align:left}.gl-h b{font-size:42px}.gl-h{gap:12px}}
 @media (max-width:900px){
   .pk{grid-template-columns:1fr}
   .pk-d{min-height:0}
@@ -1517,6 +1535,6 @@ header .home,.tabs,.tabs button,.search input,.sres,.sres button,.back,.cdn,.zoo
   <main id="view"></main>
   </div>
 </div>
-<script src="app.js?v=90"></script>
+<script src="app.js?v=91"></script>
 </body>
 </html>
