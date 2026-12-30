@@ -60,6 +60,13 @@ jobs:
           DETTE_VERIFICATEUR: ${{ vars.DETTE_VERIFICATEUR || 'claude-sonnet-5-5' }}
           DETTE_CALIB_DISPERSION: ${{ vars.DETTE_CALIB_DISPERSION || '0' }}
         run: python run.py
+      - name: Mesurer le délai de FMP et sec-api.io (test, s'arrête tout seul)
+        continue-on-error: true
+        timeout-minutes: 3
+        env:
+          FMP_API_KEY: ${{ secrets.FMP_API_KEY }}
+          SEC_API_KEY: ${{ secrets.SEC_API_KEY }}
+        run: python scripts/latency_test.py
       - name: Enregistrer les résultats
         run: |
           git config user.name "insider-ia bot"
