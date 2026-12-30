@@ -20,7 +20,7 @@ def rows(n, good=True, seed=1):
     for _ in range(n):
         y = int(rng.random() < .5)
         p = min(.95, max(.05, (.65 if y else .35) + rng.gauss(0, .15)))
-        out.append({"y": y, "p_gain": p if good else .5, "p_verbal": .5 if good else p})
+        out.append({"trade_id": str(len(out)), "actif": f"T{len(out) % 60}", "apres_coupure": True, "methode": C.METHOD, "y": y, "p_gain": p if good else .5, "p_verbal": .5 if good else p})
     return out
 
 
@@ -48,6 +48,23 @@ class Gauge(unittest.TestCase):
         self.assertEqual(ticked(C.evaluate([line()], rows(199), {}, min_results=200)), [2])
         self.assertEqual(ticked(C.evaluate([line()], rows(200), {}, min_results=200)), [2, 4, 5])
         self.assertEqual(ticked(C.evaluate([line()], rows(200, good=False), {}, min_results=200)), [2])
+
+    def test_sample_follows_the_rule(self):
+        r = rows(6)
+        r[1]["methode"] = ["other prompt"] + C.METHOD[1:]
+        r[2]["apres_coupure"] = False
+        self.assertEqual([x["trade_id"] for x in C.sample(r, {"0"}, size=2)], ["3", "4"])
+
+    def test_rule_covers_the_live_log(self):
+        from insider import dette
+        from scripts.dette_analyse import method_key
+        log = dette.read_jsonl(dette.LOG)
+        self.assertEqual(method_key(log[0]), C.METHOD)
+        self.assertEqual(C.METHOD[0], dette.prompts_hash())
+
+    def test_no_gain_is_not_proven(self):
+        r = [dict(x, p_verbal=x["p_gain"]) for x in rows(300)]
+        self.assertFalse({4, 5} & set(ticked(C.evaluate([line()], r, {}, min_results=200))))
 
 
 if __name__ == "__main__":

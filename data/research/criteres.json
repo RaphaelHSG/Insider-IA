@@ -1,5 +1,5 @@
 {
- "1": {"done": false, "date": null, "evidence": null, "status": "method dated Dec 7, main measure not fixed yet"},
+ "1": {"done": true, "date": "2026-12-30", "evidence": "rule dated Dec 30, 2026", "file": "data/research/regle_succes.md"},
  "3": {"done": false, "date": null, "evidence": null, "status": "direct answer logged, averaged answers missing"},
  "6": {"done": false, "date": null, "evidence": null, "status": "not started"},
  "7": {"done": false, "date": null, "evidence": null, "status": "0 of 100 stories labelled by a human"},

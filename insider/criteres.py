@@ -4,7 +4,8 @@ List written by Raphael on 2026-12-30. Gauge = goals ticked / 11, so all 11 tick
 
 Goals 2, 4 and 5 are measured from the logs on every run. The others need a study: they are ticked in
 data/research/criteres.json, and only count with a date and a link or sentence of evidence next to the tick.
-4 and 5 stay open until MIN_RESULTS trades have a result, so that an early lucky streak never ticks them."""
+4 and 5 follow the success rule fixed on 2026-12-30 (data/research/regle_succes.md): one verdict, on the first
+MIN_RESULTS eligible results, so that an early lucky streak never ticks them."""
 import json
 import os
 import random
@@ -14,6 +15,8 @@ from . import dette, sessions
 
 MANUAL = os.path.join(dette.RDIR, "criteres.json")
 MIN_RESULTS = 2000
+# the method judged by the success rule, as returned by scripts/dette_analyse.method_key
+METHOD = ["4cacd379b7e3b286", "claude-opus-5-5", "claude-sonnet-5-5", "claude-opus-5-5", 3, ["medium"], False]
 
 # (number, level, title, what it takes)
 GOALS = [
@@ -51,26 +54,43 @@ def no_leak(log):
     return ok, len(log)
 
 
-def gains(rows, seed=7):
-    """Page minus the direct probability on the same trades, with 95% intervals. AUROC: higher is better, Brier: lower."""
+def sample(rows, seen, size=MIN_RESULTS):
+    """The trades of the success rule (data/research/regle_succes.md): the first `size` eligible ones to get a result.
+    seen: trades whose provisional v1.1 result was known before the rule was written."""
+    return [r for r in rows if r["apres_coupure"] and r["methode"] == METHOD and r["trade_id"] not in seen][:size]
+
+
+def verdict(rows, seed=7, draws=2000):
+    """Page minus the direct probability on the same trades. Brier (main measure, lower is better) with a 95% interval
+    from a bootstrap of whole companies, and AUROC (higher is better)."""
     from scripts import dette_analyse as A
     y, a, b = [r["y"] for r in rows], [r["p_gain"] for r in rows], [r["p_verbal"] for r in rows]
     if len(set(y)) < 2:
         return None
-    rng = random.Random(seed)
-    return {k: {"diff": f(a, y) - f(b, y), "ci": A.boot_diff(a, b, y, f, rng)} for k, f in (("auroc", A.auroc), ("brier", A.brier))}
+    by = {}
+    for r in rows:
+        s = by.setdefault(r["actif"], [0.0, 0])
+        s[0] += (r["p_gain"] - r["y"]) ** 2 - (r["p_verbal"] - r["y"]) ** 2
+        s[1] += 1
+    groups, rng, vals = [by[k] for k in sorted(by)], random.Random(seed), []
+    for _ in range(draws):
+        pick = rng.choices(groups, k=len(groups))
+        vals.append(sum(g[0] for g in pick) / sum(g[1] for g in pick))
+    vals.sort()
+    return {"auroc": A.auroc(a, y) - A.auroc(b, y), "brier": A.brier(a, y) - A.brier(b, y),
+            "ci": [vals[int(.025 * draws)], vals[int(.975 * draws) - 1]]}
 
 
 def evaluate(log, rows, manual, min_results=MIN_RESULTS):
     n_ok, n_all = no_leak(log)
     n = len(rows)
-    g = gains(rows) if n >= min_results else None
-    better = bool(g and g["auroc"]["diff"] > 0 and g["brier"]["diff"] < 0)
-    solid = bool(better and g["auroc"]["ci"][0] > 0 and g["brier"]["ci"][1] < 0)
+    g = verdict(rows) if n >= min_results else None
+    better = bool(g and g["auroc"] > 0 and g["brier"] < 0)
+    solid = bool(g and g["ci"][1] < 0)
     count = f"{n:,} of {min_results:,} results"
     auto = {2: (n_all > 0 and n_ok == n_all, f"{n_ok} of {n_all} predictions pass"),
-            4: (better, f"AUROC {g['auroc']['diff']:+.3f}, Brier {g['brier']['diff']:+.4f}" if g else f"judged at {min_results:,} results"),
-            5: (solid, count)}
+            4: (better, f"AUROC {g['auroc']:+.3f}, Brier {g['brier']:+.4f}" if g else f"judged at {min_results:,} results"),
+            5: (solid, f"{count}, interval {g['ci'][0]:+.4f} to {g['ci'][1]:+.4f}" if g else count)}
     out = []
     for num, level, title, need in GOALS:
         m = manual.get(str(num)) or {}
@@ -87,7 +107,8 @@ def evaluate(log, rows, manual, min_results=MIN_RESULTS):
 
 def build(site, log=print):
     from scripts import dette_analyse as A
-    rows = [r for r in A.load_resolved() if r["apres_coupure"]]
+    seen = {i["trade_id"] for i in dette.read_jsonl(dette.ISSUES) if i.get("mesure") != sessions.MEASURE}
+    rows = sample(A.load_resolved(), seen)
     out = {"updated": datetime.now(timezone.utc).isoformat(timespec="seconds"),
            **evaluate(dette.read_jsonl(dette.LOG), rows, load_manual())}
     with open(os.path.join(site, "criteria.json"), "w", encoding="utf-8") as fh:

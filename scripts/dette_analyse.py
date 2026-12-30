@@ -89,6 +89,12 @@ def boot_diff(pa, pb, y, f, rng, b=B):
     return [vals[int(0.025 * len(vals))], vals[int(0.975 * len(vals)) - 1]] if vals else None
 
 
+def method_key(r):
+    """What produced the prediction. Trades scored with another prompt or model are another method."""
+    return [r["hash_prompts"], r["modele_narrateur"], r["modele_verificateur"], r["modele_verbal"], r["N"],
+            sorted(set(r["efforts"].values())), bool(r["fallback_utilise"])]
+
+
 def load_resolved():
     first = {}
     for r in read_jsonl(LOG):
@@ -100,7 +106,7 @@ def load_resolved():
             rows.append({"trade_id": i["trade_id"], "date": r["decision_date"], "y": i["issue"],
                          "p_gain": r["sortie"]["p_gain"], "p_verbal": r["sortie"]["p_verbal"],
                          "ecart": r["sortie"]["ecart_dette"], "apres_coupure": r.get("apres_coupure"),
-                         "calib": r["calibration"]["version"]})
+                         "calib": r["calibration"]["version"], "actif": r["actif"], "methode": method_key(r)})
     return rows
 
 
