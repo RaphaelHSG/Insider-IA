@@ -1,0 +1,10 @@
+{
+ "1": {"done": false, "date": null, "evidence": null, "status": "method dated Dec 7, main measure not fixed yet"},
+ "3": {"done": false, "date": null, "evidence": null, "status": "direct answer logged, averaged answers missing"},
+ "6": {"done": false, "date": null, "evidence": null, "status": "not started"},
+ "7": {"done": false, "date": null, "evidence": null, "status": "0 of 100 stories labelled by a human"},
+ "8": {"done": false, "date": null, "evidence": null, "status": "1 of 3 families: Claude"},
+ "9": {"done": false, "date": null, "evidence": null, "status": "0 of 2 fields"},
+ "10": {"done": false, "date": null, "evidence": null, "status": "not checked yet"},
+ "11": {"done": false, "date": null, "evidence": null, "status": "code and data public, no outside team yet"}
+}

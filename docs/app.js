@@ -829,7 +829,22 @@ function closeMethodCard(now) {
 }
 const RTHR = { fixed: "Score 65+", top10: "Top 10%", learned: "Learned cut-off" };
 const RS_K = "meridian.research.v1";
-const rsGet = () => (S.rsData ||= fetch(fresh("data/research.json"), { cache: "no-store" }).then((r) => (r.ok ? r.json() : null)).catch(() => null));
+const rsJson = (f) => fetch(fresh("data/" + f), { cache: "no-store" }).then((r) => (r.ok ? r.json() : null)).catch(() => null);
+const rsGet = () => (S.rsData ||= Promise.all([rsJson("research.json"), rsJson("criteria.json")]).then(([R, C]) => { S.rsGoals = C; return R; }));
+// gauge on top of Research: how many of Raphael's 11 goals Page 4.6 meets (insider/criteres.py). Tap to see the list.
+function goalsGauge(cmd) {
+  const C = S.rsGoals; if (!C?.goals?.length) return "";
+  const row = (c) => `<li class="${c.done ? "ok" : ""}"><span class="gl-x" role="img" aria-label="${c.done ? "Met" : "Not met"}">[${c.done ? "✓" : " "}]</span><span class="gl-k">${String(c.n).padStart(2, "0")}</span>
+    <div><b>${esc(c.title)}</b><p>${esc(c.need)}</p></div><span class="gl-s">${esc(c.status)}</span></li>`;
+  const part = (lv, t) => `<h4>## ${t}</h4><ol>${C.goals.filter((c) => c.level === lv).map(row).join("")}</ol>`;
+  return `<section class="gl">${cmd("page.goals()", "how far Page 4.6 is from being proven")}
+    <details${S.rsGoalsOpen ? " open" : ""}><summary>
+      <span class="gl-h"><b>${C.pct}%</b><span>${C.done} of ${C.total} goals met</span><i></i></span>
+      <span class="gl-b" role="meter" aria-label="Goals met" aria-valuemin="0" aria-valuemax="${C.total}" aria-valuenow="${C.done}">${C.goals.map((_, i) => `<i${i < C.done ? ' class="on"' : ""}></i>`).join("")}</span></summary>
+      <div class="gl-l">${part(1, "level 1: a good research result")}${part(2, "level 2: an advance for AI")}
+        <h4>## what it would prove</h4><ul>${C.stages.map((s) => `<li class="${s.done === s.upto ? "ok" : ""}"><span>Goals 1 to ${s.upto}</span><b>${esc(s.label)}</b><span class="gl-s">${s.done} of ${s.upto}</span></li>`).join("")}</ul>
+        <p class="note">Making money is not a goal: it can come from luck or from the risk taken.</p></div></details></section>`;
+}
 // once the map is up, fetch what Research and Trades need, so the first tap on those tabs is instant
 function preload() {
   const go = () => { rsGet(); getPx("IWM"); tLoad().forEach((t) => getPx(t.t)); };
@@ -1025,7 +1040,7 @@ async function vResearch() {
   const order = ["debt", "ai3", "model", "rule"].map((k) => G.find((g) => g.m.k === k)).filter(Boolean);
   let body;
   if (!S.rsModel) {
-    body = `${cmd("research.select()", "pick a model")}
+    body = `${goalsGauge(cmd)}${cmd("research.select()", "pick a model")}
       <div class="pk">${order.map(door).join("")}</div>
       <section class="tblk">${cmd("verdict()")}
         <div class="xo dim">${esc(vE.toLowerCase())}</div><h2 class="tv">${vH}</h2>${vS ? `<div class="xo">${vS}</div>` : ""}</section>
@@ -1100,6 +1115,7 @@ async function vResearch() {
       const hit = $(".hit", svg); hit.addEventListener("pointermove", mv); hit.addEventListener("pointerdown", mv); hit.addEventListener("pointerleave", out); hit.addEventListener("pointercancel", out);
     } }
   { const dx = $(".rdx"); if (dx) { if (S.rsOpen) dx.open = true; dx.ontoggle = () => (S.rsOpen = dx.open); } }
+  { const gd = $(".gl details"); if (gd) gd.ontoggle = () => (S.rsGoalsOpen = gd.open); }
   $$(".rctl [data-g]").forEach((b) => (b.onclick = () => { st[b.dataset.g] = b.dataset.v; try { localStorage.setItem(RS_K, JSON.stringify(st)); } catch {} const y = $(".page")?.scrollTop; vResearch().then(() => { const pg = $(".page"); if (pg && y != null) pg.scrollTop = y; }); }));
   const sa = $(".rsa"); if (sa) sa.onclick = () => { S.rsAll = true; const y = $(".page").scrollTop; vResearch().then(() => ($(".page").scrollTop = y)); };
   const save = (name, txt, type) => { const f = new File([txt], name, { type }); if (navigator.canShare?.({ files: [f] })) { navigator.share({ files: [f] }).catch(() => {}); return; }

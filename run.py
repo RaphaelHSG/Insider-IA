@@ -8,7 +8,7 @@ import sys
 import time
 from datetime import date, datetime, timedelta, timezone
 
-from insider import collect, dette, enrich, geo, markets, outcomes, research, score
+from insider import collect, criteres, dette, enrich, geo, markets, outcomes, research, score
 
 ROOT = os.path.dirname(os.path.abspath(__file__))
 MASTER = os.path.join(ROOT, "data", "events")
@@ -230,6 +230,10 @@ def main():
         research.build(evs, SITE, log)
     except Exception as e:
         run["errors"].append(f"research: {e}"[:200])
+    try:  # gauge of the Research tab: the 11 goals of the hypothesis debt method
+        criteres.build(SITE, log)
+    except Exception as e:
+        run["errors"].append(f"criteria: {e}"[:200])
 
     # 4. site data
     os.makedirs(SITE, exist_ok=True)

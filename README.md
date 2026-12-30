@@ -60,6 +60,9 @@ Un appel séparé donne la probabilité verbalisée classique `p_verbal`, réfé
 - Analyse : `python scripts/dette_analyse.py` (AUROC, Brier, ECE, IC bootstrap, courbe de fiabilité pour p_verbal et
   p_gain, dans `data/research/dette_analyse/`). `export-annotation` sort 100 récits à annoter F/H, `kappa FICHIER.csv`
   mesure l'accord humain/vérificateur. Il faut environ 2 000 trades résolus avant de conclure.
+- Jauge de l'onglet Research (`insider/criteres.py`) : les 11 critères fixés par Raphael le 30 décembre 2026, 11 cochés =
+  100 %. Les critères 2, 4 et 5 sont mesurés à chaque passage. Les autres se cochent dans `data/research/criteres.json`
+  et ne comptent qu'avec une date et une preuve (`done`, `date`, `evidence`).
 - Tests : `python -m unittest discover tests`.
 - Réglages (variables Actions) : `DETTE_ACTIF` (1/0), `MAX_DETTE_PER_RUN` (20), `DETTE_N` (3), `DETTE_NARRATEUR`,
   `DETTE_VERIFICATEUR`, `DETTE_CALIB_DISPERSION` (1 = ajoute la dispersion à la régression). Coût : 13 appels par
