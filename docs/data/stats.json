@@ -1,7 +1,7 @@
 {
- "events_total": 380,
- "events_universe": 379,
- "events_ai_scored": 379,
+ "events_total": 381,
+ "events_universe": 380,
+ "events_ai_scored": 380,
  "target_events": 3600,
  "horizons": {
   "5": {
@@ -59,23 +59,23 @@
   }
  },
  "last_run": {
-  "started": "2026-12-29T23:41:53+00:00",
-  "new_events": 3,
-  "new_universe": 3,
-  "ai_scored": 3,
+  "started": "2026-12-30T00:08:41+00:00",
+  "new_events": 1,
+  "new_universe": 1,
+  "ai_scored": 1,
   "dates": [
    "2026-12-28"
   ],
   "errors": [],
   "universe_size": 1122,
   "dette": {
-   "evaluated": 3,
+   "evaluated": 1,
    "failed": 0,
    "pending": 0
   },
-  "seconds": 1544
+  "seconds": 1355
  },
- "updated": "2026-12-30T00:07:37+00:00",
+ "updated": "2026-12-30T00:31:17+00:00",
  "excluded_counts": {
   "penny stock (<1$)": 1
  }

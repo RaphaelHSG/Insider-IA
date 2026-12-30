@@ -407,6 +407,14 @@
 "src": "wikidata",
 "state": null
 },
+"DMAC": {
+"city": "Minneapolis",
+"country": "United States",
+"lat": 44.956,
+"lon": -93.428,
+"state": "MN",
+"zip": "55305"
+},
 "ECVT": {
 "city": "Wayne",
 "country": "United States",
