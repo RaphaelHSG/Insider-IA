@@ -1226,6 +1226,14 @@
 "state": "MA",
 "zip": "02210"
 },
+"UA": {
+"city": "Baltimore",
+"country": null,
+"lat": 39.286,
+"lon": -76.615,
+"src": "wikidata",
+"state": null
+},
 "UMAC": {
 "city": "Orlando",
 "country": "United States",

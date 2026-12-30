@@ -66639,5 +66639,772 @@
 "entry_date": "2026-12-28",
 "entry_open": 4.35
 }
+},
+{
+"accession": "051bcbb8ccb8c5c2",
+"ticker": "XRN",
+"issuer": "Chiron Real Estate Inc. Common Stock",
+"filing_date": "2026-12-28",
+"owners": [
+{
+"name": "HAWKINS PHILIP L",
+"title": ""
+}
+],
+"trade_first": "2026-12-28",
+"trade_last": "2026-12-28",
+"n_tx": 1,
+"shares": 3000,
+"value": 113962.2,
+"avg_price": 37.9874,
+"owned_after": 6060,
+"pct_own_increase": 98.04,
+"plan_10b5_1": null,
+"market_cap": 506420691,
+"sector": "Real Estate Investment Trusts",
+"sector_broad": "Real Estate",
+"url": "https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=XRN&type=4&dateb=&owner=include&count=40",
+"collected_at": "2026-12-30T00:02:41+00:00",
+"in_universe": true,
+"n_insiders_30d": 4,
+"insiders_30d": [
+"Decker Mark Okey Jr",
+"Fitzgerald Charles",
+"HAWKINS PHILIP L",
+"Whitlock Matthew Fitzsimmons"
+],
+"value_30d_all_insiders": 1648990,
+"ctx": {
+"price": {
+"last_date": "2026-12-28",
+"last_close": 37.84,
+"ret_5d": -0.014,
+"ret_20d": 0.3874,
+"ret_60d": 0.1179,
+"ret_250d": 0.1924,
+"vol_60d_ann": 0.525,
+"pct_from_52w_high": -0.0311,
+"avg_dollar_volume_20d": 10482948
+},
+"filings": {
+"eightk_120d": [
+"2026-12-21",
+"2026-12-11",
+"2026-12-08",
+"2026-12-01",
+"2026-11-05",
+"2026-11-04",
+"2026-10-05"
+],
+"dilution_365d": [
+{
+"date": "2026-06-16",
+"form": "S-3"
+},
+{
+"date": "2026-03-12",
+"form": "424B5"
+},
+{
+"date": "2026-03-12",
+"form": "424B5"
+}
+],
+"periodic": [
+{
+"date": "2026-11-06",
+"form": "10-Q"
+},
+{
+"date": "2026-08-10",
+"form": "10-Q"
+}
+],
+"form144_90d": 0
+},
+"news": [
+{
+"date": "2026-12-22",
+"source": "Fintel",
+"headline": "Global Medical REIT Inc. Announces Departure of Director Jeffrey Busch Effective December 21, 2026",
+"summary": ""
+},
+{
+"date": "2026-12-21",
+"source": "Yahoo",
+"headline": "Chiron Real Estate Announces Resignation of Founder Jeffrey Busch from Board of Directors",
+"summary": "BETHESDA, Md., December 21, 2026--Chiron Real Estate Inc. (NYSE: XRN) (the \"Company\" or \"Chiron\") announced today that Jeffrey M. Busch, the Company’s founder and former Chairman, has resigned from its Board of Directors (the \"Board\"), effective today."
+},
+{
+"date": "2026-12-21",
+"source": "SeekingAlpha",
+"headline": "Chiron Real Estate: A Second Big Distribution Cut In The Works",
+"summary": "The bear case on Chiron Real Estate: a 7.9% cap-rate medical-office sale and senior-housing pivot compress FFO; a nearly 50% distribution cut is possible."
+},
+{
+"date": "2026-12-18",
+"source": "Yahoo",
+"headline": "Global Medical REIT: Chiron’s $1.2 Billion Sale Fuels Senior Housing Shift",
+"summary": "Chiron Real Estate has agreed to sell substantially all of its outpatient medical portfolio to a newly formed entity sponsored by TPG Real Estate for approximately $1.2 billion, advancing a shift toward senior housing investments. CEO Mark Decker Jr. said during a Dec. 11 investor call that, once p"
+},
+{
+"date": "2026-12-16",
+"source": "SeekingAlpha",
+"headline": "3 Preferred Stocks To Put Under The Christmas Tree: Yields Up To 10%",
+"summary": ""
+},
+{
+"date": "2026-12-14",
+"source": "SeekingAlpha",
+"headline": "Chiron Real Estate Inc. (XRN) TPG Real Estate - M&A Call - Slideshow",
+"summary": "2026-12-14. The following slide deck was published by Chiron Real Estate Inc."
+},
+{
+"date": "2026-12-14",
+"source": "Yahoo",
+"headline": "Chiron Sells 179 Medical Office Properties to TPG for $1.2B",
+"summary": "A $1.2 billion sale of 179 outpatient buildings to a TPG-backed buyer will turn Chiron Real Estate into a pure-play senior housing REIT."
+},
+{
+"date": "2026-12-13",
+"source": "SeekingAlpha",
+"headline": "The Fed's Inflation Paradox",
+"summary": "Fed rate hikes raise questions about inflation control: rates rose 25 basis points to 4.25% despite slowing jobs and wages, and WTI fell 7% to $77."
+},
+{
+"date": "2026-12-13",
+"source": "Yahoo",
+"headline": "5 Stocks With Heavy Insider Buying Found Using a Simple SEC Filing Trick",
+"summary": "There are several reasons why insiders may want to sell shares in their own companies. For example, a CEO might sell $1 million worth of company stock to buy a house, while another executive may sell shares to cover a tax bill. As a result, insider selling often tells us very little about a company’"
+},
+{
+"date": "2026-12-11",
+"source": "Yahoo",
+"headline": "Vinson & Elkins Advises Chiron Real Estate on $1.2B Portfolio Sale",
+"summary": "By Karen Roman Vinson & Elkins said it advised Chiron Real Estate Inc. (NYSE: XRN) in the sale of an outpatient medical portfolio consisting of 179 properties and two mezzanine loans to a newly formed entity backed by TPG Real Estate, a company related to TPG Inc. (NYSE: TPG). The transaction totals"
+},
+{
+"date": "2026-12-11",
+"source": "Yahoo",
+"headline": "Sector Update: Healthcare Stocks Mixed Late Afternoon",
+"summary": "Healthcare stocks were mixed late Friday afternoon, with the NYSE Healthcare Index fractionally lowe"
+},
+{
+"date": "2026-12-11",
+"source": "SeekingAlpha",
+"headline": "Chiron Real Estate Inc. (XRN) M&A Call Transcript",
+"summary": "Chiron Real Estate Inc. (XRN) M&A Call December 11, 2026 10:30 AM ESTCompany ParticipantsJamie Barber - General Counsel & Corporate SecretaryMark..."
+},
+{
+"date": "2026-12-11",
+"source": "Fintel",
+"headline": "Global Medical REIT Inc. Enters Agreements to Sell Outpatient Medical Portfolio for $1.2 Billion",
+"summary": ""
+},
+{
+"date": "2026-12-11",
+"source": "Benzinga",
+"headline": "Crude Oil Falls Sharply; RH Posts Weak Q3 Results",
+"summary": "U.S. stocks rose Friday, led by a 1.17% Nasdaq gain. RH sank on weak results and guidance; oil plunged 5.9%, while global markets mostly fell."
+},
+{
+"date": "2026-12-11",
+"source": "Yahoo",
+"headline": "Chiron Enters into Definitive Agreements to Sell Outpatient Medical Portfolio for $1.2 Billion",
+"summary": "BETHESDA, Md., December 11, 2026--Chiron Real Estate Inc. (NYSE: XRN) (the \"Company\" or \"Chiron\") announced today that it has entered into definitive agreements to sell an outpatient medical portfolio consisting of 179 properties and two mezzanine loans (the \"Portfolio\") to a newly formed entity bac"
+}
+],
+"metrics": {
+"marketCapitalization": 480.3763,
+"52WeekHigh": 39.54,
+"52WeekLow": 25.13,
+"beta": 1.1042295,
+"currentRatioQuarterly": 0.5365,
+"totalDebt/totalEquityQuarterly": 1.0139,
+"netProfitMarginTTM": 36.8,
+"revenueGrowthTTMYoy": 7.98,
+"netIncomeEmployeeTTM": 1.9203,
+"cashPerSharePerShareQuarterly": 1.0154,
+"bookValuePerShareQuarterly": 49.2669,
+"pbQuarterly": 0.7051,
+"psTTM": 3.0688,
+"peTTM": 8.3386,
+"epsTTM": 4.3572
+},
+"insider_history": {
+"company_past_buys": 7,
+"company": {
+"n": 15,
+"n_measured": 15,
+"avg_excess_63d": -0.0762,
+"share_beating_iwm": 0.47,
+"last": "2026-08-17"
+},
+"this_insider": {
+"n": 0
+}
+},
+"earnings": {
+"next_report": "2027-02-23",
+"days_to_next_report": 57
+},
+"market": {
+"iwm_ret_20d": -0.0201,
+"iwm_ret_60d": -0.0384
+},
+"buyback": {
+"found": false,
+"searched_days": 365
+}
+},
+"baseline": 88.9,
+"ai": {
+"score": 56,
+"type_achat": "opportuniste",
+"risque_dilution": "faible",
+"these": "A director doubled his stake with a $114k buy as part of a four-insider cluster that includes CEO Mark Decker and totals $1.65M in 30 days. The buying follows the $1.2B sale of the outpatient medical portfolio to TPG, which shows management backing the senior-housing pivot. However, the stock has already rallied about 39% in 20 days and sits near its 52-week high, so much of the rerating is likely priced in. A possible distribution cut and a weak record for past insider buys in this company temper the signal.",
+"signaux_positifs": [
+"Cluster of 4 insiders buying within 30 days, $1.65M total, including the CEO",
+"Buyer roughly doubled his holding (+98%), his first buy at this company",
+"Trades at about 0.7x book even after the rally; $1.2B asset sale crystallizes value",
+"Insiders bought after the deal terms were public, so they are paying up post-announcement",
+"No Form 144 sales; no dilution filing since the June S-3"
+],
+"signaux_negatifs": [
+"Stock up 39% in 20 days and only 3% below its 52-week high; buying a spike, not a dip",
+"Past insider buys at the company averaged -7.6% vs IWM over 63 days",
+"Bear case flags a possible ~50% distribution cut and FFO compression from the pivot",
+"Founder resigned from the board on Dec 21",
+"Active S-3 shelf from June 2026 leaves room for future equity issuance",
+"High volatility (52% annualized)"
+],
+"catalyseur": "Closing of the TPG portfolio sale and possible capital return or distribution reset; next earnings 2027-02-23, outside the 21-day horizon",
+"model": "claude-opus-5-5",
+"prompt_version": "v1.3.1-2026-12-02",
+"tokens": {
+"in": 14238,
+"out": 2373
+},
+"readings": [
+55,
+56,
+56
+],
+"score_raw": 56
+},
+"scored_at": "2026-12-30T00:04:24+00:00",
+"dette": {
+"p_gain": 0.3775,
+"score": 38,
+"ecart_dette": -3.3333,
+"dispersion": 4.0415,
+"p_verbal": 0.45,
+"hypotheses_cles_perte": [
+"Le titre a sous-performé le Russell 2000",
+"Hawkins est administrateur de la société",
+"En janvier, les investisseurs event-driven ont pris leurs profits"
+],
+"hypotheses_cles_gain": [
+"La baisse de distribution annoncée était plus modérée que ce que craignaient les baissiers.",
+"La direction a ensuite présenté son pipeline senior housing et ses plans de désendettement",
+"L'action a dépassé son ancien plus haut de 52 semaines début janvier."
+],
+"version_methode": "dette-v1.1"
+},
+"outcome": {}
+},
+{
+"accession": "91be981f3d59c3d0",
+"ticker": "UTI",
+"issuer": "Universal Technical Institute Inc Common Stock",
+"filing_date": "2026-12-28",
+"owners": [
+{
+"name": "Coliseum Capital Management, LLC",
+"title": ""
+}
+],
+"trade_first": "2026-12-23",
+"trade_last": "2026-12-28",
+"n_tx": 3,
+"shares": 950613,
+"value": 25243888.38,
+"avg_price": 26.5554,
+"owned_after": 3536762,
+"pct_own_increase": 36.76,
+"plan_10b5_1": null,
+"market_cap": 1305015054,
+"sector": "Other Consumer Services",
+"sector_broad": "Real Estate",
+"url": "https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=UTI&type=4&dateb=&owner=include&count=40",
+"collected_at": "2026-12-30T00:02:41+00:00",
+"in_universe": true,
+"n_insiders_30d": 1,
+"insiders_30d": [
+"Coliseum Capital Management, LLC"
+],
+"value_30d_all_insiders": 59453974,
+"ctx": {
+"price": {
+"last_date": "2026-12-28",
+"last_close": 27.0,
+"ret_5d": 0.0105,
+"ret_20d": 0.4114,
+"ret_60d": 0.4188,
+"ret_250d": -0.0059,
+"vol_60d_ann": 0.729,
+"pct_from_52w_high": -0.4727,
+"avg_dollar_volume_20d": 32905515
+},
+"filings": {
+"eightk_120d": [
+"2026-11-18"
+],
+"dilution_365d": [],
+"periodic": [
+{
+"date": "2026-11-30",
+"form": "10-K"
+},
+{
+"date": "2026-08-06",
+"form": "10-Q"
+}
+],
+"form144_90d": 2
+},
+"news": [
+{
+"date": "2026-12-28",
+"source": "Yahoo",
+"headline": "Hamilton Lane (HLNE) Positioned for Sustained Growth Driven by Secular Expansion in Private Markets",
+"summary": "Aberdeen Investments, an investment management company, released its Q3 2026 investor letter for “abrdn U.S. Small Cap Equity Fund”. The letter can be downloaded here. US small caps experienced a significant decline in the third quarter amid elevated energy prices, geopolitical tensions, concerns ov"
+},
+{
+"date": "2026-12-28",
+"source": "Yahoo",
+"headline": "Ultra Clean Holdings (UCTT): How Could AI Demand Drive Wafer Fabrication Equipment Spending?",
+"summary": "Aberdeen Investments, an investment management company, released its Q3 2026 investor letter for “abrdn U.S. Small Cap Equity Fund”. The letter can be downloaded here. US small caps experienced a significant decline in the third quarter amid elevated energy prices, geopolitical tensions, concerns ov"
+},
+{
+"date": "2026-12-28",
+"source": "Yahoo",
+"headline": "Why Curbline Properties (CURB) Stands Out for Durable Earnings Growth?",
+"summary": "Aberdeen Investments, an investment management company, released its Q3 2026 investor letter for “abrdn U.S. Small Cap Equity Fund”. The letter can be downloaded here. US small caps experienced a significant decline in the third quarter amid elevated energy prices, geopolitical tensions, concerns ov"
+},
+{
+"date": "2026-12-28",
+"source": "Yahoo",
+"headline": "Can Artivion’s (AORT) Expanding Product Pipeline Unlock Its Growth Potential?",
+"summary": "Aberdeen Investments, an investment management company, released its Q3 2026 investor letter for “abrdn U.S. Small Cap Equity Fund”. The letter can be downloaded here. US small caps experienced a significant decline in the third quarter amid elevated energy prices, geopolitical tensions, concerns ov"
+},
+{
+"date": "2026-12-28",
+"source": "Benzinga",
+"headline": "Dianthus Therapeutics To Rally Over 30%? Here Are Top Analyst Forecasts For Monday",
+"summary": "Analysts raised targets for DNTH, UTI, TLS and KO; cut targets for DAVE, KBH and XIFR, with XIFR downgraded."
+},
+{
+"date": "2026-12-28",
+"source": "Benzinga",
+"headline": "Texas Capital Securities Maintains Buy on Universal Technical, Raises Price Target to $31",
+"summary": "Texas Capital Securities  analyst Eric Wold   maintains Universal Technical (NYSE:UTI) with a Buy and raises the price target from $25 to $31."
+},
+{
+"date": "2026-12-19",
+"source": "Yahoo",
+"headline": "Universal Technical Institute (UTI) Expands To Columbus, Is The Undervaluation Still Compelling?",
+"summary": "Universal Technical Institute (UTI) stock is back in focus after the company outlined plans for a new skilled trades campus in Columbus, Ohio, its first location in the state, scheduled to open in March 2028. That Columbus announcement landed alongside sharp share price momentum for Universal Techni"
+},
+{
+"date": "2026-12-18",
+"source": "Benzinga",
+"headline": "Truist Securities Maintains Buy on Universal Technical, Raises Price Target to $30",
+"summary": "Truist Securities  analyst Jasper Bibb   maintains Universal Technical (NYSE:UTI) with a Buy and raises the price target from $26 to $30."
+},
+{
+"date": "2026-12-18",
+"source": "Yahoo",
+"headline": "Ohio Campus Plan Could Be A Big Step For UTI Stock",
+"summary": "Universal Technical Institute recently outlined plans to open its first Ohio campus in Columbus, a 70,000 square foot skilled trades facility expected to open in March 2028, serve over 1,000 students annually and support about 90 or more jobs across instructional, operations and admissions roles, su"
+},
+{
+"date": "2026-12-17",
+"source": "Yahoo",
+"headline": "Universal Technical Institute, Inc. to Open Skilled Trades Campus in Columbus, Ohio",
+"summary": "Universal Technical Institute, Inc. (NYSE: UTI), a national leader in workforce solutions for transportation, skilled trades and healthcare/dental programs, today announced plans to open a skilled trades campus in Columbus, Ohio. It will be the company's first location in Ohio and marks another mile"
+},
+{
+"date": "2026-12-15",
+"source": "Yahoo",
+"headline": "PRDO vs. UTI: Which Stock Is the Better Value Option?",
+"summary": "PRDO vs. UTI: Which Stock Is the Better Value Option?"
+},
+{
+"date": "2026-12-11",
+"source": "ChartMill",
+"headline": "Gap-Up and Gap-Down Stocks: Dec. 11, 2026 Session",
+"summary": "US-listed gap-up and gap-down stocks from the Dec. 11, 2026 session, including SLNH, SFIX, TANH, NIVF, HUBC, LVWR and other notable movers."
+},
+{
+"date": "2026-12-11",
+"source": "Benzinga",
+"headline": "Coliseum Capital Management Buys $32.5M of Universal Technical As Shares Advance",
+"summary": "Coliseum Capital Management LLC bought 1,547,546 shares of Universal Technical Institute Inc (NYSE:UTI) for $32.5 million from Dec. 8 through Dec. 10. The investment manager increased its holdings by 78.25%, bringing"
+},
+{
+"date": "2026-12-09",
+"source": "SeekingAlpha",
+"headline": "Universal Technical Institute Is Sorely In Need Of An Upgrade After Its Historic Plunge",
+"summary": "Universal Technical Institute stock earns a \"Strong Buy\" upgrade after a 51.2% share-price plunge that looks like an overreaction to slower growth."
+},
+{
+"date": "2026-12-07",
+"source": "Yahoo",
+"headline": "Stride Stock Gains 6% Since Q1 Earnings Release: Buy or Wait?",
+"summary": "LRN stock has gained 5.9% since Q1 results. Rising Career Learning revenues and low leverage meet enrollment, while margin and execution remain concerns."
+}
+],
+"metrics": {
+"marketCapitalization": 1487.6676,
+"52WeekHigh": 51.34,
+"52WeekLow": 17.14,
+"beta": 1.3016562,
+"currentRatioQuarterly": 1.0875,
+"totalDebt/totalEquityQuarterly": 0.314,
+"netProfitMarginTTM": 3.74,
+"revenueGrowthTTMYoy": 7.35,
+"netIncomeEmployeeTTM": 0.0076,
+"cashPerSharePerShareQuarterly": 3.0995,
+"bookValuePerShareQuarterly": 6.6088,
+"pbQuarterly": 2.8248,
+"psTTM": 1.6584,
+"peTTM": 44.3075,
+"epsTTM": 0.6024999999999999
+},
+"insider_history": {
+"company_past_buys": 12,
+"company": {
+"n": 12,
+"n_measured": 12,
+"avg_excess_63d": 0.1002,
+"share_beating_iwm": 0.58,
+"last": "2026-09-23"
+},
+"this_insider": {
+"n": 0
+}
+},
+"earnings": {
+"next_report": "2027-02-02",
+"days_to_next_report": 36
+},
+"market": {
+"iwm_ret_20d": -0.0201,
+"iwm_ret_60d": -0.0384
+},
+"buyback": {
+"found": false,
+"searched_days": 365
+}
+},
+"baseline": 44.4,
+"ai": {
+"score": 58,
+"type_achat": "fonds_10pct",
+"risque_dilution": "faible",
+"these": "Coliseum Capital, a concentrated long-term holder and likely 10% owner, added $25M on top of a $32.5M buy earlier in December. That is about $59M in one month, roughly 4.5% of market cap, after a ~51% plunge on slower growth. This is a large, conviction-heavy purchase with no dilution filings and analysts raising targets. However, the stock has already rebounded about 41% in 20 days, it is a fund rather than management buying, and volatility is very high, so the 21-day edge is moderate rather than strong.",
+"signaux_positifs": [
+"Very large purchase: $25M now, ~$59M in 30 days, ~37% increase in holding",
+"Repeated buying at rising prices shows conviction rather than averaging down",
+"Buying follows a ~51% plunge widely seen as an overreaction to slower growth",
+"Two analyst price-target raises in December (Truist $30, Texas Capital $31)",
+"No S-1/S-3/424B dilution filings in the past year; moderate leverage",
+"Company insider buys have historically beaten IWM by ~10% over 63 days on average",
+"Stock is outperforming a falling IWM, so the move is stock-specific"
+],
+"signaux_negatifs": [
+"Buyer is an investment fund (likely 10% owner), not an operating executive",
+"Stock already up ~41% in 20 days, so much of the rebound may be priced in",
+"Very high volatility (73% annualised)",
+"Two Form 144 filings in 90 days hint at insider selling by others",
+"P/E of ~44 on trailing earnings is rich despite the drawdown",
+"No buyback programme seen"
+],
+"catalyseur": "Next earnings on 2027-02-02, just outside the 21-day horizon; none known within the window",
+"model": "claude-opus-5-5",
+"prompt_version": "v1.3.1-2026-12-02",
+"tokens": {
+"in": 14538,
+"out": 2718
+},
+"readings": [
+58,
+58,
+60
+],
+"score_raw": 58,
+"gate": [
+"10% holder or fund"
+]
+},
+"scored_at": "2026-12-30T00:03:57+00:00",
+"dette": {
+"p_gain": 0.475,
+"score": 48,
+"ecart_dette": -0.6667,
+"dispersion": 1.1547,
+"p_verbal": 0.47,
+"hypotheses_cles_perte": [
+"En janvier, des doutes sont réapparus sur le ralentissement de la croissance des inscriptions.",
+"Coliseum a cessé d'acheter des actions.",
+"Pendant les séances creuses des fêtes, des acheteurs précoces ont pris leurs profits."
+],
+"hypotheses_cles_gain": [
+"À mi-janvier, des commentaires sur les inscriptions lors d'une conférence d'investisseurs ont apaisé les craintes sur le ralentissement de la croissance",
+"Les vendeurs à découvert se sont rachetés avant le rapport de début février",
+"Through early January UTI pushed higher, extending its rebound."
+],
+"version_methode": "dette-v1.1"
+},
+"outcome": {}
+},
+{
+"accession": "f5560a291579ef85",
+"ticker": "UA",
+"issuer": "Under Armour Inc. Class C Common Stock",
+"filing_date": "2026-12-28",
+"owners": [
+{
+"name": "WATSA V PREM ET AL",
+"title": ""
+}
+],
+"trade_first": "2026-12-23",
+"trade_last": "2026-12-24",
+"n_tx": 2,
+"shares": 5500000,
+"value": 23300000.0,
+"avg_price": 4.2364,
+"owned_after": 49356965,
+"pct_own_increase": 12.54,
+"plan_10b5_1": null,
+"market_cap": 1612032179,
+"sector": "Apparel",
+"sector_broad": "Consumer Discretionary",
+"url": "https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=UA&type=4&dateb=&owner=include&count=40",
+"collected_at": "2026-12-30T00:02:41+00:00",
+"in_universe": true,
+"n_insiders_30d": 1,
+"insiders_30d": [
+"WATSA V PREM ET AL"
+],
+"value_30d_all_insiders": 23300000,
+"ctx": {
+"price": {
+"last_date": "2026-12-28",
+"last_close": 4.05,
+"ret_5d": 0.0574,
+"ret_20d": -0.1346,
+"ret_60d": -0.106,
+"ret_250d": -0.1079,
+"vol_60d_ann": 0.565,
+"pct_from_52w_high": -0.486,
+"avg_dollar_volume_20d": 16327766
+},
+"filings": {
+"eightk_120d": [],
+"dilution_365d": [],
+"periodic": [],
+"form144_90d": 0
+},
+"news": [
+{
+"date": "2026-12-28",
+"source": "Yahoo",
+"headline": "Under Armour rises after Fairfax Financial discloses $23.3M stock buy",
+"summary": "Investing.com -- Under Armour Inc (NYSE:UAA) shares rose 2.7% in postmarket trading on Monday after 10% owners Prem Watsa and Fairfax Financial Holdings Limited disclosed a series of open-market stock purchases in a U.S. Securities and Exchange Commission filing. The buying activity arrives as the a"
+},
+{
+"date": "2026-12-28",
+"source": "Yahoo",
+"headline": "Nike Yields Nearly 5% but Just Paid Shareholders $74 Million More Than It Earned",
+"summary": "Nike has not raised its dividend in four quarters, yet the checks keep landing on schedule. Neither profits nor free cash flow can explain where the money comes from, and retirees counting on that income should know what is quietly covering the gap."
+},
+{
+"date": "2026-12-28",
+"source": "Yahoo",
+"headline": "Can LULU's 2027 Footwear Exit Sharpen Its Focus on Technical Apparel?",
+"summary": "lululemon's planned 2027 footwear exit aims to sharpen its technical apparel focus, but transition costs and weak demand raise questions about its recovery timing."
+},
+{
+"date": "2026-12-28",
+"source": "Yahoo",
+"headline": "Is LULU Stock Worth Buying at a Discount Despite Its Recovery Risks?",
+"summary": "lululemon's discounted valuation, profitable China growth and strong capital returns offer appeal, but weak Americas demand and a prolonged recovery raise questions."
+},
+{
+"date": "2026-12-28",
+"source": "Yahoo",
+"headline": "LULU Stock Falls 11% in a Month: Does the Decline Offer Opportunity?",
+"summary": "lululemon's shares have fallen 11% in a month amid weak Americas demand and margin pressures. Can strong cash reserves and a product reset drive a meaningful recovery?"
+},
+{
+"date": "2026-12-25",
+"source": "Yahoo",
+"headline": "NIKE’s Epic 47% 2026 Downturn Continues: This Respected Wall Street Desk Predicts 80% Gains From Here",
+"summary": "Nike's shares have lost nearly half their value, yet one Wall Street desk still sees a path to a dramatically higher price while the crowd barely budges. Who is right, and what would the bulls need to see first?"
+},
+{
+"date": "2026-12-23",
+"source": "Yahoo",
+"headline": "5 Best NYSE Penny Stocks to Buy According to Hedge Funds",
+"summary": "The term “Penny Stocks” carries a certain reputation. It is usually associated with thinly traded, over-the-counter names, which are mostly promoted by some dubious newsletters only to be abandoned just as quickly. These are shares that trade below $5. But such stigma is not attached to every low-pr"
+},
+{
+"date": "2026-12-21",
+"source": "Yahoo",
+"headline": "Dodge and Under Armour Are Back in the Driver's Seat With New \"All-America\" Collection",
+"summary": "Dodge and Under Armour Are Back in the Driver's Seat With New \"All-America\" Collection"
+},
+{
+"date": "2026-12-21",
+"source": "Yahoo",
+"headline": "Why Under Armour (UAA) Bears Were Right Before The Drop",
+"summary": "Under Armour’s weak Q4 2026 results and soft fiscal 2027 guidance, followed by later revenue cuts and analyst downgrades, kept pressure on expectations instead of clearing the air. Holding Under Armour from the start of the year would have meant a 24.0% loss, including dividends. If you had made tha"
+},
+{
+"date": "2026-12-18",
+"source": "Yahoo",
+"headline": "Nike's core problem: 'Big is the enemy of cool'",
+"summary": "Guggenheim Securities Senior Managing Director Simeon Siegel joins Sozzi Unleashed with Brian Sozzi to discuss Nike's struggles to reset its business and end its half-decade-long skid."
+},
+{
+"date": "2026-12-16",
+"source": "Yahoo",
+"headline": "Dick's Sporting Goods vs. Uber Technologies: Which Stock Is a Better Buy for 2027?",
+"summary": "Dick's leans on about 30 million loyalty members, while Uber's network reached 200 million monthly active consumers, a study in very different scale."
+},
+{
+"date": "2026-12-15",
+"source": "Yahoo",
+"headline": "Under Armour Stock Is Back to 2010 Prices, and 38% of Its Float Is Sold Short",
+"summary": "Under Armour plunged on heavy volume with no news to explain it, while insiders kept buying and short sellers piled in. Is this a bargain hiding in plain sight, or a brand still losing its grip?"
+},
+{
+"date": "2026-12-15",
+"source": "Yahoo",
+"headline": "Under Armour (UA) Loses 11% on Years of Sinking Sales. Can It Turn Things Around?",
+"summary": "Under Armour Inc. (NYSE:UA) is one of the 10 Stocks Investors Are Dumping Across Wall Street Right Now. Under Armour fell to an all-time low on Monday, slashing 11.06 percent to close at $3.86 apiece, mirroring broader market pessimism while investors sold off positions amid the lack of a catalyst t"
+},
+{
+"date": "2026-12-13",
+"source": "Benzinga",
+"headline": "Nike Has Become a Fallen Angel: Will Its Earnings Boost the Stock?",
+"summary": "Nike stock has been in a steep decline since November 2021 as the company has faced substantial headwinds. Will it rebound after earnings?"
+},
+{
+"date": "2026-12-09",
+"source": "Yahoo",
+"headline": "Nike Expects to Earn as Little as $1.15 per Share in 2027 but Pays $1.64 in Dividends",
+"summary": "Nike broke a decades-long habit of raising its dividend, and the math behind that pause looks uncomfortable. Management swears the payout is a top priority, but a drained cash pile could force a harder choice by fiscal 2028."
+}
+],
+"metrics": {
+"marketCapitalization": 1783.7448,
+"52WeekHigh": 8.15,
+"52WeekLow": 3.79,
+"beta": 1.6574044,
+"currentRatioQuarterly": 1.9455,
+"totalDebt/totalEquityQuarterly": 0.3999,
+"netProfitMarginTTM": -9.8,
+"revenueGrowthTTMYoy": -4.17,
+"netIncomeEmployeeTTM": -0.0765,
+"cashPerSharePerShareQuarterly": 0.662,
+"bookValuePerShareQuarterly": 3.3767,
+"pbQuarterly": 1.3043,
+"psTTM": 0.3686,
+"epsTTM": -1.1157
+},
+"insider_history": {
+"company_past_buys": 1,
+"company": {
+"n": 1,
+"n_measured": 1,
+"avg_excess_63d": 0.0271,
+"share_beating_iwm": 1.0,
+"last": "2026-08-12"
+},
+"this_insider": {
+"n": 0
+}
+},
+"earnings": {
+"next_report": "2027-02-04",
+"days_to_next_report": 38
+},
+"market": {
+"iwm_ret_20d": -0.0201,
+"iwm_ret_60d": -0.0384
+},
+"buyback": {
+"found": false,
+"searched_days": 365
+}
+},
+"baseline": 55.6,
+"ai": {
+"score": 58,
+"type_achat": "opportuniste",
+"risque_dilution": "faible",
+"these": "Fairfax/Prem Watsa, a 10% owner and value investor, added $23.3M (12.5% to its stake) in UA after the stock fell about 13% in 20 days to near all-time lows, with no stock-specific news. The buy is large in absolute terms and visible, and short interest is high (a reported 38% of float), so the disclosure could set off some short covering. Against that, this is a fund averaging down into a weakening business (falling sales, negative margins, soft guidance), and earnings fall just outside the 21-day window. Modest edge only.",
+"signaux_positifs": [
+"$23.3M open-market buy, +12.5% to stake",
+"Bought into a sharp, news-free drop near 52-week and all-time lows",
+"High short interest could amplify the reaction to the disclosure",
+"Previous company insider buy beat IWM by 2.7% over 63 days",
+"No recent dilution filings; debt/equity about 0.4, current ratio about 1.9"
+],
+"signaux_negatifs": [
+"Buyer is a 10% owner fund averaging down, not management",
+"Fundamentals deteriorating: revenue -4% TTM, net margin -10%, guidance cut",
+"Already a partial pop in post-market trading on the disclosure",
+"High volatility (56% annualized) and sector weakness (Nike, Lululemon)",
+"No buyback programme seen in headlines"
+],
+"catalyseur": "Q3 FY27 earnings on 2027-02-04, just outside the 21-day horizon; possible short covering after the filing",
+"model": "claude-opus-5-5",
+"prompt_version": "v1.3.1-2026-12-02",
+"tokens": {
+"in": 14004,
+"out": 2160
+},
+"readings": [
+57,
+58,
+58
+],
+"score_raw": 58
+},
+"scored_at": "2026-12-30T00:03:27+00:00",
+"dette": {
+"p_gain": 0.475,
+"score": 48,
+"ecart_dette": -0.6667,
+"dispersion": 9.8658,
+"p_verbal": 0.48,
+"hypotheses_cles_perte": [
+"Début janvier, un bref short squeeze a eu lieu lorsque une partie des vendeurs à découvert a couvert",
+"Des analystes ont commenté en prévision du rapport du 4 février en répétant ventes en baisse et prévisions faibles",
+"Les vendeurs à découvert ont augmenté leurs positions au lieu de les couvrir"
+],
+"hypotheses_cles_gain": [
+"Ce repli est dû à la morosité du commerce de détail autour de Nike et lululemon.",
+"Short sellers covered their positions in thin post-holiday trading.",
+"The shares worked back toward the mid-$4 range."
+],
+"version_methode": "dette-v1.1"
+},
+"outcome": {}
 }
 ]
