@@ -60,6 +60,7 @@ Un appel séparé donne la probabilité verbalisée classique `p_verbal`, réfé
 - Analyse : `python scripts/dette_analyse.py` (AUROC, Brier, ECE, IC bootstrap, courbe de fiabilité pour p_verbal et
   p_gain, dans `data/research/dette_analyse/`). `export-annotation` sort 100 récits à annoter F/H, `kappa FICHIER.csv`
   mesure l'accord humain/vérificateur. Il faut environ 2 000 trades résolus avant de conclure.
+- Règle de succès, fixée le 30 décembre 2026 avant tout résultat v1.2 : `data/research/regle_succes.md`.
 - Jauge de l'onglet Research (`insider/criteres.py`) : les 11 critères fixés par Raphael le 30 décembre 2026, 11 cochés =
   100 %. Les critères 2, 4 et 5 sont mesurés à chaque passage. Les autres se cochent dans `data/research/criteres.json`
   et ne comptent qu'avec une date et une preuve (`done`, `date`, `evidence`).
