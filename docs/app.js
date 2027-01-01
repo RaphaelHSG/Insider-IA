@@ -814,6 +814,18 @@ function mStats(k) {
     <div><b>${n >= 30 ? "judged" : `${n}/30`}</b><span>${n >= 30 ? "30+ results" : z.due ? "first result " + fdate(z.due) : "results"}</span></div>
     <div><b>${n ? pct(c.mean, 1) : "–"}</b><span>per trade vs Russell 2000</span></div></div>`;
 }
+// Ridge only: the same trades sold after 21 sessions and after 63 (about 3 months). A test: it sends no alert.
+function mHold() {
+  const Z = S.rsR?.ridge_hold, h = Z?.history, l = Z?.live; if (!h?.n) return "";
+  const col = (c, f) => (c ? f(c) : "–"), row = (n, f) => `<div><span>${n}</span><span>${col(h.net21, f)}</span><span class="on">${col(h.net63, f)}</span></div>`;
+  const e = (S.rsR.live_rows || []).filter((r) => r.pos && r.net63 == null).map((r) => r.e).filter(Boolean).sort()[0];
+  const first = l?.n ? "" : e ? `, first result ${fdate(sellDay(e, Z.history.hold))}` : "";
+  return rsec("hold_test(21, 63)", `<p class="mp-p">What if each Ridge trade were sold after 3 months instead of 1? Same trades, one position per company at a time, vs the Russell 2000, after costs.</p>
+    <div class="mp-hd"><div><span>${rnum(h.n)} past trades</span><span>21 days</span><span>63 days</span></div>
+      ${row("Average", (c) => pct(c.mean, 1))}${row("Middle trade", (c) => pct(c.median, 1))}${row("Won", (c) => Math.round(c.hit * 100) + "%")}${row("Worst 5% from", (c) => pct(c.worst5, 0))}</div>
+    <p class="mp-p">Live: ${rnum(l?.signals)} trades followed, ${l?.n || 0} with a 63-day result${first}.${l?.n ? ` Average ${pct(l.net63.mean, 1)}, against ${pct(l.net21.mean, 1)} at 21 days.` : ""}</p>
+    <p class="mp-p">Test only: no alert. The 3-month hold was picked after seeing these past trades, and companies that went bankrupt are missing, so the past looks better than it was. Only the live trades can confirm it.</p>`);
+}
 // latest live readings of one model
 function mReads(k) {
   const LR = (S.rsR?.live_rows || []).filter((r) => r.sc[k] != null).slice(0, 30);
@@ -1070,7 +1082,7 @@ async function vResearch() {
     const perf = `${rsec(`stats(${rStats(k)?.past ? "past buys" : "live"})`, mStats(k))}
       <section class="tblk stg">${cmd(`plot("${pick.m.n}", vs="Russell 2000")`, "$1,000 per trade, held 21 days, after costs")}
         <div class="tlg"><span><i class="k1"></i>${esc(pick.m.n)}</span><span><i class="k2"></i>same money in the Russell 2000</span></div>
-        ${chart}${kpis}</section>`;
+        ${chart}${kpis}</section>${k === "model" ? mHold() : ""}`;
     body = `<button class="pk-b" data-back>← research.select()</button>
       <div class="mp-c"><i>❯</i> open ${esc(nm.toLowerCase())}</div>
       <h2 class="mp-n">${esc(nm)}<span>${esc(ver || "")}</span></h2>
@@ -1137,7 +1149,7 @@ const addD = (s, n) => { const d = new Date(s + "T12:00:00Z"); d.setUTCDate(d.ge
 const isTD = (s) => { const w = new Date(s + "T12:00:00Z").getUTCDay(); return w > 0 && w < 6 && !HOLI.has(s); };
 const nextTD = (s) => { while (!isTD(s)) s = addD(s, 1); return s; };
 // the buy day counts as day 1; the sale is at the close of day 21
-const sellDay = (buy) => { let d = nextTD(buy), n = 1; while (n < HOLD) { d = addD(d, 1); if (isTD(d)) n++; } return d; };
+const sellDay = (buy, hold = HOLD) => { let d = nextTD(buy), n = 1; while (n < hold) { d = addD(d, 1); if (isTD(d)) n++; } return d; };
 const tdBetween = (a, b) => { let n = 0; for (let d = nextTD(a); d <= b; d = addD(d, 1)) if (isTD(d)) n++; return n; };
 const nyToday = () => new Date().toLocaleDateString("en-CA", { timeZone: "America/New_York" });
 const fee = (sh) => Math.max(1, 0.005 * sh); // Mexem, per side
