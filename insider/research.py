@@ -21,6 +21,7 @@ START = "2021-06-01"
 COST = 0.006
 METHODS = ["rule", "model", "ai1", "ai3", "both", "debt"]
 THRS = ["fixed", "top10", "learned"]
+HOLD_MODEL = 63       # longer hold tested on Ridge ("model") trades next to the 21 sessions, since protocol v1.3
 
 
 # ---------------------------------------------------------------- features shared by history and live
@@ -95,6 +96,39 @@ def remeasure(log=print, n=320):
     else:
         log(f"research remeasure: {len(by)} tickers left")
     save_hist(H)
+
+
+def fill63(log=print, n=320):
+    """Adds net63 (the longer hold tested on Ridge trades) to past buys whose 63rd session is over, n tickers per run."""
+    H = load_hist()
+    if H.get("measure") != sessions.MEASURE:
+        return
+    done, by = sessions.last_done(), {}
+    s = sessions._all()
+    fails = H.setdefault("fails63", {})
+    last = s[max(0, sessions.bisect_right(s, done) - HOLD_MODEL)]  # latest entry day whose 63rd session is over
+    for r in H["events"]:
+        if "net63" not in r and fails.get(r["t"], 0) < 3 and sessions.after(r["d"], sessions.HISTORY_LAG) <= last:
+            by.setdefault(r["t"], []).append(r)
+    if not by:
+        return
+    bench = {p["date"]: p for p in yahoo_daily("IWM", "5y")}
+    if not bench:
+        log("research fill63: IWM prices unavailable")
+        return
+    for t in sorted(by, key=lambda t: (fails.get(t, 0), t))[:n]:
+        px = sessions.common(yahoo_daily(t, "5y"), bench)
+        if not px:
+            fails[t] = fails.get(t, 0) + 1
+            continue
+        fails.pop(t, None)
+        for r in by[t]:
+            if r["d"] < px[0]["date"]:  # older than the prices Yahoo still gives
+                r["net63"] = None
+                continue
+            r["net63"] = _outcome(px, bench, r["d"], HOLD_MODEL, done)
+    save_hist(H)
+    log(f"research fill63: {sum('net63' in r for r in H['events'])}/{len(H['events'])} past buys have a {HOLD_MODEL}-session result")
 
 
 def backfill(tickers, live_first, log=print, n=60):
@@ -401,6 +435,36 @@ def analyse(rows, keys, hz):
     return res
 
 
+# ---------------------------------------------------------------- Ridge, held 63 sessions (protocol v1.3)
+def one_position(rows, k="model", hold=HOLD_MODEL):
+    """Marks with r["pos"] = True the signals (score 65+) that open a position: a company already held is not bought
+    again before the end of the hold. rows sorted by filing date."""
+    import bisect
+    s, free = sessions._all(), {}
+    for r in rows:
+        r["pos"] = False
+        if not r["sig"].get(k, {}).get("fixed"):
+            continue
+        i = bisect.bisect_left(s, r.get("e") or sessions.after(r["d"], sessions.HISTORY_LAG))
+        if i >= free.get(r["t"], 0):
+            r["pos"], free[r["t"]] = True, i + hold
+
+
+def ridge_hold(rows):
+    """The same Ridge trades sold after 21 sessions and after 63, one position per company. Display only."""
+    rows = sorted(rows, key=lambda r: r["d"])
+    one_position(rows)
+    pos = [r for r in rows if r["pos"]]
+    full = [r for r in pos if r.get("net63") is not None and r.get("net21") is not None]
+    out = {"hold": HOLD_MODEL, "signals": len(pos), "known21": sum(r.get("net21") is not None for r in pos), "n": len(full)}
+    for hz in ("net21", "net63") if full else ():
+        v = sorted(r[hz] for r in full)
+        c = summarize(v, v)
+        out[hz] = {"mean": c["mean"], "ci": c.get("ci"), "hit": c["hit"], "median": round((v[(len(v) - 1) // 2] + v[len(v) // 2]) / 2, 5),
+                   "worst5": v[int(0.05 * len(v))]}
+    return out
+
+
 # ---------------------------------------------------------------- build everything
 def live_rows(evs):
     out = []
@@ -410,7 +474,8 @@ def live_rows(evs):
         p = (e.get("ctx") or {}).get("price") or {}
         r = {"t": e["ticker"], "d": e["filing_date"], "e": sessions.event_entry(e), "value": e["value"], "pct": e.get("pct_own_increase"), "n_ins": e.get("n_insiders_30d") or 1,
              "r20": p.get("ret_20d"), "r60": p.get("ret_60d"), "hi52": p.get("pct_from_52w_high"), "dvol": p.get("avg_dollar_volume_20d"),
-             "net5": (e.get("outcome") or {}).get("net5"), "net21": (e.get("outcome") or {}).get("net21")}
+             "net5": (e.get("outcome") or {}).get("net5"), "net21": (e.get("outcome") or {}).get("net21"),
+             "net63": (e.get("outcome") or {}).get("net63")}
         a = e["ai"]
         rd = a.get("readings") or [a.get("score_raw", a["score"])]
         ai1 = rd[0] if rd else a["score"]
@@ -512,16 +577,17 @@ def build(evs, site, log=print):
     for name, rows, keys in (("history", hist, ["rule", "model"]), ("live", live, METHODS)):
         out["samples"][name] = {hz: analyse(rows, keys, hz) for hz in ("net21", "net5")}
         out["samples"][name]["span"] = [rows[0]["d"], rows[-1]["d"]] if rows else None
+    out["ridge_hold"] = {"history": ridge_hold(hist), "live": ridge_hold(live)}
     archive_v1_1(site, log)
     out["live_rows"] = [{"t": r["t"], "d": r["d"], "e": r["e"], "sc": r["sc"], "sig": {k: r["sig"][k]["fixed"] for k in METHODS},
-                         "net5": r["net5"], "net21": r["net21"]} for r in reversed(live)]
+                         "net5": r["net5"], "net21": r["net21"], "net63": r["net63"], "pos": r["pos"]} for r in reversed(live)]
     with open(os.path.join(site, "research.json"), "w") as fh:
         json.dump(out, fh, separators=(",", ":"))
     with open(os.path.join(site, "research_history.csv"), "w") as fh:
-        fh.write("ticker,filing_date,insider_id,value_usd,stake_increase_pct,insiders_30d,ret_20d,ret_60d,from_52w_high,dollar_volume_20d,score_rule,score_model,net5,net21\n")
+        fh.write("ticker,filing_date,insider_id,value_usd,stake_increase_pct,insiders_30d,ret_20d,ret_60d,from_52w_high,dollar_volume_20d,score_rule,score_model,net5,net21,net63,ridge_trade\n")
         for r in hist:
             v = lambda x: "" if x is None else x
             fh.write(",".join(str(v(x)) for x in (r["t"], r["d"], r["who"], r["value"], r["pct"], r["n_ins"], r["r20"], r["r60"], r["hi52"], r["dvol"],
-                                                   r["sc"]["rule"], r["sc"].get("model"), r["net5"], r["net21"])) + "\n")
+                                                   r["sc"]["rule"], r["sc"].get("model"), r["net5"], r["net21"], r.get("net63"), int(r["pos"]))) + "\n")
     log(f"research: {len(hist)} historical buys, {len(live)} live buys")
     return out
