@@ -67658,5 +67658,676 @@
 "entry_date": "2026-12-30",
 "entry_open": 4.14
 }
+},
+{
+"accession": "53b329ad8644b301",
+"ticker": "PRTA",
+"issuer": "Prothena Corporation plc Ordinary Shares",
+"filing_date": "2026-12-30",
+"owners": [
+{
+"name": "SCULLY WILLIAM P",
+"title": ""
+}
+],
+"trade_first": "2026-12-29",
+"trade_last": "2026-12-29",
+"n_tx": 1,
+"shares": 50000,
+"value": 371105.0,
+"avg_price": 7.4221,
+"owned_after": 1491013,
+"pct_own_increase": 3.47,
+"plan_10b5_1": null,
+"market_cap": 397960919,
+"sector": "Biotechnology: Pharmaceutical Preparations",
+"sector_broad": "Health Care",
+"url": "https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=PRTA&type=4&dateb=&owner=include&count=40",
+"collected_at": "2027-01-01T00:10:59+00:00",
+"in_universe": true,
+"n_insiders_30d": 1,
+"insiders_30d": [
+"SCULLY WILLIAM P"
+],
+"value_30d_all_insiders": 2533808,
+"ctx": {
+"price": {
+"last_date": "2026-12-30",
+"last_close": 7.51,
+"ret_5d": -0.0247,
+"ret_20d": -0.1257,
+"ret_60d": -0.0919,
+"ret_250d": -0.2136,
+"vol_60d_ann": 0.474,
+"pct_from_52w_high": -0.3475,
+"avg_dollar_volume_20d": 2924593
+},
+"filings": {
+"eightk_120d": [
+"2026-11-05",
+"2026-10-29",
+"2026-10-02"
+],
+"dilution_365d": [],
+"periodic": [
+{
+"date": "2026-11-05",
+"form": "10-Q"
+},
+{
+"date": "2026-08-06",
+"form": "10-Q"
+}
+],
+"form144_90d": 0
+},
+"news": [
+{
+"date": "2026-12-29",
+"source": "SeekingAlpha",
+"headline": "Prothena: Heavy Losses Warranted After Key Study Fails, But Hope Remains",
+"summary": "Prothena's partnered pipeline offers milestones and royalties, but Birtamimab's Phase 3 failure ended development and key readouts are due in 2029."
+},
+{
+"date": "2026-12-20",
+"source": "SeekingAlpha",
+"headline": "Top Value Biotechs To Accumulate In 2027",
+"summary": "I favor six ex-US, ex-China biotech platforms offering value through licensing milestones and royalties rather than relying on acquisition."
+},
+{
+"date": "2026-12-18",
+"source": "Benzinga",
+"headline": "Micron, BlackBerry, Progress Software And Other Big Stocks Moving Lower In Friday’s Pre-Market Session",
+"summary": "U.S. stock futures fell as Micron dropped 5.4% despite earnings and revenue beats; Nanobiotix, Progress Software and others also declined premarket."
+},
+{
+"date": "2026-12-02",
+"source": "Yahoo",
+"headline": "Stocks to Buy Before 2027: 3 Experts Agree on the Sector Investors Are Ignoring",
+"summary": "December has closed higher about 75% of the time since 1950, and most of those gains tend to show up in the last two weeks of the month. That record makes it one of the most reliable months on Wall Street and a natural time to look for stocks to buy before 2027. It’s also historically the best month"
+}
+],
+"metrics": {
+"marketCapitalization": 385.637,
+"52WeekHigh": 11.8,
+"52WeekLow": 7.26,
+"beta": -0.39988267,
+"currentRatioQuarterly": 23.9515,
+"totalDebt/totalEquityQuarterly": 0,
+"netProfitMarginTTM": -45.43,
+"revenueGrowthTTMYoy": 347.44,
+"netIncomeEmployeeTTM": -0.3576,
+"cashPerSharePerShareQuarterly": 5.2856,
+"bookValuePerShareQuarterly": 5.2363,
+"pbQuarterly": 1.6002,
+"psTTM": 7.3127,
+"epsTTM": -0.4737
+},
+"insider_history": {
+"company_past_buys": 17,
+"company": {
+"n": 17,
+"n_measured": 11,
+"avg_excess_63d": -0.0395,
+"share_beating_iwm": 0.45,
+"last": "2026-11-19"
+},
+"this_insider": {
+"n": 17,
+"n_measured": 11,
+"avg_excess_63d": -0.0395,
+"share_beating_iwm": 0.45,
+"last": "2026-11-19"
+}
+},
+"earnings": {
+"next_report": "2027-02-17",
+"days_to_next_report": 49
+},
+"market": {
+"iwm_ret_20d": -0.0436,
+"iwm_ret_60d": -0.0701
+},
+"buyback": {
+"found": true,
+"announced": "2026-02-27",
+"headline": "Prothena Announces up to $100 Million Share Repurchase Plan",
+"amount": 100000000.0,
+"pct_mcap": 0.2513,
+"mentions": 3
+}
+},
+"baseline": 33.3,
+"ai": {
+"score": 54,
+"type_achat": "routine",
+"risque_dilution": "faible",
+"these": "William Scully is a serial buyer here: 17 earlier buys with a mixed record (45% beat IWM, average -4% excess over 63 days). This $371k buy adds only 3.5% to a large stake, though he put about $2.5M in over 30 days. The stock sits near its 52-week low after the pipeline setback, with cash near $5.29/share, no debt, no dilution filings and a large $100M buyback. A possible January rebound from tax-loss selling helps a little, but the insider's track record limits the edge.",
+"signaux_positifs": [
+"Sizeable $2.5M bought by the same insider within 30 days",
+"Large $100M buyback (~25% of market cap) announced in 2026",
+"Strong balance sheet: cash ~$5.29/share, no debt, current ratio ~24",
+"No S-1/S-3/424B dilution filings in the past year",
+"Stock near its 52-week low in late December, where a tax-loss selling reversal is possible"
+],
+"signaux_negatifs": [
+"Serial buyer with a weak track record (avg -4% vs IWM, 45% hit rate)",
+"Small 3.5% increase relative to existing holding",
+"Single insider, no cluster",
+"Pipeline damaged after Birtamimab Phase 3 failure; key readouts not until 2029",
+"Company still loss-making"
+],
+"catalyseur": "none known; next earnings 2027-02-17, outside the 21-day horizon",
+"model": "claude-opus-5-5",
+"prompt_version": "v1.3.1-2026-12-02",
+"tokens": {
+"in": 3254,
+"out": 748
+},
+"readings": [
+54
+],
+"score_raw": 54,
+"gate": [
+"routine buy"
+]
+},
+"scored_at": "2027-01-01T00:11:43+00:00",
+"dette": {
+"p_gain": 0.4013,
+"score": 40,
+"ecart_dette": -2.6667,
+"dispersion": 2.0817,
+"p_verbal": 0.43,
+"hypotheses_cles_perte": [
+"The shares fell below the old 52-week low.",
+"Le titre est passé sous son plus bas précédent",
+"Au 21e jour, le titre a fait moins bien que l'IWM"
+],
+"hypotheses_cles_gain": [
+"The company began using its $100 million repurchase authorization",
+"Buybacks absorbed thin supply of shares",
+"A partner gave a mid-month update on the royalty-bearing pipeline"
+],
+"version_methode": "dette-v1.1"
+},
+"outcome": {}
+},
+{
+"accession": "aa24bf26b996dd70",
+"ticker": "SDHY",
+"issuer": "PGIM Short Duration High Yield Opportunities Fund Common Shares",
+"filing_date": "2026-12-30",
+"owners": [
+{
+"name": "Cignarella Robert",
+"title": ""
+}
+],
+"trade_first": "2026-12-29",
+"trade_last": "2026-12-29",
+"n_tx": 1,
+"shares": 45000,
+"value": 668331.0,
+"avg_price": 14.8518,
+"owned_after": 80000,
+"pct_own_increase": 128.57,
+"plan_10b5_1": null,
+"market_cap": 370589301,
+"sector": "Finance/Investors Services",
+"sector_broad": "Finance",
+"url": "https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=SDHY&type=4&dateb=&owner=include&count=40",
+"collected_at": "2027-01-01T00:10:59+00:00",
+"in_universe": true,
+"n_insiders_30d": 1,
+"insiders_30d": [
+"Cignarella Robert"
+],
+"value_30d_all_insiders": 668331,
+"ctx": {
+"price": {
+"last_date": "2026-12-30",
+"last_close": 14.8,
+"ret_5d": -0.0029,
+"ret_20d": -0.0161,
+"ret_60d": -0.0,
+"ret_250d": -0.0233,
+"vol_60d_ann": 0.096,
+"pct_from_52w_high": -0.0599,
+"avg_dollar_volume_20d": 1993186
+},
+"filings": {
+"eightk_120d": [],
+"dilution_365d": [],
+"periodic": [],
+"form144_90d": 0
+},
+"news": [
+{
+"date": "2026-11-30",
+"source": "Yahoo",
+"headline": "PGIM Closed-End Funds Declare Distributions for December 2026, January and February 2027",
+"summary": "NEWARK, N.J., November 30, 2026--PGIM High Yield Bond Fund, Inc., PGIM Global High Yield Fund, Inc. & PGIM Short Duration High Yield Opportunities Fund declared monthly distributions."
+}
+],
+"metrics": {
+"marketCapitalization": 369.4371,
+"52WeekHigh": 16.89,
+"52WeekLow": 14.2,
+"beta": 0.47013527,
+"currentRatioQuarterly": 1.191,
+"totalDebt/totalEquityQuarterly": 0,
+"netProfitMarginTTM": 22.19,
+"revenueGrowthTTMYoy": 75.43,
+"cashPerSharePerShareQuarterly": 0.0035,
+"bookValuePerShareQuarterly": 17.6814,
+"pbQuarterly": 0.9383,
+"psTTM": 25.4181,
+"peTTM": 23.1594,
+"epsTTM": 0.6465000000000001
+},
+"insider_history": {
+"company_past_buys": 4,
+"company": {
+"n": 4,
+"n_measured": 4,
+"avg_excess_63d": 0.004,
+"share_beating_iwm": 0.25,
+"last": "2025-06-03"
+},
+"this_insider": {
+"n": 4,
+"n_measured": 4,
+"avg_excess_63d": 0.004,
+"share_beating_iwm": 0.25,
+"last": "2025-06-03"
+}
+},
+"earnings": {
+"next_report": "2027-03-09",
+"days_to_next_report": 69
+},
+"market": {
+"iwm_ret_20d": -0.0436,
+"iwm_ret_60d": -0.0701
+},
+"buyback": {
+"found": false,
+"searched_days": 365
+}
+},
+"baseline": 44.4,
+"ai": {
+"score": 48,
+"type_achat": "opportuniste",
+"risque_dilution": "faible",
+"these": "This is a closed-end short-duration high-yield bond fund with about 10% annualised volatility and a beta near 0.5. Its 21-day return relative to IWM will mostly depend on which way small caps move, not on anything insiders know. The purchase is sizeable, more than doubling the holding, and was made near year-end close to the 52-week low, possibly to catch the discount narrowing after tax-loss selling. Still, insider information has little value in a diversified bond portfolio, and this insider's past buys beat IWM only 25% of the time.",
+"signaux_positifs": [
+"Purchase of $668k increases holding by 129%",
+"Bought near the 52-week low late in tax-loss season, which could help the discount narrow in January",
+"Shares appear to trade at a discount to book/NAV (P/B about 0.94)",
+"No dilution filings in the past year"
+],
+"signaux_negatifs": [
+"Closed-end bond fund, so insiders have little informational edge on its holdings",
+"Low beta makes relative performance mostly a bet on IWM's direction",
+"Same insider's 4 past buys beat IWM only 25% of the time, with average excess near zero",
+"Single buyer, no cluster",
+"Insider's role is unknown"
+],
+"catalyseur": "none known",
+"model": "claude-opus-5-5",
+"prompt_version": "v1.3.1-2026-12-02",
+"tokens": {
+"in": 2730,
+"out": 668
+},
+"readings": [
+48
+],
+"score_raw": 48
+},
+"scored_at": "2027-01-01T00:11:51+00:00",
+"dette": {
+"p_gain": 0.5,
+"score": 50,
+"ecart_dette": 0.0,
+"dispersion": 3.0,
+"p_verbal": 0.38,
+"hypotheses_cles_perte": [
+"Les petites capitalisations ont fortement rebondi en janvier.",
+"L'IWM a progressé régulièrement pendant le mois.",
+"Au 21e jour, le Russell 2000 était nettement en avance sur SDHY."
+],
+"hypotheses_cles_gain": [
+"Des acheteurs sont revenus sur les fonds de revenu décotés",
+"L'écart avec la valeur liquidative s'est réduit",
+"Au 21e jour, SDHY a battu IWM"
+],
+"version_methode": "dette-v1.1"
+},
+"outcome": {}
+},
+{
+"accession": "b54ffe1ed4576b5d",
+"ticker": "VTS",
+"issuer": "Vitesse Energy Inc. Common Stock",
+"filing_date": "2026-12-30",
+"owners": [
+{
+"name": "Henderson James P",
+"title": ""
+}
+],
+"trade_first": "2026-12-30",
+"trade_last": "2026-12-30",
+"n_tx": 1,
+"shares": 10000,
+"value": 131700.0,
+"avg_price": 13.17,
+"owned_after": 212477,
+"pct_own_increase": 4.94,
+"plan_10b5_1": null,
+"market_cap": 525382486,
+"sector": "Oil & Gas Production",
+"sector_broad": "Energy",
+"url": "https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=VTS&type=4&dateb=&owner=include&count=40",
+"collected_at": "2027-01-01T00:10:59+00:00",
+"in_universe": true,
+"n_insiders_30d": 1,
+"insiders_30d": [
+"Henderson James P"
+],
+"value_30d_all_insiders": 131700,
+"ctx": {
+"price": {
+"last_date": "2026-12-30",
+"last_close": 13.07,
+"ret_5d": 0.0357,
+"ret_20d": -0.0593,
+"ret_60d": -0.2066,
+"ret_250d": -0.245,
+"vol_60d_ann": 0.405,
+"pct_from_52w_high": -0.3608,
+"avg_dollar_volume_20d": 8288688
+},
+"filings": {
+"eightk_120d": [
+"2026-11-02",
+"2026-10-05"
+],
+"dilution_365d": [
+{
+"date": "2026-04-10",
+"form": "S-3"
+}
+],
+"periodic": [
+{
+"date": "2026-11-02",
+"form": "10-Q"
+},
+{
+"date": "2026-08-03",
+"form": "10-Q"
+}
+],
+"form144_90d": 0
+},
+"news": [
+{
+"date": "2026-12-19",
+"source": "Yahoo",
+"headline": "Vitesse Energy: 3 Key Takeaways for Long-Term Investors",
+"summary": "Lean overhead, not just well count, is what lets Vitesse turn thousands of non-operated positions into cash for its payouts."
+},
+{
+"date": "2026-12-08",
+"source": "SeekingAlpha",
+"headline": "Vitesse Energy: The Dividend Yield Is Borrowed, Not Earned - Sell",
+"summary": "The bear case on Vitesse Energy: its 12.8% yield contrasts with free cash flow covering 56% of dividends in the first nine months of 2026."
+}
+],
+"metrics": {
+"marketCapitalization": 569.2074,
+"52WeekHigh": 22.91,
+"52WeekLow": 11.74,
+"beta": 0.8341047,
+"currentRatioQuarterly": 0.6489,
+"totalDebt/totalEquityQuarterly": 0.3337,
+"netProfitMarginTTM": -15.43,
+"revenueGrowthTTMYoy": 10.58,
+"netIncomeEmployeeTTM": -1.2513,
+"cashPerSharePerShareQuarterly": 0.0152,
+"bookValuePerShareQuarterly": 13.3388,
+"pbQuarterly": 1.2316,
+"psTTM": 1.8974,
+"epsTTM": -1.1622999999999999
+},
+"insider_history": {
+"company_past_buys": 14,
+"company": {
+"n": 16,
+"n_measured": 16,
+"avg_excess_63d": 0.0597,
+"share_beating_iwm": 0.56,
+"last": "2026-06-01"
+},
+"this_insider": {
+"n": 2,
+"n_measured": 2,
+"avg_excess_63d": -0.1913,
+"share_beating_iwm": 0.0,
+"last": "2026-04-01"
+}
+},
+"earnings": {
+"next_report": "2027-03-01",
+"days_to_next_report": 61
+},
+"market": {
+"iwm_ret_20d": -0.0436,
+"iwm_ret_60d": -0.0701
+},
+"buyback": {
+"found": false,
+"searched_days": 365
+}
+},
+"baseline": 22.2,
+"ai": {
+"score": 52,
+"type_achat": "opportuniste",
+"risque_dilution": "moyen",
+"these": "A single insider bought a modest $132k, a 4.9% increase in his stake, after VTS fell 36% from its 52-week high and 21% over 60 days, well beyond IWM's drop. Part of the fall has a stated reason: weak oil and a public bear case that free cash flow covers only about 56% of the dividend. The buyer's two earlier purchases both trailed IWM by about 19% on average. With no cluster, no catalyst inside the 21-day window and possible year-end tax-loss pressure, the edge is small.",
+"signaux_positifs": [
+"Bought after a stock-specific drop: -21% over 60 days vs -7% for IWM, 36% below the 52-week high",
+"Trades near book value (P/B about 1.2)",
+"Purchase on Dec 30 could catch a January rebound after tax-loss selling",
+"Company insider buys overall have beaten IWM by about 6% on average over 63 days"
+],
+"signaux_negatifs": [
+"Small purchase, about 5% of existing holding, and a single insider with no cluster",
+"This insider's past two buys both lost to IWM, by about 19% on average",
+"Dividend not covered by free cash flow, so a cut is possible; bear coverage",
+"Low current ratio (0.65), negative TTM net margin, almost no cash",
+"S-3 shelf filed in April 2026 leaves room for dilution"
+],
+"catalyseur": "none known; next earnings around 2027-03-01, outside the 21-day horizon",
+"model": "claude-opus-5-5",
+"prompt_version": "v1.3.1-2026-12-02",
+"tokens": {
+"in": 2889,
+"out": 732
+},
+"readings": [
+52
+],
+"score_raw": 52
+},
+"scored_at": "2027-01-01T00:11:59+00:00",
+"dette": {
+"p_gain": 0.4502,
+"score": 45,
+"ecart_dette": -1.3333,
+"dispersion": 4.0415,
+"p_verbal": 0.42,
+"hypotheses_cles_perte": [
+"Le pétrole brut s'est affaibli début janvier",
+"La baisse du brut a pesé sur les producteurs non opérateurs",
+"Les investisseurs de rendement ont hésité, craignant une baisse du dividende ou un tirage sur le shelf S-3."
+],
+"hypotheses_cles_gain": [
+"Les prix du brut se sont raffermis début janvier",
+"Les investisseurs en quête de revenus sont revenus vers les producteurs non opérés décotés",
+"Vitesse a réaffirmé son dividende"
+],
+"version_methode": "dette-v1.1"
+},
+"outcome": {}
+},
+{
+"accession": "cfdadf8b13b74ad9",
+"ticker": "MHD",
+"issuer": "Blackrock MuniHoldings Fund Inc. Common Stock",
+"filing_date": "2026-12-30",
+"owners": [
+{
+"name": "KALINOSKI MICHAEL",
+"title": ""
+}
+],
+"trade_first": "2026-12-28",
+"trade_last": "2026-12-28",
+"n_tx": 1,
+"shares": 3000,
+"value": 30087.9,
+"avg_price": 10.0293,
+"owned_after": 10404,
+"pct_own_increase": 40.52,
+"plan_10b5_1": null,
+"market_cap": 1509939081,
+"sector": "Investment Bankers/Brokers/Service",
+"sector_broad": "Finance",
+"url": "https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=MHD&type=4&dateb=&owner=include&count=40",
+"collected_at": "2027-01-01T00:10:59+00:00",
+"in_universe": true,
+"n_insiders_30d": 1,
+"insiders_30d": [
+"KALINOSKI MICHAEL"
+],
+"value_30d_all_insiders": 30088,
+"ctx": {
+"price": {
+"last_date": "2026-12-30",
+"last_close": 9.98,
+"ret_5d": 0.0081,
+"ret_20d": -0.0301,
+"ret_60d": 0.0055,
+"ret_250d": -0.0941,
+"vol_60d_ann": 0.148,
+"pct_from_52w_high": -0.1397,
+"avg_dollar_volume_20d": 19232817
+},
+"filings": {
+"eightk_120d": [],
+"dilution_365d": [],
+"periodic": [],
+"form144_90d": 0
+},
+"news": [],
+"metrics": {
+"marketCapitalization": 1778.3972,
+"52WeekHigh": 12.08,
+"52WeekLow": 9.82,
+"beta": 0.73257154,
+"currentRatioQuarterly": 2.795,
+"totalDebt/totalEquityQuarterly": 0.2939,
+"netProfitMarginTTM": -5.42,
+"revenueGrowthTTMYoy": -5.19,
+"cashPerSharePerShareQuarterly": 0.0909,
+"bookValuePerShareQuarterly": 16.6031,
+"pbQuarterly": 0.6908,
+"psTTM": 20.1735,
+"peTTM": 34.5098,
+"epsTTM": 1.0526
+},
+"insider_history": {
+"company_past_buys": 1,
+"company": {
+"n": 1,
+"n_measured": 1,
+"avg_excess_63d": -0.0015,
+"share_beating_iwm": 0.0,
+"last": "2024-10-30"
+},
+"this_insider": {
+"n": 0
+}
+},
+"earnings": {},
+"market": {
+"iwm_ret_20d": -0.0436,
+"iwm_ret_60d": -0.0701
+},
+"buyback": {
+"found": false,
+"searched_days": 365
+}
+},
+"baseline": 22.2,
+"ai": {
+"score": 51,
+"type_achat": "symbolique",
+"risque_dilution": "faible",
+"these": "MHD is a BlackRock closed-end municipal bond fund. The buyer is likely a fund officer or portfolio manager, and the purchase is about $30k. It raised his holding by 40%, but the amount is small and the fund's price mostly tracks muni NAV and its discount, not company-specific information. Performance against IWM over 21 days will depend mainly on small-cap swings versus a low-volatility bond fund, so the insider signal carries little edge.",
+"signaux_positifs": [
+"Holding increased by about 40%",
+"Bought near the 52-week low during year-end tax-loss selling, which may be followed by a January rebound in discounted closed-end funds",
+"Low beta (0.73) and low volatility may help relative returns if IWM keeps falling"
+],
+"signaux_negatifs": [
+"Small dollar amount",
+"Closed-end bond fund: an insider has little informational edge over NAV",
+"Single buyer, no cluster",
+"The only prior company buy roughly matched IWM (about -0.2% excess over 63 days)",
+"Fund is down 9% over one year, with a negative net margin in the metrics"
+],
+"catalyseur": "none known",
+"model": "claude-opus-5-5",
+"prompt_version": "v1.3.1-2026-12-02",
+"tokens": {
+"in": 2520,
+"out": 655
+},
+"readings": [
+51
+],
+"score_raw": 51,
+"gate": [
+"under $50k bought in 30 days",
+"token buy"
+]
+},
+"scored_at": "2027-01-01T00:11:35+00:00",
+"dette": {
+"p_gain": 0.3894,
+"score": 39,
+"ecart_dette": -3.0,
+"dispersion": 2.0,
+"p_verbal": 0.36,
+"hypotheses_cles_perte": [
+"Une adjudication de Treasuries décevante a fait monter les rendements et effacé la hausse",
+"Le Russell 2000 a rebondi fortement en janvier avec le retour de l'appétit pour le risque.",
+"Les petites capitalisations ont rebondi fortement dans un rallye de nouvelle année."
+],
+"hypotheses_cles_gain": [
+"Au 21e jour de bourse, MHD a fait mieux qu'IWM",
+"MHD a progressé régulièrement après la date de décision",
+"La décote de MHD s'est réduite quelque peu"
+],
+"version_methode": "dette-v1.1"
+},
+"outcome": {}
 }
 ]

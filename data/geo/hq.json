@@ -801,6 +801,14 @@
 "state": "KY",
 "zip": "40507"
 },
+"MHD": {
+"city": "Wilmington",
+"country": "United States",
+"lat": 39.757,
+"lon": -75.501,
+"state": "DE",
+"zip": "19809"
+},
 "MNTN": {
 "city": "Austin",
 "country": "United States",
@@ -1110,6 +1118,14 @@
 "state": "CA",
 "zip": "94065"
 },
+"SDHY": {
+"city": "Newark",
+"country": "United States",
+"lat": 40.736,
+"lon": -74.174,
+"state": "NJ",
+"zip": "07102"
+},
 "SFST": {
 "city": "Greenville",
 "country": "United States",
@@ -1321,6 +1337,14 @@
 "lon": -72.685,
 "src": "wikidata",
 "state": null
+},
+"VTS": {
+"city": "Greenwood Village",
+"country": "United States",
+"lat": 39.612,
+"lon": -104.883,
+"state": "CO",
+"zip": "80111"
 },
 "WEST": {
 "city": "Little Rock",
