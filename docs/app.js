@@ -39,6 +39,8 @@ const X = '<svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="c
 
 // data URLs with a per-minute token: GitHub Pages' CDN caches each URL for 10 minutes, a new token skips that
 const fresh = (u) => u + (u.includes("?") ? "&" : "?") + "t=" + Math.floor(Date.now() / 60000);
+// how long a signal stays live: the same window for the home page, the Map and Signals, so all three always show the same companies
+const LIVE_DAYS = 30;
 async function load() {
   const get = (u) => fetch(fresh(u), { cache: "no-store" }).then((r) => (r.ok ? r.json() : null)).catch(() => null);
   const [e, s, m, bb] = await Promise.all([get("data/events.json"), get("data/stats.json"), get("data/markets.json"), get("data/buybacks.json")]);
@@ -49,9 +51,13 @@ async function load() {
     const c = (C[x.ticker] ||= { ticker: x.ticker, issuer: x.issuer, sector: sect(x.sector_broad), industry: x.sector, mcap: x.market_cap, events: [], insiders: new Set(), value: 0, best: null });
     c.events.push(x); c.value += x.value || 0;
     x.owners.forEach((o) => c.insiders.add(o.name));
-    if (x.ai && (!c.best || x.ai.score > c.best.ai.score)) c.best = x;
   }
-  Object.values(C).forEach((c) => { c.events.sort((a, b) => (b.filing_date > a.filing_date ? 1 : -1)); c.last = c.events[0]; c.top = c.best || c.last; });
+  const since = new Date(Date.now() - LIVE_DAYS * 864e5).toISOString().slice(0, 10);
+  const bestOf = (es) => es.reduce((m, e) => (e.ai && (!m || e.ai.score > m.ai.score) ? e : m), null);
+  Object.values(C).forEach((c) => { c.events.sort((a, b) => (b.filing_date > a.filing_date ? 1 : -1)); c.last = c.events[0];
+    // live: filings inside the window; best: the best score among them (an older one only when none is live)
+    c.live = c.events.filter((e) => e.filing_date >= since); c.liveValue = c.live.reduce((t, e) => t + (e.value || 0), 0);
+    c.isLive = c.live.some((e) => e.ai); c.best = bestOf(c.live) || bestOf(c.events); c.top = c.best || c.last; });
   const I = {};
   Object.values(C).forEach((c) => c.insiders.forEach((n) => (I[n] ||= []).push(c.ticker)));
   S.co = C; S.ins = I;
@@ -142,17 +148,15 @@ async function loadStates() {
 }
 
 function vMap() {
-  const since = new Date(Date.now() - 60 * 864e5).toISOString().slice(0, 10);
-  let all = Object.values(S.co).filter((c) => c.last.filing_date >= since);
-  if (!all.length) all = Object.values(S.co);
+  const all = Object.values(S.co).filter((c) => c.isLive);
   // the ten closest to the 65 threshold (plus anything already above it) lead; the next 20 follow, smaller and unlabeled
-  const sorted = all.filter((c) => c.best).sort((a, b) => b.best.ai.score - a.best.ai.score || b.value - a.value);
+  const sorted = all.slice().sort((a, b) => b.best.ai.score - a.best.ai.score || b.liveValue - a.liveValue);
   const nTop = Math.max(10, sorted.filter((c) => c.best.ai.score >= 65).length), ranked = sorted.slice(0, nTop + 20);
   S.topList = ranked.map((c) => c.ticker);
   const top = new Set(S.topList.slice(0, nTop)), cos = ranked;
   const placed = cos.filter((c) => c.last.hq), missing = cos.length - placed.length;
   const mcmd = `map.render(companies=${cos.length}, alerts=${cos.filter((c) => c.best.ai.score >= 65).length})`;
-  $("#view").innerHTML = `<div class="net" id="net"><div class="mcmd"><div class="xc" data-ty="${esc(mcmd)}">${esc(mcmd)}<span class="xcm">  # last 60 days, top ${cos.length}</span></div></div><div id="fullw"></div><canvas id="base"></canvas><div class="layer" id="layer"><svg id="msvg"><g id="world"></g><g id="links"></g><g id="leads"></g></svg><div id="dots"></div></div>
+  $("#view").innerHTML = `<div class="net" id="net"><div class="mcmd"><div class="xc" data-ty="${esc(mcmd)}">${esc(mcmd)}<span class="xcm">  # last ${LIVE_DAYS} days, top ${cos.length}</span></div></div><div id="fullw"></div><canvas id="base"></canvas><div class="layer" id="layer"><svg id="msvg"><g id="world"></g><g id="links"></g><g id="leads"></g></svg><div id="dots"></div></div>
     <button class="back" id="back" aria-label="Back to the whole map"><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M15 18l-6-6 6-6"/></svg>Back to map</button>
     <div class="legend"><span><i class="lga"></i>AI 65+, passes</span><span><i style="background:#ECF1EF"></i>55 to 64, close</span><span><i style="width:6px;height:6px;border:1.2px solid #8A9A96"></i>Next ${cos.length - top.size}</span><span><i class="lgi"></i>Same insider</span><span><i class="lgs"></i>Same sector</span><span>Size = amount bought</span>${missing ? `<span>${missing} not on the map (no address)</span>` : ""}</div>
     <div class="cdn" id="cdn" aria-live="off"><i></i><span>Next update</span><b class="mono">–</b></div>
@@ -161,14 +165,14 @@ function vMap() {
   loadStates().then((d) => {
     if (S.view !== "map" || !$("#world")) return;
     // relief: a soft cast shadow, a darker slab edge under the land, light falling from the north, a thin lit rim;
-    // halo: every company bought in the last 60 days glows from inside the land, so busy regions light up
-    const glow = all.filter((c) => c.last.hq).map((c) => { const [x, y] = proj(c.last.hq.lon, c.last.hq.lat); return { x, y, v: c.value, s: c.best?.ai.score ?? 0 }; });
+    // halo: every company with a live signal glows from inside the land, so busy regions light up
+    const glow = all.filter((c) => c.last.hq).map((c) => { const [x, y] = proj(c.last.hq.lon, c.last.hq.lat); return { x, y, v: c.liveValue, s: c.best?.ai.score ?? 0 }; });
     const gmax = Math.max(1, ...glow.map((g) => g.v));
     S.base = { path: (S.landPath ||= new Path2D(d)), glow, gmax };
     const pts = placed.map((c) => { const [x, y] = proj(c.last.hq.lon, c.last.hq.lat); return { c, x, y }; });
     pts.forEach((p) => { p.top = top.has(p.c.ticker); p.s = p.c.best?.ai.score ?? null; });
-    const vmax = Math.max(1, ...pts.filter((p) => p.top).map((p) => p.c.value));
-    pts.forEach((p) => { p.r = p.top ? 5 + 9 * Math.sqrt(Math.min(1, p.c.value / vmax)) : 4; });
+    const vmax = Math.max(1, ...pts.filter((p) => p.top).map((p) => p.c.liveValue));
+    pts.forEach((p) => { p.r = p.top ? 5 + 9 * Math.sqrt(Math.min(1, p.c.liveValue / vmax)) : 4; });
     pts.sort((a, b) => (a.top - b.top) || ((a.s ?? 0) - (b.s ?? 0)));
     S.pts = pts;
     // links: a shared insider (strong), and within each sector the shortest tree joining its companies (faint)
@@ -345,7 +349,7 @@ function mapInteract() {
     const el = e.target.closest?.(".dot"); if (!el || e.pointerType === "touch") return;
     const c = S.co[el.dataset.t], h = c.last.hq, r = net.getBoundingClientRect();
     tip = document.createElement("div"); tip.className = "tip";
-    tip.innerHTML = `<span class="mono">${esc(c.ticker)}</span> ${esc(cname(c.issuer))}<small>${c.best ? "AI " + c.best.ai.score : "Not scored yet"} · ${money(c.value)} · ${esc(h.city || "")}${h.state ? ", " + esc(h.state) : ""}</small>`;
+    tip.innerHTML = `<span class="mono">${esc(c.ticker)}</span> ${esc(cname(c.issuer))}<small>${c.best ? "AI " + c.best.ai.score : "Not scored yet"} · ${money(c.liveValue)} · ${esc(h.city || "")}${h.state ? ", " + esc(h.state) : ""}</small>`;
     net.appendChild(tip); tip.style.left = Math.min(e.clientX - r.left + 14, r.width - 270) + "px"; tip.style.top = e.clientY - r.top + 14 + "px";
   }
   net.addEventListener("pointerleave", () => { tip?.remove(); tip = null; });
@@ -700,14 +704,9 @@ function radarLabels(ns, all, cx, cy, R0, obst = []) {
   return out;
 }
 function vSignals() {
-  const since = new Date(Date.now() - 30 * 864e5).toISOString().slice(0, 10);
-  // one row per company: its best-scored buy in the last 30 days, with all its recent buys summed
-  const rows = Object.values(S.co).map((c) => {
-    const rec = c.events.filter((e) => e.filing_date >= since), sc_ = rec.filter((e) => e.ai);
-    if (!sc_.length) return null;
-    const best = sc_.reduce((m, e) => (e.ai.score > m.ai.score ? e : m));
-    return { c, best, first: firstSeen(c), value: rec.reduce((t, e) => t + (e.value || 0), 0), last: rec[0].filing_date, n: rec.length, people: new Set(rec.flatMap((e) => e.owners.map((o) => o.name))).size };
-  }).filter(Boolean).sort((a, b) => b.best.ai.score - a.best.ai.score || b.value - a.value);
+  // one row per company: its best-scored buy in the live window, with all its recent buys summed
+  const rows = Object.values(S.co).filter((c) => c.isLive).map((c) => ({ c, best: c.best, first: firstSeen(c), value: c.liveValue, last: c.live[0].filing_date, n: c.live.length, people: new Set(c.live.flatMap((e) => e.owners.map((o) => o.name))).size }))
+    .sort((a, b) => b.best.ai.score - a.best.ai.score || b.value - a.value);
   const pass = rows.filter((r) => r.best.ai.score >= 65), close = rows.filter((r) => r.best.ai.score >= 55 && r.best.ai.score < 65), rest = rows.filter((r) => r.best.ai.score < 55);
   const st = S.st || {}, h21 = st.horizons?.["21"]?.n || 0, lead = rows[0];
   const word = (n) => ["No", "One", "Two", "Three", "Four", "Five", "Six", "Seven", "Eight", "Nine"][n] || String(n);
@@ -726,8 +725,8 @@ function vSignals() {
   const sect_ = (title_, sub, rs, empty, k = "") => `<section class="blk2 ${k}"><header><h3>${title_}</h3><span>${sub}</span><span class="ct">${rs.length}</span></header>
     ${rs.length ? `<div class="rows">${rs.map(row).join("")}</div>` : `<div class="empty"><i></i>${empty}</div>`}</section>`;
   $("#view").innerHTML = `<div class="page sig"><div class="sbar"><div class="sbi">
-      <div class="sbl"><span class="sbt xc" data-ty="signals.scan(days=30)">signals.scan(days=30)</span></div>
-      <div class="sbr"><div><span>Scored, 30 days</span><b>${rows.length}</b></div><div class="${pass.length ? "hot" : ""}"><span>Pass 65+</span><b>${pass.length}</b></div>
+      <div class="sbl"><span class="sbt xc" data-ty="signals.scan(days=${LIVE_DAYS})">signals.scan(days=${LIVE_DAYS})</span></div>
+      <div class="sbr"><div><span>Scored, ${LIVE_DAYS} days</span><b>${rows.length}</b></div><div class="${pass.length ? "hot" : ""}"><span>Pass 65+</span><b>${pass.length}</b></div>
         <div><span>Close, 55 to 64</span><b>${close.length}</b></div><div><span>Closest</span><b>${lead ? esc(lead.c.ticker) + " " + lead.best.ai.score : "–"}</b></div></div></div></div>
     <div class="wrap">
     <section class="hero">
@@ -1660,7 +1659,7 @@ async function bootData() {
   const st = S.st, lr = st?.last_run, cos = Object.values(S.co || {});
   const ai = S.ev.find((e) => e.ai)?.ai;
   $("#btsub").innerHTML = `insider-buying agent · <b>${esc(ai?.model || "claude")}</b> · <b>${lr?.universe_size ? lr.universe_size.toLocaleString("en-US") : "–"}</b> US small caps · updated <b>${st?.updated ? new Date(st.updated).toLocaleTimeString("en-GB", { hour: "2-digit", minute: "2-digit" }) : "–"}</b>`;
-  const top = cos.filter((c) => c.top?.ai).sort((a, b) => b.top.ai.score - a.top.ai.score);
+  const top = cos.filter((c) => c.isLive).sort((a, b) => b.top.ai.score - a.top.ai.score);
   const hot = top.filter((c) => c.top.ai.score >= 65).length, close = top.filter((c) => c.top.ai.score >= 55 && c.top.ai.score < 65).length;
   const tr = tLoad(), open = tr.filter((x) => !x.sold), nxt = open.map((x) => [x.t, sellDay(x.date)]).sort((a, b) => (a[1] > b[1] ? 1 : -1))[0];
   const P = {
