@@ -67660,6 +67660,284 @@
 }
 },
 {
+"accession": "466b0f8375d02c59",
+"ticker": "EFC",
+"issuer": "Ellington Financial Inc. Common Stock ",
+"filing_date": "2026-12-30",
+"owners": [
+{
+"name": "Penn Laurence",
+"title": ""
+}
+],
+"trade_first": "2026-12-29",
+"trade_last": "2026-12-29",
+"n_tx": 1,
+"shares": 10000,
+"value": 115973.0,
+"avg_price": 11.5973,
+"owned_after": 125563,
+"pct_own_increase": 8.65,
+"plan_10b5_1": null,
+"market_cap": 1435528718,
+"sector": "Real Estate",
+"sector_broad": "Finance",
+"url": "https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=EFC&type=4&dateb=&owner=include&count=40",
+"collected_at": "2027-01-01T00:37:26+00:00",
+"in_universe": true,
+"n_insiders_30d": 1,
+"insiders_30d": [
+"Penn Laurence"
+],
+"value_30d_all_insiders": 115973,
+"ctx": {
+"price": {
+"last_date": "2026-12-30",
+"last_close": 11.59,
+"ret_5d": -0.0086,
+"ret_20d": 0.0321,
+"ret_60d": 0.0306,
+"ret_250d": -0.0448,
+"vol_60d_ann": 0.231,
+"pct_from_52w_high": -0.1177,
+"avg_dollar_volume_20d": 23444499
+},
+"filings": {
+"eightk_120d": [
+"2026-12-22",
+"2026-12-07",
+"2026-11-24",
+"2026-11-12",
+"2026-11-05",
+"2026-11-04",
+"2026-10-27",
+"2026-10-07",
+"2026-09-24",
+"2026-09-17",
+"2026-09-14",
+"2026-09-14",
+"2026-09-08"
+],
+"dilution_365d": [
+{
+"date": "2026-01-27",
+"form": "424B5"
+},
+{
+"date": "2026-01-26",
+"form": "424B5"
+}
+],
+"periodic": [
+{
+"date": "2026-11-06",
+"form": "10-Q"
+},
+{
+"date": "2026-08-10",
+"form": "10-Q"
+}
+],
+"form144_90d": 0
+},
+"news": [
+{
+"date": "2026-12-30",
+"source": "SeekingAlpha",
+"headline": "Rithm Capital's Sector Comparative Analysis - Part 2 (Includes Q1 + Q2 2027 Dividend Projection)",
+"summary": "The bull case for Rithm Capital: adjusted core earnings support dividends, while sustainability is projected alongside comparisons with 16 mREIT peers."
+},
+{
+"date": "2026-12-29",
+"source": "Yahoo",
+"headline": "Ellington Financial (EFC) Book Value Slipped. What’s Still Working?",
+"summary": "We just published a list of the Top 10 Monthly Dividend Stocks with High Growth and Ellington Financial (NYSE:EFC) ranked 10th on this list. Most US companies that pay dividends do so every three months, but a smaller group pays every month. A monthly schedule matches the timing of rent, utility bil"
+},
+{
+"date": "2026-12-29",
+"source": "SeekingAlpha",
+"headline": "Monthly-Paid Dividends: 16 Ideal 'Safer' December Dogs Do It",
+"summary": "The bull case for monthly dividend stocks: 16 of 19 safer candidates combine positive returns, dividend coverage and affordable share prices."
+},
+{
+"date": "2026-12-27",
+"source": "SeekingAlpha",
+"headline": "A Rally Before The Ball Drops",
+"summary": "U.S. stocks gained for a second week; Equity REITs rose 2.2% and Mortgage REITs gained nearly 4%, while November new home sales fell 11.1%."
+},
+{
+"date": "2026-12-23",
+"source": "Fintel",
+"headline": "Ellington Financial Inc. Announces Estimated Book Value Per Common Share as of November 30, 2026",
+"summary": ""
+},
+{
+"date": "2026-12-22",
+"source": "Yahoo",
+"headline": "Ellington Financial Announces Estimated Book Value Per Common Share as of November 30, 2026",
+"summary": "Ellington Financial Inc. (NYSE: EFC) (\"we\") today announced an estimated book value per share of common stock of $13.30 as of November 30, 2026. This estimate includes the effect of the previously announced monthly dividend of $0.13 per share of common stock, to be paid on December 31, 2026 to holde"
+},
+{
+"date": "2026-12-22",
+"source": "SeekingAlpha",
+"headline": "Ellington Financial Series B Preferred: Coupon About To Reset Much, Much Higher",
+"summary": "The bull case for Ellington Financial: Series B resets in 2027 to the five-year Treasury rate plus 4.99%; 9.4x leverage brings recession risk."
+},
+{
+"date": "2026-12-16",
+"source": "SeekingAlpha",
+"headline": "Rithm Capital's Updated Sector Comparative Analysis - Part 1 (Includes Recommendation For 16 Peers As Of 12/11/2026)",
+"summary": "The bull case for Rithm Capital: its MSR and derivatives portfolio may shape performance amid Q4 2026 rate swings; it compares 16 mREIT peers."
+},
+{
+"date": "2026-12-13",
+"source": "SeekingAlpha",
+"headline": "The Fed's Inflation Paradox",
+"summary": "Fed rate hikes raise questions about inflation control: rates rose 25 basis points to 4.25% despite slowing jobs and wages, and WTI fell 7% to $77."
+},
+{
+"date": "2026-12-12",
+"source": "SeekingAlpha",
+"headline": "Buy 6 December Dividend Power Dogs While They Last",
+"summary": "We find six IDEAL safer dogs: PHI, SLRC, NAVI, BBDC, FLNG and EFC, combining dividend coverage with attractive prices."
+},
+{
+"date": "2026-12-11",
+"source": "Yahoo",
+"headline": "Need $12,000 in Passive Income Paid Every 30 Days? Invest Just $15,000 in These 4 Dividend Stocks",
+"summary": "Retirees get Social Security once a month, yet most dividend stocks pay quarterly. Four mortgage REITs close that gap with yields that sound too good to be true, and the fine print on their book values and coverage tells a more complicated story."
+},
+{
+"date": "2026-12-10",
+"source": "Benzinga",
+"headline": "Keefe, Bruyette & Woods Maintains Outperform on Ellington Financial, Lowers Price Target to $13.5",
+"summary": "Keefe, Bruyette &amp; Woods  analyst Bose George   maintains Ellington Financial (NYSE:EFC) with a Outperform and lowers the price target from $14.5 to $13.5."
+},
+{
+"date": "2026-12-10",
+"source": "Yahoo",
+"headline": "Ellington Financial (EFC) Stock May Look Reasonable Despite Thin Excess Returns",
+"summary": "Ellington Financial has delivered a 25.4% total return over the past 5 years, yet the bigger puzzle for anyone looking at the stock today is whether that performance lines up with the returns the business earns on its capital. With the share price recently at US$11.19 and shorter term returns far mo"
+},
+{
+"date": "2026-12-08",
+"source": "SeekingAlpha",
+"headline": "20% Dividend Yield? Hear Me Out",
+"summary": "Mortgage REITs have been crushed: MORT is down 33.3% year to date, or roughly 25% with dividends reinvested. I initiated a position in one of the mortgage REITs."
+},
+{
+"date": "2026-12-08",
+"source": "Yahoo",
+"headline": "Is Annaly Capital Worth Buying Now Amid Elevated Mortgage Rates?",
+"summary": "NLY offers a 17.4% dividend yield and trades at a discount to the industry. Is the stock worth buying amid elevated mortgage rates and funding cost pressures?"
+}
+],
+"metrics": {
+"marketCapitalization": 1504.32,
+"52WeekHigh": 14.12,
+"52WeekLow": 10.6,
+"beta": 1.0447855,
+"currentRatioQuarterly": 0.1824,
+"totalDebt/totalEquityQuarterly": 9.6177,
+"netProfitMarginTTM": 36.23,
+"revenueGrowthTTMYoy": 37.81,
+"netIncomeEmployeeTTM": 0.4603,
+"cashPerSharePerShareQuarterly": 2.0711,
+"bookValuePerShareQuarterly": 15.3014,
+"pbQuarterly": 0.7658,
+"psTTM": 2.3679,
+"peTTM": 6.536,
+"epsTTM": 1.8775
+},
+"insider_history": {
+"company_past_buys": 3,
+"company": {
+"n": 3,
+"n_measured": 1,
+"avg_excess_63d": 0.0467,
+"share_beating_iwm": 1.0,
+"last": "2026-11-19"
+},
+"this_insider": {
+"n": 1,
+"n_measured": 0,
+"avg_excess_63d": null,
+"share_beating_iwm": null,
+"last": "2026-11-18"
+}
+},
+"earnings": {
+"next_report": "2027-02-23",
+"days_to_next_report": 55
+},
+"market": {
+"iwm_ret_20d": -0.0436,
+"iwm_ret_60d": -0.0701
+},
+"buyback": {
+"found": false,
+"searched_days": 365
+}
+},
+"baseline": 22.2,
+"ai": {
+"score": 57,
+"type_achat": "opportuniste",
+"risque_dilution": "moyen",
+"these": "Laurence Penn, whose name matches Ellington Financial's long-time CEO, bought about $116k of stock, lifting his stake 8.7%. It is his second open-market buy in about six weeks. The shares trade near $11.59, roughly 13% below the $13.30 November book estimate and about 0.77x last quarterly book, so a buy below book is a sensible value signal. The size is modest for a CEO, there is no cluster, and mREIT returns over 21 days are driven mostly by rates and spreads, so the edge is mild.",
+"signaux_positifs": [
+"Likely CEO buying with own money (name hint, role not in data)",
+"Repeat buy: same insider bought on 2026-11-18",
+"Prior company insider buy beat IWM by 4.7% over 63 days (only 1 measured)",
+"Stock at ~0.87x latest estimated book value",
+"No Form 144 sales in the last 90 days",
+"KBW maintains Outperform with a $13.5 target",
+"Stock up 3% over 20 days while IWM fell 4.4%"
+],
+"signaux_negatifs": [
+"Small purchase for a CEO; single insider, no cluster",
+"Book value slipped (KBW cut its target from $14.5 to $13.5)",
+"9.6x debt/equity leaves it sensitive to rate and spread shocks",
+"424B5 filings in Jan 2026 point to ongoing equity issuance capacity, though issuing below book is less likely",
+"No buyback headline found",
+"Sector-driven stock; recent relative strength already partly reflects the mREIT rally"
+],
+"catalyseur": "December book value estimate expected in late January; Q4 earnings 2027-02-23, outside the 21-day window",
+"model": "claude-opus-5-5",
+"prompt_version": "v1.3.1-2026-12-02",
+"tokens": {
+"in": 14334,
+"out": 2806
+},
+"readings": [
+56,
+57,
+59
+],
+"score_raw": 57
+},
+"scored_at": "2027-01-01T00:38:13+00:00",
+"dette": {
+"p_gain": 0.5744,
+"score": 57,
+"ecart_dette": 2.0,
+"dispersion": 1.7321,
+"p_verbal": 0.42,
+"hypotheses_cles_perte": [
+"Les rendements du Trésor ont de nouveau monté en janvier.",
+"L'estimation de la valeur comptable de décembre, publiée fin janvier, était seulement stable.",
+"Les taux ont continué à monter début janvier et ont pesé sur les REIT hypothécaires à effet de levier."
+],
+"hypotheses_cles_gain": [
+"Plus tard en janvier, la valeur comptable estimée de décembre d'Ellington est ressortie stable",
+"EFC a réduit une partie de sa décote sur la valeur comptable",
+"Fin janvier, la mise à jour mensuelle d'Ellington a montré une valeur comptable de décembre stable"
+],
+"version_methode": "dette-v1.1"
+},
+"outcome": {}
+},
+{
 "accession": "53b329ad8644b301",
 "ticker": "PRTA",
 "issuer": "Prothena Corporation plc Ordinary Shares",
@@ -68181,6 +68459,212 @@
 "Les prix du brut se sont raffermis début janvier",
 "Les investisseurs en quête de revenus sont revenus vers les producteurs non opérés décotés",
 "Vitesse a réaffirmé son dividende"
+],
+"version_methode": "dette-v1.1"
+},
+"outcome": {}
+},
+{
+"accession": "bcf73af51e130884",
+"ticker": "GAM",
+"issuer": "General American Investors Inc. Common Stock",
+"filing_date": "2026-12-30",
+"owners": [
+{
+"name": "Priest Jeffrey W",
+"title": ""
+}
+],
+"trade_first": "2026-12-30",
+"trade_last": "2026-12-30",
+"n_tx": 1,
+"shares": 500,
+"value": 27482.5,
+"avg_price": 54.965,
+"owned_after": 46249,
+"pct_own_increase": 1.09,
+"plan_10b5_1": null,
+"market_cap": 1267830257,
+"sector": "Investment Managers",
+"sector_broad": "Finance",
+"url": "https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=GAM&type=4&dateb=&owner=include&count=40",
+"collected_at": "2027-01-01T00:37:26+00:00",
+"in_universe": true,
+"n_insiders_30d": 4,
+"insiders_30d": [
+"DAVIDSON SPENCER",
+"Majmudar Anang K.",
+"Priest Jeffrey W",
+"Stark Eugene S"
+],
+"value_30d_all_insiders": 641490,
+"ctx": {
+"price": {
+"last_date": "2026-12-30",
+"last_close": 54.94,
+"ret_5d": 0.0027,
+"ret_20d": -0.0193,
+"ret_60d": -0.0307,
+"ret_250d": 0.0554,
+"vol_60d_ann": 0.198,
+"pct_from_52w_high": -0.0878,
+"avg_dollar_volume_20d": 2194541
+},
+"filings": {
+"eightk_120d": [],
+"dilution_365d": [],
+"periodic": [],
+"form144_90d": 0
+},
+"news": [
+{
+"date": "2026-12-29",
+"source": "SeekingAlpha",
+"headline": "General American Investors: 6.9% Preferred Income With 1,000% Asset Coverage",
+"summary": ""
+},
+{
+"date": "2026-12-27",
+"source": "SeekingAlpha",
+"headline": "10 Best CEFs This Month: Average Yield Of 11% (December 2026)",
+"summary": "The article presents a rigorously screened list of 10 top closed-end funds for income investors, offering an average 11% yield and an 8.7% discount to NAV."
+},
+{
+"date": "2026-12-19",
+"source": "SeekingAlpha",
+"headline": "Weekly Closed-End Fund Roundup (December 6, 2026)",
+"summary": "Closed-end fund prices averaged a 0.07% decline as NAVs rose 0.74%, widening discounts to 10.41%."
+},
+{
+"date": "2026-12-18",
+"source": "Yahoo",
+"headline": "General American Investors Announces Issue Price for the 2026 Year-End Dividend and Distribution Payable on December 30, 2026",
+"summary": "NEW YORK, December 18, 2026--General American Investors Company, Inc. (NYSE: GAM), a closed-end investment company, announced that the price at which shares of its common stock will be issued to stockholders who elected to receive additional shares in payment of the 2026 year-end dividend and distri"
+},
+{
+"date": "2026-12-18",
+"source": "Yahoo",
+"headline": "Does General American Investors Company (GAM) Still Look Cheap On Earnings?",
+"summary": "General American Investors Company has delivered a return of 87.5% over the past 5 years, which puts fresh focus on whether the current share price lines up with what its earnings can reasonably support. With the stock now around US$53.80, investors are asking if the recent pullback is offering a mo"
+},
+{
+"date": "2026-12-13",
+"source": "SeekingAlpha",
+"headline": "CET: 16% Discount, TTM Yield Of 6.3%, And An Excellent Performance Record",
+"summary": "Central Securities Corporation is attractive for long-term capital growth, with a concentrated portfolio, no leverage, and a 0.41% expense ratio."
+},
+{
+"date": "2026-12-12",
+"source": "SeekingAlpha",
+"headline": "A SWAN Strategy For The Uncertain Times, 7% Income, Potentially Half The Stress",
+"summary": "The bull case for a SWAN strategy: one option targets 7% income with market-like growth; another could pair market-beating growth with half the drawdowns."
+},
+{
+"date": "2026-12-11",
+"source": "SeekingAlpha",
+"headline": "General American Investors: Lock In A 6.80% Yield With Over 1000% Asset Coverage",
+"summary": "The bull case for General American Investors preferred shares: GAM.PR.B yields 6.80%, with A1 credit and over 1,000% asset coverage."
+},
+{
+"date": "2026-12-11",
+"source": "SeekingAlpha",
+"headline": "Weekly Closed-End Fund Roundup (November 29, 2026)",
+"summary": "Closed-end funds rose in all 26 sectors, averaging 3.88% on price and 2.15% on NAV; BlackRock declared capital-gains specials for six funds."
+},
+{
+"date": "2026-12-02",
+"source": "Yahoo",
+"headline": "General American Investors Company Announces: Action Taken by the Board of Directors",
+"summary": "NEW YORK, December 02, 2026--The Board of Directors of General American Investors Company, Inc., a closed-end investment company whose common and preferred shares are listed on the New York Stock Exchange (NYSE symbols - GAM and GAM Pr B, respectively), renewed authorization for the repurchase of up"
+}
+],
+"metrics": {
+"marketCapitalization": 1536.589,
+"52WeekHigh": 68.5699,
+"52WeekLow": 52.19,
+"beta": 0.83513826
+},
+"insider_history": {
+"company_past_buys": 57,
+"company": {
+"n": 68,
+"n_measured": 66,
+"avg_excess_63d": 0.0087,
+"share_beating_iwm": 0.61,
+"last": "2026-11-13"
+},
+"this_insider": {
+"n": 15,
+"n_measured": 15,
+"avg_excess_63d": 0.0229,
+"share_beating_iwm": 0.8,
+"last": "2026-09-18"
+}
+},
+"earnings": {
+"next_report": "2027-02-08",
+"days_to_next_report": 40
+},
+"market": {
+"iwm_ret_20d": -0.0436,
+"iwm_ret_60d": -0.0701
+},
+"buyback": {
+"found": false,
+"searched_days": 365
+}
+},
+"baseline": 44.4,
+"ai": {
+"score": 51,
+"type_achat": "routine",
+"risque_dilution": "faible",
+"these": "GAM is a closed-end fund whose directors and officers buy shares regularly (68 past company buys, averaging less than 1% excess over 63 days). This $27k purchase adds only 1.1% to the holding and looks like routine accumulation. It happened on the year-end distribution payment date, so much of the gap from the 52-week high likely reflects the payout rather than a stock-specific selloff. The renewed buyback and the 4-insider cluster add a little support, but the edge over IWM across 21 days should be small.",
+"signaux_positifs": [
+"4 insiders bought within 30 days, about $641k in total",
+"This insider's past buys beat IWM 80% of the time, averaging +2.3% excess",
+"Board renewed the repurchase authorization on 2026-12-02",
+"Trades at a discount to NAV, as is typical for CEFs",
+"No dilution filings, going-concern language or delisting notices"
+],
+"signaux_negatifs": [
+"Small purchase: 500 shares, 1.1% increase in holding",
+"Insider buying at GAM is frequent and routine, with a weak company-wide track record (+0.9% avg excess)",
+"Drop from the 52-week high is largely explained by the year-end distribution",
+"Low-volatility CEF tracking NAV limits outperformance potential",
+"Insider role is unknown"
+],
+"catalyseur": "none known; next report 2027-02-08 falls outside the 21-day horizon",
+"model": "claude-opus-5-5",
+"prompt_version": "v1.3.1-2026-12-02",
+"tokens": {
+"in": 3705,
+"out": 738
+},
+"readings": [
+51
+],
+"score_raw": 51,
+"gate": [
+"routine buy"
+]
+},
+"scored_at": "2027-01-01T00:38:20+00:00",
+"dette": {
+"p_gain": 0.4875,
+"score": 49,
+"ecart_dette": -0.3333,
+"dispersion": 2.0817,
+"p_verbal": 0.44,
+"hypotheses_cles_perte": [
+"Des détenteurs ayant reçu des actions de distribution en ont vendu une partie.",
+"Les petites capitalisations ont rebondi fortement dans la nouvelle année.",
+"IWM a surperformé GAM sur la période."
+],
+"hypotheses_cles_gain": [
+"En janvier, les grandes capitalisations détenues par le fonds ont mieux résisté que les petites capitalisations de IWM.",
+"La valeur liquidative du fonds a progressé en janvier.",
+"La décote s'est légèrement réduite en janvier."
 ],
 "version_methode": "dette-v1.1"
 },

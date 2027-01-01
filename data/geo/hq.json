@@ -422,6 +422,14 @@
 "lon": -75.4,
 "state": "PA"
 },
+"EFC": {
+"city": "Greenwich",
+"country": "United States",
+"lat": 41.024,
+"lon": -73.571,
+"state": "CT",
+"zip": "06870"
+},
 "ENOV": {
 "city": "Annapolis Junction",
 "country": null,
